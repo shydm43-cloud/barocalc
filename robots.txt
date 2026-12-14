@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shydm43-cloud.github.io/barocalc/sitemap.xml
