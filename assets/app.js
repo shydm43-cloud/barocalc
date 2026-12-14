@@ -164,6 +164,9 @@
     var o = opts || {};
     var head = '<tr><th>회차</th><th class="num">납입액</th><th class="num">원금</th><th class="num">이자</th><th class="num">남은 원금</th></tr>';
     var body = rows.map(function (r) {
+      if (r.n === '…') {
+        return '<tr class="row-sep"><td colspan="5" aria-hidden="true">…</td></tr>';
+      }
       return '<tr><td>' + r.n + '</td><td class="num">' + App.comma(r.pay) + '</td><td class="num">' +
         App.comma(r.principal) + '</td><td class="num">' + App.comma(r.interest) + '</td><td class="num">' +
         App.comma(r.balance) + '</td></tr>';
