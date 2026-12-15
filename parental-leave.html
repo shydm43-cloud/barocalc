@@ -313,7 +313,6 @@
       rows.push({k:'7개월 이후 합계 (80%, 상한 160만원)', v:App.won(r.sum.r3)});
     }
     if (r.type === 'both' && r.partner){
-      rows.push({k:'6+6 특례 구간 합계 (' + r.common + '개월)', v:App.won(r.sum.special)});
       rows.push({k:'배우자 총 급여 (' + r.partner.months + '개월)', v:App.won(r.partner.total)});
       rows.push({k:'가구 합계 (두 사람)', v:App.won(r.household), cls:'sum'});
       rows.push({k:'먼저 쓴 ' + (r.topUpTo==='me' ? '나' : '배우자') + '에게 나중에 지급되는 차액', v:App.won(r.topUp)});
