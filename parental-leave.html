@@ -256,10 +256,10 @@
     var isBoth = App.val(F,'type')==='both';
     var on = isBoth && App.checked(F,'partnerOn');
     var box = document.getElementById('both-fields');
-    if (box) box.hidden = !isBoth;
+    if (box) box.style.display = isBoth ? '' : 'none';
     ['pw-field','pm-field','order-field'].forEach(function(id){
       var el = document.getElementById(id);
-      if (el) el.hidden = !on;
+      if (el) el.style.display = on ? '' : 'none';
     });
   }
   function table(mine, partner){
