@@ -252,14 +252,14 @@
 <script>
 (function(){
   var F='f-parental';
-  function bothOn(){
-    return App.val(F,'type')==='both' && App.checked(F,'partnerOn');
-  }
   function show(){
-    var on = bothOn();
-    ['both-fields','pw-field','pm-field','order-field'].forEach(function(id){
+    var isBoth = App.val(F,'type')==='both';
+    var on = isBoth && App.checked(F,'partnerOn');
+    var box = document.getElementById('both-fields');
+    if (box) box.hidden = !isBoth;
+    ['pw-field','pm-field','order-field'].forEach(function(id){
       var el = document.getElementById(id);
-      if (el) el.hidden = (id!=='both-fields') && !on;
+      if (el) el.hidden = !on;
     });
   }
   function table(mine, partner){
