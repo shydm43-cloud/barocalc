@@ -302,11 +302,16 @@
     var rows = [
       {k:'총 육아휴직급여 (' + r.months + '개월)', v:App.won(r.total), cls:'sum'},
       {k:'월 평균 수령액', v:App.won(r.average)},
-      {k:'통상임금 대비 지급률', v:App.pct(r.replacement,1)},
-      {k:'1~3개월 합계 (상한 250만원' + (r.type==='single' ? ' → 300만원' : '') + ')', v:App.won(r.sum.first)},
-      {k:'4~6개월 합계 (상한 200만원)', v:App.won(r.sum.mid)},
-      {k:'7개월 이후 합계 (80%, 상한 160만원)', v:App.won(r.sum.late)}
+      {k:'통상임금 대비 지급률', v:App.pct(r.replacement,1)}
     ];
+    if (r.type === 'both' && r.partner){
+      rows.push({k:'6+6 특례 구간 합계 (' + r.common + '개월)', v:App.won(r.sum.special)});
+      rows.push({k:'특례 이후 일반 구간 (' + (r.months - r.common) + '개월)', v:App.won(r.afterSpecial)});
+    } else {
+      rows.push({k:'1~3개월 합계 (상한 250만원' + (r.type==='single' ? ' → 300만원' : '') + ')', v:App.won(r.sum.r1)});
+      rows.push({k:'4~6개월 합계 (상한 200만원)', v:App.won(r.sum.r2)});
+      rows.push({k:'7개월 이후 합계 (80%, 상한 160만원)', v:App.won(r.sum.r3)});
+    }
     if (r.type === 'both' && r.partner){
       rows.push({k:'6+6 특례 구간 합계 (' + r.common + '개월)', v:App.won(r.sum.special)});
       rows.push({k:'배우자 총 급여 (' + r.partner.months + '개월)', v:App.won(r.partner.total)});

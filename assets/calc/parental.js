@@ -69,12 +69,15 @@
 
   function series(wage, months, type, common) {
     var rows = [], total = 0;
-    var sum = { first: 0, mid: 0, late: 0, special: 0 };
+    var sum = { first: 0, mid: 0, late: 0, special: 0, r1: 0, r2: 0, r3: 0 };
     for (var m = 1; m <= months; m++) {
       var t = tier(type, m, common);
       var p = pay(wage, t);
       total += p.amount;
       sum[t.kind] += p.amount;
+      if (m <= 3) sum.r1 += p.amount;
+      else if (m <= 6) sum.r2 += p.amount;
+      else sum.r3 += p.amount;
       rows.push({
         month: m,
         kind: t.kind,
@@ -87,7 +90,7 @@
         label: label(t.kind, m, t.cap)
       });
     }
-    return { rows: rows, total: total, sum: sum };
+    return { rows: rows, total: total, sum: sum, afterSpecial: total - sum.special };
   }
 
   /* o = { wage, months, type: general|both|single, partnerWage, partnerMonths, first: me|partner } */
@@ -126,7 +129,6 @@
 
     var household = mine.total + (partner ? partner.total : 0);
     var wageTotal = wage * months;
-
     return {
       wage: wage,
       months: months,
@@ -134,6 +136,7 @@
       common: common,
       rows: mine.rows,
       sum: mine.sum,
+      afterSpecial: mine.afterSpecial,
       total: mine.total,
       average: Math.round(mine.total / months),
       replacement: wageTotal > 0 ? mine.total / wageTotal * 100 : 0,
