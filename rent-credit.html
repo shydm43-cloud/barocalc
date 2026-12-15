@@ -359,14 +359,16 @@
 
     var cap = '연간 월세 ' + App.won(r.rentAnnual) +
       (r.rentOver > 0 ? ' (한도 초과 ' + App.won(r.rentOver) + ')' : '') +
-      ' · 공제대상 ' + App.won(r.rentDeductible) + ' · 공제율 ' + App.pct(r.ratePct, 0) +
+      (r.eligible ? ' · 공제대상 ' + App.won(r.rentDeductible) + ' · 공제율 ' + App.pct(r.ratePct, 0)
+                  : ' · 월세 세액공제 대상 아님') +
       ' · 추정 한계세율 ' + App.pct(r.marginalRate, 0) + ' (과세표준 ' + App.won(r.taxableBase) + ')';
     App.setValue('res-caption', cap);
 
     var rows = [];
     rows.push({k:'연간 월세액 (' + r.rentMonths + '개월)', v:App.won(r.rentAnnual)});
     rows.push({k:'공제대상 월세 (한도 1,000만원)', v:App.won(r.rentDeductible)});
-    rows.push({k:'공제율', v: App.pct(r.ratePct,0) + (r.rate === 0.17 ? ' (총급여 5,500만원 이하)' : ' (총급여 5,500만원 초과)')});
+    var rateNote = r.rate === 0.17 ? ' (총급여 5,500만원 이하)' : (r.rate === 0.15 ? ' (총급여 5,500만원 초과)' : ' (공제 대상 아님)');
+    rows.push({k:'공제율', v: App.pct(r.ratePct,0) + rateNote});
     rows.push({k:'월세 세액공제액', v:App.won(r.credit), cls:'sum'});
     rows.push({k:'세금 감소 효과 (지방소득세 포함)', v:App.won(r.creditSaving)});
     rows.push({k:'— 카드 소득공제 —', v:''});
@@ -390,7 +392,10 @@
       rows.push({k:'세금 감소 증가', v:'+' + App.won(r.alt.savingGain)});
     }
     var verdict;
-    if (r.better === 'credit') verdict = '월세 세액공제가 ' + App.won(Math.abs(r.diff)) + ' 유리';
+    if (!r.eligible) {
+      if (r.better === 'receipt') verdict = '현금영수증 신고로 카드 공제 ' + App.won(r.diff) + ' 절세';
+      else verdict = '카드 소득공제만 적용 (' + App.won(r.saveCardOnly) + ' 절세)';
+    } else if (r.better === 'credit') verdict = '월세 세액공제가 ' + App.won(Math.abs(r.diff)) + ' 유리';
     else if (r.better === 'card') verdict = '카드 소득공제가 ' + App.won(Math.abs(r.diff)) + ' 유리';
     else if (r.better === 'receipt') verdict = '현금영수증 신고로 카드 공제 ' + App.won(r.diff) + ' 절세';
     else verdict = '두 방법의 차이 없음';
