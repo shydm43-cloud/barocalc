@@ -357,8 +357,9 @@
       else { warn.style.display = ''; warn.innerHTML = reasonList(r.reasons); }
     }
 
-    var cap = '공제대상 월세 ' + App.won(r.rentDeductible) + ' (연간 월세 ' + App.won(r.rentAnnual) +
-      (r.rentOver > 0 ? ', 한도 초과 ' + App.won(r.rentOver) : '') + ') · 공제율 ' + App.pct(r.ratePct, 0) +
+    var cap = '연간 월세 ' + App.won(r.rentAnnual) +
+      (r.rentOver > 0 ? ' (한도 초과 ' + App.won(r.rentOver) + ')' : '') +
+      ' · 공제대상 ' + App.won(r.rentDeductible) + ' · 공제율 ' + App.pct(r.ratePct, 0) +
       ' · 추정 한계세율 ' + App.pct(r.marginalRate, 0) + ' (과세표준 ' + App.won(r.taxableBase) + ')';
     App.setValue('res-caption', cap);
 
@@ -375,13 +376,15 @@
                v: App.won(r.card.shortfall > 0 ? r.card.shortfall : r.card.over)});
     rows.push({k:'카드 소득공제액 (한도 ' + App.won(r.card.limit) + ')', v:App.won(r.card.deduction)});
     rows.push({k:'카드 공제의 세금 감소 효과', v:App.won(r.cardSavingFull)});
-    if (r.excluded > 0) {
+    if (r.excluded > 0 && r.pay !== 'bank') {
       rows.push({k:'— 중복 조정 —', v:''});
-      rows.push({k:'세액공제 받은 월세 (카드 사용액에서 제외)', v:'-' + App.won(r.excluded), cls:'minus'});
+      rows.push({k:'세액공제 받은 월세 (카드·현금영수증 사용액에서 제외)', v:'-' + App.won(r.excluded), cls:'minus'});
       rows.push({k:'조정 후 카드 소득공제', v:App.won(r.cardAdj.deduction)});
-      rows.push({k:'카드 공제가 줄어 잃는 세금 감소분', v:'-' + App.won(r.cardSavingLoss), cls:'minus'});
+      if (r.cardSavingLoss > 0) {
+        rows.push({k:'카드 공제가 줄어 잃는 세금 감소분', v:'-' + App.won(r.cardSavingLoss), cls:'minus'});
+      }
     }
-    if (r.alt && r.alt.deductionGain > 0) {
+    if (r.alt && r.alt.deductionGain > 0 && !r.eligible) {
       rows.push({k:'— 월세를 현금영수증으로 신고하면 —', v:''});
       rows.push({k:'카드 소득공제 증가', v:'+' + App.won(r.alt.deductionGain)});
       rows.push({k:'세금 감소 증가', v:'+' + App.won(r.alt.savingGain)});
