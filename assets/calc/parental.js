@@ -36,6 +36,15 @@
     return n;
   }
 
+  // 개월차별 표에 쓰는 설명 (적용 구간과 상한을 함께 보여 준다)
+  function label(kind, m, cap) {
+    var man = Math.round(cap / 10000);
+    if (kind === 'special') return '부모 함께 특례 ' + m + '개월차 (상한 ' + man + '만원)';
+    if (kind === 'first') return cap === 3000000 ? '한부모 1~3개월 (상한 300만원)' : '1~3개월 (상한 250만원)';
+    if (kind === 'mid') return '4~6개월 (상한 200만원)';
+    return '7개월 이후 (80%, 상한 160만원)';
+  }
+
   // 개월차 m의 지급률·상한. common = 부모가 공통으로 사용한 개월(최대 6)
   function tier(type, m, common) {
     if (type === 'both' && m <= common) {
@@ -74,7 +83,8 @@
         base: p.base,
         amount: p.amount,
         capped: p.capped,
-        floored: p.floored
+        floored: p.floored,
+        label: label(t.kind, m, t.cap)
       });
     }
     return { rows: rows, total: total, sum: sum };
