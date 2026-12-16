@@ -311,6 +311,7 @@
 (function(){
   var F='f-eitc';
   var TIER={rise:'점증구간',flat:'평탄구간(최대지급액)',taper:'점감구간',none:'지급 대상 아님'};
+  var TIERS={rise:'점증',flat:'평탄',taper:'점감',none:'대상 아님'};
   function reasonList(rs){
     var out='<strong>근로장려금 지급 대상이 아닙니다.</strong><ul>';
     for(var i=0;i<rs.length;i++) out+='<li>'+App.esc(rs[i].label)+'</li>';
@@ -339,7 +340,7 @@
     rows.push({k:'가구 유형', v:r.householdLabel});
     if(r.eligible) rows.push({k:'총소득 기준까지 남은 금액', v:App.won(Math.max(0, r.cap-r.income))});
     rows.push({k:'— 근로장려금 —', v:''});
-    rows.push({k:'산정표 금액 ('+TIER[r.tier]+')', v:App.won(r.eitcBase)});
+    rows.push({k:'산정표 금액 ('+TIERS[r.tier]+'구간)', v:App.won(r.eitcBase)});
     if(r.eitcBase-r.eitcAfterAsset>0)
       rows.push({k:'재산 1억 7,000만원 이상 — 50% 감액', v:'-'+App.won(r.eitcBase-r.eitcAfterAsset), cls:'minus'});
     if(r.eitcAfterAsset-r.eitcFinal>0)
