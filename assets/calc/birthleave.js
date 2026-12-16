@@ -240,20 +240,28 @@ var CalcBirthLeave = (function () {
         detail: spPriority ? '지급 대상 (우선지원 대상기업)' : '지급 없음 — 회사가 20일 유급 부담', ok: spPriority });
     }
 
-    if (mom.capApplied) {
-      notes.push('통상임금으로 계산한 ' + mom.days + '일분(' + num0(mom.rawTotal) + '원)이 고시 상한 '
-        + num0(mom.capTotal) + '원을 넘어 상한까지만 지급됩니다. 상한을 넘는 '
-        + num0(Math.max(0, mom.rawTotal - mom.capTotal)) + '원 중 회사가 채워 주는 것은 최초 '
-        + mom.paidDays + '일분의 차액(' + num0(mom.companyPay) + '원)뿐입니다.');
+    if (useMom && mom.capApplied) {
+      var over = Math.max(0, mom.rawTotal - mom.capTotal);
+      if (priority) {
+        notes.push('통상임금으로 계산한 ' + mom.days + '일분(' + num0(mom.rawTotal) + '원)이 고시 상한 '
+          + num0(mom.capTotal) + '원을 넘어 상한까지만 지급됩니다. 상한을 넘는 ' + num0(over)
+          + '원 중 회사가 채워 주는 것은 최초 ' + mom.paidDays + '일분의 차액(' + num0(mom.companyPay)
+          + '원)뿐입니다.');
+      } else {
+        notes.push('통상임금으로 계산한 ' + mom.days + '일분(' + num0(mom.rawTotal) + '원) 가운데 회사는 최초 '
+          + mom.paidDays + '일분 ' + num0(mom.paidRaw) + '원을 전액 부담하고, 나머지 '
+          + (mom.days - mom.paidDays) + '일은 상한 ' + num0(mom.capTotal - mom.paidCapShare)
+          + '원까지만 지급됩니다. 상한을 넘는 ' + num0(over) + '원은 받지 못합니다.');
+      }
     }
-    if (mom.floorApplied) {
+    if (useMom && mom.floorApplied) {
       notes.push('월 통상임금이 2026년 최저임금(시간급 10,320원, 월 209시간 ' + num0(mom.floorMonthly)
         + '원)보다 낮아 최저임금을 기준으로 계산했습니다(고용보험법 시행령 제101조2호).');
     }
-    if (dad.floorApplied) {
+    if (useDad && dad.floorApplied) {
       notes.push('배우자의 월 통상임금이 최저임금 환산액보다 낮아 최저임금을 기준으로 계산했습니다.');
     }
-    if (dad.capApplied) {
+    if (useDad && dad.capApplied) {
       notes.push('배우자 급여는 20일 상한 1,684,210원(하루 84,210원)까지만 고용보험에서 나오고, 상한을 넘는 차액은'
         + ' 회사가 유급으로 채웁니다. 그래서 이 휴가는 상한이 걸려도 받는 총액이 줄지 않습니다.');
     }
@@ -265,12 +273,12 @@ var CalcBirthLeave = (function () {
       notes.push('배우자 출산전후휴가는 3회에 한정해 나눠 쓸 수 있고(남녀고용평등법 제18조의2④), 나눠 쓴 기간만큼'
         + ' 일수로 급여를 계산합니다. 급여 신청은 마지막 휴가가 끝난 뒤 한꺼번에 합니다(시행규칙 제121조③2).');
     }
-    if (kind === 'preterm') {
+    if (useMom && kind === 'preterm') {
       notes.push('미숙아 100일은 자동이 아닙니다. 임신 37주 미만이거나 출생 체중 2.5kg 미만이면서 출생 후 24시간 안에'
         + ' 신생아중환자실에 입원한 경우가 대상이고, 휴가 종료예정일 7일 전까지 증명서류를 회사에 내야 합니다'
         + '(근로기준법 제74조①, 시행규칙 제12조의2).');
     }
-    if (kind === 'twins') {
+    if (useMom && kind === 'twins') {
       notes.push('다태아는 휴가 120일·회사 유급 75일·고용보험 한도 45일로 계산합니다(근로기준법 제74조①④,'
         + ' 고용보험법 제76조①1).');
     }
