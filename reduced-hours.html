@@ -308,8 +308,9 @@
     App.setValue('res-caption',
       '월 통상임금 ' + App.won(r.wage) + ' · 주 ' + r.before + '→' + r.after + '시간(' + r.reducedHours +
       '시간 단축) · 회사 월급 ' + App.won(r.companyWage) + ' + 급여 ' + App.won(r.monthlyBenefit) +
-      ' = 월 ' + App.won(r.monthlyTotal) + ' (단축 전 대비 ' + (r.diff >= 0 ? '+' : '−') +
-      App.won(Math.abs(r.diff)) + ', ' + App.pct(r.keepRate * 100, 1) + ')');
+      ' = 월 ' + App.won(r.monthlyTotal) + ' (단축 전 대비 ' +
+      (r.diff === 0 ? '변동 없음' : (r.diff > 0 ? '+' : '−') + App.won(Math.abs(r.diff))) +
+      ', ' + App.pct(r.keepRate * 100, 1) + ')');
 
     el('check-table').innerHTML = '<table><caption>남녀고용평등법·고용보험법 요건을 하나씩 대조한 결과입니다</caption>' +
       '<thead><tr><th>요건</th><th>내용</th><th>판정</th></tr></thead><tbody>' +
@@ -334,8 +335,8 @@
       rows.push({k: '회사 추가 지급금', v: App.won(r.companyExtra)});
     }
     rows.push({k: '월 합계 (회사 + 고용보험)', v: App.won(r.monthlyTotal), cls: 'sum'});
-    rows.push({k: '단축 전 통상임금 대비', v: (r.diff >= 0 ? '+' : '−') + App.won(Math.abs(r.diff)) +
-      ' (' + App.pct(r.keepRate * 100, 1) + ')'});
+    rows.push({k: '단축 전 통상임금 대비', v: r.diff === 0 ? '변동 없음 (100.0%)' :
+      (r.diff > 0 ? '+' : '−') + App.won(Math.abs(r.diff)) + ' (' + App.pct(r.keepRate * 100, 1) + ')'});
     rows.push({k: '사용 기간 ' + r.periodMonths + '개월 급여 합계', v: App.won(r.periodBenefit)});
     rows.push({k: '2025년 상한(220만·150만)이었다면 월 급여', v: App.won(r.prev.raw)});
     rows.push({k: '2026년 상한 인상 효과 (월)', v: (r.diff2026 > 0 ? '+' : '') + App.won(r.diff2026)});
