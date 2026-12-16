@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자동차세 계산기 — 연납 할인·차령 경감·전기차 세액 (2026)</title>
+<meta name="description" content="비영업용 승용차 배기량과 차령으로 자동차세 본세와 지방교육세 30%를 계산하고, 1·3·6·9월 연납 공제액까지 보여 줍니다. 전기차 연 13만원 정액과 6월 일괄 부과 공제 포함.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/car-tax.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="자동차세 계산기 — 연납 할인·차령 경감·전기차 세액 (2026)">
+<meta property="og:description" content="비영업용 승용차 배기량과 차령으로 자동차세 본세와 지방교육세 30%를 계산하고, 1·3·6·9월 연납 공제액까지 보여 줍니다. 전기차 연 13만원 정액과 6월 일괄 부과 공제 포함.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/car-tax.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="자동차세 계산기 — 연납 할인·차령 경감·전기차 세액 (2026)">
+<meta name="twitter:description" content="비영업용 승용차 배기량과 차령으로 자동차세 본세와 지방교육세 30%를 계산하고, 1·3·6·9월 연납 공제액까지 보여 줍니다. 전기차 연 13만원 정액과 6월 일괄 부과 공제 포함.">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 주휴수당, 퇴직금, 실업급여, 육아휴직 급여, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자를 계산합니다. 회원가입 없이 무료."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "연납하면 5% 할인이라는데 왜 4.58%인가요?", "acceptedAnswer": {"@type": "Answer", "text": "5%는 지방세법 시행령 제125조 제6항의 이자율이고, 공제액은 납부기한 다음 날부터 12월 31일까지 기간에 해당하는 세액에만 붙습니다. 1월에 내면 2~12월분(연세액의 334/365)에 5%를 곱해 연세액의 약 4.58%가 빠집니다. 3월은 약 3.77%, 6월은 약 2.5%, 9월은 약 1.25%입니다."}}, {"@type": "Question", "name": "전기차 자동차세는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "배기량이 없는 그 밖의 승용자동차로 비영업용 연 100,000원 정액에 지방교육세 30,000원을 더해 연 130,000원이 기준입니다. 차령 경감은 적용되지 않습니다. 연세액이 10만원 이하라 6월에 한꺼번에 부과되면 제2기분 세액의 5%가 공제되어 126,750원이 될 수 있습니다."}}, {"@type": "Question", "name": "차령 경감은 어떻게 적용되나요?", "acceptedAnswer": {"@type": "Answer", "text": "배기량으로 과세하는 비영업용 승용차는 차령 3년부터 매년 5%씩 경감되어 차령 12년 이상이면 50%가 상한입니다(지방세법 제127조 제1항 제2호). 전기차 등 정액 과세 차량과 영업용에는 적용되지 않습니다."}}, {"@type": "Question", "name": "1,600cc와 1,601cc는 세금이 얼마나 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "구간 경계는 이하 기준입니다. 1,600cc는 cc당 140원이라 본세 연 224,000원, 1,601cc는 cc당 200원이라 연 320,200원으로 지방교육세까지 합치면 연간 12만원 넘게 차이 납니다. 자동차등록증의 배기량을 그대로 넣으세요."}}, {"@type": "Question", "name": "연납 신청은 언제 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "1월·3월·6월·9월의 16일부터 말일까지 위택스(서울은 이택스)나 관할 시·군·구청 세무부서에서 신청하고 납부합니다. 전년도에 연납한 차량은 다음 해 1월에 연납 고지서를 받을 수 있습니다. 기한을 넘기면 공제 없이 6월·12월 정기분으로 부과됩니다."}}, {"@type": "Question", "name": "계산 결과와 고지서가 다를 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 비영업용 승용차 표준세율 기준입니다. 지자체 조례 세율, 장애인·국가유공자 등 감면, 연중 취득·양도에 따른 일할계산, 기분별 차령 차이, 전자송달·자동이체 공제는 반영하지 않으므로 최종 금액은 고지서와 위택스 조회를 기준으로 확인하세요."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "자동차세 계산기", "url": "https://shydm43-cloud.github.io/barocalc/car-tax.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "자동차세 계산기", "item": "https://shydm43-cloud.github.io/barocalc/car-tax.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="weekly-allowance.html">주휴수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="parental-leave.html">육아휴직</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">자동차세 계산기</span></div>
+    <span class="kicker">지방세·자동차</span>
+    <h1>자동차세 계산기</h1>
+    <p class="lead">비영업용 승용차의 배기량과 차령으로 본세와 지방교육세를 계산하고, 연납하면 얼마가 빠지는지 보여 줍니다.</p>
+  </div>
+
+<div class="calc" id="calc">
+  <h2>배기량·차령·연납 시기 입력</h2>
+  <p class="hint">자가용 승용차 기준입니다. 전기차·수소차 등 배기량이 없는 차는 연 10만원 정액으로 계산합니다.</p>
+  <form id="f-car" autocomplete="off">
+    <div class="fields">
+      <div class="field">
+        <label for="electric">차량 구분</label>
+        <select id="electric" name="electric">
+          <option value="0" selected>내연기관 (배기량 과세)</option>
+          <option value="1">전기·수소차 등 (정액 과세)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="cc">배기량 <span class="sub">자동차등록증 기준</span></label>
+        <div class="input-wrap"><input id="cc" name="cc" type="number" inputmode="numeric" min="0" step="1" value="1999"><span class="unit">cc</span></div>
+      </div>
+      <div class="field">
+        <label for="ageYears">차령 <span class="sub">최초등록 기준, 전기차는 무관</span></label>
+        <div class="input-wrap"><input id="ageYears" name="ageYears" type="number" inputmode="numeric" min="0" step="1" value="1"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="payMonth">납부 방식</label>
+        <select id="payMonth" name="payMonth">
+          <option value="1" selected>1월 연납 (공제 최대)</option>
+          <option value="3">3월 연납</option>
+          <option value="6">6월 연납</option>
+          <option value="9">9월 연납</option>
+          <option value="0">연납 안 함 (6·12월 정기분)</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label for="taxYear">과세 연도 <span class="sub">윤년 일수 계산용</span></label>
+        <div class="input-wrap"><input id="taxYear" name="taxYear" type="number" inputmode="numeric" min="2020" max="2100" step="1" value="2027"><span class="unit">년</span></div>
+      </div>
+    </div>
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="headline"><span class="label" id="res-label">납부액</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <div class="breakdown" id="res-rows"></div>
+  </div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+
+<section>
+  <h2>자동차세는 차값이 아니라 배기량으로 매깁니다</h2>
+  <p>비영업용 승용차의 자동차세 연세액은 <strong>배기량 × cc당 세액</strong>입니다(지방세법 제127조 제1항 제1호).
+  여기에 비영업용 승용차에만 붙는 <strong>지방교육세 30%</strong>(제151조 제1항 제7호)를 더한 금액이
+  실제 고지서 합계입니다. 정기분은 6월(제1기분)과 12월(제2기분)에 절반씩 나눠 부과됩니다.</p>
+  <div class="table-scroll"><table><caption>지방세법 제127조 표준세율, 비영업용 승용차. 경차·소형·중형 예시는 차령 1~2년, 정기분 기준입니다.</caption><thead><tr><th>배기량</th><th class="num">cc당 세액</th><th>예시</th><th class="num">본세 연세액</th><th class="num">지방교육세 포함</th></tr></thead><tbody>
+  <tr><td>1,000cc 이하</td><td class="num">80원</td><td>998cc</td><td class="num">79,840원</td><td class="num">103,780원</td></tr>
+  <tr><td>1,600cc 이하</td><td class="num">140원</td><td>1,598cc</td><td class="num">223,720원</td><td class="num">290,820원</td></tr>
+  <tr><td>1,600cc 초과</td><td class="num">200원</td><td>1,999cc</td><td class="num">399,800원</td><td class="num">519,740원</td></tr>
+  <tr><td>전기·수소차 등 그 밖의 승용차</td><td class="num">연 100,000원 정액</td><td>전기차</td><td class="num">100,000원</td><td class="num">130,000원</td></tr>
+  </tbody></table></div>
+  <p>구간 경계는 '이하'입니다. 1,600cc는 cc당 140원(본세 224,000원)이지만 1,601cc부터는 cc당 200원이
+  전체 배기량에 적용되어 본세 320,200원으로 뜁니다. 연식·트림 이름의 숫자(예: 2.0)가 아니라
+  자동차등록증에 적힌 실제 배기량을 넣으세요.</p>
+</section>
+
+<section>
+  <h2>차령 경감: 3년부터 매년 5%, 최대 50%</h2>
+  <p>배기량으로 과세하는 비영업용 승용차는 차령 3년 이상부터 각 기분세액을
+  <strong>A/2 − (A/2 × 5/100) × (차령 − 2)</strong>로 계산합니다(A는 경감 전 연세액, 지방세법 제127조 제1항 제2호).
+  차령 12년을 넘으면 12년으로 보므로 경감률은 50%에서 멈춥니다.</p>
+  <div class="table-scroll"><table><caption>1,999cc 기준, 정기분 연간 합계(지방교육세 포함, 기분별 10원 미만 절사).</caption><thead><tr><th>차령</th><th class="num">경감률</th><th class="num">본세 연세액</th><th class="num">지방교육세 포함</th></tr></thead><tbody>
+  <tr><td>1~2년</td><td class="num">0%</td><td class="num">399,800원</td><td class="num">519,740원</td></tr>
+  <tr><td>3년</td><td class="num">5%</td><td class="num">379,810원</td><td class="num">493,740원</td></tr>
+  <tr><td>5년</td><td class="num">15%</td><td class="num">339,830원</td><td class="num">441,760원</td></tr>
+  <tr><td>7년</td><td class="num">25%</td><td class="num">299,850원</td><td class="num">389,780원</td></tr>
+  <tr><td>9년</td><td class="num">35%</td><td class="num">259,870원</td><td class="num">337,800원</td></tr>
+  <tr><td>12년 이상</td><td class="num">50%</td><td class="num">199,900원</td><td class="num">259,860원</td></tr>
+  </tbody></table></div>
+  <p>차령은 중고로 산 날이 아니라 최초등록일(차령기산일) 기준으로 세며, 등록 시점에 따라 제1기분과
+  제2기분의 차령이 다를 수 있습니다. 이 계산기는 두 기분의 차령이 같다고 가정합니다.
+  전기차 등 정액 과세 차량은 차령 경감 대상이 아니어서 몇 년을 타도 연 10만원 정액입니다.</p>
+</section>
+
+<section>
+  <h2>연납 공제: 이자율 5%, 1월이면 실효 약 4.58%</h2>
+  <p>연세액을 한꺼번에 미리 내면 납부기한 다음 날부터 12월 31일까지 기간에 해당하는 세액에
+  이자율을 곱한 금액을 공제합니다(지방세법 제128조 제3항). 이자율은 시행령 제125조 제6항에서
+  <strong>5%</strong>로 정하고 있어, 이미 지난 기간분은 빠지므로 실제 할인율은 시기마다 다릅니다.</p>
+  <div class="table-scroll"><table><caption>1,999cc·차령 1년(본세 연세액 399,800원) 기준. 공제는 본세에서 빠지고 지방교육세는 공제 후 본세의 30%로 다시 계산됩니다.</caption><thead><tr><th>연납 시기</th><th>공제 계산</th><th class="num">연세액 대비</th><th class="num">납부액(교육세 포함)</th><th class="num">정기분 대비 절감</th></tr></thead><tbody>
+  <tr><td>1월 16~31일</td><td>연세액 × 334/365 × 5%</td><td class="num">약 4.58%</td><td class="num">495,950원</td><td class="num">23,790원</td></tr>
+  <tr><td>3월 16~31일</td><td>연세액 × 275/365 × 5%</td><td class="num">약 3.77%</td><td class="num">500,140원</td><td class="num">19,600원</td></tr>
+  <tr><td>6월 16~30일</td><td>제2기분 세액 × 5%</td><td class="num">약 2.50%</td><td class="num">506,740원</td><td class="num">13,000원</td></tr>
+  <tr><td>9월 16~30일</td><td>제2기분 세액의 절반 × 5%</td><td class="num">약 1.25%</td><td class="num">513,240원</td><td class="num">6,500원</td></tr>
+  </tbody></table></div>
+  <p>신청은 각 시기 16일부터 말일까지 위택스(서울은 이택스)나 관할 시·군·구청에서 합니다.
+  전년도에 연납한 차량은 다음 해 1월에 연납 고지서를 받을 수 있습니다. 연납 후 차를 팔거나 폐차하면
+  소유하지 않은 기간분은 환급 대상이 됩니다. 공제 이자율은 법령 개정으로 바뀔 수 있으니
+  신청 전에 위택스 공지를 확인하세요.</p>
+</section>
+
+<section>
+  <h2>전기차와 경차는 6월에 한 번에 나올 수 있습니다</h2>
+  <p>연세액(본세)이 10만원 이하인 자동차세는 제1기분인 6월에 전액을 부과할 수 있고, 이때 제2기분
+  세액의 5%를 공제합니다(지방세법 제128조 제4항). 전기차는 본세 100,000원에서 2,500원이 빠져
+  97,500원, 지방교육세 29,250원을 더해 <strong>126,750원</strong>이 6월에 한 번 고지될 수 있습니다.
+  '전기차 연 13만원'은 공제 전 명목 금액입니다. 1월에 연납하면 124,040원으로 더 줄어듭니다.</p>
+  <p class="muted">이 계산기는 비영업용 승용차 표준세율 기준입니다. 영업용·승합·화물·이륜차는 세율 체계가 다르고,
+  지자체 조례 세율, 감면, 연중 취득·양도 일할계산은 반영하지 않습니다.</p>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>연납하면 5% 할인이라는데 왜 4.58%인가요?</summary><div class="a"><p>5%는 지방세법 시행령 제125조 제6항의 이자율이고, 공제액은 납부기한 다음 날부터 12월 31일까지 기간에 해당하는 세액에만 붙습니다. 1월에 내면 2~12월분(연세액의 334/365)에 5%를 곱해 연세액의 약 4.58%가 빠집니다. 3월은 약 3.77%, 6월은 약 2.5%, 9월은 약 1.25%입니다.</p></div></details><details><summary>전기차 자동차세는 얼마인가요?</summary><div class="a"><p>배기량이 없는 그 밖의 승용자동차로 비영업용 연 100,000원 정액에 지방교육세 30,000원을 더해 연 130,000원이 기준입니다. 차령 경감은 적용되지 않습니다. 연세액이 10만원 이하라 6월에 한꺼번에 부과되면 제2기분 세액의 5%가 공제되어 126,750원이 될 수 있습니다.</p></div></details><details><summary>차령 경감은 어떻게 적용되나요?</summary><div class="a"><p>배기량으로 과세하는 비영업용 승용차는 차령 3년부터 매년 5%씩 경감되어 차령 12년 이상이면 50%가 상한입니다(지방세법 제127조 제1항 제2호). 전기차 등 정액 과세 차량과 영업용에는 적용되지 않습니다.</p></div></details><details><summary>1,600cc와 1,601cc는 세금이 얼마나 다른가요?</summary><div class="a"><p>구간 경계는 이하 기준입니다. 1,600cc는 cc당 140원이라 본세 연 224,000원, 1,601cc는 cc당 200원이라 연 320,200원으로 지방교육세까지 합치면 연간 12만원 넘게 차이 납니다. 자동차등록증의 배기량을 그대로 넣으세요.</p></div></details><details><summary>연납 신청은 언제 어떻게 하나요?</summary><div class="a"><p>1월·3월·6월·9월의 16일부터 말일까지 위택스(서울은 이택스)나 관할 시·군·구청 세무부서에서 신청하고 납부합니다. 전년도에 연납한 차량은 다음 해 1월에 연납 고지서를 받을 수 있습니다. 기한을 넘기면 공제 없이 6월·12월 정기분으로 부과됩니다.</p></div></details><details><summary>계산 결과와 고지서가 다를 수 있나요?</summary><div class="a"><p>이 계산기는 비영업용 승용차 표준세율 기준입니다. 지자체 조례 세율, 장애인·국가유공자 등 감면, 연중 취득·양도에 따른 일할계산, 기분별 차령 차이, 전자송달·자동이체 공제는 반영하지 않으므로 최종 금액은 고지서와 위택스 조회를 기준으로 확인하세요.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="acquisition-tax.html">주택 취득세 계산기</a></li><li><a href="loan.html">대출 이자 계산기</a></li><li><a href="salary.html">연봉 실수령액 계산기</a></li><li><a href="savings.html">예적금 이자 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=지방세법&amp;joNo=012700000%5E012800000%5E012900000%5E015100000&amp;mode=4&amp;efYd=20261116" rel="nofollow noopener" target="_blank">지방세법 제127조·제128조·제151조</a> — 배기량별 세액, 차령 경감, 연납·일괄 부과, 지방교육세 30%</li><li><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1031061503" rel="nofollow noopener" target="_blank">지방세법 시행령 제125조</a> — 연납 해당 세액과 이자율 5%</li><li><a href="https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&amp;nttId=123496" rel="nofollow noopener" target="_blank">행정안전부 — 자동차세 연납 안내</a> — 2026년 연납 공제 5%</li><li><a href="https://www.chungju.go.kr/www/contents.do?key=263" rel="nofollow noopener" target="_blank">충주시청 — 자동차세 안내</a> — 배기량별 세율표와 그 밖의 승용자동차 정액</li><li><a href="https://www.seocho.go.kr/site/tax/03/10303010000002023050810.jsp" rel="nofollow noopener" target="_blank">서초구청 — 자동차세 연납 안내</a> — 시기별 공제액 계산</li></ul><p class="updated">기준 확인일 2026-12-16. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-16
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/car-tax.js"></script>
+<script>
+(function(){
+  var F='f-car';
+  function run(){
+    var r=CalcCarTax.compute({
+      electric: App.nval(F,'electric'), cc: App.nval(F,'cc'), ageYears: App.nval(F,'ageYears'),
+      payMonth: App.nval(F,'payMonth'), taxYear: App.nval(F,'taxYear')
+    });
+    var label = r.payMonth > 0 ? r.payMonth + '월 연납 납부액'
+      : (r.lumpSum ? '6월 일괄 부과 예상액' : '정기분 연간 합계 (6·12월)');
+    document.getElementById('res-label').textContent = label;
+    App.setValue('res-main', App.comma(r.total));
+    App.setValue('res-caption', '본세 ' + App.won(r.payTax) + ' + 지방교육세 ' + App.won(r.payEdu) +
+      (r.discount > 0 ? ' · 공제 ' + App.won(r.discount) + ' (연세액의 약 ' + App.pct(r.discountRate,2) + ')' : '') +
+      ' · 정기분 명목 합계 ' + App.won(r.regularTotal));
+    App.rows('res-rows', [
+      {k:r.electric ? '그 밖의 승용자동차 정액' : 'cc당 세액 (' + App.comma(r.cc) + 'cc)', v:r.electric ? App.won(r.baseAnnual) : r.perCc + '원'},
+      {k:'경감 전 연세액 (본세)', v:App.won(r.baseAnnual)},
+      {k:'차령 경감 (' + r.reductionRate + '%)', v:r.reduction > 0 ? '-' + App.won(r.reduction) : '없음', cls:r.reduction > 0 ? 'minus' : ''},
+      {k:'경감 후 연세액 (본세)', v:App.won(r.annualTax)},
+      {k:r.payMonth > 0 ? r.payMonth + '월 연납 공제' : (r.lumpSum ? '6월 일괄 부과 공제 (제2기분 5%)' : '연납 공제'),
+       v:r.discount > 0 ? '-' + App.won(r.discount) : '없음', cls:r.discount > 0 ? 'minus' : ''},
+      {k:'납부 본세', v:App.won(r.payTax)},
+      {k:'지방교육세 (본세의 30%)', v:App.won(r.payEdu)},
+      {k:'납부 합계', v:App.won(r.total), cls:'sum'},
+      {k:'정기분 명목 합계 대비 절감', v:App.won(r.saving), cls:'sum plus'}
+    ]);
+    window.__lastResult = (r.electric ? '전기·수소차 등' : App.comma(r.cc) + 'cc') + ' · 차령 ' + r.ageYears + '년' +
+      ' · ' + label + ' ' + App.won(r.total) + ' (본세 ' + App.won(r.payTax) + ' + 지방교육세 ' + App.won(r.payEdu) +
+      ', 바로계산 추정)';
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function(){ App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function(){
+    App.share({title:'자동차세 계산', text:window.__lastResult, url:location.href});
+  };
+})();
+</script>
+</body>
+</html>

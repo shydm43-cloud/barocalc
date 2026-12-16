@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>국민연금 예상 수령액 계산기 — 가입기간·A값·B값, 조기·연기 수령 비교</title>
+<meta name="description" content="가입월수와 본인 평균소득월액(B값), 전체 가입자 평균소득월액(A값)으로 노령연금 예상 월 수령액을 계산합니다. 소득대체율 43% 비례상수 1.29, 조기·연기 조정과 부양가족연금 반영.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/national-pension.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="국민연금 예상 수령액 계산기 — 가입기간·A값·B값, 조기·연기 수령 비교">
+<meta property="og:description" content="가입월수와 본인 평균소득월액(B값), 전체 가입자 평균소득월액(A값)으로 노령연금 예상 월 수령액을 계산합니다. 소득대체율 43% 비례상수 1.29, 조기·연기 조정과 부양가족연금 반영.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/national-pension.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="국민연금 예상 수령액 계산기 — 가입기간·A값·B값, 조기·연기 수령 비교">
+<meta name="twitter:description" content="가입월수와 본인 평균소득월액(B값), 전체 가입자 평균소득월액(A값)으로 노령연금 예상 월 수령액을 계산합니다. 소득대체율 43% 비례상수 1.29, 조기·연기 조정과 부양가족연금 반영.">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 주휴수당, 퇴직금, 실업급여, 육아휴직 급여, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자를 계산합니다. 회원가입 없이 무료."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "국민연금은 몇 년 가입해야 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "가입기간이 10년(120개월) 이상이어야 노령연금을 받습니다. 10년이면 기본연금액의 50%, 20년이면 100%를 받고, 20년을 넘는 기간은 기본연금액 자체가 1년마다 5%씩 늘어납니다."}}, {"@type": "Question", "name": "A값과 B값은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "A값은 연금 받기 전 3년간 전체 가입자 평균소득월액의 평균으로 모두에게 같은 값이고, B값은 본인 가입기간 기준소득월액의 평균을 재평가한 값입니다. 2025년 12월부터 2026년 11월 사이에 지급사유가 생긴 사람에게 적용되는 A값은 3,193,511원입니다."}}, {"@type": "Question", "name": "소득대체율 43%는 누구나 받는 비율인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 43%는 본인 평균소득이 A값과 같고 40년을 가입했을 때의 비율이며, 2026년 이후 가입기간에만 적용됩니다. 가입기간이 짧거나 2026년 이전 가입기간이 섞이면 실제 비율은 이보다 낮습니다."}}, {"@type": "Question", "name": "조기수령과 연기수령은 금액이 얼마나 달라지나요?", "acceptedAnswer": {"@type": "Answer", "text": "조기노령연금은 1개월 일찍 받을 때마다 0.5%(연 6%)씩, 최대 5년이면 30% 감액된 금액을 평생 받습니다. 연기연금은 1개월 늦출 때마다 0.6%(연 7.2%)씩, 최대 5년이면 36% 가산됩니다."}}, {"@type": "Question", "name": "연금은 몇 살부터 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "출생연도에 따라 다릅니다. 1969년 이후 출생자는 65세부터 받고, 조기노령연금은 60세부터 신청할 수 있습니다. 1965~1968년생은 64세, 1961~1964년생은 63세가 지급개시연령입니다."}}, {"@type": "Question", "name": "이 계산기의 금액이 실제 수령액과 같나요?", "acceptedAnswer": {"@type": "Answer", "text": "예상 금액입니다. 실제 연금액은 가입기간별 비례상수, 기준소득월액 재평가율, 수급 시점의 A값, 크레딧, 소득활동에 따른 감액 등으로 달라집니다. 정확한 예상액은 국민연금공단 예상연금 조회에서 본인 가입 이력으로 확인하세요."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "국민연금 예상 수령액 계산기", "url": "https://shydm43-cloud.github.io/barocalc/national-pension.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "국민연금 예상 수령액 계산기", "item": "https://shydm43-cloud.github.io/barocalc/national-pension.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="weekly-allowance.html">주휴수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="parental-leave.html">육아휴직</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">국민연금 예상 수령액 계산기</span></div>
+    <span class="kicker">노후 연금</span>
+    <h1>국민연금 예상 수령액 계산기</h1>
+    <p class="lead">가입월수와 본인 평균소득월액으로 노령연금 <strong>예상</strong> 월 수령액을 계산합니다. 조기·연기 수령 시 금액 변화도 함께 볼 수 있습니다.</p>
+  </div>
+
+<div class="calc" id="calc">
+  <h2>가입기간·소득 입력</h2>
+  <p class="hint">결과는 예상 금액입니다. A값 기본값은 2025.12~2026.11 지급사유 발생자 적용값이며, 직접 고칠 수 있습니다.</p>
+  <form id="f-pen" autocomplete="off">
+    <div class="fields">
+      <div class="field">
+        <label for="months">가입월수 <span class="sub">보험료 납부 개월 수, 360개월=30년</span></label>
+        <div class="input-wrap"><input id="months" name="months" type="number" inputmode="numeric" min="0" max="600" step="12" value="360"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="bValue">본인 평균소득월액 (B값) <span class="sub">가입기간 기준소득월액 평균</span></label>
+        <div class="input-wrap"><input id="bValue" name="bValue" type="number" inputmode="numeric" min="0" step="100000" value="3000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="aValue">전체 가입자 평균소득월액 (A값) <span class="sub">수정 가능</span></label>
+        <div class="input-wrap"><input id="aValue" name="aValue" type="number" inputmode="numeric" min="0" step="1000" value="3193511"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="constant">비례상수 <span class="sub">2026년 이후 1.29, 수정 가능</span></label>
+        <div class="input-wrap"><input id="constant" name="constant" type="number" inputmode="decimal" min="0" max="3" step="0.001" value="1.29"><span class="unit">배</span></div>
+      </div>
+      <div class="field">
+        <label for="adjustMonths">수령 시점 조정 <span class="sub">음수 조기, 양수 연기, 최대 ±60개월</span></label>
+        <div class="input-wrap"><input id="adjustMonths" name="adjustMonths" type="number" inputmode="numeric" min="-60" max="60" step="12" value="0"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="spouse">배우자 부양가족연금 <span class="sub">2026년 연 306,630원</span></label>
+        <select id="spouse" name="spouse">
+          <option value="0">없음</option>
+          <option value="1" selected>배우자 있음</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label for="dependents">자녀·부모 부양가족연금 대상 수 <span class="sub">1인당 2026년 연 204,360원, 요건 별도 확인</span></label>
+        <div class="input-wrap"><input id="dependents" name="dependents" type="number" inputmode="numeric" min="0" max="10" step="1" value="0"><span class="unit">명</span></div>
+      </div>
+    </div>
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="headline"><span class="label" id="res-label">예상 월 수령액</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <div class="breakdown" id="res-rows"></div>
+  </div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+
+<section>
+  <h2>연금액 산식: A값과 B값</h2>
+  <p>노령연금액은 <strong>기본연금액 × 가입기간별 지급률 + 부양가족연금액</strong>으로 정해집니다.</p>
+  <div class="note"><strong>기본연금액(연)</strong> = 비례상수 × (A값 + B값) × (1 + 0.05 × n ÷ 12)<br>
+  n = 가입기간 20년(240개월)을 넘는 월수</div>
+  <ul>
+    <li><strong>A값</strong>은 연금 받기 전 3년간 전체 가입자 평균소득월액의 평균으로, 모두에게 같은 값이라
+    소득이 적은 사람에게 상대적으로 유리하게 작용합니다. 2025년 12월부터 2026년 11월 사이에
+    지급사유가 생긴 사람에게 적용되는 A값은 <strong>3,193,511원</strong>입니다.</li>
+    <li><strong>B값</strong>은 본인 가입기간 중 기준소득월액의 평균을 수급 시점 가치로 재평가한 값입니다.
+    이 계산기에는 재평가가 끝난 값이라고 가정하고 넣으세요.</li>
+    <li><strong>비례상수</strong>는 가입한 시기에 따라 다릅니다. 2026년 이후 가입기간은
+    <strong>1.29</strong>(소득대체율 43%)이고, 그 전 기간은 아래 표처럼 더 낮거나 높습니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>국민연금공단 '연금급여 - 급여의 산정' 안내. 소득대체율은 40년 가입 기준입니다.</caption><thead><tr><th>가입기간</th><th class="num">비례상수</th><th class="num">소득대체율</th></tr></thead><tbody>
+  <tr><td>1988~1998년</td><td class="num">2.4 (B값은 0.75배 반영)</td><td class="num">70%</td></tr>
+  <tr><td>1999~2007년</td><td class="num">1.8</td><td class="num">60%</td></tr>
+  <tr><td>2008년</td><td class="num">1.5</td><td class="num">50%</td></tr>
+  <tr><td>2009~2025년</td><td class="num">매년 0.015씩 감소 (2025년 1.245)</td><td class="num">매년 0.5%p씩 감소 (2025년 41.5%)</td></tr>
+  <tr><td>2026년 이후</td><td class="num">1.29</td><td class="num">43%</td></tr>
+  </tbody></table></div>
+  <p class="muted">이 계산기는 입력한 비례상수(기본 1.29)를 전 가입기간에 적용합니다. 2026년 이전 가입기간이
+  섞여 있으면 실제 가중평균 상수는 1.29보다 낮아 예상액이 실제보다 크게 나올 수 있습니다.
+  가입기간별 상수를 가중평균한 값을 비례상수 칸에 넣으면 더 가깝게 맞출 수 있습니다.</p>
+</section>
+
+<section>
+  <h2>가입기간이 길수록 늘어나는 구조</h2>
+  <p>가입기간 <strong>10년</strong>부터 노령연금을 받을 수 있습니다. 지급률은 10년 50%에서
+  1개월마다 5/12%씩 올라 <strong>20년 100%</strong>가 되고, 20년을 넘으면 기본연금액 자체가
+  1년마다 5%씩 늘어납니다. 즉 10년에서 40년으로 가면 연금액이 4배가 됩니다.</p>
+  <div class="table-scroll"><table><caption>A값 3,193,511원, B값 300만원, 비례상수 1.29, 부양가족연금 제외한 예상 월액입니다.</caption><thead><tr><th>가입기간</th><th class="num">지급률·가산</th><th class="num">예상 월 수령액</th><th class="num">B값 대비</th></tr></thead><tbody>
+  <tr><td>10년 (120개월)</td><td class="num">50%</td><td class="num">332,901원</td><td class="num">11.10%</td></tr>
+  <tr><td>15년 (180개월)</td><td class="num">75%</td><td class="num">499,352원</td><td class="num">16.65%</td></tr>
+  <tr><td>20년 (240개월)</td><td class="num">100%</td><td class="num">665,802원</td><td class="num">22.19%</td></tr>
+  <tr><td>25년 (300개월)</td><td class="num">100% × 1.25</td><td class="num">832,253원</td><td class="num">27.74%</td></tr>
+  <tr><td>30년 (360개월)</td><td class="num">100% × 1.5</td><td class="num">998,704원</td><td class="num">33.29%</td></tr>
+  <tr><td>35년 (420개월)</td><td class="num">100% × 1.75</td><td class="num">1,165,154원</td><td class="num">38.84%</td></tr>
+  <tr><td>40년 (480개월)</td><td class="num">100% × 2</td><td class="num">1,331,605원</td><td class="num">44.39%</td></tr>
+  </tbody></table></div>
+  <p>예를 들어 30년 가입, B값 300만원, 배우자 부양가족연금이 있으면 예상 월 수령액은
+  998,704원 + 25,553원 = <strong>1,024,257원</strong>입니다. 소득대체율 43%는 B값이 A값과 같고
+  40년을 채웠을 때의 비율이므로, 가입기간이 짧으면 그만큼 낮아집니다.</p>
+</section>
+
+<section>
+  <h2>조기수령과 연기수령</h2>
+  <p>지급개시연령은 출생연도에 따라 다릅니다. 1969년 이후 출생자는 <strong>65세</strong>부터 받고
+  조기노령연금은 <strong>60세</strong>부터 신청할 수 있습니다(1965~1968년생 64세/59세,
+  1961~1964년생 63세/58세, 1957~1960년생 62세/57세, 1953~1956년생 61세/56세).</p>
+  <div class="table-scroll"><table><caption>가입 30년, B값 300만원, 부양가족연금 제외. 조정률은 부양가족연금액을 제외한 연금액에 적용됩니다.</caption><thead><tr><th>수령 시점</th><th class="num">조정률</th><th class="num">예상 월 수령액</th></tr></thead><tbody>
+  <tr><td>5년 조기</td><td class="num">-30.0%</td><td class="num">699,093원</td></tr>
+  <tr><td>3년 조기</td><td class="num">-18.0%</td><td class="num">818,937원</td></tr>
+  <tr><td>1년 조기</td><td class="num">-6.0%</td><td class="num">938,781원</td></tr>
+  <tr><td>지급개시연령</td><td class="num">0%</td><td class="num">998,704원</td></tr>
+  <tr><td>1년 연기</td><td class="num">+7.2%</td><td class="num">1,070,610원</td></tr>
+  <tr><td>3년 연기</td><td class="num">+21.6%</td><td class="num">1,214,424원</td></tr>
+  <tr><td>5년 연기</td><td class="num">+36.0%</td><td class="num">1,358,237원</td></tr>
+  </tbody></table></div>
+  <p>조기노령연금은 소득이 있는 업무에 종사하지 않을 때 신청할 수 있고, 감액된 금액을 평생 받습니다.
+  연기연금은 전부 또는 일부를 최대 5년까지 미룰 수 있습니다. 일찍 받으면 받는 기간이 길어지고
+  늦추면 월액이 커지므로, 건강 상태와 다른 소득을 함께 보고 정해야 합니다.</p>
+</section>
+
+<section>
+  <h2>부양가족연금과 예상 금액의 한계</h2>
+  <p>수급권자에게 배우자, 자녀, 부모 등 부양가족이 있으면 부양가족연금액이 더해집니다.
+  2026년 기준 <strong>배우자 연 306,630원</strong>(월 약 25,553원),
+  <strong>자녀·부모 1인당 연 204,360원</strong>(월 17,030원)입니다.
+  자녀는 19세 미만 또는 장애 요건, 부모는 연령 요건과 생계 유지 요건이 있어
+  대상 여부는 공단 확인이 필요합니다.</p>
+  <div class="note warn"><strong>예상 금액입니다.</strong> 실제 연금액은 가입기간별 비례상수,
+  기준소득월액 재평가율, 수급 시점의 A값, 출산·군복무·실업 크레딧, 소득활동에 따른 감액,
+  물가연동 조정으로 달라집니다. 정확한 예상액은 국민연금공단 예상연금 조회에서
+  본인 가입 이력으로 확인하세요.</div>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>국민연금은 몇 년 가입해야 받을 수 있나요?</summary><div class="a"><p>가입기간이 10년(120개월) 이상이어야 노령연금을 받습니다. 10년이면 기본연금액의 50%, 20년이면 100%를 받고, 20년을 넘는 기간은 기본연금액 자체가 1년마다 5%씩 늘어납니다.</p></div></details><details><summary>A값과 B값은 무엇인가요?</summary><div class="a"><p>A값은 연금 받기 전 3년간 전체 가입자 평균소득월액의 평균으로 모두에게 같은 값이고, B값은 본인 가입기간 기준소득월액의 평균을 재평가한 값입니다. 2025년 12월부터 2026년 11월 사이에 지급사유가 생긴 사람에게 적용되는 A값은 3,193,511원입니다.</p></div></details><details><summary>소득대체율 43%는 누구나 받는 비율인가요?</summary><div class="a"><p>아닙니다. 43%는 본인 평균소득이 A값과 같고 40년을 가입했을 때의 비율이며, 2026년 이후 가입기간에만 적용됩니다. 가입기간이 짧거나 2026년 이전 가입기간이 섞이면 실제 비율은 이보다 낮습니다.</p></div></details><details><summary>조기수령과 연기수령은 금액이 얼마나 달라지나요?</summary><div class="a"><p>조기노령연금은 1개월 일찍 받을 때마다 0.5%(연 6%)씩, 최대 5년이면 30% 감액된 금액을 평생 받습니다. 연기연금은 1개월 늦출 때마다 0.6%(연 7.2%)씩, 최대 5년이면 36% 가산됩니다.</p></div></details><details><summary>연금은 몇 살부터 받나요?</summary><div class="a"><p>출생연도에 따라 다릅니다. 1969년 이후 출생자는 65세부터 받고, 조기노령연금은 60세부터 신청할 수 있습니다. 1965~1968년생은 64세, 1961~1964년생은 63세가 지급개시연령입니다.</p></div></details><details><summary>이 계산기의 금액이 실제 수령액과 같나요?</summary><div class="a"><p>예상 금액입니다. 실제 연금액은 가입기간별 비례상수, 기준소득월액 재평가율, 수급 시점의 A값, 크레딧, 소득활동에 따른 감액 등으로 달라집니다. 정확한 예상액은 국민연금공단 예상연금 조회에서 본인 가입 이력으로 확인하세요.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="insurance.html">4대보험료 계산기</a></li><li><a href="salary.html">연봉 실수령액 계산기</a></li><li><a href="severance.html">퇴직금 계산기</a></li><li><a href="freelancer-tax.html">프리랜서 3.3% 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://ma.nps.or.kr/pnsinfo/ntpsklg/getOHAF0048M0.do" rel="nofollow noopener" target="_blank">국민연금공단 — 연금급여, 급여의 산정</a> — 기본연금액 산식, 비례상수·소득대체율 표, A값 3,193,511원</li><li><a href="https://m.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do" rel="nofollow noopener" target="_blank">국민연금공단 — 노령연금의 종류</a> — 지급률, 지급개시연령, 조기·연기 조정률</li><li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">국민연금법 제51조·제52조·제61조·제62조</a> — 기본연금액, 부양가족연금액, 노령·조기노령·연기연금</li></ul><p class="updated">기준 확인일 2026-12-16. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-16
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/national-pension.js"></script>
+<script>
+(function(){
+  var F='f-pen';
+  function run(){
+    var r=CalcNationalPension.compute({
+      months: App.nval(F,'months'), bValue: App.nval(F,'bValue'),
+      aValue: App.nval(F,'aValue'), constant: App.nval(F,'constant'),
+      adjustMonths: App.nval(F,'adjustMonths'), spouse: App.val(F,'spouse'),
+      dependents: App.nval(F,'dependents')
+    });
+    App.setValue('res-main', App.comma(r.monthlyTotal));
+    document.getElementById('res-label').textContent = r.eligible ? '예상 월 수령액' : '가입기간 부족 (10년 미만)';
+    if (!r.eligible) {
+      App.setValue('res-caption', '가입 ' + r.months + '개월 · 노령연금은 120개월 이상 가입해야 하며 ' +
+        r.shortMonths + '개월이 더 필요합니다. 아래 기본연금액은 참고값입니다.');
+    } else {
+      App.setValue('res-caption', '가입 ' + r.years + '년' + (r.remainMonths ? ' ' + r.remainMonths + '개월' : '') +
+        ' · B값 대비 ' + App.pct(r.replacementRate,1) + ' (부양가족연금 제외)' +
+        (r.adjustMonths ? ' · ' + (r.adjustMonths < 0 ? '조기 ' + Math.abs(r.adjustMonths) + '개월' : '연기 ' + r.adjustMonths + '개월') +
+          ' 조정 ' + App.pct(r.adjustRate,1) : '') + ' · 예상 금액');
+    }
+    App.rows('res-rows', [
+      {k:'A값 (전체 가입자 평균소득월액)', v:App.won(r.aValue)},
+      {k:'B값 (본인 평균소득월액)', v:App.won(r.bValue)},
+      {k:'기본연금액 (월 환산, 비례상수 ' + r.constant + ')', v:App.won(r.basicMonthly)},
+      {k:'가입기간별 지급률', v:App.pct(r.paymentRate * 100,1)},
+      {k:'조정 전 예상 월 연금액', v:App.won(r.monthlyBeforeAdjust)},
+      {k:'조기·연기 조정 (' + App.pct(r.adjustRate,1) + ')', v:App.won(r.monthlyPension)},
+      {k:'부양가족연금액 (월)', v:App.won(r.monthlyFamily)},
+      {k:'예상 월 수령액 합계', v:App.won(r.monthlyTotal), cls:'sum'},
+      {k:'예상 연 수령액', v:App.won(r.annualTotal)}
+    ]);
+    window.__lastResult = r.eligible
+      ? '국민연금 가입 ' + r.months + '개월 · B값 ' + App.won(r.bValue) + ' · 예상 월 수령액 ' + App.won(r.monthlyTotal) + ' (바로계산 추정)'
+      : '국민연금 가입 ' + r.months + '개월 · 노령연금 수급까지 ' + r.shortMonths + '개월 부족 (바로계산)';
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function(){ App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function(){
+    App.share({title:'국민연금 예상 수령액 계산', text:window.__lastResult, url:location.href});
+  };
+})();
+</script>
+</body>
+</html>

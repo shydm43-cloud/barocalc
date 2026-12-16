@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양도소득세 계산기 — 1세대1주택 비과세·장기보유특별공제 (2026)</title>
+<meta name="description" content="양도가액·취득가액·보유·거주기간으로 주택 양도소득세와 지방소득세를 계산합니다. 1세대1주택 12억원 비과세, 장기보유특별공제 최대 80%, 단기세율 60·70% 반영.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/capital-gains-tax.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="양도소득세 계산기 — 1세대1주택 비과세·장기보유특별공제 (2026)">
+<meta property="og:description" content="양도가액·취득가액·보유·거주기간으로 주택 양도소득세와 지방소득세를 계산합니다. 1세대1주택 12억원 비과세, 장기보유특별공제 최대 80%, 단기세율 60·70% 반영.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/capital-gains-tax.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="양도소득세 계산기 — 1세대1주택 비과세·장기보유특별공제 (2026)">
+<meta name="twitter:description" content="양도가액·취득가액·보유·거주기간으로 주택 양도소득세와 지방소득세를 계산합니다. 1세대1주택 12억원 비과세, 장기보유특별공제 최대 80%, 단기세율 60·70% 반영.">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 주휴수당, 퇴직금, 실업급여, 육아휴직 급여, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자를 계산합니다. 회원가입 없이 무료."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1세대1주택이면 양도세가 전혀 없나요?", "acceptedAnswer": {"@type": "Answer", "text": "양도일 현재 세대가 국내에 주택 1채만 보유하고 2년 이상 보유했으면(취득 당시 조정대상지역 주택은 보유기간 중 2년 이상 거주도 필요) 양도가액 12억원까지 비과세입니다. 12억원을 넘으면 전체가 과세되는 것이 아니라, 양도차익 중 12억원 초과 비율만큼만 과세됩니다."}}, {"@type": "Question", "name": "15억원에 판 1주택, 10년 보유·거주하면 세금이 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "취득가액 8억원, 필요경비 2,000만원이면 양도차익 6억 8,000만원 중 과세 대상은 12억원 초과 비율(3억원÷15억원)을 곱한 1억 3,600만원입니다. 장기보유특별공제 80%(1억 880만원)와 기본공제 250만원을 빼면 과세표준 2,470만원, 세율 15%로 양도소득세 244만 5,000원, 지방소득세 24만 4,500원을 합쳐 268만 9,500원입니다."}}, {"@type": "Question", "name": "장기보유특별공제는 얼마나 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "보유 3년 이상부터 적용됩니다. 일반(표1)은 보유 1년에 2%씩 최대 30%(15년), 1세대1주택이면서 2년 이상 거주한 경우(표2)는 보유 1년에 4%(최대 40%)와 거주 1년에 4%(최대 40%)를 더해 최대 80%까지 공제됩니다. 거주기간이 2년 미만이면 1주택이어도 표1만 적용됩니다."}}, {"@type": "Question", "name": "2년 안에 팔면 세율이 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "주택은 보유 1년 미만이면 70%, 1년 이상 2년 미만이면 60%의 단일세율이 적용되고 장기보유특별공제도 없습니다. 2년 이상 보유하면 과세표준에 따라 6~45% 기본세율이 적용됩니다. 1세대1주택 비과세도 2년 보유 요건을 채워야 받을 수 있습니다."}}, {"@type": "Question", "name": "기본공제 250만원은 매번 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 양도소득 기본공제는 사람마다 1년(1월~12월)에 한 번, 그해 양도소득금액 합계에서 250만원을 공제합니다. 같은 해에 다른 부동산을 이미 팔아 기본공제를 썼다면 이 계산 결과보다 세금이 늘어납니다. 부부 공동명의면 각자 250만원씩 공제받을 수 있어 계산이 달라집니다."}}, {"@type": "Question", "name": "다주택자 중과도 반영되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 반영하지 않습니다. 조정대상지역 내 2주택은 기본세율에 20%p, 3주택 이상은 30%p를 더하고 장기보유특별공제가 배제되는 중과가 2026년 5월 10일 양도분부터 다시 적용되고 있어, 해당하면 실제 세금이 이 계산보다 훨씬 큽니다. 분양권·조합원입주권, 미등기 양도, 감면 특례도 반영하지 않으니 홈택스 모의계산이나 세무사로 확인하세요."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "양도소득세 계산기", "url": "https://shydm43-cloud.github.io/barocalc/capital-gains-tax.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "양도소득세 계산기", "item": "https://shydm43-cloud.github.io/barocalc/capital-gains-tax.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="weekly-allowance.html">주휴수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="parental-leave.html">육아휴직</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">양도소득세 계산기</span></div>
+    <span class="kicker">부동산·세금</span>
+    <h1>양도소득세 계산기</h1>
+    <p class="lead">집을 팔 때 내는 양도소득세와 지방소득세를 계산합니다. 1세대1주택 비과세(12억원)와 장기보유특별공제를 반영합니다.</p>
+  </div>
+
+<div class="calc" id="calc">
+  <h2>양도 조건 입력</h2>
+  <p class="hint">주택 양도가액과 취득가액, 보유·거주기간을 넣으면 양도차익부터 지방소득세까지 계산합니다. 조정대상지역 다주택 중과는 반영하지 않습니다.</p>
+  <form id="f-cg" autocomplete="off">
+    <div class="fields">
+      <div class="field">
+        <label for="csale">양도가액 <span class="sub">실지거래가액</span></label>
+        <div class="input-wrap"><input id="csale" name="salePrice" type="number" inputmode="numeric" min="0" step="1000000" value="1500000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="cacq">취득가액 <span class="sub">실지거래가액</span></label>
+        <div class="input-wrap"><input id="cacq" name="acquisitionPrice" type="number" inputmode="numeric" min="0" step="1000000" value="800000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="cexp">필요경비 <span class="sub">취득세·중개보수·자본적 지출 등</span></label>
+        <div class="input-wrap"><input id="cexp" name="expenses" type="number" inputmode="numeric" min="0" step="100000" value="20000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="chold">보유기간 <span class="sub">취득일부터 양도일까지</span></label>
+        <div class="input-wrap"><input id="chold" name="holdingYears" type="number" inputmode="decimal" min="0" step="0.5" value="10"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="cres">거주기간 <span class="sub">보유기간 중 실제 거주</span></label>
+        <div class="input-wrap"><input id="cres" name="residenceYears" type="number" inputmode="decimal" min="0" step="0.5" value="10"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="cone">1세대1주택 비과세 요건 <span class="sub">2년 보유, 조정지역 취득 시 2년 거주</span></label>
+        <select id="cone" name="oneHouse">
+          <option value="yes" selected>해당 (1세대1주택·요건 충족)</option>
+          <option value="no">해당 없음 (다주택·요건 미충족 등)</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="headline"><span class="label" id="res-label">양도소득세 + 지방소득세</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <div class="breakdown" id="res-rows"></div>
+  </div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+
+<section>
+  <h2>양도세는 '남긴 이익'에 매깁니다</h2>
+  <p>양도소득세는 판 가격이 아니라 <strong>양도가액 − 취득가액 − 필요경비</strong>인 양도차익에서 장기보유특별공제와
+  기본공제를 뺀 과세표준에 세율을 곱해 계산합니다. 필요경비에는 취득세·등록면허세, 중개보수, 법무사 비용,
+  발코니 확장 같은 자본적 지출이 들어가므로 증빙을 모아 두는 것만으로 세금이 줄어듭니다.</p>
+  <div class="note"><strong>계산 순서</strong>: 양도차익 → (1세대1주택 12억원 초과분 안분) → 장기보유특별공제 →
+  기본공제 250만원 → 과세표준 × 세율 → 양도소득세 + 지방소득세(양도소득세의 10%)</div>
+</section>
+
+<section>
+  <h2>1세대1주택 비과세와 12억원</h2>
+  <p>양도일 현재 세대가 국내에 주택 1채만 보유하고 <strong>2년 이상 보유</strong>하면 양도소득세가 비과세됩니다.
+  취득 당시 조정대상지역에 있던 주택은 보유기간 중 <strong>2년 이상 거주</strong> 요건도 채워야 합니다.
+  다만 양도가액이 <strong>12억원</strong>을 넘는 고가주택은 초과분에 해당하는 양도차익만 과세됩니다.</p>
+  <div class="note"><strong>과세 대상 양도차익</strong> = 양도차익 × (양도가액 − 12억원) ÷ 양도가액</div>
+  <p>예를 들어 15억원에 팔아 양도차익이 6억 8,000만원이면 과세 대상은 6억 8,000만원 × 3억원 ÷ 15억원 = 1억 3,600만원뿐입니다.
+  여기에 장기보유특별공제까지 적용하면 실제 세금은 크게 줄어듭니다. 일시적 2주택 등 특례는 요건이 따로 있으니
+  이 계산기에서 '해당'으로 고르기 전에 본인 상황이 요건에 맞는지 확인하세요.</p>
+</section>
+
+<section>
+  <h2>장기보유특별공제: 표1 최대 30%, 표2 최대 80%</h2>
+  <div class="table-scroll"><table><caption>소득세법 제95조 제2항. 표2는 1세대1주택이면서 거주 2년 이상일 때만 적용됩니다.</caption><thead><tr><th>보유·거주 기간</th><th class="num">표1 일반 (보유만)</th><th class="num">표2 1주택 보유분</th><th class="num">표2 1주택 거주분</th></tr></thead><tbody>
+  <tr><td>2년 이상 3년 미만</td><td class="num">—</td><td class="num">—</td><td class="num">8% (보유 3년 이상일 때)</td></tr>
+  <tr><td>3년 이상</td><td class="num">6%</td><td class="num">12%</td><td class="num">12%</td></tr>
+  <tr><td>5년 이상</td><td class="num">10%</td><td class="num">20%</td><td class="num">20%</td></tr>
+  <tr><td>10년 이상</td><td class="num">20%</td><td class="num">40%</td><td class="num">40%</td></tr>
+  <tr><td>15년 이상</td><td class="num">30%</td><td class="num">40%</td><td class="num">40%</td></tr>
+  </tbody></table></div>
+  <p>표1은 보유 1년에 2%씩, 표2는 보유와 거주를 각각 1년에 4%씩 계산해 더합니다.
+  15억원·취득 8억원·필요경비 2,000만원·보유 10년인 1주택은 거주기간에 따라 세금이 이렇게 달라집니다.</p>
+  <div class="table-scroll"><table><caption>양도소득세와 지방소득세 합계. 거주 2년 미만이면 표1(20%)이 적용됩니다.</caption><thead><tr><th>거주기간</th><th class="num">장기보유특별공제율</th><th class="num">세금 합계</th></tr></thead><tbody>
+  <tr><td>거주 없음</td><td class="num">20% (표1)</td><td class="num">23,941,500원</td></tr>
+  <tr><td>2년</td><td class="num">48% (표2)</td><td class="num">11,674,080원</td></tr>
+  <tr><td>5년</td><td class="num">60% (표2)</td><td class="num">7,365,600원</td></tr>
+  <tr><td>10년</td><td class="num">80% (표2)</td><td class="num">2,689,500원</td></tr>
+  </tbody></table></div>
+</section>
+
+<section>
+  <h2>세율표: 2년 이상 6~45%, 단기는 60~70%</h2>
+  <div class="table-scroll"><table><caption>기본세율은 소득세법 제55조 제1항, 단기세율은 제104조 제1항(주택 기준).</caption><thead><tr><th>과세표준</th><th class="num">기본세율</th><th class="num">누진공제</th></tr></thead><tbody>
+  <tr><td>1,400만원 이하</td><td class="num">6%</td><td class="num">—</td></tr>
+  <tr><td>1,400만원 초과 ~ 5,000만원 이하</td><td class="num">15%</td><td class="num">1,260,000원</td></tr>
+  <tr><td>5,000만원 초과 ~ 8,800만원 이하</td><td class="num">24%</td><td class="num">5,760,000원</td></tr>
+  <tr><td>8,800만원 초과 ~ 1억 5,000만원 이하</td><td class="num">35%</td><td class="num">15,440,000원</td></tr>
+  <tr><td>1억 5,000만원 초과 ~ 3억원 이하</td><td class="num">38%</td><td class="num">19,940,000원</td></tr>
+  <tr><td>3억원 초과 ~ 5억원 이하</td><td class="num">40%</td><td class="num">25,940,000원</td></tr>
+  <tr><td>5억원 초과 ~ 10억원 이하</td><td class="num">42%</td><td class="num">35,940,000원</td></tr>
+  <tr><td>10억원 초과</td><td class="num">45%</td><td class="num">65,940,000원</td></tr>
+  </tbody></table></div>
+  <p>주택을 <strong>1년 미만</strong> 보유하고 팔면 70%, <strong>1년 이상 2년 미만</strong>이면 60%의 단일세율이 적용되고
+  장기보유특별공제도 없습니다. 8억원에 팔아 양도차익 2억 9,000만원(취득 5억원·필요경비 1,000만원)인 일반 과세라면
+  보유 1.5년에 세금 합계 1억 8,975만원, 3년에 9,096만 7,800원, 5년에 8,611만 9,000원, 15년에 6,187만 5,000원으로 줄어듭니다.
+  2년을 채우는 것만으로 세금이 절반 이하가 되는 구간입니다.</p>
+  <p class="muted">기본공제 250만원은 1인당 1년에 한 번만 적용됩니다. 같은 해에 다른 부동산을 팔았다면 합산해 신고해야 하고,
+  부부 공동명의는 지분대로 나눠 각자 기본공제와 낮은 세율 구간을 쓸 수 있습니다.</p>
+</section>
+
+<section>
+  <h2>이 계산기가 반영하지 않는 것</h2>
+  <ul>
+    <li><strong>조정대상지역 다주택 중과</strong>: 2주택 +20%p, 3주택 이상 +30%p, 장기보유특별공제 배제.
+      한시 배제가 끝나 2026년 5월 10일 양도분부터 다시 적용되므로 해당하면 실제 세금이 훨씬 큽니다.</li>
+    <li><strong>분양권·조합원입주권·미등기 양도</strong>: 세율과 공제가 다릅니다.</li>
+    <li><strong>일시적 2주택·상속·증여·임대주택 등 특례와 감면</strong>: 요건 판단이 필요합니다.</li>
+    <li><strong>공동명의 안분, 같은 해 다른 양도와의 합산</strong>: 기본공제와 세율 구간이 달라집니다.</li>
+  </ul>
+  <p>양도소득세는 양도일이 속하는 달의 말일부터 2개월 이내에 예정신고·납부해야 합니다.
+  신고 전에 홈택스 양도소득세 모의계산으로 한 번 더 확인하세요.</p>
+</section>
+
+  </article>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="acquisition-tax.html">주택 취득세 계산기</a></li><li><a href="real-estate-fee.html">부동산 중개보수 계산기</a></li><li><a href="dsr.html">DSR·주택담보대출 한도 계산기</a></li><li><a href="loan.html">대출 이자 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources">
+  <li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">소득세법 제89조·시행령 제154조·제160조</a> — 1세대1주택 비과세, 12억원 초과분 안분</li>
+  <li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">소득세법 제95조·시행령 제159조의4</a> — 장기보유특별공제 표1·표2</li>
+  <li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">소득세법 제55조·제103조·제104조</a> — 기본세율 6~45%, 기본공제 250만원, 단기세율 60·70%</li>
+  <li><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2343&amp;cntntsId=7709" rel="nofollow noopener" target="_blank">국세청 — 양도소득세 세액계산 흐름도</a> — 공제율표와 계산 순서</li>
+  </ul><p class="updated">기준 확인일 2026-12-16. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>1세대1주택이면 양도세가 전혀 없나요?</summary><div class="a"><p>양도일 현재 세대가 국내에 주택 1채만 보유하고 2년 이상 보유했으면(취득 당시 조정대상지역 주택은 보유기간 중 2년 이상 거주도 필요) 양도가액 12억원까지 비과세입니다. 12억원을 넘으면 전체가 과세되는 것이 아니라, 양도차익 중 12억원 초과 비율만큼만 과세됩니다.</p></div></details><details><summary>15억원에 판 1주택, 10년 보유·거주하면 세금이 얼마인가요?</summary><div class="a"><p>취득가액 8억원, 필요경비 2,000만원이면 양도차익 6억 8,000만원 중 과세 대상은 12억원 초과 비율(3억원÷15억원)을 곱한 1억 3,600만원입니다. 장기보유특별공제 80%(1억 880만원)와 기본공제 250만원을 빼면 과세표준 2,470만원, 세율 15%로 양도소득세 244만 5,000원, 지방소득세 24만 4,500원을 합쳐 268만 9,500원입니다.</p></div></details><details><summary>장기보유특별공제는 얼마나 받나요?</summary><div class="a"><p>보유 3년 이상부터 적용됩니다. 일반(표1)은 보유 1년에 2%씩 최대 30%(15년), 1세대1주택이면서 2년 이상 거주한 경우(표2)는 보유 1년에 4%(최대 40%)와 거주 1년에 4%(최대 40%)를 더해 최대 80%까지 공제됩니다. 거주기간이 2년 미만이면 1주택이어도 표1만 적용됩니다.</p></div></details><details><summary>2년 안에 팔면 세율이 어떻게 되나요?</summary><div class="a"><p>주택은 보유 1년 미만이면 70%, 1년 이상 2년 미만이면 60%의 단일세율이 적용되고 장기보유특별공제도 없습니다. 2년 이상 보유하면 과세표준에 따라 6~45% 기본세율이 적용됩니다. 1세대1주택 비과세도 2년 보유 요건을 채워야 받을 수 있습니다.</p></div></details><details><summary>기본공제 250만원은 매번 받나요?</summary><div class="a"><p>아닙니다. 양도소득 기본공제는 사람마다 1년(1월~12월)에 한 번, 그해 양도소득금액 합계에서 250만원을 공제합니다. 같은 해에 다른 부동산을 이미 팔아 기본공제를 썼다면 이 계산 결과보다 세금이 늘어납니다. 부부 공동명의면 각자 250만원씩 공제받을 수 있어 계산이 달라집니다.</p></div></details><details><summary>다주택자 중과도 반영되나요?</summary><div class="a"><p>이 계산기는 반영하지 않습니다. 조정대상지역 내 2주택은 기본세율에 20%p, 3주택 이상은 30%p를 더하고 장기보유특별공제가 배제되는 중과가 2026년 5월 10일 양도분부터 다시 적용되고 있어, 해당하면 실제 세금이 이 계산보다 훨씬 큽니다. 분양권·조합원입주권, 미등기 양도, 감면 특례도 반영하지 않으니 홈택스 모의계산이나 세무사로 확인하세요.</p></div></details></div></section>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-16
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/capital-gains.js"></script>
+<script>
+(function(){
+  var F='f-cg';
+  function run(){
+    var r=CalcCapitalGains.compute({
+      salePrice: App.nval(F,'salePrice'), acquisitionPrice: App.nval(F,'acquisitionPrice'),
+      expenses: App.nval(F,'expenses'), holdingYears: App.nval(F,'holdingYears'),
+      residenceYears: App.nval(F,'residenceYears'), oneHouse: App.val(F,'oneHouse') === 'yes'
+    });
+    App.setValue('res-main', App.comma(r.totalTax));
+    document.getElementById('res-label').textContent = r.exempt
+      ? '비과세 (납부할 세액 없음)' : '양도소득세 + 지방소득세';
+    App.setValue('res-caption', r.exempt
+      ? '1세대1주택 비과세 요건을 충족하고 양도가액이 12억원 이하입니다.'
+      : (r.highPrice ? '1세대1주택 고가주택: 12억원 초과 비율만큼만 과세됩니다. ' : '') +
+        '과세표준 ' + App.won(r.taxBase) + ' · 적용세율 ' + r.appliedRate + '%');
+    App.rows('res-rows', [
+      {k:'양도가액', v:App.won(r.salePrice)},
+      {k:'취득가액 + 필요경비', v:'-' + App.won(r.acquisitionPrice + r.expenses), cls:'minus'},
+      {k:'양도차익', v:App.won(r.gain)},
+      {k:'과세 대상 양도차익', v:App.won(r.taxableGain)},
+      {k:'장기보유특별공제' + (r.deductionRate ? ' (표' + r.deductionTable + ' ' + r.deductionRate + '%)' : ''),
+       v:'-' + App.won(r.longTermDeduction), cls:'minus'},
+      {k:'양도소득금액', v:App.won(r.incomeAmount)},
+      {k:'기본공제', v:'-' + App.won(r.basicDeduction), cls:'minus'},
+      {k:'과세표준 (' + r.appliedRate + '% 적용)', v:App.won(r.taxBase)},
+      {k:'양도소득세', v:App.won(r.incomeTax), cls:'sum'},
+      {k:'지방소득세 (10%)', v:App.won(r.localTax), cls:'sum'},
+      {k:'합계', v:App.won(r.totalTax), cls:'sum'}
+    ]);
+    window.__lastResult = '양도가액 ' + App.won(r.salePrice) + ' · 양도차익 ' + App.won(r.gain) +
+      (r.exempt ? ' · 1세대1주택 비과세' : ' · 양도세+지방소득세 ' + App.won(r.totalTax)) +
+      ' (바로계산 추정)';
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function(){ App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function(){
+    App.share({title:'양도소득세 계산', text:window.__lastResult, url:location.href});
+  };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSR 계산기 — 주택담보대출 한도·스트레스 DSR 역산 (2026)</title>
+<meta name="description" content="연소득과 기존 대출, 금리·기간을 넣으면 은행 40%·제2금융권 50% DSR과 스트레스 금리(수도권 3.0%p)를 반영한 주택담보대출 최대 한도를 역산합니다.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/dsr.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="DSR 계산기 — 주택담보대출 한도·스트레스 DSR 역산 (2026)">
+<meta property="og:description" content="연소득과 기존 대출, 금리·기간을 넣으면 은행 40%·제2금융권 50% DSR과 스트레스 금리(수도권 3.0%p)를 반영한 주택담보대출 최대 한도를 역산합니다.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/dsr.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="DSR 계산기 — 주택담보대출 한도·스트레스 DSR 역산 (2026)">
+<meta name="twitter:description" content="연소득과 기존 대출, 금리·기간을 넣으면 은행 40%·제2금융권 50% DSR과 스트레스 금리(수도권 3.0%p)를 반영한 주택담보대출 최대 한도를 역산합니다.">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 주휴수당, 퇴직금, 실업급여, 육아휴직 급여, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자를 계산합니다. 회원가입 없이 무료."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "연소득 6,000만원이면 주택담보대출을 얼마까지 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "기존 대출이 없고 은행에서 연 4.5%·30년 원리금균등으로 빌린다면, 수도권·규제지역 스트레스 금리 3.0%p를 적용한 DSR 40% 한도 내 최대액은 약 2억 8,603만원입니다. 스트레스 금리가 없으면 약 3억 9,472만원까지 계산되므로, 스트레스 DSR 때문에 한도가 약 1억 869만원 줄어듭니다. LTV와 주택가격별 한도 등 다른 규제가 더 낮게 막을 수도 있습니다."}}, {"@type": "Question", "name": "DSR 40%는 연소득의 40%까지 빌릴 수 있다는 뜻인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 모든 가계대출의 연간 원금과 이자 합계가 연소득의 40%(은행)를 넘지 않아야 한다는 뜻입니다. 연소득 6,000만원이면 1년에 갚는 원리금이 2,400만원 이내여야 하고, 그 범위에서 금리와 기간으로 대출 원금을 역산합니다. 기간이 길수록 같은 연간 원리금으로 더 많이 빌릴 수 있습니다."}}, {"@type": "Question", "name": "스트레스 금리는 실제 이자에도 붙나요?", "acceptedAnswer": {"@type": "Answer", "text": "붙지 않습니다. 스트레스 금리는 한도를 심사할 때만 대출금리에 더하는 가산금리이고, 실제 납부 이자는 약정금리로 계산합니다. 2025년 10월 16일부터 수도권·규제지역 주택담보대출은 하한 3.0%p, 그 밖의 대출은 1.5~3.0%p 범위에서 정해지며, 지방(비수도권·비규제지역) 주택담보대출은 2단계 비율을 적용한 0.75%p가 2027년 상반기까지 유지될 계획입니다(금융위원회 2026년 12월 10일 발표)."}}, {"@type": "Question", "name": "기존 신용대출이 있으면 한도가 얼마나 줄어드나요?", "acceptedAnswer": {"@type": "Answer", "text": "기존 대출의 연간 원리금만큼 신규 대출에 쓸 수 있는 연간 원리금이 줄어듭니다. 다만 실제 심사에서 기존 대출의 연간 원금은 대출 종류별로 정해진 산정방식(예: 분할상환이 아닌 신용대출은 대출총액을 5년으로 나눠 계산)으로 환산하므로, 이 계산기의 '기존 대출 연간 원리금'에는 실제 납부액이 아니라 은행이 산정한 금액에 가깝게 넣어야 정확합니다. 모르면 거래 은행에 DSR 산출 내역을 확인하세요."}}, {"@type": "Question", "name": "만기일시상환이면 DSR이 낮게 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "그렇지 않습니다. 실제로는 이자만 내지만 DSR 산정에서는 원금일시상환 주택담보대출의 연간 원금을 대출총액을 대출기간(최대 10년)으로 나눈 금액으로 계산합니다. 1억원을 10년 만기일시로 빌리면 연간 원금만 1,000만원으로 잡혀, 30년 원리금균등보다 DSR이 훨씬 높게 나옵니다."}}, {"@type": "Question", "name": "DSR 한도를 통과하면 그 금액을 다 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. DSR은 여러 한도 중 하나일 뿐입니다. 담보인정비율(LTV), 수도권·규제지역 주택가격별 대출한도, 소득 인정 방식, 신용등급과 금융회사 내부 심사에 따라 실제 한도는 더 작아질 수 있습니다. 총대출액(신청액 포함)이 1억원 이하인 차주는 차주단위 DSR 규제 자체가 적용되지 않습니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "DSR·주택담보대출 한도 계산기", "url": "https://shydm43-cloud.github.io/barocalc/dsr.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "DSR·주택담보대출 한도 계산기", "item": "https://shydm43-cloud.github.io/barocalc/dsr.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="weekly-allowance.html">주휴수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="parental-leave.html">육아휴직</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">DSR·주택담보대출 한도 계산기</span></div>
+    <span class="kicker">대출·한도</span>
+    <h1>DSR·주택담보대출 한도 계산기</h1>
+    <p class="lead">연소득 대비 연간 원리금 비율인 DSR을 계산하고, 스트레스 금리를 반영해 한도 안에서 받을 수 있는 최대 대출액을 역산합니다.</p>
+  </div>
+
+<div class="calc" id="calc">
+  <h2>소득·대출 조건 입력</h2>
+  <p class="hint">연소득과 기존 대출의 연간 원리금, 희망 대출 조건을 넣으면 스트레스 DSR 기준 비율과 한도 내 최대 대출액을 계산합니다.</p>
+  <form id="f-dsr" autocomplete="off">
+    <div class="fields">
+      <div class="field">
+        <label for="dincome">연소득 <span class="sub">세전, 은행 인정소득 기준</span></label>
+        <div class="input-wrap"><input id="dincome" name="income" type="number" inputmode="numeric" min="0" step="1000000" value="60000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="dexisting">기존 대출 연간 원리금 <span class="sub">모든 대출 합계, 없으면 0</span></label>
+        <div class="input-wrap"><input id="dexisting" name="existingAnnual" type="number" inputmode="numeric" min="0" step="100000" value="0"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="dloan">희망 대출액</label>
+        <div class="input-wrap"><input id="dloan" name="loanAmount" type="number" inputmode="numeric" min="0" step="1000000" value="300000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="drate">연 이율 <span class="sub">약정금리</span></label>
+        <div class="input-wrap"><input id="drate" name="rate" type="number" inputmode="decimal" min="0" max="40" step="0.01" value="4.5"><span class="unit">%</span></div>
+      </div>
+      <div class="field">
+        <label for="dyears">대출 기간</label>
+        <div class="input-wrap"><input id="dyears" name="years" type="number" inputmode="numeric" min="1" max="50" step="1" value="30"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="dmethod">상환 방식</label>
+        <select id="dmethod" name="method">
+          <option value="equal" selected>원리금균등분할상환</option>
+          <option value="principal">원금균등분할상환</option>
+          <option value="bullet">만기일시상환 (원금일시)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="dlender">금융권 <span class="sub">DSR 한도</span></label>
+        <select id="dlender" name="lender">
+          <option value="bank" selected>은행 (한도 40%)</option>
+          <option value="nonbank">제2금융권 (한도 50%)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="dstress">스트레스 가산금리 <span class="sub">변동금리 기준 최종 가산</span></label>
+        <select id="dstress" name="stressRate">
+          <option value="3" selected>3.0%p — 수도권·규제지역 주담대</option>
+          <option value="1.5">1.5%p — 그 밖의 대출(3단계 하한)</option>
+          <option value="0.75">0.75%p — 지방 주담대(2단계 유지)</option>
+          <option value="0">0%p — 스트레스 미적용 비교</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="headline"><span class="label" id="res-label">DSR 한도 내 최대 대출액</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <div class="breakdown" id="res-rows"></div>
+  </div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+
+<section>
+  <h2>DSR은 '연간 원리금 ÷ 연소득'입니다</h2>
+  <p>총부채원리금상환비율(DSR)은 주택담보대출만이 아니라 신용대출 등 <strong>모든 가계대출의 연간 원금과 이자 합계</strong>를
+  연소득으로 나눈 비율입니다. 총대출액(신청액 포함)이 1억원을 초과하는 차주는 은행에서 DSR 40%, 저축은행·보험·카드·상호금융 등
+  제2금융권에서 50%를 넘지 않는 범위에서만 새 대출을 받을 수 있습니다.</p>
+  <div class="note"><strong>DSR</strong> = 모든 대출의 연간 원리금 상환액 ÷ 연소득 × 100<br>
+  한도 역산: 연소득 × 한도(40% 또는 50%) − 기존 대출 연간 원리금 = 신규 대출에 쓸 수 있는 연간 원리금</div>
+  <p>그래서 한도는 소득만으로 정해지지 않습니다. 같은 소득이라도 금리가 낮고 기간이 길수록, 기존 대출이 적을수록 더 많이 빌릴 수 있습니다.
+  이 계산기는 쓸 수 있는 연간 원리금을 금리·기간·상환방식으로 나눠 최대 원금을 역산합니다.</p>
+</section>
+
+<section>
+  <h2>스트레스 DSR: 금리에 가산해 심사합니다</h2>
+  <p>스트레스 DSR은 앞으로 금리가 오를 가능성을 반영해, 신규 대출의 DSR을 계산할 때 약정금리에 <strong>스트레스 금리</strong>를 더하는 제도입니다.
+  실제 이자에는 붙지 않고 한도 심사에만 쓰입니다. 2025년 7월 1일부터 3단계가 전 금융권 가계대출에 적용됐고,
+  2025년 10월 16일 주택시장 안정화 대책으로 수도권·규제지역 주택담보대출의 스트레스 금리 하한이 3.0%p로 올랐습니다.</p>
+  <div class="table-scroll"><table><caption>변동금리 주택담보대출 기준 최종 가산금리. 혼합형·주기형은 고정기간 비중에 따라 적용비율이 낮아집니다.</caption><thead><tr><th>구분</th><th class="num">스트레스 가산금리</th><th>비고</th></tr></thead><tbody>
+  <tr><td>수도권·규제지역 주택담보대출</td><td class="num">3.0%p</td><td>2025.10.16.부터 하한 상향</td></tr>
+  <tr><td>지방(비수도권·비규제지역) 주택담보대출</td><td class="num">0.75%p</td><td>2단계 비율(50%) 유지, 2027년 상반기까지 연장 계획</td></tr>
+  <tr><td>그 밖의 대출(신용대출 등)</td><td class="num">1.5~3.0%p</td><td>3단계 하한 1.5%p, 매년 6·12월 재산정</td></tr>
+  </tbody></table></div>
+  <p class="muted">금융위원회는 2026년 12월 10일, 지방 주택담보대출에 2027년 상반기(1월 1일~6월 30일)에도 2단계 스트레스 DSR을 적용할 계획이라고 밝혔습니다.
+  스트레스 금리 자체는 과거 5년 최고 가계대출금리와 현재 금리의 차이로 정해지며 상·하한이 있어, 반기마다 값이 바뀔 수 있습니다.</p>
+</section>
+
+<section>
+  <h2>소득별 최대 대출액 (은행·연 4.5%·30년 원리금균등·기존 대출 없음)</h2>
+  <div class="table-scroll"><table><caption>DSR 40% 한도 역산값(만원 단위 절사). LTV 등 다른 한도는 반영하지 않았습니다.</caption><thead><tr><th>연소득</th><th class="num">연간 원리금 한도(40%)</th><th class="num">최대액 (스트레스 3.0%p)</th><th class="num">최대액 (스트레스 없음)</th></tr></thead><tbody>
+  <tr><td>4,000만원</td><td class="num">16,000,000원</td><td class="num">190,690,000원</td><td class="num">263,140,000원</td></tr>
+  <tr><td>6,000만원</td><td class="num">24,000,000원</td><td class="num">286,030,000원</td><td class="num">394,720,000원</td></tr>
+  <tr><td>8,000만원</td><td class="num">32,000,000원</td><td class="num">381,380,000원</td><td class="num">526,290,000원</td></tr>
+  <tr><td>1억원</td><td class="num">40,000,000원</td><td class="num">476,720,000원</td><td class="num">657,870,000원</td></tr>
+  </tbody></table></div>
+  <p>연소득 6,000만원에서 스트레스 가산금리가 0%p면 최대 3억 9,472만원, 0.75%p면 3억 6,218만원, 1.5%p면 3억 3,358만원,
+  3.0%p면 2억 8,603만원으로 줄어듭니다. 기간을 늘리는 효과도 큽니다. 같은 조건에서 기간 10년이면 1억 6,848만원,
+  20년이면 2억 4,826만원, 40년이면 3억 391만원까지 늘어납니다. 다만 DSR 산정에 쓰는 대출기간은 최대 40년으로 제한됩니다.</p>
+</section>
+
+<section>
+  <h2>계산 순서와 상환방식별 산정</h2>
+  <ol>
+    <li><strong>연간 원리금 한도</strong> = 연소득 × 40%(은행) 또는 50%(제2금융권)</li>
+    <li><strong>신규 대출 여유</strong> = 연간 원리금 한도 − 기존 대출 연간 원리금</li>
+    <li><strong>심사금리</strong> = 약정금리 + 스트레스 가산금리</li>
+    <li><strong>희망 대출 DSR</strong> = (기존 연간 원리금 + 심사금리로 계산한 신규 연간 원리금) ÷ 연소득</li>
+    <li><strong>최대 대출액</strong> = 신규 대출 여유를 심사금리·기간·상환방식의 연간 원리금으로 역산</li>
+  </ol>
+  <ul>
+    <li><strong>원리금균등</strong>: 심사금리로 계산한 월 납입액 × 12</li>
+    <li><strong>원금균등</strong>: 첫 12개월 원리금 합계(초반 부담이 가장 큼)</li>
+    <li><strong>만기일시(원금일시)</strong>: 연간 원금을 대출총액 ÷ 대출기간(최대 10년)으로 계산 + 연간 이자.
+      실제로는 이자만 내도 DSR에서는 원금을 나눠 갚는 것으로 봅니다.</li>
+  </ul>
+  <p>예를 들어 연소득 6,000만원, 기존 대출 없음, 3억원·연 4.5%·30년 원리금균등이면 실제 월 납입액은 1,520,056원이지만
+  심사금리 7.5%(4.5%+3.0%p)로 계산한 연간 원리금은 25,171,722원이 되어 DSR은 41.95%로 은행 한도 40%를 넘습니다.
+  한도 내 최대액은 2억 8,603만원입니다.</p>
+</section>
+
+<section>
+  <h2>이 계산기가 반영하지 않는 것</h2>
+  <ul>
+    <li><strong>LTV·주택가격별 한도</strong>: 담보인정비율과 수도권·규제지역 주택가격 구간별 대출한도가 DSR보다 낮게 막을 수 있습니다.</li>
+    <li><strong>기존 대출의 환산 방식</strong>: 실제 심사에서 기존 대출 연간 원금은 종류별로 정해진 산정방식으로 환산합니다.
+      이 계산기는 입력한 연간 원리금을 그대로 씁니다.</li>
+    <li><strong>혼합형·주기형 가중치</strong>: 고정금리 기간이 길면 스트레스 금리 적용비율이 낮아집니다.
+      이 계산기의 가산금리는 변동금리 기준 최종 가산값입니다.</li>
+    <li><strong>소득 인정·거치기간·예외</strong>: 증빙소득·신고소득 인정 범위, 거치기간, 정책대출 등 예외는 금융회사 심사에서 정해집니다.</li>
+  </ul>
+</section>
+
+  </article>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="loan.html">대출 이자 계산기</a></li><li><a href="acquisition-tax.html">주택 취득세 계산기</a></li><li><a href="capital-gains-tax.html">양도소득세 계산기</a></li><li><a href="salary.html">연봉 실수령액 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources">
+  <li><a href="https://fsc.go.kr/no010101/88341" rel="nofollow noopener" target="_blank">금융위원회 — 가계부채 점검회의 (2026.12.10.)</a> — 2027년 상반기 스트레스 DSR 운영방안, 지방 주담대 2단계 유지</li>
+  <li><a href="https://fsc.go.kr/po010103/85432" rel="nofollow noopener" target="_blank">금융위원회 — 주택시장 안정화 대책 대출수요 관리 방안 (2025.10.15.)</a> — 수도권·규제지역 스트레스 금리 하한 3.0%</li>
+  <li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">은행업감독규정 [별표6]</a> — 총대출액 1억원 초과 차주 DSR 40% 이내</li>
+  <li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">은행업감독업무시행세칙 [별표18]</a> — DSR 부채산정방식, 원금일시상환 연간 원금 산정</li>
+  <li><a href="https://fine.fss.or.kr/" rel="nofollow noopener" target="_blank">금융감독원 파인 — 대출금리 비교</a> — 상품별 금리 공시</li>
+  </ul><p class="updated">기준 확인일 2026-12-16. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>연소득 6,000만원이면 주택담보대출을 얼마까지 받을 수 있나요?</summary><div class="a"><p>기존 대출이 없고 은행에서 연 4.5%·30년 원리금균등으로 빌린다면, 수도권·규제지역 스트레스 금리 3.0%p를 적용한 DSR 40% 한도 내 최대액은 약 2억 8,603만원입니다. 스트레스 금리가 없으면 약 3억 9,472만원까지 계산되므로, 스트레스 DSR 때문에 한도가 약 1억 869만원 줄어듭니다. LTV와 주택가격별 한도 등 다른 규제가 더 낮게 막을 수도 있습니다.</p></div></details><details><summary>DSR 40%는 연소득의 40%까지 빌릴 수 있다는 뜻인가요?</summary><div class="a"><p>아닙니다. 모든 가계대출의 연간 원금과 이자 합계가 연소득의 40%(은행)를 넘지 않아야 한다는 뜻입니다. 연소득 6,000만원이면 1년에 갚는 원리금이 2,400만원 이내여야 하고, 그 범위에서 금리와 기간으로 대출 원금을 역산합니다. 기간이 길수록 같은 연간 원리금으로 더 많이 빌릴 수 있습니다.</p></div></details><details><summary>스트레스 금리는 실제 이자에도 붙나요?</summary><div class="a"><p>붙지 않습니다. 스트레스 금리는 한도를 심사할 때만 대출금리에 더하는 가산금리이고, 실제 납부 이자는 약정금리로 계산합니다. 2025년 10월 16일부터 수도권·규제지역 주택담보대출은 하한 3.0%p, 그 밖의 대출은 1.5~3.0%p 범위에서 정해지며, 지방(비수도권·비규제지역) 주택담보대출은 2단계 비율을 적용한 0.75%p가 2027년 상반기까지 유지될 계획입니다(금융위원회 2026년 12월 10일 발표).</p></div></details><details><summary>기존 신용대출이 있으면 한도가 얼마나 줄어드나요?</summary><div class="a"><p>기존 대출의 연간 원리금만큼 신규 대출에 쓸 수 있는 연간 원리금이 줄어듭니다. 다만 실제 심사에서 기존 대출의 연간 원금은 대출 종류별로 정해진 산정방식(예: 분할상환이 아닌 신용대출은 대출총액을 5년으로 나눠 계산)으로 환산하므로, 이 계산기의 '기존 대출 연간 원리금'에는 실제 납부액이 아니라 은행이 산정한 금액에 가깝게 넣어야 정확합니다. 모르면 거래 은행에 DSR 산출 내역을 확인하세요.</p></div></details><details><summary>만기일시상환이면 DSR이 낮게 나오나요?</summary><div class="a"><p>그렇지 않습니다. 실제로는 이자만 내지만 DSR 산정에서는 원금일시상환 주택담보대출의 연간 원금을 대출총액을 대출기간(최대 10년)으로 나눈 금액으로 계산합니다. 1억원을 10년 만기일시로 빌리면 연간 원금만 1,000만원으로 잡혀, 30년 원리금균등보다 DSR이 훨씬 높게 나옵니다.</p></div></details><details><summary>DSR 한도를 통과하면 그 금액을 다 받을 수 있나요?</summary><div class="a"><p>아닙니다. DSR은 여러 한도 중 하나일 뿐입니다. 담보인정비율(LTV), 수도권·규제지역 주택가격별 대출한도, 소득 인정 방식, 신용등급과 금융회사 내부 심사에 따라 실제 한도는 더 작아질 수 있습니다. 총대출액(신청액 포함)이 1억원 이하인 차주는 차주단위 DSR 규제 자체가 적용되지 않습니다.</p></div></details></div></section>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-16
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/dsr.js"></script>
+<script>
+(function(){
+  var F='f-dsr';
+  function run(){
+    var r=CalcDsr.compute({
+      income: App.nval(F,'income'), existingAnnual: App.nval(F,'existingAnnual'),
+      loanAmount: App.nval(F,'loanAmount'), rate: App.nval(F,'rate'),
+      years: App.nval(F,'years'), method: App.val(F,'method'),
+      lender: App.val(F,'lender'), stressRate: App.nval(F,'stressRate')
+    });
+    App.setValue('res-main', App.comma(r.maxLoan));
+    App.setValue('res-caption', '희망 대출 DSR ' + App.pct(r.dsr,2) + ' (한도 ' + r.limitRate + '% ' +
+      (r.pass ? '이내' : '초과') + ') · 심사금리 ' + App.pct(r.reviewRate,2) +
+      ' · 스트레스 없으면 최대 ' + App.won(r.maxLoanNoStress));
+    App.rows('res-rows', [
+      {k:'연소득', v:App.won(r.income)},
+      {k:'연간 원리금 한도 (' + r.limitRate + '%)', v:App.won(r.limitAnnual)},
+      {k:'기존 대출 연간 원리금', v:'-' + App.won(r.existingAnnual), cls:'minus'},
+      {k:'신규 대출에 쓸 수 있는 연간 원리금', v:App.won(r.availableAnnual)},
+      {k:'희망 대출 연간 원리금 (심사금리)', v:App.won(r.newAnnualStressed)},
+      {k:'희망 대출 DSR', v:App.pct(r.dsr,2) + (r.pass ? ' · 한도 이내' : ' · 한도 초과'), cls:'sum ' + (r.pass ? 'plus' : 'minus')},
+      {k:'한도까지 남은 연간 원리금', v:App.won(r.headroomAnnual)},
+      {k:'희망 대출 월 납입액 (약정금리, 첫 달)', v:App.won(r.monthly)},
+      {k:'DSR 한도 내 최대 대출액', v:App.won(r.maxLoan), cls:'sum'}
+    ]);
+    window.__lastResult = '연소득 ' + App.won(r.income) + ' · 희망 대출 ' + App.won(r.loanAmount) +
+      ' · DSR ' + App.pct(r.dsr,2) + ' (한도 ' + r.limitRate + '%) · 최대 대출액 ' +
+      App.won(r.maxLoan) + ' (바로계산 추정)';
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function(){ App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function(){
+    App.share({title:'DSR·주택담보대출 한도 계산', text:window.__lastResult, url:location.href});
+  };
+})();
+</script>
+</body>
+</html>

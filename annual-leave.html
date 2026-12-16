@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연차수당 계산기 — 미사용 연차 통상임금·세후 예상 (2026)</title>
+<meta name="description" content="월 통상임금(또는 일 통상임금)과 미사용 연차일수로 연차수당 세전 금액과 참고 세후를 계산합니다. 주 40시간 기준 월 209시간 환산, 근속연수별 법정 연차 발생 일수 표 포함.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/annual-leave.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="연차수당 계산기 — 미사용 연차 통상임금·세후 예상 (2026)">
+<meta property="og:description" content="월 통상임금(또는 일 통상임금)과 미사용 연차일수로 연차수당 세전 금액과 참고 세후를 계산합니다. 주 40시간 기준 월 209시간 환산, 근속연수별 법정 연차 발생 일수 표 포함.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/annual-leave.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="연차수당 계산기 — 미사용 연차 통상임금·세후 예상 (2026)">
+<meta name="twitter:description" content="월 통상임금(또는 일 통상임금)과 미사용 연차일수로 연차수당 세전 금액과 참고 세후를 계산합니다. 주 40시간 기준 월 209시간 환산, 근속연수별 법정 연차 발생 일수 표 포함.">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 주휴수당, 퇴직금, 실업급여, 육아휴직 급여, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자를 계산합니다. 회원가입 없이 무료."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "연차는 몇 개나 생기나요?", "acceptedAnswer": {"@type": "Answer", "text": "근로기준법 제60조 기준으로 1년간 80% 이상 출근하면 15일, 계속근로 1년 미만이거나 출근율이 80% 미만이면 1개월 개근할 때마다 1일씩 생깁니다. 3년 이상 계속근로하면 최초 1년을 넘는 매 2년마다 1일이 가산되어 총 25일이 한도입니다."}}, {"@type": "Question", "name": "연차수당은 어떤 임금으로 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "취업규칙 등에서 정하는 통상임금 또는 평균임금으로 지급합니다. 별도 규정이 없으면 통상임금으로, 휴가청구권이 있는 마지막 달의 통상임금으로 계산한다는 것이 고용노동부 안내입니다. 월급제·주 40시간이면 월 통상임금을 209시간으로 나눈 시간급에 1일 소정근로시간을 곱해 1일 통상임금을 구합니다."}}, {"@type": "Question", "name": "못 쓴 연차는 무조건 돈으로 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 연차는 원칙적으로 1년간 행사하지 않으면 소멸되고, 회사가 법이 정한 사용 촉진 조치를 했는데도 쓰지 않아 소멸된 경우에는 보상할 의무가 없습니다(근로기준법 제61조). 다만 1년 미만 근로자의 월 단위 연차는 사용 촉진의 보상 예외 대상에서 제외됩니다."}}, {"@type": "Question", "name": "연차수당에도 세금과 4대보험이 붙나요?", "acceptedAnswer": {"@type": "Answer", "text": "연차수당은 근로소득이라 급여와 합산해 원천징수되고 연말정산으로 최종 세액이 정해집니다. 정해진 정률이 있는 것이 아니므로 이 계산기의 세후는 선택한 한계세율과 지방소득세(소득세의 10%)만 반영한 참고값이며, 4대보험료는 별도로 빠질 수 있습니다."}}, {"@type": "Question", "name": "퇴직할 때 남은 연차는 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "근로관계가 종료되면 미사용 연차에 대한 수당 청구권이 발생하고, 사용자는 퇴직일로부터 14일 이내에 연차유급휴가 미사용수당을 지급해야 한다는 것이 고용노동부 안내입니다."}}, {"@type": "Question", "name": "월 통상임금에는 무엇이 들어가나요?", "acceptedAnswer": {"@type": "Answer", "text": "기본급만이 아니라 정기적·일률적으로 지급하기로 정한 수당이 포함될 수 있어 회사 규정과 급여명세서 확인이 필요합니다. 이 계산기에는 회사가 통상임금으로 인정하는 월 금액을 넣거나, 알고 있는 1일 통상임금을 직접 넣으면 됩니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "연차수당 계산기", "url": "https://shydm43-cloud.github.io/barocalc/annual-leave.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "연차수당 계산기", "item": "https://shydm43-cloud.github.io/barocalc/annual-leave.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="weekly-allowance.html">주휴수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="parental-leave.html">육아휴직</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">연차수당 계산기</span></div>
+    <span class="kicker">급여·휴가</span>
+    <h1>연차수당 계산기</h1>
+    <p class="lead">쓰지 못한 연차가 며칠인지, 1일 통상임금이 얼마인지 넣으면 미사용 연차수당 세전 금액과 참고 세후를 계산합니다.</p>
+  </div>
+
+<div class="calc" id="calc">
+  <h2>통상임금·미사용 일수 입력</h2>
+  <p class="hint">월 통상임금을 넣으면 209시간 기준으로 1일 통상임금을 환산합니다. 1일 통상임금을 알면 직접 넣으세요(직접 입력이 우선합니다).</p>
+  <form id="f-leave" autocomplete="off">
+    <div class="fields">
+      <div class="field">
+        <label for="monthlyWage">월 통상임금 <span class="sub">세전, 기본급+고정수당</span></label>
+        <div class="input-wrap"><input id="monthlyWage" name="monthlyWage" type="number" inputmode="numeric" min="0" step="100000" value="3000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="dailyWage">1일 통상임금 직접 입력 <span class="sub">선택, 0이면 월급에서 환산</span></label>
+        <div class="input-wrap"><input id="dailyWage" name="dailyWage" type="number" inputmode="numeric" min="0" step="1000" value="0"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="unusedDays">미사용 연차일수</label>
+        <div class="input-wrap"><input id="unusedDays" name="unusedDays" type="number" inputmode="decimal" min="0" step="0.5" value="5"><span class="unit">일</span></div>
+      </div>
+      <div class="field">
+        <label for="serviceYears">계속근로 연수 <span class="sub">만 연수, 발생일수 참고용</span></label>
+        <div class="input-wrap"><input id="serviceYears" name="serviceYears" type="number" inputmode="numeric" min="0" step="1" value="3"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="serviceMonths">1년 미만 개근 개월수 <span class="sub">근속 1년 미만일 때만</span></label>
+        <div class="input-wrap"><input id="serviceMonths" name="serviceMonths" type="number" inputmode="numeric" min="0" max="11" step="1" value="11"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="monthlyHours">월 소정근로시간 <span class="sub">주 40시간이면 209</span></label>
+        <div class="input-wrap"><input id="monthlyHours" name="monthlyHours" type="number" inputmode="numeric" min="1" step="1" value="209"><span class="unit">시간</span></div>
+      </div>
+      <div class="field">
+        <label for="dailyHours">1일 소정근로시간</label>
+        <div class="input-wrap"><input id="dailyHours" name="dailyHours" type="number" inputmode="decimal" min="0" step="0.5" value="8"><span class="unit">시간</span></div>
+      </div>
+      <div class="field">
+        <label for="taxRate">소득세 한계세율 <span class="sub">참고 세후 계산용</span></label>
+        <select id="taxRate" name="taxRate">
+          <option value="0">0% (세후 계산 안 함)</option>
+          <option value="6">6%</option>
+          <option value="15" selected>15%</option>
+          <option value="24">24%</option>
+          <option value="35">35%</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="headline"><span class="label" id="res-label">연차수당 (세전)</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <div class="breakdown" id="res-rows"></div>
+  </div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+
+<section>
+  <h2>연차수당 = 1일 통상임금 × 미사용 일수</h2>
+  <p>연차유급휴가 기간의 임금은 취업규칙 등에서 정하는 <strong>통상임금 또는 평균임금</strong>으로 지급합니다
+  (근로기준법 제60조 제5항). 별도 규정이 없으면 통상임금으로, 그것도 휴가청구권이 있는 마지막 달의
+  통상임금으로 계산한다는 것이 고용노동부 안내입니다. 그래서 미사용수당은 보통 이렇게 구합니다.</p>
+  <div class="note"><strong>1일 통상임금</strong> = 월 통상임금 ÷ 월 소정근로시간 × 1일 소정근로시간<br>
+  <strong>연차수당(세전)</strong> = 1일 통상임금 × 미사용 연차일수</div>
+  <p>주 40시간·1일 8시간 근무라면 월 소정근로시간은 주휴시간을 포함해
+  [(40시간+8시간) × 365일 ÷ 7일] ÷ 12월 = <strong>209시간</strong>입니다. 월 통상임금 300만원이면
+  시간급 14,354원, 1일 통상임금은 114,833원이라 5일을 남기면 세전 574,165원이 됩니다.
+  근무 형태가 다르면 월 소정근로시간과 1일 소정근로시간을 바꿔 넣으세요.</p>
+</section>
+
+<section>
+  <h2>연차는 몇 개나 생기나</h2>
+  <div class="table-scroll"><table><caption>근로기준법 제60조. 1년 이상은 직전 1년 출근율 80% 이상, 1년 미만은 개근이 전제입니다.</caption><thead><tr><th>계속근로</th><th class="num">법정 연차</th><th>근거</th></tr></thead><tbody>
+  <tr><td>1년 미만 (또는 출근율 80% 미만)</td><td class="num">1개월 개근마다 1일, 최대 11일</td><td>제60조 제2항</td></tr>
+  <tr><td>만 1~2년</td><td class="num">15일</td><td>제60조 제1항</td></tr>
+  <tr><td>만 3~4년</td><td class="num">16일</td><td>제60조 제4항</td></tr>
+  <tr><td>만 5~6년</td><td class="num">17일</td><td>제60조 제4항</td></tr>
+  <tr><td>만 7~8년</td><td class="num">18일</td><td>제60조 제4항</td></tr>
+  <tr><td>만 21년 이상</td><td class="num">25일 (한도)</td><td>제60조 제4항</td></tr>
+  </tbody></table></div>
+  <p>3년 이상 계속근로하면 최초 1년을 넘는 매 2년마다 1일이 가산되고, 가산을 포함해 25일이 한도입니다.
+  입사 첫해에 월 단위로 생긴 연차와 만 1년을 채운 뒤 생기는 15일은 별개입니다. 다만 연차는 원칙적으로
+  1년간 행사하지 않으면 소멸되고, 회사가 법이 정한 사용 촉진 조치를 했는데도 쓰지 않아 소멸된 경우에는
+  보상 의무가 없습니다(제61조). 1년 미만 근로자의 월 단위 연차는 그 예외에서 빠집니다.</p>
+  <p class="muted">4주 평균 1주 소정근로시간이 15시간 미만인 근로자에게는 연차 규정이 적용되지 않습니다
+  (제18조 제3항). 사업장 규모 등에 따라 적용이 달라질 수 있으니 근로계약과 취업규칙을 확인하세요.</p>
+</section>
+
+<section>
+  <h2>월 통상임금별 연차수당 (주 40시간, 세전)</h2>
+  <div class="table-scroll"><table><caption>1일 통상임금 = 월 통상임금 ÷ 209시간 × 8시간, 원 단위 반올림.</caption><thead><tr><th>월 통상임금</th><th class="num">1일 통상임금</th><th class="num">5일</th><th class="num">15일</th></tr></thead><tbody>
+  <tr><td>2,000,000원</td><td class="num">76,555원</td><td class="num">382,775원</td><td class="num">1,148,325원</td></tr>
+  <tr><td>2,500,000원</td><td class="num">95,694원</td><td class="num">478,470원</td><td class="num">1,435,410원</td></tr>
+  <tr><td>3,000,000원</td><td class="num">114,833원</td><td class="num">574,165원</td><td class="num">1,722,495원</td></tr>
+  <tr><td>3,500,000원</td><td class="num">133,971원</td><td class="num">669,855원</td><td class="num">2,009,565원</td></tr>
+  <tr><td>4,000,000원</td><td class="num">153,110원</td><td class="num">765,550원</td><td class="num">2,296,650원</td></tr>
+  </tbody></table></div>
+  <p>월 통상임금은 기본급만이 아니라 정기적·일률적으로 지급하기로 정한 수당이 포함될 수 있습니다.
+  회사마다 통상임금으로 인정하는 항목이 다르므로 급여명세서와 취업규칙을 확인해 넣으세요.
+  평균임금 기준으로 지급하는 회사라면 1일 평균임금을 '1일 통상임금 직접 입력'에 넣으면 같은 방식으로 계산됩니다.</p>
+</section>
+
+<section>
+  <h2>세후는 왜 참고값인가</h2>
+  <p>연차수당은 근로소득이라 그 달 급여에 합산해 근로소득 간이세액표로 원천징수하고, 최종 세액은
+  연말정산으로 정해집니다. 수당에만 붙는 정해진 세율이 없으므로, 이 계산기는 선택한 소득세 한계세율에
+  지방소득세(소득세의 10%)를 더한 금액만 빼서 <strong>참고 세후</strong>로 보여 줍니다.
+  4대보험료는 보수에 포함되어 별도로 빠질 수 있어 실제 입금액은 이보다 적을 수 있습니다.
+  퇴직으로 받는 연차수당도 퇴직소득이 아니라 근로소득으로 과세되는 점에 유의하세요.</p>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>연차는 몇 개나 생기나요?</summary><div class="a"><p>근로기준법 제60조 기준으로 1년간 80% 이상 출근하면 15일, 계속근로 1년 미만이거나 출근율이 80% 미만이면 1개월 개근할 때마다 1일씩 생깁니다. 3년 이상 계속근로하면 최초 1년을 넘는 매 2년마다 1일이 가산되어 총 25일이 한도입니다.</p></div></details><details><summary>연차수당은 어떤 임금으로 계산하나요?</summary><div class="a"><p>취업규칙 등에서 정하는 통상임금 또는 평균임금으로 지급합니다. 별도 규정이 없으면 통상임금으로, 휴가청구권이 있는 마지막 달의 통상임금으로 계산한다는 것이 고용노동부 안내입니다. 월급제·주 40시간이면 월 통상임금을 209시간으로 나눈 시간급에 1일 소정근로시간을 곱해 1일 통상임금을 구합니다.</p></div></details><details><summary>못 쓴 연차는 무조건 돈으로 받나요?</summary><div class="a"><p>아닙니다. 연차는 원칙적으로 1년간 행사하지 않으면 소멸되고, 회사가 법이 정한 사용 촉진 조치를 했는데도 쓰지 않아 소멸된 경우에는 보상할 의무가 없습니다(근로기준법 제61조). 다만 1년 미만 근로자의 월 단위 연차는 사용 촉진의 보상 예외 대상에서 제외됩니다.</p></div></details><details><summary>연차수당에도 세금과 4대보험이 붙나요?</summary><div class="a"><p>연차수당은 근로소득이라 급여와 합산해 원천징수되고 연말정산으로 최종 세액이 정해집니다. 정해진 정률이 있는 것이 아니므로 이 계산기의 세후는 선택한 한계세율과 지방소득세(소득세의 10%)만 반영한 참고값이며, 4대보험료는 별도로 빠질 수 있습니다.</p></div></details><details><summary>퇴직할 때 남은 연차는 어떻게 되나요?</summary><div class="a"><p>근로관계가 종료되면 미사용 연차에 대한 수당 청구권이 발생하고, 사용자는 퇴직일로부터 14일 이내에 연차유급휴가 미사용수당을 지급해야 한다는 것이 고용노동부 안내입니다.</p></div></details><details><summary>월 통상임금에는 무엇이 들어가나요?</summary><div class="a"><p>기본급만이 아니라 정기적·일률적으로 지급하기로 정한 수당이 포함될 수 있어 회사 규정과 급여명세서 확인이 필요합니다. 이 계산기에는 회사가 통상임금으로 인정하는 월 금액을 넣거나, 알고 있는 1일 통상임금을 직접 넣으면 됩니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="salary.html">연봉 실수령액 계산기</a></li><li><a href="severance.html">퇴직금 계산기</a></li><li><a href="insurance.html">4대보험료 계산기</a></li><li><a href="weekly-allowance.html">주휴수당 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1012792285" rel="nofollow noopener" target="_blank">근로기준법 제60조·제61조</a> — 연차 발생·가산·소멸과 사용 촉진</li><li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">근로기준법 시행령 제6조</a> — 통상임금의 시간급 환산</li><li><a href="https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202507180125195460270" rel="nofollow noopener" target="_blank">고용노동부 빠른인터넷상담</a> — 미사용수당 = 잔여일수 × 1일 통상임금, 월급 ÷ 209시간</li><li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">소득세법 제20조</a> — 연차수당은 근로소득으로 과세</li><li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">지방세법 제103조의13</a> — 소득세의 10% 개인지방소득세</li></ul><p class="updated">기준 확인일 2026-12-16. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-16
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/annual-leave.js"></script>
+<script>
+(function(){
+  var F='f-leave';
+  function run(){
+    var r=CalcAnnualLeave.compute({
+      monthlyWage: App.nval(F,'monthlyWage'), dailyWage: App.nval(F,'dailyWage'),
+      unusedDays: App.nval(F,'unusedDays'), serviceYears: App.nval(F,'serviceYears'),
+      serviceMonths: App.nval(F,'serviceMonths'), monthlyHours: App.nval(F,'monthlyHours'),
+      dailyHours: App.nval(F,'dailyHours'), taxRate: App.nval(F,'taxRate')
+    });
+    App.setValue('res-main', App.comma(r.gross));
+    App.setValue('res-caption', '1일 통상임금 ' + App.won(r.dailyWage) + ' × 미사용 ' + r.unusedDays + '일' +
+      ' · 참고 세후 ' + App.won(r.net) + ' (소득세 ' + r.taxRate + '% + 지방소득세, 4대보험 별도)');
+    App.rows('res-rows', [
+      {k:'법정 연차 발생일수 (참고)', v:r.entitledDays + '일'},
+      {k:'시간급 통상임금', v:r.dailyWageInput > 0 ? '직접 입력' : App.won(r.hourlyWage)},
+      {k:'1일 통상임금', v:App.won(r.dailyWage)},
+      {k:'미사용 연차일수', v:r.unusedDays + '일'},
+      {k:'연차수당 (세전)', v:App.won(r.gross), cls:'sum'},
+      {k:'소득세 (한계세율 ' + r.taxRate + '% 가정)', v:'-' + App.won(r.incomeTax), cls:'minus'},
+      {k:'지방소득세 (소득세의 10%)', v:'-' + App.won(r.localTax), cls:'minus'},
+      {k:'참고 세후 (4대보험 별도)', v:App.won(r.net), cls:'sum plus'}
+    ]);
+    window.__lastResult = '미사용 연차 ' + r.unusedDays + '일 · 1일 통상임금 ' + App.won(r.dailyWage) +
+      ' · 연차수당 세전 ' + App.won(r.gross) + ' · 참고 세후 ' + App.won(r.net) + ' (바로계산 추정)';
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function(){ App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function(){
+    App.share({title:'연차수당 계산', text:window.__lastResult, url:location.href});
+  };
+})();
+</script>
+</body>
+</html>
