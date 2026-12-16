@@ -305,7 +305,9 @@ var CalcDependent = (function () {
     var floorApplied = false, capApplied = false;
     if (health < RULES.floor) { health = RULES.floor; floorApplied = true; }
     if (health > RULES.cap) { health = RULES.cap; capApplied = true; }
-    var care = health * RULES.careRate / RULES.rate;
+    // 공단 고지서와 같이 10원 미만은 절사한다
+    health = Math.floor(health / 10) * 10;
+    var care = Math.floor(health * RULES.careRate / RULES.rate / 10) * 10;
 
     var premium = {
       incomeBase: incomeBase,
@@ -316,9 +318,9 @@ var CalcDependent = (function () {
       grade: g.grade,
       points: g.points,
       assetPremium: Math.round(assetPremium),
-      health: Math.round(health),
-      care: Math.round(care),
-      total: Math.round(health + care),
+      health: health,
+      care: care,
+      total: health + care,
       floorApplied: floorApplied,
       capApplied: capApplied
     };
