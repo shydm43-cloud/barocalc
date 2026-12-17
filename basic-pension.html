@@ -407,7 +407,7 @@
     var both = r.bothReceive;
 
     var label = r.verdict === 'under65' ? '65세 이후 예상 금액(월)'
-      : (both ? '부부가 받는 금액(월)' : '받는 금액(월)');
+      : (r.verdict === 'excluded' ? '받는 금액(월)' : (both ? '부부가 받는 금액(월)' : '받는 금액(월)'));
     App.setValue('res-label', label);
     App.setValue('res-main', fmt(r.householdPay));
 
@@ -475,14 +475,18 @@
     rows.push({k: '재산의 소득환산액' + (ast.premium ? ' + 고급차·회원권' : ''), v: App.won(ast.total)});
     rows.push({k: '소득인정액 (월)', v: App.won(r.incomeTotal), cls: 'sum'});
     rows.push({k: '선정기준액 (' + (r.household === 'couple' ? '부부' : '단독') + ')', v: App.won(r.limit)});
-    r.steps.forEach(function(s){
+    if (r.verdict === 'excluded') {
+      rows.push({k: '직역연금 수급권자 — 기초연금 지급 대상 아님', v: '0원', cls: 'sum'});
+    } else {
+      r.steps.forEach(function(s){
       if (s.code === 'overlap' && Math.round(s.amount) === 0) return;   // 0원 감액은 감사서 뺀다
       var cls = s.code === 'final' ? 'sum' : (s.amount < 0 ? 'minus' : (s.amount > 0 && s.code !== 'base' ? 'plus' : ''));
       var val = s.code === 'final' ? App.won(s.amount)
         : (s.amount < 0 ? '−' + App.won(Math.abs(s.amount)) : App.won(s.amount));
       rows.push({k: s.label + (s.note ? ' — ' + s.note : ''), v: val, cls: cls});
-    });
-    if (both) {
+      });
+    }
+    if (both && r.verdict !== 'excluded') {
       rows.push({k: '배우자 받는 금액(월)', v: App.won(r.paySpouse)});
       rows.push({k: '부부 합계(월)', v: App.won(r.householdPay), cls: 'sum'});
     }
