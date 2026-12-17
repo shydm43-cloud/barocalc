@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>국민연금 크레딧 계산기 2027 — 군 복무 전부·둘째 15개월, 10년 수급과 연금 증가</title>
+<meta name="description" content="2027년 1월 1일 시행 국민연금법으로 군 복무 크레딧은 복무기간 전부, 출산 크레딧은 둘째 15개월로 넓어집니다. 전역 시점·자녀 수·첫째와 둘째를 얻은 시기로 인정 개월을 계산하고, 10년 수급 요건과 크레딧 전후 예상 월 연금을 함께 보여 줍니다. 부부 배분·직역연금 제외까지.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/np-credit.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="국민연금 크레딧 계산기 2027 — 군 복무 전부·둘째 15개월, 10년 수급과 연금 증가">
+<meta property="og:description" content="2027년 1월 1일 시행 국민연금법으로 군 복무 크레딧은 복무기간 전부, 출산 크레딧은 둘째 15개월로 넓어집니다. 전역 시점·자녀 수·첫째와 둘째를 얻은 시기로 인정 개월을 계산하고, 10년 수급 요건과 크레딧 전후 예상 월 연금을 함께 보여 줍니다. 부부 배분·직역연금 제외까지.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/np-credit.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="국민연금 크레딧 계산기 2027 — 군 복무 전부·둘째 15개월, 10년 수급과 연금 증가">
+<meta name="twitter:description" content="2027년 1월 1일 시행 국민연금법으로 군 복무 크레딧은 복무기간 전부, 출산 크레딧은 둘째 15개월로 넓어집니다. 전역 시점·자녀 수·첫째와 둘째를 얻은 시기로 인정 개월을 계산하고, 10년 수급 요건과 크레딧 전후 예상 월 연금을 함께 보여 줍니다. 부부 배분·직역연금 제외까지.">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 육아기 근로시간 단축급여, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자를 계산합니다. 회원가입 없이 무료."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "군 복무 크레딧은 2026년 전역자도 복무기간 전부를 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 복무기간 전부 인정은 2027년 1월 1일 이후 복무를 마친 사람부터입니다 (개정 부칙 제2조). 2026년에 전역했다면 복무기간 중 12개월까지, 6개월 미만 복무였다면 인정되지 않습니다. 계산기에서 ‘복무를 마친 시점’을 2026년으로 바꾸면 차이를 바로 볼 수 있습니다."}}, {"@type": "Question", "name": "자녀가 2명인데 27개월이 아니라 15개월로 나오는 이유가 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "2025년 12월 31일 이전에 첫째를 얻은 경우입니다. 2027년 1월 1일 이후 둘째를 얻으면 부칙 단서에 따라 둘째 몫 15개월만 인정합니다(3명 이상은 15개월 + 둘째를 넘는 자녀 1명당 18개월). 첫째를 2026년 1월 1일 이후에 얻었다면 27개월(12 + 15)이 적용됩니다."}}, {"@type": "Question", "name": "크레딧을 받으려면 공단에 신청해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "별도 신청 없이 노령연금 수급권을 취득할 때 가입기간에 자동으로 더해집니다(제18조①·제19조①). 다만 병역·가족관계 자료가 늦게 정리되면 누락될 수 있으므로, ‘내 곁에 국민연금’ 가입내역에서 크레딧이 보이는지 확인하고 빠졌다면 공단(1355)에 정정을 요청하세요."}}, {"@type": "Question", "name": "부부가 모두 국민연금에 가입했으면 크레딧을 나눌 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "됩니다. 합의에 따라 한 사람에게 몰아주거나, 합의가 없으면 절반씩 나눠 들어갑니다(제19조②). 한 사람이 10년을 못 채우는 상황이라면 그 사람에게 몰아주는 것이 수급권을 만드는 데 유리합니다."}}, {"@type": "Question", "name": "군 복무 크레딧이 출산 크레딧보다 연금을 덜 늘리는 이유는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "크레딧 기간에 매기는 소득이 다르기 때문입니다. 군 복무 기간은 A값의 2분의 1, 출산 기간은 A값 전액을 기준소득월액으로 봅니다(제51조①2호 나목·다목). 그래서 같은 12개월이라도 출산 크레딧의 월 증가액이 더 큽니다."}}, {"@type": "Question", "name": "계산한 금액이 공단 예상연금과 다릅니다.", "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 2026년 A값(3,193,511원)과 입력한 B값으로 추정합니다. 실제 연금액은 가입 시기별 비례상수, 소득 재평가율, 수급 시점의 A값, 부양가족연금, 소득활동에 따른 감액에 따라 달라집니다. 정확한 금액은 국민연금공단 예상연금 조회에서 본인 가입 이력으로 확인하세요."}}, {"@type": "Question", "name": "장교·부사관으로 복무한 기간도 크레딧이 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "그 기간이 군인연금 복무기간에 산입되면 국민연금 크레딧은 적용되지 않습니다(제18조②). 공무원연금·사립학교교직원연금 재직기간에 들어간 경우도 같습니다. 계산기의 ‘직역연금 산입’ 항목을 체크하면 크레딧에서 빠집니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "국민연금 크레딧 계산기 (군 복무·출산)", "url": "https://shydm43-cloud.github.io/barocalc/np-credit.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "국민연금 크레딧 계산기 (군 복무·출산)", "item": "https://shydm43-cloud.github.io/barocalc/np-credit.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="weekly-allowance.html">주휴수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html" aria-current="page">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">국민연금 크레딧 계산기 (군 복무·출산)</span></div>
+    <span class="kicker">국민연금 크레딧</span>
+    <h1>국민연금 크레딧 계산기 (군 복무·출산)</h1>
+    <p class="lead">병역을 마쳤거나 자녀가 있으면 보험료를 내지 않아도 가입기간이 더해집니다. 2027년 1월 1일부터 달라지는 인정 기간을 날짜 기준으로 계산해, 10년 수급 요건을 채우는지와 연금이 얼마나 오르는지 보여 줍니다.</p>
+  </div>
+  
+<div class="calc" id="calc">
+  <h2>내 가입기간·복무·자녀로 계산</h2>
+  <p class="hint">크레딧으로 더해지는 개월과, 크레딧 전후 예상 월 연금을 함께 보여 줍니다. 금액은 2026년 A값 기준 추정치입니다.</p>
+  <form id="f-credit" autocomplete="off">
+    <h3 style="margin-top:4px">가입 이력</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="birthYear">출생연도 <span class="sub">지급개시연령 계산</span></label>
+        <div class="input-wrap"><input id="birthYear" name="birthYear" type="number" inputmode="numeric" min="1940" max="2005" step="1" value="1975"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="paidMonths">납부한 가입기간 <span class="sub">크레딧 제외, 12개월 = 1년</span></label>
+        <div class="input-wrap"><input id="paidMonths" name="paidMonths" type="number" inputmode="numeric" min="0" max="600" step="1" value="200"><span class="unit">개월</span></div>
+      </div>
+      <div class="field full">
+        <label for="avgIncome">가입기간 평균 기준소득월액 (B값) <span class="sub">재평가된 값, 공단 가입내역의 평균소득</span></label>
+        <div class="input-wrap"><input id="avgIncome" name="avgIncome" type="number" inputmode="numeric" min="0" step="10000" value="3000000"><span class="unit">원</span></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">군 복무</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="service">복무 구분</label>
+        <select id="service" name="service">
+          <option value="none">군 복무 없음</option>
+          <option value="army" selected>육군·해병대 (18개월)</option>
+          <option value="navy">해군 (20개월)</option>
+          <option value="air">공군·사회복무요원 (21개월)</option>
+          <option value="custom">직접 입력</option>
+        </select>
+      </div>
+      <div class="field" id="field-serviceMonths">
+        <label for="serviceMonths">복무 개월 수</label>
+        <div class="input-wrap"><input id="serviceMonths" name="serviceMonths" type="number" inputmode="numeric" min="0" max="60" step="1" value="18"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="serviceEnd">복무를 마친 시점</label>
+        <select id="serviceEnd" name="serviceEnd">
+          <option value="before2025">2025. 12. 31. 이전</option>
+          <option value="y2026">2026년</option>
+          <option value="after2027" selected>2027. 1. 1. 이후</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label class="check" for="serviceExcluded"><input type="checkbox" id="serviceExcluded" name="serviceExcluded">
+          <span>복무기간이 공무원연금·사학연금·군인연금에 산입되었습니다 (장교·부사관 등)</span></label>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">출산 크레딧</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="children">자녀 수</label>
+        <div class="input-wrap"><input id="children" name="children" type="number" inputmode="numeric" min="0" max="8" step="1" value="2"><span class="unit">명</span></div>
+      </div>
+      <div class="field">
+        <label for="firstBorn">첫째를 얻은 시기</label>
+        <select id="firstBorn" name="firstBorn">
+          <option value="before2026">2025. 12. 31. 이전</option>
+          <option value="after2026" selected>2026. 1. 1. 이후</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="secondBorn">둘째를 얻은 시기</label>
+        <select id="secondBorn" name="secondBorn">
+          <option value="before2027">2026. 12. 31. 이전</option>
+          <option value="after2027" selected>2027. 1. 1. 이후</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label>부부 배분 <span class="sub">부모가 모두 가입자(였던 사람)일 때만 해당</span></label>
+        <div class="seg">
+          <input type="radio" id="s-all" name="share" value="all" checked><label for="s-all">본인에게 몰아받기</label>
+          <input type="radio" id="s-half" name="share" value="half"><label for="s-half">반반 나누기</label>
+          <input type="radio" id="s-spouse" name="share" value="spouse"><label for="s-spouse">배우자에게 몰아주기</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">크레딧 반영 후 예상 월 연금</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">인정 기간·수급 요건</h3>
+    <div class="table-scroll" id="check-table"></div>
+    <h3 style="margin:18px 0 6px">금액 구성</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px">2026년 규정과 비교</h3>
+    <div class="table-scroll" id="cmp-table"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>2027년 1월 1일부터 — 군 복무는 복무기간 전부, 둘째는 15개월</h2>
+  <p>국민연금은 보험료를 내지 않은 기간이라도 일정한 사유가 있으면 가입기간에 더해 줍니다.
+  이를 <strong>크레딧</strong>이라고 합니다. 군 복무는 「국민연금법」 제18조, 출산은 같은 법 제19조가 근거이고,
+  2026년 10월 20일 공포된 개정 법률(법률 제22096호)로 두 제도가 2027년 1월 1일부터 넓어집니다.</p>
+  <div class="table-scroll"><table><caption>국민연금법 제18조·제19조(2027. 1. 1. 시행), 같은 법 부칙(법률 제22096호) 제1조 단서·제2조·제3조</caption><thead><tr><th>구분</th><th class="num">2026년</th><th class="num">2027년 1월 1일부터</th><th>근거 조문</th></tr></thead><tbody><tr><td>군 복무</td><td class="num">복무기간 중 12개월까지<br>(6개월 미만은 제외)</td><td class="num"><strong>복무기간 전부</strong><br>(상한·6개월 단서 폐지)</td><td>제18조① (2026. 10. 20. 개정)</td></tr><tr><td>출산 — 자녀 1명</td><td class="num">12개월</td><td class="num">12개월</td><td>제19조①1호</td></tr><tr><td>출산 — 자녀 2명</td><td class="num">24개월</td><td class="num"><strong>27개월</strong> (첫째 12 + 둘째 15)</td><td>제19조①2호</td></tr><tr><td>출산 — 자녀 3명</td><td class="num">42개월</td><td class="num"><strong>45개월</strong> (27 + 셋째 18)</td><td>제19조①3호</td></tr></tbody></table></div>
+  <p>적용은 <strong>날짜</strong>로 갈립니다. 군 복무는 <strong>복무를 마친 날</strong>이 2027년 1월 1일 이후인
+  사람부터 복무기간 전부가 인정되고, 출산은 <strong>2027년 1월 1일 이후 둘째 자녀를 얻은 사람</strong>부터
+  둘째가 15개월로 늘어납니다. 2026년에 전역했거나 2026년에 둘째를 얻었다면 이번 개정의 대상이 아닙니다.
+  보건복지부는 같은 조건에서 군 복무 12개월 가산 시 월 25,740원, 18개월(육군) 가산 시 월 38,620원,
+  둘째 15개월 가산 시 월 42,910원의 연금이 늘어난다고 예시했습니다(2026년 A값·소득대체율 43% 기준).</p>
+  <div class="note">
+    <strong>시행령은 아직 정비 전입니다.</strong> 복무기간 산정 방법은 대통령령에 맡겨져 있고(제18조④),
+    현행 국민연금법 시행령 제24조의3은 아직 12개월 상한을 전제로 하고 있습니다. 시행령이 개정되지 않으면
+    실제 반영 시점에 차이가 생길 수 있으니, 전역 직후에는 공단(1355)에 한 번 더 확인하세요.
+  </div>
+</section>
+
+<section>
+  <h2>크레딧은 보험료를 더 내는 제도가 아닙니다</h2>
+  <p>추납(추후납부)처럼 돈을 내는 제도와 헷갈리기 쉽습니다. 크레딧은 <strong>노령연금 수급권을 취득하는 때</strong>에
+  가입기간이 추가로 산입되는 방식이고(제18조①·제19조①), 재원은 군 복무는 국가가 전부, 출산은 국가가 전부 또는
+  일부 부담합니다(제18조③·제19③). 본인이 신청하거나 보험료를 낼 필요가 없고, 자녀 수와 병역사항은
+  가족관계등록·병무 자료로 확인됩니다. 크레딧을 더해야 비로소 가입기간 10년을 채워 노령연금을 받게 되는
+  경우도 조문이 직접 포함하고 있습니다(각 조 제1항 괄호).</p>
+  <div class="table-scroll"><table><caption>국민연금법 제18조·제19조·제51조①2호, 제92조(추납), 제10조(임의가입)</caption><thead><tr><th>구분</th><th>크레딧</th><th>추납(추후납부)</th><th>임의가입</th></tr></thead><tbody><tr><td>내는 돈</td><td>없음 (국가 부담)</td><td>추납보험료 = 신청월 기준소득월액 × 보험료율 × 개월 수</td><td>매월 보험료</td></tr><tr><td>늘어나는 기간</td><td>군 복무·출산에 따라 정해짐</td><td>최대 10년 미만(119개월)</td><td>납부한 만큼</td></tr><tr><td>신청</td><td>수급권 취득 시 자동 산입</td><td>본인이 신청(혼인관계증명서 등)</td><td>본인이 신청</td></tr><tr><td>소득 반영</td><td>군 복무는 A값의 1/2, 출산은 A값</td><td>신청월 기준소득월액</td><td>신고한 기준소득월액</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>같은 12개월인데 연금이 더 오르는 쪽이 있습니다</h2>
+  <p>크레딧으로 더해지는 기간에도 소득이 매겨집니다. 법은 군 복무 크레딧 기간의 기준소득월액을
+  <strong>A값의 2분의 1</strong>, 출산 크레딧 기간은 <strong>A값 전액</strong>으로 봅니다(제51조①2호 나목·다목).
+  그래서 같은 12개월이라도 출산 크레딧이 군 복무 크레딧보다 연금을 더 많이 늘립니다. 아래는
+  가입 228개월·B값이 A값과 같은 사람을 기준으로 한 비교입니다.</p>
+  <div class="table-scroll"><table><caption>2026년 A값 3,193,511원 기준. 같은 12개월이라도 출산 크레딧의 월 증가액이 더 큽니다.</caption><thead><tr><th>같은 12개월 가산</th><th class="num">크레딧 기간에 매겨지는 소득</th><th class="num">늘어나는 월 연금</th></tr></thead><tbody><tr><td>군 복무 (2027년 이후 전역)</td><td class="num">A값 × 1/2</td><td class="num">약 25,748원</td></tr><tr><td>군 복무 (2026년 전역, 12개월 상한)</td><td class="num">A값 × 1/2</td><td class="num">약 25,748원</td></tr><tr><td>출산 (자녀 1명)</td><td class="num">A값 전액</td><td class="num"><strong>약 34,330원</strong></td></tr></tbody></table></div>
+  <p>이 차이는 계산 결과에도 그대로 반영됩니다. 계산기에서 군 복무와 자녀 수를 함께 넣으면
+  두 크레딧을 각각 다른 소득으로 계산해 합산합니다.</p>
+</section>
+
+<section>
+  <h2>자녀 수와 시기별 인정 개월 — 부칙 단서가 결과를 바꿉니다</h2>
+  <p>출산 크레딧은 자녀 수만 보면 정해지지 않습니다. <strong>첫째를 언제 얻었는지</strong>와
+  <strong>둘째를 2027년 1월 1일 이후에 얻었는지</strong>가 함께 적용됩니다. 2025년 12월 31일 이전에 첫째를
+  얻은 사람이 2027년 1월 1일 이후 둘째를 얻으면, 자녀 2명은 27개월이 아니라 <strong>15개월</strong>부터
+  시작합니다(부칙 제3조 단서).</p>
+  <div class="table-scroll"><table><caption>국민연금법 제19조①(2027. 1. 1. 시행) 및 부칙(법률 제22096호) 제3조. 2008. 1. 1. 이전에 얻은 자녀가 있고 그 자녀가 2명 이상이면 2008년 이후 자녀 1명당 18개월·상한 50개월이 적용됩니다.</caption><thead><tr><th>자녀 수</th><th class="num">첫째 2026년 이후<br>· 둘째 2027년 이후</th><th class="num">첫째 2026년 이후<br>· 둘째 2026년</th><th class="num">첫째 2025년 이전<br>· 둘째 2026년</th><th class="num">첫째 2025년 이전<br>· 둘째 2027년 이후</th></tr></thead><tbody><tr><td>1명</td><td class="num"><strong>12개월</strong></td><td class="num">12개월</td><td class="num">0개월</td><td class="num">0개월</td></tr><tr><td>2명</td><td class="num"><strong>27개월</strong></td><td class="num">24개월</td><td class="num">12개월</td><td class="num">15개월</td></tr><tr><td>3명</td><td class="num"><strong>45개월</strong></td><td class="num">42개월</td><td class="num">30개월</td><td class="num">33개월</td></tr><tr><td>4명</td><td class="num"><strong>63개월</strong></td><td class="num">60개월</td><td class="num">48개월</td><td class="num">51개월</td></tr><tr><td>5명</td><td class="num"><strong>81개월</strong></td><td class="num">78개월</td><td class="num">50개월</td><td class="num">69개월</td></tr></tbody></table></div>
+  <p>자녀가 1명이고 첫째를 2025년까지 얻었다면 인정되는 기간이 없습니다. 종전 조문이 자녀 2명 이상부터
+  크레딧을 주었기 때문입니다. 반대로 2026년 1월 1일 이후 첫째를 얻었다면 1명도 12개월을 받습니다.</p>
+</section>
+
+<section>
+  <h2>군 복무 — 전역 시점이 6개월·12개월·전부를 가릅니다</h2>
+  <p>대상은 현역병, 전환복무를 한 사람, 상근예비역, 사회복무요원입니다(제18조① 각 호). 육군·해병대 18개월,
+  해군 20개월, 공군·사회복무요원 21개월이 대표적인 복무기간입니다. 같은 18개월을 복무해도 언제 전역했는지에
+  따라 인정 기간이 달라집니다.</p>
+  <div class="table-scroll"><table><caption>국민연금법 제18조① 및 부칙(법률 제22095·22096호). 2025. 12. 31. 이전 전역자는 6개월 인정</caption><thead><tr><th>복무를 마친 날</th><th>육군·해병대 (18개월)</th><th>해군 (20개월)</th><th>공군·사회복무요원 (21개월)</th></tr></thead><tbody><tr><td>2025. 12. 31. 이전</td><td>육군·해병대 18개월 → <strong>6개월</strong></td><td>해군 20개월 → <strong>6개월</strong></td><td>공군·사회복무요원 21개월 → <strong>6개월</strong></td></tr><tr><td>2026년</td><td>육군·해병대 18개월 → <strong>12개월</strong></td><td>해군 20개월 → <strong>12개월</strong></td><td>공군·사회복무요원 21개월 → <strong>12개월</strong></td></tr><tr><td>2027. 1. 1. 이후</td><td>육군·해병대 18개월 → <strong>18개월</strong></td><td>해군 20개월 → <strong>20개월</strong></td><td>공군·사회복무요원 21개월 → <strong>21개월</strong></td></tr></tbody></table></div>
+  <p>복무기간이 공무원연금·사립학교교직원연금·별정우체국법 재직기간이나 군인연금 복무기간에 산입되면
+  국민연금 크레딧은 적용되지 않습니다(제18조②). 장교·부사관·군무원으로 근무한 기간은 군인연금 대상이라
+  크레딧에서 빠지는 경우가 많습니다.</p>
+</section>
+
+<section>
+  <h2>부부 중 한 사람에게 몰아주면 그 사람 연금만 늘어납니다</h2>
+  <p>부모가 모두 가입자이거나 가입자였던 사람이면 출산 크레딧은 둘 중 <strong>한 사람</strong>의 가입기간에만
+  들어갑니다(제19조②). 합의하지 않으면 절반씩 나눠 들어갑니다. 배우자가 국민연금에 가입한 적이 없다면
+  본인이 전부 받는 것이 맞습니다. 아래는 자녀 2명(첫째 2026년 이후·둘째 2027년 이후) 조건에서 배분을
+  바꿔 본 결과입니다.</p>
+  <div class="table-scroll"><table><caption>가입 200개월·B값 300만원 기준. 본인 월 연금은 A값 3,193,511원으로 계산한 추정치입니다.</caption><thead><tr><th>배분 방법</th><th class="num">본인 가입기간에<br>더해지는 출산 크레딧</th><th class="num">배우자 몫</th><th class="num">본인 예상 월 연금</th><th class="num">크레딧 전 대비</th></tr></thead><tbody><tr><td>본인에게 몰아받기</td><td class="num">27개월</td><td class="num">0개월</td><td class="num">632,078원</td><td class="num">77,243원</td></tr><tr><td>반반 나누기</td><td class="num">13개월</td><td class="num">14개월</td><td class="num">592,026원</td><td class="num">37,191원</td></tr><tr><td>배우자에게 몰아주기</td><td class="num">0개월</td><td class="num">27개월</td><td class="num">554,835원</td><td class="num">0원</td></tr></tbody></table></div>
+  <p>크레딧을 몰아받는 쪽은 가입기간이 늘어 10년 요건을 채우거나 월 연금이 올라가지만, 나눠 받으면
+  한 사람의 증가폭은 작아집니다. 두 사람 모두 이미 10년을 넘겼다면 어느 쪽 소득이 높은지에 따라
+  유불리가 달라지므로, 공단 예상연금 조회로 두 사람의 금액을 각각 확인하는 편이 정확합니다.</p>
+</section>
+
+<section>
+  <h2>10년을 못 채우면 연금 대신 반환일시금 — 크레딧이 이 경계를 넘깁니다</h2>
+  <p>노령연금은 가입기간 <strong>10년(120개월) 이상</strong>이어야 받습니다(제61조①). 10년을 채우지 못하면
+  그동안 낸 보험료에 이자를 더한 반환일시금을 받고 끝납니다. 크레딧은 이 경계에서 효과가 가장 큽니다.</p>
+  <div class="table-scroll"><table><caption>B값 250만원·2026년 A값 기준 추정. 크레딧이 수급권 자체를 만드는 경우입니다.</caption><thead><tr><th>조건</th><th class="num">가입기간</th><th class="num">예상 월 연금</th><th>결과</th></tr></thead><tbody><tr><td>납부 108개월 + 자녀 1명 크레딧 12개월 → 크레딧 전</td><td class="num">108개월</td><td class="num">0원</td><td>연금 없음(반환일시금)</td></tr><tr><td>납부 108개월 + 자녀 1명 크레딧 12개월 → 크레딧 후</td><td class="num">120개월</td><td class="num"><strong>309,753원</strong></td><td>10년 충족, 평생 연금</td></tr><tr><td>납부 100개월 + 자녀 1명 크레딧 12개월</td><td class="num">112개월</td><td class="num">0원</td><td>10년 미달(반환일시금)</td></tr></tbody></table></div>
+  <p>위 첫 사례처럼 크레딧 12개월이 8년 남짓의 납부기간을 평생 연금으로 바꿉니다. 10년에 조금 모자란
+  사람은 추납(최대 119개월)이나 임의가입으로 남은 개월을 채우는 방법도 함께 검토할 만합니다.</p>
+</section>
+
+<section>
+  <h2>가입내역에서 크레딧이 빠졌다면</h2>
+  <p>크레딧은 자동으로 산입되지만, 병역사항이나 자녀 관계가 늦게 정리되면 누락될 수 있습니다.
+  국민연금공단 <strong>‘내 곁에 국민연금’</strong> 앱이나 홈페이지의 가입내역에서 군 복무·출산 크레딧이
+  표시되는지 확인하고, 빠졌다면 공단(1355)에 정정을 요청합니다. 노령연금 수급권을 취득한 뒤에도
+  크레딧을 더해야 수급권이 생기는 경우가 있어, 수급 신청 전에 가입기간을 먼저 확인하는 편이 안전합니다.
+  크레딧을 넣어도 20년을 넘기면 초과 1년마다 기본연금액이 5%씩 늘어나므로(제51조① 단서), 가입기간이
+  길수록 크레딧의 효과도 커집니다.</p>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>군 복무 크레딧은 2026년 전역자도 복무기간 전부를 받나요?</summary><div class="a"><p>아닙니다. 복무기간 전부 인정은 <strong>2027년 1월 1일 이후 복무를 마친 사람</strong>부터입니다 (개정 부칙 제2조). 2026년에 전역했다면 복무기간 중 12개월까지, 6개월 미만 복무였다면 인정되지 않습니다. 계산기에서 ‘복무를 마친 시점’을 2026년으로 바꾸면 차이를 바로 볼 수 있습니다.</p></div></details><details><summary>자녀가 2명인데 27개월이 아니라 15개월로 나오는 이유가 있나요?</summary><div class="a"><p>2025년 12월 31일 이전에 첫째를 얻은 경우입니다. 2027년 1월 1일 이후 둘째를 얻으면 부칙 단서에 따라 둘째 몫 15개월만 인정합니다(3명 이상은 15개월 + 둘째를 넘는 자녀 1명당 18개월). 첫째를 2026년 1월 1일 이후에 얻었다면 27개월(12 + 15)이 적용됩니다.</p></div></details><details><summary>크레딧을 받으려면 공단에 신청해야 하나요?</summary><div class="a"><p>별도 신청 없이 노령연금 수급권을 취득할 때 가입기간에 자동으로 더해집니다(제18조①·제19조①). 다만 병역·가족관계 자료가 늦게 정리되면 누락될 수 있으므로, ‘내 곁에 국민연금’ 가입내역에서 크레딧이 보이는지 확인하고 빠졌다면 공단(1355)에 정정을 요청하세요.</p></div></details><details><summary>부부가 모두 국민연금에 가입했으면 크레딧을 나눌 수 있나요?</summary><div class="a"><p>됩니다. 합의에 따라 한 사람에게 몰아주거나, 합의가 없으면 절반씩 나눠 들어갑니다(제19조②). 한 사람이 10년을 못 채우는 상황이라면 그 사람에게 몰아주는 것이 수급권을 만드는 데 유리합니다.</p></div></details><details><summary>군 복무 크레딧이 출산 크레딧보다 연금을 덜 늘리는 이유는 무엇인가요?</summary><div class="a"><p>크레딧 기간에 매기는 소득이 다르기 때문입니다. 군 복무 기간은 A값의 2분의 1, 출산 기간은 A값 전액을 기준소득월액으로 봅니다(제51조①2호 나목·다목). 그래서 같은 12개월이라도 출산 크레딧의 월 증가액이 더 큽니다.</p></div></details><details><summary>계산한 금액이 공단 예상연금과 다릅니다.</summary><div class="a"><p>이 계산기는 2026년 A값(3,193,511원)과 입력한 B값으로 추정합니다. 실제 연금액은 가입 시기별 비례상수, 소득 재평가율, 수급 시점의 A값, 부양가족연금, 소득활동에 따른 감액에 따라 달라집니다. 정확한 금액은 국민연금공단 예상연금 조회에서 본인 가입 이력으로 확인하세요.</p></div></details><details><summary>장교·부사관으로 복무한 기간도 크레딧이 되나요?</summary><div class="a"><p>그 기간이 군인연금 복무기간에 산입되면 국민연금 크레딧은 적용되지 않습니다(제18조②). 공무원연금·사립학교교직원연금 재직기간에 들어간 경우도 같습니다. 계산기의 ‘직역연금 산입’ 항목을 체크하면 크레딧에서 빠집니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="national-pension.html">국민연금 수령액</a></li><li><a href="basic-pension.html">기초연금 수급자격·금액 계산기</a></li><li><a href="dependent.html">건강보험 피부양자 자격 체크기</a></li><li><a href="salary.html">연봉 실수령액 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/lsLinkProc.do?efYd=20270101&joNo=001800&lsClsCd=L&lsNm=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EB%B2%95&mode=11" rel="nofollow noopener" target="_blank">국민연금법 제18조 (군 복무기간에 대한 가입기간 추가 산입 — 2027. 1. 1. 시행판)</a> — 12개월 상한·6개월 단서 삭제(법률 제22096호)</li><li><a href="https://www.law.go.kr/lsLinkProc.do?efYd=20270101&joNo=001900&lsClsCd=L&lsNm=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EB%B2%95&mode=11" rel="nofollow noopener" target="_blank">국민연금법 제19조 (출산에 대한 가입기간 추가 산입 — 2027. 1. 1. 시행판)</a> — 자녀 1명 12·2명 27·3명 이상 27+18개월</li><li><a href="https://www.law.go.kr/lsLinkProc.do?efYd=20270101&joNo=005100&lsClsCd=L&lsNm=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EB%B2%95&mode=11" rel="nofollow noopener" target="_blank">국민연금법 제51조 (기본연금액 — 1.29 × (A값 + B값), 크레딧 기간의 소득)</a> — 제2호 나목(군 복무 = A값의 1/2)·다목(출산 = A값)</li><li><a href="https://www.law.go.kr/lsLinkProc.do?efYd=20270101&joNo=006300&lsClsCd=L&lsNm=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EB%B2%95&mode=11" rel="nofollow noopener" target="_blank">국민연금법 제63조 (노령연금액 — 10년 이상 20년 미만 지급률)</a></li><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?efYd=20270101&lsiSeq=291347" rel="nofollow noopener" target="_blank">국민연금법 부칙 (법률 제22096호, 2026. 10. 20. 공포 — 제18조①·제19조①은 2027. 1. 1. 시행)</a> — 부칙 제2조(군 복무 적용례)·제3조(출산 적용례·단서)</li><li><a href="https://eiec.kdi.re.kr/policy/callDownload.do?dtime=20261001202235&filenum=1&num=287693" rel="nofollow noopener" target="_blank">보건복지부 보도참고자료 (2026. 10. 1.) — 군 복무·출산 크레딧 확대, 국민연금법 개정안 본회의 통과</a> — 월 연금 인상 효과 예시(12개월 25,740원·18개월 38,620원·둘째 15개월 42,910원)</li><li><a href="https://nps.or.kr/pnsinfo/databbs/getOHAF0275M1Detail.do?hmpgBbsCd=BS20240144&menuId=MN24001492&pstId=ZZ202600000000001139" rel="nofollow noopener" target="_blank">국민연금공단 「국민연금법 일부개정법률 공포 및 시행 안내」(2026. 10. 20.)</a> — 제18조①·제19조① 2027. 1. 1. 시행</li><li><a href="https://www.npswebzine.kr/html/vol206/sub-01.php" rel="nofollow noopener" target="_blank">국민연금공단 웹진 — 군 복무·출산 크레딧 확대 (2026. 11.)</a> — 육군·해병 18개월, 해군 20개월, 공군·사회복무요원 21개월</li><li><a href="https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0047M0.do" rel="nofollow noopener" target="_blank">국민연금공단 추후납부(추납) 안내 — 10년 미만·최대 119개월</a></li></ul><p class="updated">기준 확인일 2026-12-17. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-17
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/npcredit.js"></script>
+<script>
+(function(){
+  var F = 'f-credit';
+  function el(id){ return document.getElementById(id); }
+  function run(){
+    var service = App.val(F, 'service') || 'none';
+    var box = el('field-serviceMonths');
+    if (box) box.style.display = service === 'custom' ? '' : 'none';
+
+    var r = CalcNPCredit.compute({
+      birthYear: App.nval(F, 'birthYear'),
+      paidMonths: App.nval(F, 'paidMonths'),
+      avgIncome: App.nval(F, 'avgIncome'),
+      service: service,
+      serviceMonths: App.nval(F, 'serviceMonths'),
+      serviceEnd: App.val(F, 'serviceEnd') || 'after2027',
+      serviceExcluded: App.checked(F, 'serviceExcluded'),
+      children: App.nval(F, 'children'),
+      firstBorn: App.val(F, 'firstBorn') || 'after2026',
+      secondBorn: App.val(F, 'secondBorn') || 'after2027',
+      share: App.val(F, 'share') || 'all'
+    });
+
+    App.setValue('res-main', App.comma(r.penAfter.monthly));
+    App.setValue('res-label', '크레딧 반영 후 예상 월 연금');
+    var cap = '크레딧 ' + r.credit.total + '개월 (군 복무 ' + r.credit.mil + ' + 출산 ' + r.credit.birth + ') — ' +
+      '가입기간 ' + r.monthsBefore + '개월 → ' + r.monthsAfter + '개월, 지급개시 ' + r.pensionAge + '세.';
+    if (r.penAfter.monthly > 0) {
+      cap += ' 크레딧 전 ' + App.won(r.penBefore.monthly) + '에서 ' + App.won(r.diffMonthly) + ' 늘어납니다.';
+    }
+    App.setValue('res-caption', cap);
+
+    var v = el('verdict');
+    if (v) {
+      if (r.eligibleAfter) {
+        v.textContent = '크레딧 ' + r.credit.total + '개월 · 10년 수급 요건 충족';
+        v.className = 'verdict ok';
+      } else {
+        v.textContent = '크레딧 ' + r.credit.total + '개월 · 10년 미달';
+        v.className = 'verdict no';
+      }
+    }
+
+    var rows = [
+      {k: '납부한 가입기간', v: r.monthsBefore + '개월'},
+      {k: '군 복무 크레딧', v: r.credit.mil + '개월' + (r.military.credit ? ' (' + r.military.months + '개월 복무)' : ''), cls: r.credit.mil ? 'plus' : ''},
+      {k: '출산 크레딧 (본인 몫)', v: r.credit.birth + '개월' + (r.birth.total && r.birth.total !== r.birth.own ? ' / 가구 ' + r.birth.total + '개월' : ''), cls: r.credit.birth ? 'plus' : ''},
+      {k: '크레딧 합계', v: r.credit.total + '개월', cls: 'sum'},
+      {k: '크레딧 반영 가입기간', v: r.monthsAfter + '개월 (' + Math.floor(r.monthsAfter / 12) + '년 ' + (r.monthsAfter % 12) + '개월)', cls: 'sum'},
+      {k: '기본연금액 (연, 크레딧 후)', v: App.won(Math.round(r.penAfter.baseAnnual))},
+      {k: '예상 월 연금 (크레딧 전)', v: App.won(r.penBefore.monthly) + (r.eligibleBefore ? '' : ' (수급 불가)')},
+      {k: '예상 월 연금 (크레딧 후)', v: App.won(r.penAfter.monthly) + (r.eligibleAfter ? '' : ' (수급 불가)'), cls: 'sum'},
+      {k: '월 증가액', v: (r.diffMonthly > 0 ? '+' : '') + App.won(r.diffMonthly), cls: r.diffMonthly >= 0 ? 'plus' : 'minus'}
+    ];
+    App.rows('res-rows', rows);
+
+    el('check-table').innerHTML = '<table><caption>크레딧 인정과 수급 요건</caption>' +
+      '<thead><tr><th>항목</th><th>내용</th><th>판정</th></tr></thead><tbody>' +
+      r.checks.map(function(c){
+        return '<tr><td>' + c.label + '</td><td>' + c.detail + '</td><td><strong>' +
+          (c.ok ? '충족' : '확인') + '</strong></td></tr>';
+      }).join('') + '</tbody></table>';
+
+    var c26 = r.cmp2026;
+    el('cmp-table').innerHTML = '<table><caption>2026년 규정(군 복무 12개월 상한·둘째 12개월)과 비교</caption>' +
+      '<thead><tr><th>구분</th><th>2027년 규정</th><th>2026년 규정</th><th>차이</th></tr></thead><tbody>' +
+      '<tr><td>군 복무 크레딧</td><td>' + r.credit.mil + '개월</td><td>' + c26.milCredit + '개월</td><td>' +
+        (r.credit.mil - c26.milCredit > 0 ? '+' : '') + (r.credit.mil - c26.milCredit) + '개월</td></tr>' +
+      '<tr><td>출산 크레딧 (본인 몫)</td><td>' + r.credit.birth + '개월</td><td>' + c26.birthCredit + '개월</td><td>' +
+        (r.credit.birth - c26.birthCredit > 0 ? '+' : '') + (r.credit.birth - c26.birthCredit) + '개월</td></tr>' +
+      '<tr><td>가입기간</td><td>' + r.monthsAfter + '개월</td><td>' + c26.months + '개월</td><td>' +
+        (c26.monthDiff > 0 ? '+' : '') + c26.monthDiff + '개월</td></tr>' +
+      '<tr><td>예상 월 연금</td><td>' + App.won(r.penAfter.monthly) + '</td><td>' + App.won(c26.monthly) + '</td><td>' +
+        (c26.diffMonthly > 0 ? '+' : '') + App.won(c26.diffMonthly) + '</td></tr>' +
+      '</tbody></table>';
+
+    var html = '';
+    if (r.warnings.length) {
+      html += '<div class="note warn"><strong>확인할 점</strong><ul>' +
+        r.warnings.map(function(x){ return '<li><strong>' + x.label + '</strong> — ' + x.detail + '</li>'; }).join('') +
+        '</ul></div>';
+    }
+    html += '<div class="note">' + r.notes.join('<br>') + '</div>';
+    el('reason-box').innerHTML = html;
+
+    window.__lastResult = '크레딧 ' + r.credit.total + '개월 · 가입기간 ' + r.monthsAfter +
+      '개월 · 예상 월 연금 ' + App.won(r.penAfter.monthly) + ' (바로계산)';
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function(){ App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function(){
+    App.share({title: '국민연금 크레딧 계산', text: window.__lastResult, url: location.href});
+  };
+})();
+</script>
+</body>
+</html>
