@@ -77,7 +77,10 @@
     return isFinite(n) && n > 0 ? n : 0;
   }
   function floor10(v) { return Math.floor(v / 10 + 1e-9) * 10; }
-  function won(n) { return Math.round(n); }
+  function won(n) {
+    var v = String(Math.round(n));
+    return v.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
 
   function yearOf(v) { return String(v) === '2027' ? 2027 : 2026; }
 
