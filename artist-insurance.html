@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>예술인 고용보험 계산기 — 2026년 보험료(1.6%)·구직급여·출산전후급여 한 번에</title>
+<meta name="description" content="예술인 고용보험료(필요경비 25% 공제, 기준보수 80만원, 1.6% 각 0.8%, 월 상한 499,190원)와 단기예술인·소득합산, 24개월 중 9개월 피보험단위기간·혼합이력 환산·소득감소 이직 4주 대기, 출산전후급여 220만원 상한까지 한 화면에서 계산합니다.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/artist-insurance.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="예술인 고용보험 계산기 — 2026년 보험료(1.6%)·구직급여·출산전후급여 한 번에">
+<meta property="og:description" content="예술인 고용보험료(필요경비 25% 공제, 기준보수 80만원, 1.6% 각 0.8%, 월 상한 499,190원)와 단기예술인·소득합산, 24개월 중 9개월 피보험단위기간·혼합이력 환산·소득감소 이직 4주 대기, 출산전후급여 220만원 상한까지 한 화면에서 계산합니다.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/artist-insurance.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="예술인 고용보험 계산기 — 2026년 보험료(1.6%)·구직급여·출산전후급여 한 번에">
+<meta name="twitter:description" content="예술인 고용보험료(필요경비 25% 공제, 기준보수 80만원, 1.6% 각 0.8%, 월 상한 499,190원)와 단기예술인·소득합산, 24개월 중 9개월 피보험단위기간·혼합이력 환산·소득감소 이직 4주 대기, 출산전후급여 220만원 상한까지 한 화면에서 계산합니다.">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험을 계산합니다. 회원가입 없이 무료."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "예술인 고용보험 보험료는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "계약금에서 필요경비 25%를 뺀 보수에 1.6%를 곱합니다. 예술인과 사업주가 각 0.8%씩 나눠 부담합니다. 보수가 월 80만원(기준보수)보다 낮으면 80만원을 기준으로 계산해 월 보험료 12,800원(예술인 6,400원·사업주 6,400원)이 됩니다. 예술인은 계약금을 받을 때 본인 몫을 원천공제 당합니다."}}, {"@type": "Question", "name": "월평균소득 50만원 기준은 경비를 빼기 전인가요?", "acceptedAnswer": {"@type": "Answer", "text": "가입 기준인 월평균소득은 경비를 빼기 전 사례금을 계약기간으로 나눈 금액입니다. 계약기간을 월 단위로 정하지 않았으면 계약금 ÷ 계약일수 × 30으로 환산합니다. 경비 25%를 뺀 뒤의 금액(월평균보수)이 50만원 아래여도, 월평균소득이 50만원 이상이면 가입 대상이고 기준보수 80만원이 적용됩니다."}}, {"@type": "Question", "name": "단기예술인도 기준보수 80만원을 적용하나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 단기예술인은 소득 제한 없이 가입되고, 월별 보험료를 부과할 때는 기준보수(80만원)를 적용하지 않고 실제 보수(계약금 × 75%)로 계산합니다. 다만 연간 보수총액 신고로 정산할 때 보수총액이 보험료가 부과된 달 수 × 80만원보다 적으면 그 하한액으로 정산합니다(고용산재보험료징수법 시행령 제19조의6)."}}, {"@type": "Question", "name": "예술인 실업급여는 180일이 아니라 9개월이라고요?", "acceptedAnswer": {"@type": "Answer", "text": "맞습니다. 이직일 전 24개월 동안 피보험단위기간이 9개월 이상이어야 하고, 그중 예술인으로 3개월 이상 가입을 유지해야 합니다(고용보험법 제77조의3①). 근로자·예술인·노무제공자로 섞여 일했다면 예술인 월÷9 + 근로자 일÷180 + 노무제공자 월÷12가 1 이상인지로 봅니다."}}, {"@type": "Question", "name": "단기예술인은 한 달에 10일만 일했는데 실업급여 계산은 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "단기예술인은 월별로 노무제공일이 11일 이상이면 1개월, 10일 이하이면 그 달의 노무제공일을 모두 합쳐 22일로 나눈 값을 피보험기간으로 봅니다(시행령 제104조의8⑥). 예를 들어 10일·10일·5일이면 (10+10+5) ÷ 22 = 1.14개월입니다. 수급 자격을 인정받으려면 신청일 전 1개월 노무제공일이 10일 미만이거나 14일 연속 노무제공이 없어야 합니다."}}, {"@type": "Question", "name": "계약이 끝났는데 소득이 줄어 자발적으로 그만뒀습니다. 실업급여를 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "이직일이 속한 달의 직전 3개월 동안 최종 계약 소득이 전년도 같은 기간보다 20% 이상 감소했다면 정당한 이직 사유로 인정됩니다(시행령 제104조의8①). 이 경우 대기기간이 일반 7일이 아니라 4주(28일)로 길어집니다. 본인이 그냥 그만둔 경우에는 수급 제한 사유에 해당합니다."}}, {"@type": "Question", "name": "예술인 출산전후급여는 얼마까지 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "출산일 직전 1년(상실 중이면 18개월)의 월평균보수 100%를 출산 전후 90일(미숙아 100일·다태아 120일) 동안 지급합니다. 2026년 상한은 매 30일 220만원(90일 660만원·다태아 120일 880만원), 하한은 매 30일 60만원(90일 180만원)입니다(고시 제2025-125호). 출산(유산·사산)일 현재 가입 중이면 출산 전까지 3개월, 상실 중이면 18개월 중 3개월 이상의 예술인 피보험단위기간이 있어야 하고 출산일부터 12개월 이내에 신청해야 합니다."}}, {"@type": "Question", "name": "보험료 계산 결과가 실제 고지서와 다릅니다.", "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 2026년 고시와 법령으로 계산한 참고값입니다. 실제로는 계약기간 중 매월 부과 후 계약 종료·보수총액 신고 때 정산하며, 월 중 취득·상실도 월 단위로 산정합니다(2024년 1월분부터 일할계산 폐지). 도급사업의 발주자·원수급인 신고, 여러 사업장 합계의 상한 배분은 근로복지공단의 결정을 따릅니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "예술인 고용보험 계산기", "url": "https://shydm43-cloud.github.io/barocalc/artist-insurance.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "예술인 고용보험 계산기", "item": "https://shydm43-cloud.github.io/barocalc/artist-insurance.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html" aria-current="page">예술인보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">예술인 고용보험 계산기</span></div>
+    <span class="kicker">예술인 고용보험 · 2026년</span>
+    <h1>예술인 고용보험 계산기</h1>
+    <p class="lead">예술인은 필요경비 25%를 공제한 보수의 1.6%(예술인·사업주 각 0.8%)를 냅니다. 계약 한 건으로 보험료와 기준보수 적용, 단기예술인·복수계약 합산, 실업급여(24개월 중 9개월)와 출산전후급여까지 한 번에 확인하세요.</p>
+  </div>
+  
+<div class="calc" id="calc">
+  <h2>내 계약 조건으로 계산</h2>
+  <p class="hint">계약금과 기간을 넣으면 가입 여부·보험료(예술인·사업주 몫), 피보험단위기간과 구직급여, 출산전후급여를 한 번에 보여 줍니다.</p>
+  <form id="f-artist" autocomplete="off">
+    <h3 style="margin-top:4px">1. 계약과 가입 유형</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="type">가입 유형</label>
+        <select id="type" name="type">
+          <option value="general" selected>일반예술인 (계약 1개월 이상)</option>
+          <option value="short">단기예술인 (계약 1개월 미만)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fee">계약금 (사례금 총액) <span class="sub">비과세 제외</span></label>
+        <div class="input-wrap"><input id="fee" name="fee" type="number" inputmode="numeric" min="0" step="100000" value="3000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="months">계약 기간 (개월) <span class="sub">일반예술인</span></label>
+        <div class="input-wrap"><input id="months" name="months" type="number" inputmode="numeric" min="0" step="1" value="3"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="periodType">일반예술인 기간 단위</label>
+        <select id="periodType" name="periodType">
+          <option value="months" selected>월 단위 계약 (계약금 ÷ 개월)</option>
+          <option value="days">일 단위 계약 (계약금 ÷ 일수 × 30)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="days">계약 일수 <span class="sub">단기예술인 또는 일 단위 계약</span></label>
+        <div class="input-wrap"><input id="days" name="days" type="number" inputmode="numeric" min="1" max="30" step="1" value="20"><span class="unit">일</span></div>
+      </div>
+      <div class="field">
+        <label for="fee2">두 번째 계약금 <span class="sub">같은 기간의 다른 계약(합산)</span></label>
+        <div class="input-wrap"><input id="fee2" name="fee2" type="number" inputmode="numeric" min="0" step="100000" value="0"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="months2">두 번째 계약 기간</label>
+        <div class="input-wrap"><input id="months2" name="months2" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">개월</span></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="multi"><input type="checkbox" id="multi" name="multi">
+          <span>둘 이상 계약의 월평균소득을 합산해 신청했습니다 (합계 50만원 이상이면 가입)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="age65"><input type="checkbox" id="age65" name="age65">
+          <span>65세 이후에 새로 체결한 계약입니다 (고용보험 적용 제외)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="under15"><input type="checkbox" id="under15" name="under15">
+          <span>만 15세 미만입니다 (원칙 제외, 본인 희망 시 임의가입)</span></label>
+      </div>
+      <div class="field">
+        <label for="yearPay">연간 보수총액 <span class="sub">단기 정산 확인용(선택)</span></label>
+        <div class="input-wrap"><input id="yearPay" name="yearPay" type="number" inputmode="numeric" min="0" step="100000" value="0"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="yearMonths">보험료 부과 월수 <span class="sub">단기 정산 확인용(선택)</span></label>
+        <div class="input-wrap"><input id="yearMonths" name="yearMonths" type="number" inputmode="numeric" min="0" max="12" step="1" value="0"><span class="unit">개월</span></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">2. 구직급여 — 이직 전 24개월 이력</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="artistMonths">일반예술인 피보험 개월</label>
+        <div class="input-wrap"><input id="artistMonths" name="artistMonths" type="number" inputmode="numeric" min="0" max="24" step="1" value="12"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="shortFullMonths">단기: 월 11일 이상 노무제공 달 수</label>
+        <div class="input-wrap"><input id="shortFullMonths" name="shortFullMonths" type="number" inputmode="numeric" min="0" max="24" step="1" value="0"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="shortRestDays">단기: 월 10일 이하 달의 노무제공일 합계</label>
+        <div class="input-wrap"><input id="shortRestDays" name="shortRestDays" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">일</span></div>
+      </div>
+      <div class="field">
+        <label for="workerDays">근로자 피보험단위기간 <span class="sub">혼합이력</span></label>
+        <div class="input-wrap"><input id="workerDays" name="workerDays" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">일</span></div>
+      </div>
+      <div class="field">
+        <label for="laborMonths">노무제공자 피보험단위기간 <span class="sub">혼합이력</span></label>
+        <div class="input-wrap"><input id="laborMonths" name="laborMonths" type="number" inputmode="numeric" min="0" max="24" step="1" value="0"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="leaveReason">이직 사유</label>
+        <select id="leaveReason" name="leaveReason">
+          <option value="contract_end" selected>계약 기간 만료 · 사업주 사정</option>
+          <option value="income_drop">소득 20% 이상 감소로 이직</option>
+          <option value="voluntary">본인 사정으로 계약 해지</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="income3">직전 3개월 최종 계약 소득</label>
+        <div class="input-wrap"><input id="income3" name="income3" type="number" inputmode="numeric" min="0" step="100000" value="2000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="incomePrev">전년 동기 3개월 소득</label>
+        <div class="input-wrap"><input id="incomePrev" name="incomePrev" type="number" inputmode="numeric" min="0" step="100000" value="3000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="annualPay">이직 전 1년간 보수총액</label>
+        <div class="input-wrap"><input id="annualPay" name="annualPay" type="number" inputmode="numeric" min="0" step="1000000" value="30000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="payDays">그 기간의 산정일수 <span class="sub">고용보험 가입일수</span></label>
+        <div class="input-wrap"><input id="payDays" name="payDays" type="number" inputmode="numeric" min="1" max="365" step="1" value="365"><span class="unit">일</span></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="shortFinal"><input type="checkbox" id="shortFinal" name="shortFinal">
+          <span>최종 이직 당시 단기예술인이었습니다 (신청일 전 노무제공일 요건 적용)</span></label>
+      </div>
+      <div class="field">
+        <label for="shortRecentDays">신청일 전 1개월 노무제공일</label>
+        <div class="input-wrap"><input id="shortRecentDays" name="shortRecentDays" type="number" inputmode="numeric" min="0" max="31" step="1" value="8"><span class="unit">일</span></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="shortConsecutive14"><input type="checkbox" id="shortConsecutive14" name="shortConsecutive14">
+          <span>신청일 전 14일간 연속으로 노무제공이 없었습니다</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="senior"><input type="checkbox" id="senior" name="senior">
+          <span>이직 당시 50세 이상이거나 장애인입니다 (소정급여일수 가산)</span></label>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">3. 출산전후급여</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="birthStatus">출산일 현재 신분</label>
+        <select id="birthStatus" name="birthStatus">
+          <option value="insured" selected>피보험자 (가입 중)</option>
+          <option value="lost">피보험자 아님 (상실 후)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="birthType">출산 · 유산·사산 구분</label>
+        <select id="birthType" name="birthType">
+          <option value="single" selected>출산 · 단태아 (90일)</option>
+          <option value="premature">출산 · 미숙아 (100일)</option>
+          <option value="multiple">출산 · 다태아 (120일)</option>
+          <option value="loss1">유산·사산 · 임신 15주 이내 (10일)</option>
+          <option value="loss2">유산·사산 · 16~21주 (30일)</option>
+          <option value="loss3">유산·사산 · 22~27주 (60일)</option>
+          <option value="loss4">유산·사산 · 28주 이상 (90일)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="birthMonths">예술인 피보험단위기간 <span class="sub">출산 전 3개월 이상</span></label>
+        <div class="input-wrap"><input id="birthMonths" name="birthMonths" type="number" inputmode="numeric" min="0" step="1" value="12"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="birthPay">월평균보수 <span class="sub">출산 직전 1년(상실 18개월)</span></label>
+        <div class="input-wrap"><input id="birthPay" name="birthPay" type="number" inputmode="numeric" min="0" step="100000" value="2000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="birthDate">출산(유산·사산)일 <span class="sub">신청 기한 계산</span></label>
+        <div class="input-wrap"><input id="birthDate" name="birthDate" type="date" value="2026-10-01"></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="birthNoWork"><input type="checkbox" id="birthNoWork" name="birthNoWork" checked>
+          <span>지급기간에 노무제공을 하지 않습니다 (소득이 허용금액 미만이면 인정)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="birthOnTime"><input type="checkbox" id="birthOnTime" name="birthOnTime" checked>
+          <span>출산일부터 12개월 이내에 신청합니다</span></label>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">월 고용보험료 (예술인 부담)</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">보험료 산정 내역</h3>
+    <div class="table-scroll" id="ins-table"></div>
+    <h3 style="margin:18px 0 6px">금액 구성</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px">구직급여 계산</h3>
+    <div class="table-scroll" id="un-table"></div>
+    <h3 style="margin:18px 0 6px">요건 체크</h3>
+    <div class="table-scroll" id="check-table"></div>
+    <h3 style="margin:18px 0 6px">출산전후급여</h3>
+    <div class="table-scroll" id="birth-table"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>예술인 고용보험 — 근로자와 무엇이 다른가요?</h2>
+  <p>문화예술용역 관련 계약을 체결하고 다른 사람을 사용하지 않고 직접 노무를 제공하는 예술인은
+  <strong>고용보험에 당연가입</strong>됩니다(고용보험법 제77조의2). 근로자와 달리 <strong>필요경비 25%를
+  일괄 공제</strong>한 금액을 보수로 보고, 보험료율은 <strong>1.6%(예술인 0.8% + 사업주 0.8%)</strong>이며
+  고용안정·직업능력개발 부담금은 없습니다. 근로자의 실업급여 1.8%(각 0.9%)와는 요율이 다릅니다.</p>
+  <div class="table-scroll"><table><caption>2026년 기준. 필요경비 25%·기준보수 80만원은 고시 제2024-93호, 상한은 고시 제2025-118호.</caption><thead><tr><th>구분</th><th>일반예술인</th><th>단기예술인</th></tr></thead><tbody><tr><td>계약기간</td><td>1개월 이상</td><td>1개월 미만</td></tr><tr><td>가입 소득 기준</td><td>월평균소득 50만원 이상 (경비 공제 전 금액)</td><td>소득 제한 없음</td></tr><tr><td>둘 이상 계약</td><td>각 계약이 50만원 미만이어도 같은 기간 합산해 50만원 이상이면 본인 신청으로 가입</td><td>계약마다 적용</td></tr><tr><td>보험료 산정 기준</td><td>월평균보수 = 월평균소득 × 75%</td><td>계약금 × 75%</td></tr><tr><td>기준보수(하한)</td><td>월 80만원 — 보수가 이보다 낮으면 80만원으로 부과</td><td>부과 시 미적용 (연간 보수총액 정산 때 하한 적용)</td></tr><tr><td>보험료 상한(2026)</td><td>부과 월 499,190원 / 실제 납부 월 499,180원</td><td>같음 (월 보험료 기준)</td></tr></tbody></table></div>
+  <p>다음 경우에는 고용보험이 적용되지 않습니다. <strong>65세 이후에 새로 체결한 계약</strong>(65세 전부터
+  피보험자격을 유지하던 경우는 예외), <strong>월평균소득 50만원 미만</strong>(단기예술인·소득합산 신청 제외),
+  <strong>만 15세 미만</strong>(본인이 원하면 임의가입)입니다(법 제77조의2②).</p>
+</section>
+
+<section>
+  <h2>월평균소득 50만원과 월평균보수 80만원 — 두 숫자를 헷갈리면 보험료가 달라집니다</h2>
+  <p>가입 여부는 <strong>경비를 빼기 전</strong> 월평균소득(계약금 ÷ 계약 개월, 일 단위 계약은 계약금 ÷ 일수 × 30)이
+  50만원 이상인지로 정합니다. 보험료는 여기서 필요경비 25%를 뺀 <strong>월평균보수</strong>에 1.6%를 곱하는데,
+  이 보수가 기준보수 <strong>80만원</strong>보다 낮으면 80만원으로 올려 부과합니다. 그래서 월평균소득 60만원(보수
+  45만원)이어도 보험료는 80만원 × 1.6% = 12,800원(예술인 6,400원)입니다.</p>
+  <div class="table-scroll"><table><caption>일반예술인 · 계약 1개월 이상. 월 보험료 = 적용 보수 × 1.6%, 예술인·사업주 각 0.8%. 예술인 몫은 499,190원 ÷ 2 = 249,595원에서 원 단위를 절사해 249,590원, 합계 499,180원이 상한입니다.</caption><thead><tr><th>계약금 · 계약기간</th><th class="num">월평균소득</th><th class="num">보수(75%)</th><th class="num">적용 보수</th><th class="num">월 보험료</th><th class="num">예술인 0.8%</th><th class="num">사업주 0.8%</th><th>비고</th></tr></thead><tbody><tr><td>1,500,000원 · 3개월</td><td class="num">500,000원</td><td class="num">375,000원</td><td class="num">800,000원 (기준보수)</td><td class="num">12,800원</td><td class="num">6,400원</td><td class="num">6,400원</td><td>월평균소득 50만원 경계 — 가입, 기준보수 80만원 적용</td></tr><tr><td>3,000,000원 · 3개월</td><td class="num">1,000,000원</td><td class="num">750,000원</td><td class="num">800,000원 (기준보수)</td><td class="num">12,800원</td><td class="num">6,400원</td><td class="num">6,400원</td><td>보수 75만원 < 기준보수 80만원 → 기준보수 적용</td></tr><tr><td>4,500,000원 · 3개월</td><td class="num">1,500,000원</td><td class="num">1,125,000원</td><td class="num">1,125,000원</td><td class="num">18,000원</td><td class="num">9,000원</td><td class="num">9,000원</td><td>보수 112.5만원 → 실제 보수로 계산</td></tr><tr><td>9,000,000원 · 3개월</td><td class="num">3,000,000원</td><td class="num">2,250,000원</td><td class="num">2,250,000원</td><td class="num">36,000원</td><td class="num">18,000원</td><td class="num">18,000원</td><td>보수 225만원</td></tr><tr><td>24,000,000원 · 6개월</td><td class="num">4,000,000원</td><td class="num">3,000,000원</td><td class="num">3,000,000원</td><td class="num">48,000원</td><td class="num">24,000원</td><td class="num">24,000원</td><td>보수 300만원</td></tr><tr><td>124,797,500원 · 3개월</td><td class="num">41,599,167원</td><td class="num">31,199,375원</td><td class="num">31,199,375원</td><td class="num">499,190원</td><td class="num">249,590원</td><td class="num">249,590원</td><td>보수 3,119만 9,375원 → 월 상한(부과 499,190원)</td></tr></tbody></table></div>
+  <p>예를 들어 3개월 300만원 계약이면 월평균소득 100만원 → 보수 75만원 → 기준보수 80만원 적용 →
+  월 보험료 12,800원(예술인 6,400원·사업주 6,400원)입니다. 계약 기간 동안 매월 부과되고, 계약이 끝나면
+  상실신고와 보수총액 신고로 정산합니다. 일반예술인의 월별보험료는 2024년 1월분부터 월 중 취득·상실도
+  <strong>월 단위</strong>로 산정합니다(일할계산 폐지).</p>
+</section>
+
+<section>
+  <h2>단기예술인 — 계약기간 1개월 미만이면 소득이 적어도 가입됩니다</h2>
+  <p>촬영 하루, 공연 몇 회처럼 계약기간이 1개월 미만이면 <strong>단기예술인</strong>으로 소득 기준 없이
+  가입됩니다. 보험료는 그 계약의 사례금 × 75% × 1.6%이고, 기준보수 80만원은 부과할 때 적용하지 않습니다.
+  다만 연간 보수총액 신고로 정산할 때 보수총액이 (보험료가 부과된 달 수 × 80만원)보다 적으면 그 하한액으로
+  정산됩니다(시행령 제19조의6).</p>
+  <div class="table-scroll"><table><caption>단기예술인 계약 전체 기준. 1,200,000원 계약이면 보수 900,000원 × 1.6% = 14,400원, 예술인·사업주 각 7,200원.</caption><thead><tr><th>계약금 · 계약일수</th><th class="num">월 환산소득</th><th class="num">보수(75%)</th><th class="num">보험료 합계(1.6%)</th><th class="num">예술인 0.8%</th><th class="num">사업주 0.8%</th><th>비고</th></tr></thead><tbody><tr><td>1,200,000원 · 20일</td><td class="num">1,800,000원</td><td class="num">900,000원</td><td class="num">14,400원</td><td class="num">7,200원</td><td class="num">7,200원</td><td>계약 20일 · 월 환산소득 180만원</td></tr><tr><td>800,000원 · 8일</td><td class="num">3,000,000원</td><td class="num">600,000원</td><td class="num">9,600원</td><td class="num">4,800원</td><td class="num">4,800원</td><td>계약 8일</td></tr><tr><td>300,000원 · 10일</td><td class="num">900,000원</td><td class="num">225,000원</td><td class="num">3,600원</td><td class="num">1,800원</td><td class="num">1,800원</td><td>계약 10일</td></tr><tr><td>150,000원 · 5일</td><td class="num">900,000원</td><td class="num">112,500원</td><td class="num">1,800원</td><td class="num">900원</td><td class="num">900원</td><td>계약 5일 — 소득 제한 없음, 기준보수 미적용</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>둘 이상 계약을 합쳐 가입하는 '소득합산' 제도</h2>
+  <p>같은 기간에 여러 사업장과 문화예술용역 계약을 맺었는데 각 계약의 월평균소득이 50만원에 못 미치면,
+  <strong>본인이 합산을 신청</strong>해 합계액이 50만원 이상이 되면 피보험자가 됩니다(시행령 제104조의5②2호).
+  합산액이 50만원 이상이 되는 날이 속하는 달의 <strong>다음 달 15일까지</strong> 근로복지공단에 신청해야 하고,
+  소득합산으로 가입한 예술인은 기준보수(80만원)를 적용하지 않습니다(시행령 제3조③2호).</p>
+  <div class="table-scroll"><table><caption>계약 A 30만원·2개월, 계약 B 70만원·2개월. 합산 신청 시 두 사업 모두에서 피보험자격을 취득합니다(시행령 제11조의2②).</caption><thead><tr><th>경우</th><th>월평균소득</th><th>가입 판정</th><th>보험료</th><th>설명</th></tr></thead><tbody><tr><td>A 30만원·2개월 + B 70만원·2개월</td><td>각각 150,000원·350,000원 (둘 다 50만원 미만)</td><td>적용 제외</td><td>0원</td><td>합산 신청을 하지 않으면 어느 계약도 50만원 기준을 못 넘습니다.</td></tr><tr><td>같은 두 계약 + 소득합산 신청</td><td>합계 500,000원 (50만원 이상)</td><td>가입 — 모든 사업에서 피보험자격</td><td>월 6,000원 (예술인 3,000원)</td><td>소득합산으로 가입한 예술인은 기준보수(80만원)를 적용하지 않고 실제 보수 37만 5천원 × 1.6%로 계산합니다.</td></tr></tbody></table></div>
+  <p>합산 신청으로 가입한 예술인은 <strong>모든 사업</strong>에서 피보험자격을 취득합니다(시행령 제11조의2②1호).
+  반대로 합산 신청을 하지 않으면 두 계약 모두 적용 제외입니다.</p>
+</section>
+
+<section>
+  <h2>구직급여 — 근로자 180일이 아니라 '24개월 중 9개월'입니다</h2>
+  <p>예술인의 구직급여는 ① 이직일 전 24개월 동안 피보험단위기간이 통산 <strong>9개월 이상</strong>,
+  ② 그중 <strong>예술인으로 3개월 이상</strong> 가입 유지, ③ 비자발적 이직(계약 만료·사업주 사정 또는 소득 20% 이상
+  감소) 등의 요건을 모두 갖춰야 합니다(법 제77조의3①). 근로자·예술인·노무제공자 중 둘 이상으로 일했다면
+  아래 산정식으로 합산합니다(시행령 제104조의8②).</p>
+  <div class="note"><strong>혼합이력 산정식</strong><br>
+  예술인 피보험단위기간(월) ÷ 9 + 근로자 피보험단위기간(일) ÷ 180 + 노무제공자 피보험단위기간(월) ÷ 12 ≥ 1<br>
+  여기에 <strong>예술인 3개월 이상</strong> 요건이 따로 붙습니다. 예술인으로 가입 중이던 기간에 근로자로도
+  가입했다면 예술인 기간만 세고, 근로자·노무제공자 기간이 겹치면 예술인에게 유리한 쪽만 셉니다(시행령 제104조의8③).</div>
+  <div class="table-scroll"><table><caption>직접 계산 — 근로자 일수 ÷ 180, 노무제공자 월 ÷ 12로 환산해 더합니다.</caption><thead><tr><th>예시 (24개월 안)</th><th>예술인 단위기간</th><th>환산 합계</th><th>9개월 요건</th><th>구직급여</th></tr></thead><tbody><tr><td>예술인 3개월 + 근로자 180일</td><td>3.00개월</td><td>1.33</td><td>충족</td><td>가능</td></tr><tr><td>예술인 3개월 + 근로자 60일</td><td>3.00개월</td><td>0.67</td><td>미달</td><td>불가</td></tr><tr><td>예술인 6개월 + 근로자 90일</td><td>6.00개월</td><td>1.17</td><td>충족</td><td>가능</td></tr><tr><td>예술인 3개월 + 노무제공자 9개월</td><td>3.00개월</td><td>1.08</td><td>충족</td><td>가능</td></tr><tr><td>예술인 3개월 + 노무제공자 6개월</td><td>3.00개월</td><td>0.83</td><td>미달</td><td>불가</td></tr><tr><td>예술인 2개월 + 근로자 180일</td><td>2.00개월</td><td>1.22</td><td>예술인 3개월 요건 미달</td><td>불가</td></tr></tbody></table></div>
+  <p><strong>단기예술인</strong>은 역월 기준으로 노무제공일이 <strong>월 11일 이상이면 1개월</strong>, 10일 이하면 그 달의
+  노무제공일을 합산해 <strong>22일로 나눈 값</strong>을 피보험기간으로 봅니다(시행령 제104조의8⑥). 예를 들어
+  1~3월에 각각 11·15·12일이면 3개월, 4~6월에 10·10·5일이면 (10+10+5) ÷ 22 = 1.14개월입니다.</p>
+  <div class="table-scroll"><table><caption>시행령 제104조의8⑥ — 단기예술인은 월 11일 이상 1개월, 10일 이하 합산일수 ÷ 22.</caption><thead><tr><th>노무제공일 패턴</th><th>예술인 단위기간 환산</th><th>9개월 환산</th><th>9개월 요건</th></tr></thead><tbody><tr><td>월 11일 이상 3개월</td><td>3.00개월</td><td>0.33</td><td>미달</td></tr><tr><td>11일 이상 3개월 + 10·10·5일</td><td>4.14개월</td><td>0.46</td><td>미달</td></tr><tr><td>11일 이상 8개월 + 10·10·5일</td><td>9.14개월</td><td>1.02</td><td>충족</td></tr><tr><td>월 11일 미만 10일만</td><td>0.45개월</td><td>0.05</td><td>미달</td></tr></tbody></table></div>
+  <p>단기예술인은 수급자격 인정신청일 전 1개월 노무제공일수가 <strong>10일 미만</strong>이거나 신청일 전
+  <strong>14일간 연속</strong> 노무제공이 없어야 합니다(법 제77조의3①6호).</p>
+</section>
+
+<section>
+  <h2>기초일액과 1일 구직급여 — 상한 68,100원, 하한 16,000원</h2>
+  <p>기초일액은 이직일 전 <strong>1년간 신고된 보수총액 ÷ 그 기간의 총 일수</strong>이고, 구직급여일액은
+  그 <strong>60%</strong>입니다(법 제77조의3③④). 기준보수를 적용받는 일반예술인은 기초일액이 일단위 기준보수
+  (80만원 ÷ 30 = 26,666.67원)보다 낮으면 일단위 기준보수를 기초일액으로 봅니다. 그래서 최저 구직급여일액은
+  26,667 × 60% ≈ <strong>16,000원</strong>이고, 상한은 근로자와 같은 <strong>68,100원</strong>입니다
+  (시행령 제104조의8④, 2025. 12. 23. 개정).</p>
+  <div class="table-scroll"><table><caption>일반예술인 · 가입기간 12개월 · 50세 미만 · 계약 만료 이직 · 산정일수 365일 기준. 소정급여일수는 고용보험법 별표 1(120~270일)을 예술인 피보험기간에 준용합니다.</caption><thead><tr><th>이직 전 1년 보수총액</th><th class="num">기초일액</th><th class="num">60%</th><th class="num">구직급여일액</th><th class="num">소정급여일수(12개월)</th><th class="num">총액</th></tr></thead><tbody><tr><td>9,000,000원</td><td class="num">26,667원</td><td class="num">16,000원</td><td class="num">16,000원 (하한)</td><td class="num">150일</td><td class="num">2,400,000원</td></tr><tr><td>12,000,000원</td><td class="num">32,877원</td><td class="num">19,726원</td><td class="num">19,726원 (기초일액 60%)</td><td class="num">150일</td><td class="num">2,958,900원</td></tr><tr><td>24,000,000원</td><td class="num">65,753원</td><td class="num">39,452원</td><td class="num">39,452원 (기초일액 60%)</td><td class="num">150일</td><td class="num">5,917,800원</td></tr><tr><td>36,000,000원</td><td class="num">98,630원</td><td class="num">59,178원</td><td class="num">59,178원 (기초일액 60%)</td><td class="num">150일</td><td class="num">8,876,700원</td></tr><tr><td>45,000,000원</td><td class="num">123,288원</td><td class="num">73,973원</td><td class="num">68,100원 (상한)</td><td class="num">150일</td><td class="num">10,215,000원</td></tr><tr><td>60,000,000원</td><td class="num">164,384원</td><td class="num">98,630원</td><td class="num">68,100원 (상한)</td><td class="num">150일</td><td class="num">10,215,000원</td></tr></tbody></table></div>
+  <p>이직 사유가 <strong>소득감소</strong>라면 수급 제한 사유에서 빠지는 대신 <strong>대기기간이 4주(28일)</strong>로
+  길어집니다(일반은 7일). 소득감소는 ① 이직일이 속한 달의 직전 3개월 최종 계약 소득이 전년도 같은 기간보다
+  <strong>20% 이상 감소</strong>했거나, ② 직전 3개월 월평균 소득이 전년도 월평균보다 적으면서 전년도 월평균보다
+  20% 이상 적은 달이 최근 12개월 중 5개월 이상인 경우입니다(시행령 제104조의8①).</p>
+  <div class="table-scroll"><table><caption>고용보험법 제50조·별표 1 — 예술인 소정급여일수는 제77조의3⑦에 따라 피보험단위기간(월)으로 산정합니다.</caption><thead><tr><th>이직 당시 연령</th><th>1년 미만</th><th>1년 이상~3년 미만</th><th>3년 이상~5년 미만</th><th>5년 이상~10년 미만</th><th>10년 이상</th></tr></thead><tbody><tr><td>50세 미만</td><td>120일</td><td>150일</td><td>180일</td><td>210일</td><td>240일</td></tr><tr><td>50세 이상 또는 장애인</td><td>120일</td><td>180일</td><td>210일</td><td>240일</td><td>270일</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>출산전후급여 — 상한 월 220만원, 하한 월 60만원 (2026년 고시)</h2>
+  <p>출산·유산·사산을 이유로 노무를 제공할 수 없는 예술인에게는 출산전후급여등이 지급됩니다
+  (법 제77조의4). 출산(유산·사산)일 현재 가입 중이면 출산 전까지, 상실 중이면 출산 전 <strong>18개월</strong> 동안
+  예술인 피보험단위기간이 <strong>3개월 이상</strong>이어야 합니다(시행령 제104조의9①). 지급기간은 출산의 경우
+  <strong>90일(미숙아 100일·다태아 120일)</strong>이고, 유산·사산은 임신기간에 따라 10·30·60·90일입니다.
+  출산일부터 <strong>12개월 이내</strong>에 신청해야 합니다.</p>
+  <p>금액은 출산일 직전 1년(상실 중이면 18개월)의 월평균보수 100%를 기준으로 하되, <strong>매 30일 220만원</strong>이
+  상한이고 <strong>매 30일 60만원</strong>이 하한입니다(고시 제2025-125호). 90일이면 최대 660만원, 미숙아 100일은
+  7,333,330원, 다태아 120일은 880만원입니다.</p>
+  <div class="table-scroll"><table><caption>고시 제2025-125호 — 30일마다 상한 220만원·하한 60만원. 100일은 30일×3 + 마지막 10일 733,330원(상한) 구조.</caption><thead><tr><th>월평균보수 (30일 기준)</th><th class="num">단태아 90일</th><th class="num">미숙아 100일</th><th class="num">다태아 120일</th></tr></thead><tbody><tr><td>400,000원</td><td class="num">1,800,000원 (하한)</td><td class="num">2,000,000원 (하한)</td><td class="num">2,400,000원 (하한)</td></tr><tr><td>600,000원</td><td class="num">1,800,000원</td><td class="num">2,000,000원</td><td class="num">2,400,000원</td></tr><tr><td>1,000,000원</td><td class="num">3,000,000원</td><td class="num">3,333,330원</td><td class="num">4,000,000원</td></tr><tr><td>2,000,000원</td><td class="num">6,000,000원</td><td class="num">6,666,660원</td><td class="num">8,000,000원</td></tr><tr><td>2,200,000원</td><td class="num">6,600,000원</td><td class="num">7,333,330원</td><td class="num">8,800,000원</td></tr><tr><td>3,000,000원</td><td class="num">6,600,000원 (상한)</td><td class="num">7,333,330원 (상한)</td><td class="num">8,800,000원 (상한)</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>시행령 제104조의9②2호 — 유산·사산한 날부터 계산. 지급기간이 30일 미만이면 일수로 계산합니다.</caption><thead><tr><th>유산·사산 (임신기간)</th><th>지급기간</th><th>지급액</th></tr></thead><tbody><tr><td>임신 15주 이내</td><td>10일</td><td>666,660원 (월 200만원 기준)</td></tr><tr><td>16~21주</td><td>30일</td><td>2,000,000원 (월 200만원 기준)</td></tr><tr><td>22~27주</td><td>60일</td><td>4,000,000원 (월 200만원 기준)</td></tr><tr><td>28주 이상</td><td>90일</td><td>6,000,000원 (월 200만원 기준)</td></tr></tbody></table></div>
+  <p>지급기간에 노무를 제공하면 급여를 받을 수 없지만, 노무제공 소득이 매 30일 기준
+  <strong>직전 1년 월평균보수 × 15/40</strong>(500만 원 미만이면 50만원, 400만원 초과면 150만원으로 조정) 미만이거나
+  자영업 소득이 150만원 미만이면 노무제공을 하지 않은 것으로 봅니다.</p>
+</section>
+
+<section>
+  <h2>이 계산기가 다루지 않는 것</h2>
+  <p>보험료 정산·환급 절차, 도급사업(발주자·원수급인) 신고 특례, 15세 미만·외국인 예술인의 임의가입,
+  단기예술인이 아닌 2개 이상 사업 동시 종사의 개별 배분, 실업인정일의 재취업활동 인정 여부는 계산에 넣지
+  않았습니다. 소득감소의 두 번째 기준(전년도 월평균보다 20% 이상 적은 달 5개월 이상)은 입력 항목을
+  단순화해 첫 번째 기준(직전 3개월 전년 동기 대비 20% 감소)으로만 판정합니다. 2027년 보험료·출산전후급여
+  상한 고시는 2026-12-19 기준 공표 전이라 2026년 값만 계산합니다. 실제 가입·보험료·급여는 근로복지공단과
+  관할 고용센터의 결정을 따릅니다.</p>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>예술인 고용보험 보험료는 얼마인가요?</summary><div class="a"><p>계약금에서 필요경비 25%를 뺀 보수에 <strong>1.6%</strong>를 곱합니다. 예술인과 사업주가 <strong>각 0.8%</strong>씩 나눠 부담합니다. 보수가 월 80만원(기준보수)보다 낮으면 80만원을 기준으로 계산해 월 보험료 12,800원(예술인 6,400원·사업주 6,400원)이 됩니다. 예술인은 계약금을 받을 때 본인 몫을 원천공제 당합니다.</p></div></details><details><summary>월평균소득 50만원 기준은 경비를 빼기 전인가요?</summary><div class="a"><p>가입 기준인 월평균소득은 <strong>경비를 빼기 전</strong> 사례금을 계약기간으로 나눈 금액입니다. 계약기간을 월 단위로 정하지 않았으면 계약금 ÷ 계약일수 × 30으로 환산합니다. 경비 25%를 뺀 뒤의 금액(월평균보수)이 50만원 아래여도, 월평균소득이 50만원 이상이면 가입 대상이고 기준보수 80만원이 적용됩니다.</p></div></details><details><summary>단기예술인도 기준보수 80만원을 적용하나요?</summary><div class="a"><p>아니요. 단기예술인은 소득 제한 없이 가입되고, 월별 보험료를 부과할 때는 기준보수(80만원)를 적용하지 않고 실제 보수(계약금 × 75%)로 계산합니다. 다만 연간 보수총액 신고로 정산할 때 보수총액이 보험료가 부과된 달 수 × 80만원보다 적으면 그 하한액으로 정산합니다(고용산재보험료징수법 시행령 제19조의6).</p></div></details><details><summary>예술인 실업급여는 180일이 아니라 9개월이라고요?</summary><div class="a"><p>맞습니다. 이직일 전 24개월 동안 피보험단위기간이 <strong>9개월 이상</strong>이어야 하고, 그중 <strong>예술인으로 3개월 이상</strong> 가입을 유지해야 합니다(고용보험법 제77조의3①). 근로자·예술인·노무제공자로 섞여 일했다면 예술인 월÷9 + 근로자 일÷180 + 노무제공자 월÷12가 1 이상인지로 봅니다.</p></div></details><details><summary>단기예술인은 한 달에 10일만 일했는데 실업급여 계산은 어떻게 하나요?</summary><div class="a"><p>단기예술인은 월별로 노무제공일이 11일 이상이면 1개월, 10일 이하이면 그 달의 노무제공일을 모두 합쳐 22일로 나눈 값을 피보험기간으로 봅니다(시행령 제104조의8⑥). 예를 들어 10일·10일·5일이면 (10+10+5) ÷ 22 = 1.14개월입니다. 수급 자격을 인정받으려면 신청일 전 1개월 노무제공일이 10일 미만이거나 14일 연속 노무제공이 없어야 합니다.</p></div></details><details><summary>계약이 끝났는데 소득이 줄어 자발적으로 그만뒀습니다. 실업급여를 받을 수 있나요?</summary><div class="a"><p>이직일이 속한 달의 직전 3개월 동안 최종 계약 소득이 전년도 같은 기간보다 <strong>20% 이상 감소</strong>했다면 정당한 이직 사유로 인정됩니다(시행령 제104조의8①). 이 경우 대기기간이 일반 7일이 아니라 <strong>4주(28일)</strong>로 길어집니다. 본인이 그냥 그만둔 경우에는 수급 제한 사유에 해당합니다.</p></div></details><details><summary>예술인 출산전후급여는 얼마까지 받을 수 있나요?</summary><div class="a"><p>출산일 직전 1년(상실 중이면 18개월)의 월평균보수 100%를 출산 전후 90일(미숙아 100일·다태아 120일) 동안 지급합니다. 2026년 상한은 매 30일 <strong>220만원</strong>(90일 660만원·다태아 120일 880만원), 하한은 매 30일 <strong>60만원</strong>(90일 180만원)입니다(고시 제2025-125호). 출산(유산·사산)일 현재 가입 중이면 출산 전까지 3개월, 상실 중이면 18개월 중 3개월 이상의 예술인 피보험단위기간이 있어야 하고 출산일부터 12개월 이내에 신청해야 합니다.</p></div></details><details><summary>보험료 계산 결과가 실제 고지서와 다릅니다.</summary><div class="a"><p>이 계산기는 2026년 고시와 법령으로 계산한 참고값입니다. 실제로는 계약기간 중 매월 부과 후 계약 종료·보수총액 신고 때 정산하며, 월 중 취득·상실도 월 단위로 산정합니다(2024년 1월분부터 일할계산 폐지). 도급사업의 발주자·원수급인 신고, 여러 사업장 합계의 상한 배분은 근로복지공단의 결정을 따릅니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="unemployment.html">실업급여 계산기</a></li><li><a href="dual-job.html">겸직·두 사업장 고용보험 계산기</a></li><li><a href="insurance.html">4대보험료 계산기</a></li><li><a href="freelancer-tax.html">프리랜서 3.3% 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/법령/고용보험법" rel="nofollow noopener" target="_blank">고용보험법 (법률 제21699호, 시행 2026. 11. 27.) — 예술인 특례</a> — 제77조의2(적용·제외), 제77조의3(구직급여 — 24개월 중 9개월, 기초일액, 60%, 대기기간), 제77조의4(출산전후급여등), 제50조·별표 1(소정급여일수)</li><li><a href="https://www.law.go.kr/법령/고용보험법시행령" rel="nofollow noopener" target="_blank">고용보험법 시행령 (대통령령 제36588호, 시행 2026. 9. 18.)</a> — 제104조의5(예술인 범위·월평균소득 50만원·복수계약 합산), 제104조의8(구직급여 수급요건 — 소득감소 20%, 혼합이력 산정식, 상한 68,100원, 단기예술인 11일/22일), 제104조의9(출산전후급여 — 3개월, 90·100·120일, 유산·사산 10·30·60·90일)</li><li><a href="https://www.law.go.kr/법령/고용보험및산업재해보상보험의보험료징수등에관한법률시행령" rel="nofollow noopener" target="_blank">고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행령</a> — 제3조③(기준보수 적용 — 단기예술인·소득합산 예술인 제외), 제19조의3(월평균보수), 제19조의6(예술인 고용보험료의 산정 — 기준보수 합계 하한)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=147706309" rel="nofollow noopener" target="_blank">예술인의 기준보수 및 보수액에서 제외하는 필요경비 고시 (고용노동부고시 제2024-93호, 2025. 1. 1. 시행)</a> — 기준보수 월 800,000원, 필요경비 공제율 25%</li><li><a href="https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EC%98%88%EC%88%A0%EC%9D%B8%EB%B0%8F%EB%85%B8%EB%AC%B4%EC%A0%9C%EA%B3%B5%EC%9E%90%EC%97%90%EB%8C%80%ED%95%9C%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%A3%8C%EC%9D%98%EC%83%81%ED%95%9C%EC%95%A1%EA%B3%A0%EC%8B%9C" rel="nofollow noopener" target="_blank">예술인 및 노무제공자에 대한 고용보험료의 상한액 고시 (고용노동부고시 제2025-118호, 2026. 1. 1. 시행)</a> — 예술인 월 499,190원·연 5,990,280원(부과 기준), 반분 원단위 절사 실제 납부 월 499,180원·연 5,990,160원</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=160533247" rel="nofollow noopener" target="_blank">예술인 출산전후급여등 상한액 및 하한액 고시 (고용노동부고시 제2025-125호, 2026. 1. 1. 시행)</a> — 상한 매 30일 220만원(90일 660만원·미숙아 100일 7,333,330원·다태아 120일 880만원), 하한 매 30일 60만원</li><li><a href="https://www.kawf.kr/bMenu/artinsurefee.html" rel="nofollow noopener" target="_blank">한국예술인복지재단 — 고용보험료와 기준보수</a> — 필요경비 25%·보험료율 1.6%, 기준보수 80만원, 단기예술인 기준보수 미적용·연간 정산 하한</li><li><a href="https://www.kawf.kr/aei/empInfo.do" rel="nofollow noopener" target="_blank">한국예술인복지재단 — 예술인 고용보험 구직급여</a> — 구직급여일액 상한 68,100원·하한 16,000원(2026), 소정급여일수, 소득감소 기준</li><li><a href="https://www.kawf.kr/aei/empNoticeView.do?selIdx=19207" rel="nofollow noopener" target="_blank">한국예술인복지재단 — 예술인 고용보험 구직급여 상한액 변경 안내 (2026. 1. 6.)</a> — 시행령 제104조의8 개정 — 상한 66,000원 → 68,100원, 하한 16,000원</li><li><a href="https://www.moel.go.kr/common/downloadFile.do?bbs_id=12&bbs_seq=18808&file_ext=pdf&file_seq=20251203291" rel="nofollow noopener" target="_blank">고용노동부 — 2026년부터 이렇게 달라집니다 (2025. 12. 31.)</a> — 예술인·노무제공자 출산전후급여등 상한액 월 210만원 → 220만원</li></ul><p class="updated">기준 확인일 2026-12-19. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-19
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/artist.js"></script>
+<script>
+(function () {
+  var F = 'f-artist';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function row(cells) {
+    return '<tr>' + cells.map(function (c) { return '<td>' + c + '</td>'; }).join('') + '</tr>';
+  }
+  function read() {
+    return {
+      type: App.val(F, 'type') || 'general',
+      fee: App.nval(F, 'fee'),
+      months: App.nval(F, 'months'),
+      periodType: App.val(F, 'periodType') || 'months',
+      days: App.nval(F, 'days'),
+      multi: App.checked(F, 'multi'),
+      fee2: App.nval(F, 'fee2'),
+      months2: App.nval(F, 'months2'),
+      age65: App.checked(F, 'age65'),
+      under15: App.checked(F, 'under15'),
+      yearPay: App.nval(F, 'yearPay'),
+      yearMonths: App.nval(F, 'yearMonths'),
+      artistMonths: App.nval(F, 'artistMonths'),
+      shortFullMonths: App.nval(F, 'shortFullMonths'),
+      shortRestDays: App.nval(F, 'shortRestDays'),
+      workerDays: App.nval(F, 'workerDays'),
+      laborMonths: App.nval(F, 'laborMonths'),
+      leaveReason: App.val(F, 'leaveReason') || 'contract_end',
+      income3: App.nval(F, 'income3'),
+      incomePrev: App.nval(F, 'incomePrev'),
+      shortFinal: App.checked(F, 'shortFinal'),
+      shortRecentDays: App.nval(F, 'shortRecentDays'),
+      shortConsecutive14: App.checked(F, 'shortConsecutive14'),
+      annualPay: App.nval(F, 'annualPay'),
+      payDays: App.nval(F, 'payDays'),
+      senior: App.checked(F, 'senior'),
+      birthStatus: App.val(F, 'birthStatus') || 'insured',
+      birthMonths: App.nval(F, 'birthMonths'),
+      birthType: App.val(F, 'birthType') || 'single',
+      birthPay: App.nval(F, 'birthPay'),
+      birthDate: App.val(F, 'birthDate'),
+      birthNoWork: App.checked(F, 'birthNoWork'),
+      birthOnTime: App.checked(F, 'birthOnTime')
+    };
+  }
+  function run() {
+    var o = read();
+    var r = CalcArtist.compute(o);
+    var ins = r.insurance, un = r.unemployment, b = r.birth;
+    var isShort = ins.type === 'short';
+
+    var verdict = el('verdict');
+    if (ins.eligible) {
+      verdict.textContent = ins.typeName + ' · 고용보험 가입';
+      verdict.className = 'verdict ok';
+    } else {
+      verdict.textContent = ins.typeName + ' · 고용보험 적용 제외';
+      verdict.className = 'verdict no';
+    }
+
+    el('res-label').textContent = isShort ? '계약 전체 고용보험료 (예술인 부담)' : '월 고용보험료 (예술인 부담)';
+    el('res-main').textContent = App.comma(ins.perSide);
+
+    if (ins.eligible) {
+      var cap = isShort ? ('계약 보수 ' + App.won(ins.payRaw) + ' × 1.6% = ' + App.won(ins.monthlyBill)) :
+        ('월평균소득 ' + App.won(ins.monthlyIncome) + ' → 보수 75% ' + App.won(ins.payRaw) +
+         (ins.baseApplied ? ' → 기준보수 80만원 적용' : '') + ' → 월 보험료 ' + App.won(ins.monthlyBill));
+      el('res-caption').textContent = cap + ' (예술인 ' + App.won(ins.perSide) + ' · 사업주 ' + App.won(ins.perSide) + ')';
+    } else {
+      el('res-caption').textContent = ins.reasons[0] || '고용보험 적용 대상이 아닙니다.';
+    }
+
+    var insRows = [];
+    insRows.push(['가입 유형', ins.typeName + (ins.multi ? ' · 둘 이상 계약 소득합산' : '')]);
+    insRows.push(['월평균소득' + (isShort ? ' (월 환산)' : ''), App.won(ins.monthlyIncome)]);
+    insRows.push(['필요경비 25% 공제 후 보수', App.won(isShort ? ins.payRaw : ins.payRaw)]);
+    insRows.push(['기준보수(월 80만원) 적용', ins.baseApplied ? '적용 — 800,000원' : '미적용']);
+    insRows.push(['보험료 산정 기준 보수', ins.eligible ? App.won(ins.appliedPay) : '—']);
+    insRows.push(['보험료율', '1.6% (예술인 0.8% + 사업주 0.8%)']);
+    if (isShort) {
+      insRows.push(['계약 전체 보험료 (부과)', ins.eligible ? App.won(ins.monthlyBill) : '—']);
+    } else {
+      insRows.push(['월 보험료 (부과)', ins.eligible ? App.won(ins.monthlyBill) : '—']);
+      insRows.push(['연 보험료 (부과, 12개월)', ins.eligible ? App.won(ins.monthlyBill * 12) : '—']);
+    }
+    insRows.push(['예술인 부담 (0.8%)', ins.eligible ? App.won(ins.perSide) : '—']);
+    insRows.push(['사업주 부담 (0.8%)', ins.eligible ? App.won(ins.perSide) : '—']);
+    insRows.push(['실제 납부 합계 (원 단위 절사)', ins.eligible ? App.won(ins.monthlyPayTotal) : '—']);
+    if (ins.capApplied) insRows.push(['상한 적용', '예 — 부과 ' + App.won(ins.monthlyBill) + ' (상한 499,190원)']);
+    if (ins.settlement) {
+      insRows.push(['단기 정산 기준보수 합계', App.won(ins.settlement.minimum) + ' (' + ins.settlement.yearMonths + '개월 × 80만원)']);
+      insRows.push(['정산 후 보수총액', App.won(ins.settlement.applied) + (ins.settlement.appliedBase ? ' — 하한 적용' : '')]);
+      insRows.push(['정산 추가 보험료', App.won(ins.settlement.extraBill) + ' (예술인 ' + App.won(ins.settlement.extraSide) + ')']);
+    }
+    el('ins-table').innerHTML = '<table><caption>보험료 산정 — ' + esc(ins.typeName) + '</caption>' +
+      '<thead><tr><th>항목</th><th class="num">금액 · 값</th></tr></thead><tbody>' +
+      insRows.map(function (x) { return row([esc(x[0]), esc(x[1])]); }).join('') + '</tbody></table>';
+
+    var rows = [
+      { k: '가입 판정', v: ins.eligible ? '가입 대상' : '적용 제외', cls: ins.eligible ? 'plus' : 'minus' },
+      { k: isShort ? '계약 보험료 합계' : '월 보험료 합계', v: App.won(ins.monthlyPayTotal) },
+      { k: '예술인 부담', v: App.won(ins.perSide), cls: 'sum' },
+      { k: '사업주 부담', v: App.won(ins.perSide) },
+      { k: '연간 예술인 부담(12개월)', v: isShort ? '—' : App.won(ins.annualSide) },
+      { k: '연간 보험료 합계(12개월)', v: isShort ? '—' : App.won(ins.annualTotal) },
+      { k: '1일 구직급여', v: un.eligible ? App.won(un.daily) + ' (' + un.applied + ')' : '수급 불가', cls: un.eligible ? 'plus' : 'minus' },
+      { k: '소정급여일수', v: un.eligible ? un.days + '일' : '—' },
+      { k: '구직급여 총액', v: un.eligible ? App.won(un.total) : '—', cls: un.eligible ? 'plus' : '' },
+      { k: '대기기간', v: un.waitingDays + '일' },
+      { k: '출산전후급여 총액 (' + b.days + '일)', v: b.eligible ? App.won(b.amount) : '지급 요건 미충족', cls: b.eligible ? 'plus' : 'minus' }
+    ];
+    App.rows('res-rows', rows);
+
+    el('un-table').innerHTML = '<table><caption>구직급여 — 2026년 기준</caption>' +
+      '<thead><tr><th>항목</th><th class="num">값</th></tr></thead><tbody>' +
+      row(['예술인 피보험단위기간 환산', un.artistMonths.toFixed(2) + '개월' +
+        (un.shortRestDays > 0 ? ' (일반 ' + (un.generalMonths).toFixed(2) + ' + 단기 11일 이상 ' + (un.shortFullMonths).toFixed(2) + ' + ' + un.shortRestDays + '일÷22)' : '')]) +
+      row(['9개월 환산 (예술인/9 + 근로자/180 + 노무/12)', un.weighted.toFixed(2) + (un.meets9 ? ' — 충족' : ' — 미달')]) +
+      row(['예술인 3개월 요건', un.meets3 ? '충족' : '미달']) +
+      row(['이직 전 1년 보수총액 ÷ 산정일수', App.won(un.baseRaw) + ' (' + App.won(un.annualPay) + ' ÷ ' + un.payDays + '일)']) +
+      row(['기초일액' + (un.baseFloorApplies ? ' (기준보수 하한 적용)' : ''), App.won(un.baseDaily)]) +
+      row(['1일 구직급여 (60%)', un.eligible ? App.won(un.daily) + ' (' + un.applied + ')' : '—']) +
+      row(['상한 / 하한', App.won(un.capDaily) + ' / ' + App.won(un.floorDaily)]) +
+      row(['소정급여일수', un.eligible ? un.days + '일' : '—']) +
+      row(['대기기간', un.waitingDays + '일 (' + (un.reason === 'income_drop' ? '소득감소 이직 4주' : '원칙 7일') + ')']) +
+      row(['구직급여 총액', un.eligible ? App.won(un.total) : '—']) +
+      '</tbody></table>';
+
+    el('check-table').innerHTML = '<table><caption>구직급여 요건 체크</caption>' +
+      '<thead><tr><th>요건</th><th>내용</th><th>판정</th></tr></thead><tbody>' +
+      un.checks.map(function (c) {
+        return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' +
+          (c.ok ? '충족' : '확인 필요') + '</strong></td></tr>';
+      }).join('') + '</tbody></table>';
+
+    var bRows = [];
+    bRows.push(['구분', b.birthTypeName]);
+    bRows.push(['지급기간', b.days + '일']);
+    bRows.push(['출산일 현재 신분', b.statusName]);
+    bRows.push(['피보험단위기간', b.birthMonths + '개월 — ' + (b.monthsOk ? '3개월 이상 충족' : '3개월 미달')]);
+    bRows.push(['월평균보수', App.won(b.birthPay)]);
+    bRows.push(['적용 월액 (상한 220만·하한 60만)', App.won(b.appliedMonthly) + (b.clampType === 'upper' ? ' (상한 적용)' : (b.clampType === 'lower' ? ' (하한 적용)' : ''))]);
+    bRows.push(['예상 지급액', b.eligible ? App.won(b.amount) : '지급 요건 미충족']);
+    bRows.push(['노무제공 소득 허용액 (매 30일)', App.won(b.incomeLimit) + ' 미만']);
+    bRows.push(['자영업 소득 허용액 (매 30일)', App.won(b.selfLimit) + ' 미만']);
+    bRows.push(['신청 기한', b.deadline ? b.deadline + '까지 (출산일부터 12개월)' : '출산일부터 12개월 이내']);
+    el('birth-table').innerHTML = '<table><caption>출산전후급여 — 고시 제2025-125호</caption>' +
+      '<thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>' +
+      bRows.map(function (x) { return row([esc(x[0]), esc(x[1])]); }).join('') + '</tbody></table>';
+
+    var html = '';
+    var warn = [];
+    ins.reasons.forEach(function (x) { warn.push('<li>' + esc(x) + '</li>'); });
+    un.reasons.forEach(function (x) { warn.push('<li>' + esc(x) + '</li>'); });
+    b.reasons.forEach(function (x) { warn.push('<li>' + esc(x) + '</li>'); });
+    if (warn.length) {
+      html += '<div class="note warn"><strong>확인할 점</strong><ul>' + warn.join('') + '</ul></div>';
+    }
+    if (ins.notes.length || r.warnings.length) {
+      html += '<div class="note"><strong>알아 둘 점</strong><br>' +
+        ins.notes.map(esc).join('<br>') +
+        (r.warnings.length ? (ins.notes.length ? '<br>' : '') + r.warnings.map(function (w) { return esc(w.label + ' — ' + w.detail); }).join('<br>') : '') +
+        '</div>';
+    }
+    html += '<div class="note">이 결과는 공개된 법령·고시로 계산한 참고값입니다. 실제 가입·보험료·급여는 근로복지공단과 관할 고용센터의 결정을 따릅니다.</div>';
+    el('reason-box').innerHTML = html;
+
+    window.__lastResult = '예술인 고용보험 · ' + ins.typeName +
+      ' · ' + (ins.eligible ? '가입' : '적용 제외') +
+      ' · 예술인 부담 ' + App.won(ins.perSide) +
+      ' · 1일 구직급여 ' + (un.eligible ? App.won(un.daily) : '수급 불가') +
+      ' · 출산전후급여 ' + (b.eligible ? App.won(b.amount) : '미충족') + ' · 바로계산';
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '예술인 고용보험 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
