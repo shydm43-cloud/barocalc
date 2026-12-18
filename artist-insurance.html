@@ -493,7 +493,7 @@
       row(['9개월 환산 (예술인/9 + 근로자/180 + 노무/12)', un.weighted.toFixed(2) + (un.meets9 ? ' — 충족' : ' — 미달')]) +
       row(['예술인 3개월 요건', un.meets3 ? '충족' : '미달']) +
       row(['이직 전 1년 보수총액 ÷ 산정일수', App.won(un.baseRaw) + ' (' + App.won(un.annualPay) + ' ÷ ' + un.payDays + '일)']) +
-      row(['기초일액' + (un.baseFloorApplies ? ' (기준보수 하한 적용)' : ''), App.won(un.baseDaily)]) +
+      row(['기초일액' + ((un.baseFloorApplies && un.baseDaily > un.baseRaw + 0.01) ? ' (일단위 기준보수 하한 적용)' : ''), App.won(un.baseDaily)]) +
       row(['1일 구직급여 (60%)', un.eligible ? App.won(un.daily) + ' (' + un.applied + ')' : '—']) +
       row(['상한 / 하한', App.won(un.capDaily) + ' / ' + App.won(un.floorDaily)]) +
       row(['소정급여일수', un.eligible ? un.days + '일' : '—']) +
