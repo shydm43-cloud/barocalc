@@ -341,7 +341,7 @@
     // 공제금(폐업·노령 등): 납입부금 + 적립 이자 (해약환급률 표를 적용하지 않는다)
     res.benefit = Math.floor(totalPaid + interest + 1e-9);
     if (res.approxInterest) {
-      res.notes.push(COHORTS[cohort].name + ' 가입자의 ' + band.label + ' 구간은 공식 표가 “37회부터 기준이율로 적립된 이자 100%”로, ' +
+      res.notes.push(COHORTS[cohort].name + ' 계약의 ' + band.label + ' 구간은 공식 표가 “37회부터 기준이율로 적립된 이자 100%”로, ' +
         '이 계산기의 입력 이자(퇴임·노령공제금 이자)와 기준이 다릅니다. 입력한 이자를 그대로 반영한 근사치입니다.');
     }
     return res;
@@ -448,7 +448,7 @@
         var drop = (avg - cur) / avg;
         res.dropRate = drop;
         if (drop < RULES.hardshipDrop - 1e-9) {
-          res.reasons.push('총수입금액 감소율이 ' + (Math.round(drop * 1000) / 10) + '%로 20%에 못 미칩니다(시행령 제80조의3⑤).');
+          res.reasons.push('총수입금액 감소율이 ' + (Math.round(drop * 1000000) / 10000) + '%로 20%에 못 미칩니다(시행령 제80조의3⑤).');
         }
       }
       res.ok = res.reasons.length === 0;
@@ -482,7 +482,7 @@
     if (other.aggregated) {
       warnings.push({
         label: '기타소득금액 300만원 초과',
-        detail: '기타소득금액이 ' + comma(other.otherIncome) + '원으로 300만원을 넘어 종합소득 합산과세 대상입니다. 원천징수된 15%는 기납부세액으로 차감되고, 다음 해 5월 종합소득세 신고 때 다른 소득과 합산해 6~45% 기본세율(지방세 10% 별도)로 정산합니다.'
+        detail: '일반해지 기준으로 기타소득금액이 ' + comma(other.otherIncome) + '원으로 300만원을 넘어 종합소득 합산과세 대상입니다. 원천징수된 15%는 기납부세액으로 차감되고, 다음 해 5월 종합소득세 신고 때 다른 소득과 합산해 6~45% 기본세율(지방세 10% 별도)로 정산합니다.'
       });
     }
     if (other.otherIncome > 0 && other.otherIncome <= RULES.aggregateThreshold) {

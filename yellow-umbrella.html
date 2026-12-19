@@ -438,7 +438,7 @@
     kRows.push(['선택한 사유', rs.name]);
     kRows.push(['과세 구분', rs.appliedType === 'retirement' ? '퇴직소득세 (공제금·특별해지)' : '기타소득세 16.5% (일반해지)']);
     kRows.push(['요건 판정', rs.wantsRetirement ? (rs.ok ? '충족' : '미충족 — 일반해지로 계산') : '해당 없음 (일반해지)']);
-    if (rs.dropRate !== undefined) kRows.push(['총수입금액 감소율', (Math.round(rs.dropRate * 1000) / 10) + '% (기준 20%)']);
+    if (rs.dropRate !== undefined) kRows.push(['총수입금액 감소율', (Math.round(rs.dropRate * 1000000) / 10000) + '% (기준 20%)']);
     kRows.push(['적용 세금', App.won(rs.appliedTax)]);
     kRows.push(['적용 실수령액', App.won(rs.appliedNet)]);
     el('check-table').innerHTML = '<table><caption>해지 사유 요건 — 조세특례제한법 시행령 제80조의3④⑤⑥</caption>' +
