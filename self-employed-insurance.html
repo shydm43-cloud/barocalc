@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자영업자 고용보험 계산기 2026 — 1~7등급 보험료 2.25%·소상공인 국비 지원·폐업 실업급여 120~210일</title>
+<meta name="description" content="자영업자 고용보험(실업급여) 계산기 — 기준보수 1~7등급(182만~338만원)의 월 보험료 2.25%와 소상공인 고용보험료 지원 후 순부담, 폐업 직전 3년 등급 평균 기초일액·구직급여일액(60%)·소정급여일수(120/150/180/210일)·총 수령액·순이익, 폐업사유·체납 자가진단, 근로자 기간 합산과 근로자 고용보험 비교까지 한 화면에서 계산합니다.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/self-employed-insurance.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="자영업자 고용보험 계산기 2026 — 1~7등급 보험료 2.25%·소상공인 국비 지원·폐업 실업급여 120~210일">
+<meta property="og:description" content="자영업자 고용보험(실업급여) 계산기 — 기준보수 1~7등급(182만~338만원)의 월 보험료 2.25%와 소상공인 고용보험료 지원 후 순부담, 폐업 직전 3년 등급 평균 기초일액·구직급여일액(60%)·소정급여일수(120/150/180/210일)·총 수령액·순이익, 폐업사유·체납 자가진단, 근로자 기간 합산과 근로자 고용보험 비교까지 한 화면에서 계산합니다.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/self-employed-insurance.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="자영업자 고용보험 계산기 2026 — 1~7등급 보험료 2.25%·소상공인 국비 지원·폐업 실업급여 120~210일">
+<meta name="twitter:description" content="자영업자 고용보험(실업급여) 계산기 — 기준보수 1~7등급(182만~338만원)의 월 보험료 2.25%와 소상공인 고용보험료 지원 후 순부담, 폐업 직전 3년 등급 평균 기초일액·구직급여일액(60%)·소정급여일수(120/150/180/210일)·총 수령액·순이익, 폐업사유·체납 자가진단, 근로자 기간 합산과 근로자 고용보험 비교까지 한 화면에서 계산합니다.">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금을 계산합니다. 회원가입 없이 무료."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "자영업자도 실업급여를 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "받을 수 있습니다. 근로자를 쓰지 않거나 50명 미만을 쓰는 사업주가 근로복지공단의 승인을 받아 자영업자 고용보험에 가입하면, 비자발적으로 폐업하고 폐업일 이전 24개월간 실제 납부 기간이 합산 1년 이상이면 구직급여를 받습니다(고용보험법 제69조의3). 가입은 임의지만, 폐업 전 24개월 중 1년 이상을 납부하고 폐업사유가 인정돼야 하고, 체납 제한에 걸리지 않아야 합니다."}}, {"@type": "Question", "name": "보험료는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "본인이 고른 기준보수 1~7등급(월 182만~338만원, 26만원 간격)에 보험료율 2.25%를 곱합니다(보험료징수법 제49조의2④⑥, 시행령 제56조의19). 1등급 월 40,950원, 4등급 월 58,500원, 7등급 월 76,050원이고 전액 본인 부담입니다. 과세표준·소득과 무관하게 본인이 등급을 고릅니다. 매월 부과분을 다음 달 10일까지 냅니다."}}, {"@type": "Question", "name": "등급은 언제 바꿀 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "해당 보험연도가 끝날 때까지는 바꿀 수 없고, 다음 보험연도 등급을 바꾸려면 직전 연도의 12월 20일까지 근로복지공단에 변경을 신청해야 합니다(제49조의2⑤). 신청하지 않으면 종전 등급이 그대로 유지됩니다. 2027년 등급을 바꾸려면 2026년 12월 20일이 마감입니다."}}, {"@type": "Question", "name": "폐업 직전에 등급을 올리면 실업급여가 많이 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 기초일액은 폐업 직전 등급이 아니라 마지막 폐업일 이전 3년(피보험기간이 3년 미만이면 전체)의 기준보수를 합산해 총일수로 나눈 금액입니다(제69조의4①). 1등급으로 2년을 내다가 마지막 1년만 7등급으로 올려도 3년 평균 기준보수는 234만원이라 구직급여일액은 46,100원입니다(7등급 일액 66,600원이 아님). 최근 3년(3년 미만이면 전체 기간) 평균이므로 장기간 같은 등급을 유지하는 것이 중요합니다."}}, {"@type": "Question", "name": "얼마를 언제까지 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "구직급여일액은 기초일액 × 60%이고(제69조의5), 소정급여일수는 피보험기간 1년 이상 3년 미만 120일, 3년 이상 5년 미만 150일, 5년 이상 10년 미만 180일, 10년 이상 210일입니다(별표 2). 근로자와 달리 나이에 따른 가산이 없고, 연장급여·조기재취업 수당도 없습니다(제69조의2 단서). 실업 신고일부터 7일은 대기기간으로 지급되지 않습니다."}}, {"@type": "Question", "name": "근로자 실업급여보다 적나요?", "acceptedAnswer": {"@type": "Answer", "text": "같은 월급이라도 다릅니다. 근로자는 이직 전 3개월 평균임금의 60%에 하한 66,048원·상한 68,100원이 적용되지만, 자영업자 구직급여에는 그 하한이 적용되지 않습니다(제46조가 제69조의9의 준용 목록에 없음). 1등급 구직급여일액은 35,900원으로 근로자 하한보다 낮고, 7등급은 66,600원입니다. 대신 자영업자는 근로자 기간을 합산해 소정급여일수가 늘어난 경우 그 늘어난 일수분에만 최저기초일액 82,560원이 보정됩니다(제69조의4②)."}}, {"@type": "Question", "name": "어떤 폐업 사유가 인정되나요?", "acceptedAnswer": {"@type": "Answer", "text": "고용보험법 시행규칙 제115조의3이 정합니다. ① 폐업한 달의 직전 6개월 연속 매월 적자, ② 직전 3개월 월평균 매출이 전년 같은 기간 또는 전년 월평균보다 20% 이상 감소, ③ 직전 2분기 대비 계속 감소 추세, ④ 농림어업 연매출 20% 감소, ⑤ 사업조정·통상영향 업종, ⑥ 자연재해·30일 이상 간호·질병·거소 이전·병역·육아 등 정당한 사유가 있습니다. 전직·재창업을 위한 자발적 폐업, 허가 취소·영업정지, 방화·사기 등 중대한 귀책사유는 받을 수 없습니다(제69조의7)."}}, {"@type": "Question", "name": "보험료를 밀리면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "두 가지가 다릅니다. 가입기간 동안 체납 횟수가 피보험기간 1~2년 미만 1회, 2~3년 미만 2회, 3년 이상 3회 이상이면 실업급여를 지급하지 않습니다(제69조의8, 시행규칙 별표 2의4). 다만 최초 실업인정일까지 체납 보험료와 연체금을 전부 납부하면 지급합니다. 따로, 보험료를 계속 6개월간 내지 않으면 마지막으로 낸 달의 다음 날 보험관계가 소멸합니다(보험료징수법 제49조의2⑩)."}}, {"@type": "Question", "name": "받을 수 없는 경우는 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "근로자 50명 이상이거나 부동산임대업 등 제외 업종이면 가입할 수 없고, 65세 이후에 새로 개업하면 실업급여가 적용되지 않습니다(고용보험법 제10조② — 고용안정·직업능력개발사업만 가입). 가입했더라도 폐업 전 24개월 중 실제 납부 기간이 1년 미만이거나, 폐업사유가 인정되지 않거나, 체납 제한에 걸리면 받을 수 없습니다. 가입 신청일 전 2년 이내에 자영업자 구직급여를 받은 사실이 있으면 가입 자체가 되지 않습니다."}}, {"@type": "Question", "name": "소상공인 보험료 지원은 지금도 신청할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 사업은 예산 소진으로 접수가 마감됐습니다(기존 가입자 2026. 8. 13., 신규 가입자 8. 18.). 2026년 공고 기준으로 1~2등급 80%, 3~4등급 60%, 5~7등급 50%를 최대 5년(60개월)까지 환급했습니다. 2027년 정부 예산안에 199억 원이 반영됐지만 2027년 공고·지원율·접수 기간은 아직 나오지 않았습니다. 공고는 보통 연말~연초에 나오니 소상공인24(sbiz24.kr)에서 확인하세요. 지자체가 따로 추가 지원하는 경우도 있습니다."}}, {"@type": "Question", "name": "근로자로 일했던 기간을 합산할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "종전에 근로자로 고용됐다가 피보험자격을 상실한 뒤 3년 이내에 자영업자로 다시 가입했다면 종전 근로자 피보험기간을 합산할 수 있습니다. 다만 자동이 아니라 본인이 합산을 원할 때만 합산하고, 종전 근로자 자격 상실로 구직급여를 받은 기간은 제외합니다(고용보험법 제50조④2호). 합산해 소정급여일수가 늘어나면 늘어난 일수분은 최저기초일액 82,560원~113,500원으로 보정합니다(제69조의4②)."}}, {"@type": "Question", "name": "계산 결과와 실제 지급액이 다를 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 이 계산기는 공개된 법령·고시로 산출한 참고값입니다. 실제 수급 자격과 지급액은 고용센터가 폐업 사실, 매출·적자 자료, 체납 내역, 재취업 활동을 확인해 결정합니다. 기초일액의 총일수는 실제 가입·폐업일의 달력 일수(윤년 1,096일 등)에 따라 조금 달라집니다. 정확한 내용은 근로복지공단(1588-0075), 고용노동부 고객상담센터(1350), 주소지 관할 고용센터에서 확인하세요."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "자영업자 고용보험 계산기", "url": "https://shydm43-cloud.github.io/barocalc/self-employed-insurance.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "자영업자 고용보험 계산기", "item": "https://shydm43-cloud.github.io/barocalc/self-employed-insurance.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html" aria-current="page">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">자영업자 고용보험 계산기</span></div>
+    <span class="kicker">자영업자 고용보험(실업급여) · 2026년</span>
+    <h1>자영업자 고용보험 계산기</h1>
+    <p class="lead">1~7등급 기준보수의 2.25%인 월 보험료와 소상공인 국비 지원 후 순부담, 폐업 때 받는 구직급여(최근 3년 등급 평균 기초일액 × 60% × 120~210일)와 순이익, 수급 자격 자가진단을 한 번에 계산합니다.</p>
+  </div>
+  
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">등급과 등급 이력, 폐업 사유를 넣으면 ① 월 보험료와 국비 지원 후 순부담, ② 최근 3년 평균 기초일액과
+  구직급여일액·소정급여일수·총 수령액·순이익, ③ 수급 자격 자가진단, ④ 근로자 기간 합산·근로자 비교를 한 번에 보여 줍니다.</p>
+  <form id="f-sei" autocomplete="off">
+    <h3 style="margin-top:4px">1. 등급과 보험료</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="gradeNow">현재(폐업 직전) 등급 <span class="sub">기준보수·보험료</span></label>
+        <select id="gradeNow" name="gradeNow">
+          <option value="1">1등급 — 1,820,000원 · 월 40,950원</option>
+          <option value="2">2등급 — 2,080,000원 · 월 46,800원</option>
+          <option value="3">3등급 — 2,340,000원 · 월 52,650원</option>
+          <option value="4" selected>4등급 — 2,600,000원 · 월 58,500원</option>
+          <option value="5">5등급 — 2,860,000원 · 월 64,350원</option>
+          <option value="6">6등급 — 3,120,000원 · 월 70,200원</option>
+          <option value="7">7등급 — 3,380,000원 · 월 76,050원</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="supportMode">소상공인 국비 지원</label>
+        <select id="supportMode" name="supportMode">
+          <option value="support2026" selected>2026년 공고 기준 반영 (1~2등급 80%·3~4등급 60%·5~7등급 50%)</option>
+          <option value="none">지원 미반영 (실제 납부액 그대로)</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label class="check" for="smallBiz"><input type="checkbox" id="smallBiz" name="smallBiz" checked>
+          <span>소상공인 요건을 충족합니다 (상시근로자 5명 미만, 광업·제조업·건설업·운수업은 10명 미만, 업종별 연매출 기준 이하)</span></label>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">2. 등급 이력 — 최근 3년 평균 기초일액</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="gradePrev">그 이전 등급 <span class="sub">최근 등급 사용 기간 이전</span></label>
+        <select id="gradePrev" name="gradePrev">
+          <option value="1" selected>1등급 — 1,820,000원</option>
+          <option value="2">2등급 — 2,080,000원</option>
+          <option value="3">3등급 — 2,340,000원</option>
+          <option value="4">4등급 — 2,600,000원</option>
+          <option value="5">5등급 — 2,860,000원</option>
+          <option value="6">6등급 — 3,120,000원</option>
+          <option value="7">7등급 — 3,380,000원</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="monthsNow">최근 등급을 쓴 기간</label>
+        <div class="input-wrap"><input id="monthsNow" name="monthsNow" type="number" inputmode="numeric" min="0" max="36" step="1" value="12"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="totalMonths">자영업자 고용보험 납부 개월 <span class="sub">피보험기간</span></label>
+        <div class="input-wrap"><input id="totalMonths" name="totalMonths" type="number" inputmode="numeric" min="0" max="600" step="1" value="36"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="daysOverride">평균 기간 총일수 <span class="sub">0이면 개월×365÷12 자동</span></label>
+        <div class="input-wrap"><input id="daysOverride" name="daysOverride" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">일</span></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">3. 폐업 사유와 수급 자격</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="paid24">폐업 전 24개월 중 실제 납부 개월</label>
+        <div class="input-wrap"><input id="paid24" name="paid24" type="number" inputmode="numeric" min="0" max="24" step="1" value="24"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="delinquency">체납 횟수 <span class="sub">고용보험료 체납 월 수</span></label>
+        <div class="input-wrap"><input id="delinquency" name="delinquency" type="number" inputmode="numeric" min="0" max="60" step="1" value="0"><span class="unit">회</span></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="paidDelinquent"><input type="checkbox" id="paidDelinquent" name="paidDelinquent">
+          <span>최초 실업인정일까지 체납한 고용보험료와 연체금을 전부 납부했습니다</span></label>
+      </div>
+      <div class="field full">
+        <label for="closureReason">폐업 사유 (고용보험법 시행규칙 제115조의3)</label>
+        <select id="closureReason" name="closureReason">
+          <option value="sales20" selected>직전 3개월 월평균 매출이 전년 동기 또는 전년 월평균보다 20% 이상 감소</option>
+          <option value="loss6">직전 6개월 동안 연속하여 매월 적자</option>
+          <option value="trend">기준월 월평균 매출이 직전 2분기의 분기별 월평균보다 계속 감소 추세</option>
+          <option value="farm20">농림어업 — 직전 달부터 1년 연매출이 전년 같은 기간보다 20% 이상 감소</option>
+          <option value="adjust">사업조정 신청 업종 (대·중소기업 상생협력 촉진법 제32조)</option>
+          <option value="trade">통상영향 업종 (통상변화대응지원기업·FTA 폐업지원 농어업인)</option>
+          <option value="other_recognized">생산량·영업이익·가동률·재고 등 종합 고려해 인정 사유에 준함</option>
+          <option value="natural">대규모 태풍·홍수·대설 등 자연재해</option>
+          <option value="care">부모·동거 친족 질병·부상으로 30일 이상 직접 간호</option>
+          <option value="health">의사 소견서 등에 따른 체력 부족·질병·부상</option>
+          <option value="move">배우자·친족과 동거 위한 거소 이전 (출퇴근 3시간 이상)</option>
+          <option value="military">병역복무를 위한 징집·소집</option>
+          <option value="parenting">임신·출산, 8세 이하 또는 초등학교 2학년 이하 자녀 육아</option>
+          <option value="farm_other">농림어업 — 오염·농지 수용·면허 제한·방역·농어업재해</option>
+          <option value="similar">통상의 자영업자라면 폐업했을 사유로 인정</option>
+          <option value="voluntary">전직·재창업을 위한 자발적 폐업 — 수급 불가</option>
+          <option value="license">법령 위반 허가 취소·영업 정지로 폐업 — 수급 불가</option>
+          <option value="arson">방화·사기·횡령 등 본인의 중대한 귀책사유 — 수급 불가</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="revenueRecent">기준월(폐업 달 직전 3개월) 월평균 매출</label>
+        <div class="input-wrap"><input id="revenueRecent" name="revenueRecent" type="number" inputmode="numeric" min="0" step="100000" value="2400000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="revenuePrevSame">전년 같은 기간(3개월) 월평균 매출</label>
+        <div class="input-wrap"><input id="revenuePrevSame" name="revenuePrevSame" type="number" inputmode="numeric" min="0" step="100000" value="3000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="revenuePrevYear">전년도 월평균 매출</label>
+        <div class="input-wrap"><input id="revenuePrevYear" name="revenuePrevYear" type="number" inputmode="numeric" min="0" step="100000" value="2800000"><span class="unit">원</span></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="over50"><input type="checkbox" id="over50" name="over50">
+          <span>근로자를 50명 이상 사용합니다 (가입 대상 아님)</span></label>
+        <label class="check" for="excludedBiz"><input type="checkbox" id="excludedBiz" name="excludedBiz">
+          <span>부동산임대업 또는 고용보험법 시행령 제2조제1항의 사업을 합니다 (가입 불가 업종)</span></label>
+        <label class="check" for="noBizReg"><input type="checkbox" id="noBizReg" name="noBizReg">
+          <span>사업자등록·고유번호·농어업경영정보 등록이 없습니다</span></label>
+        <label class="check" for="received2y"><input type="checkbox" id="received2y" name="received2y">
+          <span>가입 신청일 전 2년 이내에 자영업자 구직급여를 받은 사실이 있습니다</span></label>
+        <label class="check" for="age65"><input type="checkbox" id="age65" name="age65">
+          <span>65세 이후에 새로 자영업을 시작했습니다 (실업급여 적용 제외 — 직능개발만 가입)</span></label>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">4. 근로자 기간 합산과 비교</h3>
+    <div class="fields">
+      <div class="field full">
+        <label class="check" for="mergeWorker"><input type="checkbox" id="mergeWorker" name="mergeWorker">
+          <span>근로자로 일하다 상실한 지 3년 이내에 자영업자로 다시 가입했고, 종전 근로자 피보험기간 합산을 신청합니다</span></label>
+      </div>
+      <div class="field">
+        <label for="workerMonths">종전 근로자 피보험기간</label>
+        <div class="input-wrap"><input id="workerMonths" name="workerMonths" type="number" inputmode="numeric" min="0" max="240" step="1" value="12"><span class="unit">개월</span></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="workerUsedBenefit"><input type="checkbox" id="workerUsedBenefit" name="workerUsedBenefit">
+          <span>종전 근로자 자격 상실로 구직급여를 받은 사실이 있습니다 (그 기간은 합산 제외)</span></label>
+      </div>
+      <div class="field">
+        <label for="workerWage">비교할 근로자 월 임금 <span class="sub">근로자 실업급여와 비교</span></label>
+        <div class="input-wrap"><input id="workerWage" name="workerWage" type="number" inputmode="numeric" min="0" step="100000" value="3000000"><span class="unit">원</span></div>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">폐업 시 예상 구직급여 총액</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">월 보험료와 국비 지원</h3>
+    <div class="table-scroll" id="ins-table"></div>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px">기초일액·구직급여 계산</h3>
+    <div class="table-scroll" id="un-table"></div>
+    <h3 style="margin:18px 0 6px">수급 자격 자가진단</h3>
+    <div class="table-scroll" id="check-table"></div>
+    <h3 style="margin:18px 0 6px">근로자 기간 합산·근로자 비교</h3>
+    <div class="table-scroll" id="merge-table"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>자영업자 고용보험 — 내가 고른 기준보수의 2.25%를 낸다</h2>
+  <p><strong>자영업자 고용보험</strong>은 근로자를 쓰지 않거나 <strong>50명 미만</strong>을 쓰는 사업주가 근로복지공단의
+  승인을 받아 <strong>스스로 가입</strong>하는 고용보험입니다(보험료징수법 제49조의2①).
+  가입하면 실업급여(구직급여)와 고용안정·직업능력개발사업 혜택을 받습니다.
+  보험료는 실제 매출·소득이 아니라 고용노동부장관이 고시한 <strong>기준보수 1~7등급</strong> 중 본인이 고른 금액에
+  보험료율 <strong>2.25%</strong>(실업급여 2.0% + 고용안정·직업능력개발 0.25%)를 곱해 정합니다
+  (같은 법 제49조의2④⑥, 시행령 제56조의19).</p>
+  <div class="table-scroll"><table><caption>2026년 12월 20일 현행 법령·고시 기준. 자영업자에게는 연장급여와 조기재취업 수당이 없습니다(제69조의2 단서).</caption><thead><tr><th>항목</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>가입 대상</td><td>근로자 없음 또는 50명 미만 사업주, 사업자등록(또는 고유번호·농어업경영정보 등록) 후 실제 사업, 신청일 전 2년 내 자영업자 구직급여 수령 사실 없음, 부동산임대업 등 제외 업종 아님</td><td>보험료징수법 제49조의2①, 시행령 제56조의18</td></tr><tr><td>가입 후 50명 이상</td><td>본인이 피보험자격 유지 원하면 계속 가입</td><td>제49조의2②</td></tr><tr><td>기준보수</td><td>1등급 1,820,000원 ~ 7등급 3,380,000원 (26만원 간격), 본인이 선택</td><td>고시 제2022-497호(2023. 1. 1. 시행, 재검토기한 2026. 12. 31.)</td></tr><tr><td>보험료율</td><td>2.25% = 실업급여 2.0% + 고용안정·직업능력개발 0.25%, 전액 본인 부담</td><td>시행령 제56조의19</td></tr><tr><td>납부</td><td>매월 부과, 다음 달 10일까지 (공단 부과·건강보험공단 징수)</td><td>제49조의2⑧⑨</td></tr><tr><td>등급 변경</td><td>다음 보험연도 등급 변경은 직전 연도 <strong>12월 20일</strong>까지 신청 (바꾸지 않으면 종전 등급 유지)</td><td>제49조의2⑤</td></tr><tr><td>미납 소멸</td><td>계속 6개월간 내지 않으면 마지막으로 낸 달의 다음 날 보험관계 소멸</td><td>제49조의2⑩</td></tr><tr><td>65세 이후 개업</td><td>실업급여 적용 제외 — 고용안정·직업능력개발사업만 가입(기준보수 월 260만원)</td><td>고용보험법 제10조②, 고시 2항</td></tr><tr><td>구직급여 수급 요건</td><td>폐업일 이전 24개월간 자영업자로 실제 납부한 기간 합산 1년 이상 + 비자발적 폐업사유 + 체납 제한 미해당</td><td>고용보험법 제69조의3, 제69조의7·제69조의8</td></tr><tr><td>구직급여</td><td>기초일액 × 60%, 소정급여일수 120·150·180·210일 (나이 구분 없음)</td><td>제69조의5·제69조의6·별표 2</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>1~7등급 보험료와 소상공인 국비 지원 후 순부담</h2>
+  <p>월 보험료는 <strong>기준보수 × 2.25%</strong>입니다. 1등급이면 1,820,000 × 2.25% = 월 40,950원,
+  7등급이면 3,380,000 × 2.25% = 월 76,050원으로 한 등급마다 5,850원씩 올라갑니다.
+  자영업자 고용보험에 가입한 <strong>소상공인</strong>(상시근로자 5명 미만, 광업·제조업·건설업·운수업은 10명 미만,
+  업종별 연매출 기준 이하)은 소상공인시장진흥공단의 「소상공인 고용보험료 지원사업」으로 낸 보험료의
+  <strong>50~80%를 최대 5년(60개월)</strong> 돌려받습니다(중소벤처기업부 공고 제2025-660호, 2025년 12월 29일 공고).</p>
+  <div class="table-scroll"><table><caption>2026년 공고 지원율 — 1~2등급 80%, 3~4등급 60%, 5~7등급 50%. 지원은 보험료를 낸 뒤 확인을 거쳐 약 2개월 뒤 계좌로 환급되고, 신청한 달부터만 적용됩니다(소급 없음).</caption><thead><tr><th>등급</th><th class="num">기준보수(월)</th><th class="num">월 보험료(2.25%)</th><th class="num">2026년 공고 지원율</th><th class="num">월 지원액</th><th class="num">환급 후 월 순부담</th><th class="num">연 순부담</th><th class="num">5년 순부담</th></tr></thead><tbody><tr><td>1등급</td><td class="num">1,820,000원</td><td class="num">40,950원</td><td class="num">80%</td><td class="num">32,760원</td><td class="num">8,190원</td><td class="num">98,280원</td><td class="num">491,400원</td></tr><tr><td>2등급</td><td class="num">2,080,000원</td><td class="num">46,800원</td><td class="num">80%</td><td class="num">37,440원</td><td class="num">9,360원</td><td class="num">112,320원</td><td class="num">561,600원</td></tr><tr><td>3등급</td><td class="num">2,340,000원</td><td class="num">52,650원</td><td class="num">60%</td><td class="num">31,590원</td><td class="num">21,060원</td><td class="num">252,720원</td><td class="num">1,263,600원</td></tr><tr><td>4등급</td><td class="num">2,600,000원</td><td class="num">58,500원</td><td class="num">60%</td><td class="num">35,100원</td><td class="num">23,400원</td><td class="num">280,800원</td><td class="num">1,404,000원</td></tr><tr><td>5등급</td><td class="num">2,860,000원</td><td class="num">64,350원</td><td class="num">50%</td><td class="num">32,175원</td><td class="num">32,175원</td><td class="num">386,100원</td><td class="num">1,930,500원</td></tr><tr><td>6등급</td><td class="num">3,120,000원</td><td class="num">70,200원</td><td class="num">50%</td><td class="num">35,100원</td><td class="num">35,100원</td><td class="num">421,200원</td><td class="num">2,106,000원</td></tr><tr><td>7등급</td><td class="num">3,380,000원</td><td class="num">76,050원</td><td class="num">50%</td><td class="num">38,025원</td><td class="num">38,025원</td><td class="num">456,300원</td><td class="num">2,281,500원</td></tr></tbody></table></div>
+  <div class="note warn">
+    <strong>2026년 지원사업은 접수가 마감됐습니다.</strong> 2026년 사업은 1월 1일 시작해 예산 소진으로
+    기존 가입자 2026년 8월 13일 0시, 신규 가입자 8월 18일 18시에 접수가 끝났습니다(근로복지공단 안내 “26년 예산 소진으로
+    지원사업 종료”). 2027년 정부 예산안에 자영업자 고용보험료 지원 <strong>199억 원</strong>이 잡혔지만 2027년 공고와
+    지원율·접수 기간은 아직 나오지 않았습니다(2026년 12월 20일 기준). 위 표의 ‘환급 후 순부담’은
+    <strong>2026년 공고 기준</strong>이며, 지금 새로 가입하면 2026년 몫 지원은 받지 못합니다.
+    2026년 공고가 12월 29일에 나왔던 만큼 연말~연초에 소상공인24(sbiz24.kr) 공고를 확인하세요.
+  </div>
+  <p class="updated">지원 대상은 자영업자 고용보험에 가입한 소상공인 사업주이고, 공동사업자는 1명만 지원받습니다.
+  사업주·사업자등록번호가 바뀌면 다시 신청해야 합니다. 서울·경기·강원·충남 등 지자체가 별도로 추가 지원하는 사업이 있으니
+  거주·사업지 지자체 공고도 함께 확인하세요.</p>
+</section>
+
+<section>
+  <h2>등급별 구직급여일액 — 기초일액의 60%, 하한 없음</h2>
+  <p>폐업 후 받는 <strong>구직급여일액</strong>은 <strong>기초일액 × 60%</strong>입니다(고용보험법 제69조의5).
+  기초일액은 폐업 전 기준보수를 합산해 총일수로 나눈 금액이고(제69조의4①), 같은 등급을 3년 내내 유지했다면
+  <strong>기준보수 × 12 ÷ 365</strong>가 됩니다. 근로자 실업급여와 달리 자영업자 구직급여에는 <strong>최저구직급여일액
+  하한(66,048원)이 적용되지 않습니다</strong> — 제46조가 제69조의9의 준용 목록에 없기 때문입니다.
+  그래서 1등급은 하루 35,900원으로 근로자 하한(66,048원)보다 훨씬 낮습니다.</p>
+  <div class="table-scroll"><table><caption>기준보수 × 12 ÷ 365 × 60%에서 100원 미만을 버린 값입니다. 근로복지공단 안내표의 등급별 구직급여일액(35,900 / 41,000 / 46,100 / 51,200 / 56,400 / 61,500 / 66,600원)과 7개 등급 모두 일치합니다. 실제 지급액의 끝수 처리는 고용센터 결정을 따릅니다.</caption><thead><tr><th>등급</th><th class="num">기준보수(월)</th><th class="num">기초일액(×12÷365)</th><th class="num">구직급여일액(60%)</th><th class="num">120일</th><th class="num">150일</th><th class="num">180일</th><th class="num">210일</th></tr></thead><tbody><tr><td>1등급</td><td class="num">1,820,000원</td><td class="num">59,836원</td><td class="num">35,900원</td><td class="num">4,308,000원</td><td class="num">5,385,000원</td><td class="num">6,462,000원</td><td class="num">7,539,000원</td></tr><tr><td>2등급</td><td class="num">2,080,000원</td><td class="num">68,384원</td><td class="num">41,000원</td><td class="num">4,920,000원</td><td class="num">6,150,000원</td><td class="num">7,380,000원</td><td class="num">8,610,000원</td></tr><tr><td>3등급</td><td class="num">2,340,000원</td><td class="num">76,932원</td><td class="num">46,100원</td><td class="num">5,532,000원</td><td class="num">6,915,000원</td><td class="num">8,298,000원</td><td class="num">9,681,000원</td></tr><tr><td>4등급</td><td class="num">2,600,000원</td><td class="num">85,479원</td><td class="num">51,200원</td><td class="num">6,144,000원</td><td class="num">7,680,000원</td><td class="num">9,216,000원</td><td class="num">10,752,000원</td></tr><tr><td>5등급</td><td class="num">2,860,000원</td><td class="num">94,027원</td><td class="num">56,400원</td><td class="num">6,768,000원</td><td class="num">8,460,000원</td><td class="num">10,152,000원</td><td class="num">11,844,000원</td></tr><tr><td>6등급</td><td class="num">3,120,000원</td><td class="num">102,575원</td><td class="num">61,500원</td><td class="num">7,380,000원</td><td class="num">9,225,000원</td><td class="num">11,070,000원</td><td class="num">12,915,000원</td></tr><tr><td>7등급</td><td class="num">3,380,000원</td><td class="num">111,123원</td><td class="num">66,600원</td><td class="num">7,992,000원</td><td class="num">9,990,000원</td><td class="num">11,988,000원</td><td class="num">13,986,000원</td></tr></tbody></table></div>
+  <p class="updated">소정급여일수는 고용보험법 별표 2에 따라 피보험기간 1년 이상 3년 미만 <strong>120일</strong>,
+  3년 이상 5년 미만 <strong>150일</strong>, 5년 이상 10년 미만 <strong>180일</strong>, 10년 이상 <strong>210일</strong>이고
+  근로자와 달리 <strong>나이에 따른 가산이 없습니다</strong>. 실업 신고일부터 대기기간 7일은 지급되지 않습니다(제49조·제69조의9).
+  총액은 ‘일액 × 일수’이고, 받는 동안 재취업 여부·실업인정에 따라 달라집니다.</p>
+</section>
+
+<section>
+  <h2>폐업 직전 등급을 올려도 최근 3년 평균이 된다</h2>
+  <p>기초일액은 폐업 직전 등급 하나로 정해지지 않습니다. 피보험기간이 3년 이상이면 <strong>마지막 폐업일 이전 3년</strong>의
+  피보험기간 동안 낸 보험료의 산정기초가 된 기준보수를 <strong>전부 합산해 그 기간의 총일수로 나눈 금액</strong>입니다
+  (고용보험법 제69조의4①1호). 3년 미만이면 그 피보험기간 전체를 봅니다(같은 항 2호).
+  예를 들어 1등급(182만원)으로 2년을 내다가 마지막 1년만 7등급(338만원)으로 올리고 폐업하면 3년 평균 기준보수는
+  (182만 × 24 + 338만 × 12) ÷ 36 = <strong>234만원</strong>, 구직급여일액은 7등급의 66,600원이 아니라
+  <strong>46,100원</strong>이 됩니다. 그 대신 3년 동안 더 낸 보험료는 (76,050 − 40,950) × 12 = 421,200원입니다.</p>
+  <div class="table-scroll"><table><caption>36개월 = 1,095일(개월 수 × 365 ÷ 12) 자동 계산. 실제 달력 일수(윤년이면 1,096일 등)를 넣으면 그 일수로 다시 계산합니다.</caption><thead><tr><th>3년 등급 이력</th><th class="num">3년 평균 기준보수(월)</th><th class="num">기초일액</th><th class="num">구직급여일액(3년 평균)</th><th class="num">폐업 직전 등급만 유지 시</th></tr></thead><tbody><tr><td>3년 내내 1등급</td><td class="num">1,820,000원</td><td class="num">59,836원</td><td class="num">35,900원</td><td class="num">35,900원</td></tr><tr><td>1등급 2년 → 7등급 1년</td><td class="num">2,340,000원</td><td class="num">76,932원</td><td class="num">46,100원</td><td class="num">66,600원</td></tr><tr><td>4등급 2년 → 7등급 1년</td><td class="num">2,860,000원</td><td class="num">94,027원</td><td class="num">56,400원</td><td class="num">66,600원</td></tr><tr><td>1등급 2년 → 4등급 1년</td><td class="num">2,080,000원</td><td class="num">68,384원</td><td class="num">41,000원</td><td class="num">51,200원</td></tr><tr><td>3년 내내 4등급</td><td class="num">2,600,000원</td><td class="num">85,479원</td><td class="num">51,200원</td><td class="num">51,200원</td></tr><tr><td>3년 내내 7등급</td><td class="num">3,380,000원</td><td class="num">111,123원</td><td class="num">66,600원</td><td class="num">66,600원</td></tr></tbody></table></div>
+  <div class="note">
+    <strong>등급 선택의 실제 손익:</strong> 등급이 한 칸 오르면 월 보험료는 5,850원(연 70,200원) 늘고,
+    3년 내내 유지했을 때 하루 구직급여는 약 5,100원(4→5등급은 5,200원) 늘어납니다. 120일이면 612,000원, 210일이면 1,071,000원 차이로
+    3년 보험료 차이(210,600원)보다 큽니다. 다만 <strong>폐업 직전에 급히 올려도 3년 평균</strong>이 되므로
+    기대만큼 받지 못합니다. 등급은 매년 <strong>12월 20일</strong>까지 다음 연도 변경을 신청해야 바뀝니다(제49조의2⑤).
+  </div>
+</section>
+
+<section>
+  <h2>기초일액과 총일수 — 3년이면 1,095일, 윤년이면 1,096일</h2>
+  <p>기초일액 = <strong>(본인이 납부한 보험료의 산정기초가 되는 기준보수 전부 합산) ÷ 그 기간의 총일수</strong>
+  입니다(제69조의4①). 같은 등급으로 한 달을 내면 그 달의 기준보수(예: 4등급 2,600,000원)가 합산액에 들어가고,
+  총일수는 달력의 날수입니다. 3년이면 보통 1,095일이고, 2월 29일(윤년)이 끼면 1,096일이 되며,
+  같은 4등급 3년이라도 기초일액이 85,479원(1,095일)과 85,401원(1,096일)으로 조금 달라집니다.
+  이 계산기는 입력한 개월 수에 대해 <strong>개월 수 × 365 ÷ 12</strong>일로 자동 계산하고,
+  실제 가입·폐업일로 센 총일수를 직접 넣으면 그 값을 그대로 씁니다.</p>
+  <div class="note">
+    <strong>최저기초일액(82,560원)은 원칙적으로 자영업자 기초일액에 적용되지 않습니다.</strong>
+    최저기초일액은 근로자의 최저구직급여일액 계산에 쓰는 값이고(제45조④), 자영업자에게는
+    <strong>근로자 기간을 합산해 소정급여일수가 늘어난 경우 그 늘어난 일수분에만</strong> 적용됩니다(제69조의4②).
+    그때도 기초일액이 최저기초일액(2026년 10,320원 × 8시간 = <strong>82,560원</strong>)보다 낮으면 최저기초일액을,
+    113,500원을 넘으면 113,500원을 기초일액으로 봅니다(시행령 제68조①).
+  </div>
+  <p class="updated">예: 1등급(기초일액 59,836원)으로 24개월 내고 폐업했다면 기본 120일은 하루 35,900원이지만,
+  종전 근로자 기간 24개월을 합산해 48개월(150일)이 되면 <strong>늘어난 30일</strong>은 최저기초일액 82,560원을 적용해
+  하루 49,500원으로 계산합니다(늘어난 일수분 1,485,000원).</p>
+</section>
+
+<section>
+  <h2>수급 자격 — 폐업사유가 인정돼야 합니다</h2>
+  <p>자영업자 구직급여는 <strong>폐업일 이전 24개월간 자영업자로 실제 납부한 기간이 합산 1년 이상</strong>이고,
+  <strong>근로 의사·능력</strong>이 있으며, <strong>폐업사유가 제69조의7 제한 사유에 해당하지 않고</strong>,
+  재취업 노력을 적극적으로 할 때 지급합니다(고용보험법 제69조의3). 여기서 피보험기간은 보험가입기간 중
+  <strong>실제로 보험료를 낸 기간</strong>만 셉니다(제50조③ 단서).</p>
+  <div class="table-scroll"><table><caption>고용보험법 제69조의7, 고용보험법 시행규칙 제115조의3(시행 2026. 9. 18.). 매출 20% 감소는 “전년 같은 기간”과 “전년 월평균” 중 어느 하나와 비교해 20% 이상 감소하면 됩니다.</caption><thead><tr><th>구분</th><th>인정되는 폐업사유 (고용보험법 시행규칙 제115조의3)</th></tr></thead><tbody><tr><td>매출·적자 (제69조의7③)</td><td>① 폐업한 달의 <strong>직전 6개월 동안 연속하여 매월 적자</strong> ② 폐업한 달의 직전 3개월(기준월) <strong>월평균 매출액</strong>이 기준월이 속하는 연도 직전 연도 같은 기간의 월평균 매출액 또는 직전 연도 월평균 매출액 중 어느 하나보다 <strong>20% 이상 감소</strong> ③ 기준월 월평균 매출액이 직전 2분기의 분기별 월평균 매출액보다 <strong>계속 감소 추세</strong> ④ 농림어업만 — 폐업 달 직전 달부터 1년 연매출이 전년 같은 기간보다 20% 이상 감소</td></tr><tr><td>사업조정·통상영향</td><td>「대·중소기업 상생협력 촉진에 관한 법률」 제32조 사업조정 신청 업종, 통상조약 이행으로 통상영향을 받는 업종(통상변화대응지원기업·FTA 폐업지원 농어업인), 이에 준한다고 고용센터가 인정하는 사유</td></tr><tr><td>그 밖의 정당한 사유 (제69조의7④)</td><td>대규모 자연재해 / 부모·동거 친족 질병·부상으로 30일 이상 직접 간호 / 의사 소견서에 따른 체력 부족·질병·부상 / 배우자·친족과 동거 위한 거소 이전(출퇴근 3시간 이상) / 병역복무 / 임신·출산·8세 이하(초2 이하) 자녀 육아 / 농림어업 오염·수용·방역 등 / 통상의 자영업자라면 폐업했을 사유</td></tr><tr><td><strong>수급 불가</strong> (제69조의7①~③)</td><td>법령 위반 허가 취소·영업 정지로 폐업 / 방화·사기·공갈·횡령·배임 등 본인의 중대한 귀책사유(시행규칙 제115조의2) / 전직·재창업을 위한 <strong>자발적 폐업</strong></td></tr></tbody></table></div>
+  <p class="updated">고용노동부장관은 「재난 및 안전관리 기본법」에 따른 재난 등 사회적·경제적 위기가 발생하면 매출액 감소를
+  비교하는 시점을 달리 정해 고시할 수 있습니다(시행규칙 제115조의3①1호나목 단서). 어떤 사유가 인정되는지는
+  폐업 후 주소지 관할 고용센터가 사실관계를 확인해 결정합니다.</p>
+</section>
+
+<section>
+  <h2>체납하면 실업급여가 제한됩니다</h2>
+  <p>자영업자인 피보험자가 가입기간 동안 고용보험료를 <strong>별표 2의4의 횟수 이상 체납</strong>하면 실업급여를
+  지급하지 않습니다(고용보험법 제69조의8, 시행규칙 제115조의4). 다만 <strong>최초의 실업인정일까지 체납한 고용보험료와
+  연체금을 전부 납부</strong>하면 지급합니다.</p>
+  <div class="table-scroll"><table><caption>고용보험법 시행규칙 [별표 2의4] (개정 2022. 6. 30.) — 자영업자 실업급여 지급이 제한되는 보험료 체납 횟수</caption><thead><tr><th>피보험기간</th><th class="num">실업급여 지급이 제한되는 체납 횟수</th></tr></thead><tbody><tr><td>1년 이상 2년 미만</td><td class="num">1회</td></tr><tr><td>2년 이상 3년 미만</td><td class="num">2회</td></tr><tr><td>3년 이상</td><td class="num">3회</td></tr></tbody></table></div>
+  <div class="note">
+    <strong>6개월 연속 미납이면 보험관계가 소멸합니다.</strong> 계속 6개월간 보험료를 내지 않으면 마지막으로 낸 달에 해당하는
+    피보험기간의 다음 날 보험관계가 소멸합니다(보험료징수법 제49조의2⑩). 한두 달 밀리더라도 연속 6개월이 되지 않게 하고,
+    소멸하면 그동안의 납부기간이 수급 요건(24개월 중 12개월)에서 빠지는 점을 주의하세요.
+  </div>
+</section>
+
+<section>
+  <h2>근로자 고용보험과 무엇이 다른가</h2>
+  <div class="table-scroll"><table><caption>2026년 기준 — 고용보험법 제46조·제50조·제69조의2~제69조의9, 보험료징수법 시행령 제12조·제56조의19.</caption><thead><tr><th>구분</th><th>자영업자 고용보험</th><th>근로자 고용보험</th></tr></thead><tbody><tr><td>가입</td><td>임의가입 — 근로복지공단 승인, 50명 미만 사업주</td><td>당연가입</td></tr><tr><td>보험료</td><td>고른 기준보수 × 2.25% (전액 본인)</td><td>보수 × 1.8% 실업급여(근로자·사업주 각 0.9%) + 고용안정·직업능력개발 0.25%는 사업주</td></tr><tr><td>기초일액</td><td>최근 3년(3년 미만이면 전체) 기준보수 합산 ÷ 총일수</td><td>이직 전 3개월 평균임금 (상한 113,500원)</td></tr><tr><td>구직급여일액</td><td>기초일액 × 60% — <strong>하한 없음</strong></td><td>기초일액 × 60% — 하한 66,048원·상한 68,100원</td></tr><tr><td>소정급여일수</td><td>120 / 150 / 180 / 210일 (나이 무관)</td><td>120~270일 (가입기간 + 연령 50세 이상·장애인 가산)</td></tr><tr><td>연장급여·조기재취업 수당</td><td>없음 (제69조의2 단서)</td><td>있음</td></tr><tr><td>체납</td><td>별표 2의4 횟수 이상이면 지급 제한 (최초 실업인정일까지 완납 시 지급)</td><td>체납으로 인한 지급 제한 규정 없음</td></tr><tr><td>피보험기간 합산</td><td>근로자 상실 후 3년 내 재취득 + 본인 원할 때만 (구직급여 받은 기간 제외)</td><td>상실 후 3년 내 재취득 시 합산(구직급여 받은 기간 제외)</td></tr></tbody></table></div>
+  <p>같은 월급이라도 받는 하루 금액이 전혀 다릅니다. 근로자는 월급이 335만원 아래여도 하한 66,048원, 345만원을 넘어도
+  상한 68,100원으로 하루 금액이 좁은 범위에 모입니다. 자영업자는 1등급 35,900원에서 7등급 66,600원까지
+  <strong>등급 격차가 그대로 반영</strong>됩니다.</p>
+  <div class="table-scroll"><table><caption>근로자 기준 — 기초일액 = 월 임금 ÷ 365 × 12(이직 전 3개월 평균임금 가정), 하한 최저구직급여일액 66,048원, 상한 68,100원(2026. 1. 1. 이후 이직자).</caption><thead><tr><th>근로자 월 임금(가정)</th><th class="num">기초일액(평균임금)</th><th class="num">구직급여일액</th><th>적용</th><th class="num">120일 총액</th></tr></thead><tbody><tr><td>월 2,500,000원</td><td class="num">82,192원</td><td class="num">66,048원</td><td>하한</td><td class="num">7,925,760원</td></tr><tr><td>월 3,000,000원</td><td class="num">98,630원</td><td class="num">66,048원</td><td>하한</td><td class="num">7,925,760원</td></tr><tr><td>월 3,350,000원</td><td class="num">110,137원</td><td class="num">66,082원</td><td>평균임금 60%</td><td class="num">7,929,840원</td></tr><tr><td>월 3,400,000원</td><td class="num">111,781원</td><td class="num">67,068원</td><td>평균임금 60%</td><td class="num">8,048,160원</td></tr><tr><td>월 3,500,000원</td><td class="num">115,068원</td><td class="num">68,100원</td><td>상한</td><td class="num">8,172,000원</td></tr><tr><td>월 5,000,000원</td><td class="num">164,384원</td><td class="num">68,100원</td><td>상한</td><td class="num">8,172,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>근로자로 일했던 기간을 합산할 수 있습니다 (3년 내 재취득)</h2>
+  <p>종전에 <strong>근로자</strong>로 고용됐다가 피보험자격을 상실한 사실이 있고, 그 상실한 날부터 <strong>3년 이내</strong>에
+  자영업자로서 피보험자격을 다시 취득했다면 종전 근로자 피보험기간을 합산할 수 있습니다. 다만 <strong>합산하지 않는 것이
+  원칙이고, 본인이 합산을 원할 때만</strong> 합산하며, 종전 적용 사업의 피보험자격 상실로 <strong>구직급여를 받은 사실이 있으면
+  그 기간은 제외</strong>합니다(고용보험법 제50조④2호). 합산해 소정급여일수가 늘어나면 그 <strong>늘어난 일수분</strong>은
+  기초일액을 최저기초일액 82,560원~상한 113,500원으로 보정해 계산합니다(제69조의4②).</p>
+  <div class="table-scroll"><table><caption>고용보험법 제50조④2호·제69조의4②. 늘어난 일수분에만 최저기초일액·상한이 적용되고 나머지 일수는 원칙대로 기초일액 × 60%(제69조의5)입니다.</caption><thead><tr><th>항목</th><th>예시 — 1등급 24개월 + 종전 근로자 24개월</th></tr></thead><tbody><tr><td>자영업자 피보험기간</td><td>24개월 — 소정급여일수 120일</td></tr><tr><td>합산 후 피보험기간</td><td>48개월 — 소정급여일수 150일 (늘어난 일수 30일)</td></tr><tr><td>기본 120일 구직급여일액</td><td>35,900원 (기초일액 59,836원 × 60% — 하한 미적용)</td></tr><tr><td>늘어난 30일 구직급여일액</td><td>49,500원 (기초일액을 최저기초일액 82,560원으로 보정 × 60%)</td></tr><tr><td>합산 후 총 예상 구직급여</td><td>5,793,000원 = 35,900 × 120 + 49,500 × 30</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>소상공인 고용보험료 지원사업 — 2026년 공고와 현재 상태</h2>
+  <div class="table-scroll"><table><caption>중소벤처기업부 공고 제2025-660호 「2026년 소상공인 고용보험료 지원사업」(2025. 12. 29.), 소상공인시장진흥공단·근로복지공단 안내.</caption><thead><tr><th>항목</th><th>2026년 공고 기준</th></tr></thead><tbody><tr><td>지원 대상</td><td>자영업자 고용보험에 가입한 소상공인 사업주 — 상시근로자 5명 미만(광업·제조업·건설업·운수업 10명 미만), 업종별 연매출 기준(숙박·음식점업·수리 및 기타 개인 서비스업 10억원, 도소매업 50억원, 농·임·어업·광업·건설업·운수업 80억원, 제조업(식료품·의복·가구·전기장비) 120억원 이하 등)</td></tr><tr><td>지원율</td><td>1~2등급 80%, 3~4등급 60%, 5~7등급 50%</td></tr><tr><td>지원 기간</td><td>최대 5년(60개월)</td></tr><tr><td>지원 시작</td><td>지원 신청일이 속한 달부터 — 그 이전 보험료는 소급 지원 없음</td></tr><tr><td>환급 시점</td><td>보험료 납부 확인 후 약 2개월 뒤 계좌이체 (예: 1월분을 2월 10일까지 내면 3월 23일경)</td></tr><tr><td>신청처</td><td>신규 가입자는 근로복지공단 고용·산재보험 토탈서비스에서 가입·지원 동시 신청, 기존 가입자는 소상공인24(sbiz24.kr)</td></tr><tr><td>2026년 접수</td><td>예산 소진으로 마감 — 기존 가입자 2026. 8. 13. 0시, 신규 가입자 8. 18. 18시</td></tr><tr><td>2027년</td><td>정부 예산안에 199억 원 반영, 공고·지원율·접수 기간은 아직 공표 전 (2026. 12. 20. 기준)</td></tr></tbody></table></div>
+  <div class="note">
+    <strong>등급을 고를 때 볼 것은 ‘환급 후 순부담’과 ‘폐업 시 구직급여’ 두 숫자입니다.</strong>
+    1등급은 월 40,950원 중 80%(32,760원)를 돌려받아 순부담이 월 8,190원이지만 구직급여는 하루 35,900원이고,
+    7등급은 50%(38,025원)를 돌려받아 순부담이 월 38,025원이지만 구직급여는 하루 66,600원입니다.
+    2등급에서 3등급으로 오르면 지원율이 80%에서 60%로 내려가 순부담이 월 9,360원에서 21,060원으로 뜁니다 —
+    지원사업이 재개될 때는 이 경계(2→3등급)를 특히 따져 보세요.
+  </div>
+</section>
+
+<section>
+  <h2>계산 예시 — 1등급 2년 뒤 4등급으로 올려 1년 더 내고 폐업</h2>
+  <p>총 36개월 납부, 최근 12개월 4등급·그 전 24개월 1등급, 직전 3개월 월평균 매출이 전년 동기보다 20% 줄어 폐업한 경우입니다.
+  기초일액 = (1,820,000 × 24 + 2,600,000 × 12) ÷ 1,095일 = 68,384원 →
+  구직급여일액 41,000원(100원 미만 버림) → 36개월이라 소정급여일수 150일 → 총
+  <strong>6,150,000원</strong>입니다.</p>
+  <div class="table-scroll"><table><caption>납부 보험료는 1등급 40,950원 × 24개월 + 4등급 58,500원 × 12개월 = 1,684,800원, 국비 지원은 1등급 32,760원 × 24개월 + 4등급 35,100원 × 12개월 = 1,207,440원으로 계산합니다. 수령액은 낸 보험료의 약 3.65배입니다.</caption><thead><tr><th>항목</th><th class="num">금액</th></tr></thead><tbody><tr><td>3년 평균 기준보수</td><td class="num">2,080,000원</td></tr><tr><td>기초일액</td><td class="num">68,384원</td></tr><tr><td>구직급여일액 (60%)</td><td class="num">41,000원</td></tr><tr><td>소정급여일수</td><td class="num">150일 (3년 이상 5년 미만)</td></tr><tr><td>예상 구직급여 총액</td><td class="num">6,150,000원</td></tr><tr><td>납부한 보험료 (36개월)</td><td class="num">1,684,800원</td></tr><tr><td>2026년 공고 기준 국비 지원 누계</td><td class="num">1,207,440원</td></tr><tr><td>순이익 (총 수령 − 납부 보험료)</td><td class="num">4,465,200원</td></tr><tr><td>지원 반영 순이익</td><td class="num">5,672,640원</td></tr></tbody></table></div>
+  <p class="updated">위 예시의 2026년 국비 지원은 접수 마감 전에 신청해 지원받은 경우를 가정한 것입니다.
+  지금 신청해 2027년 공고가 나오기 전까지 낸 보험료는 지원 대상이 아닐 수 있습니다.</p>
+</section>
+
+<section>
+  <h2>이 계산기가 다루지 않는 것</h2>
+  <p>수급 자격은 결국 고용센터가 사실관계를 확인해 결정합니다 — 이 계산기는 공개된 법령·고시로 산출한 참고값입니다.
+  근로의 의사·능력, 재취업을 위한 적극적 노력, 실업인정·소득 발생에 따른 감액, 실업급여 부정수급, 폐업 신고·사업자등록 말소 등
+  절차는 반영하지 않았습니다. 폐업사유 자가진단의 ‘매출 20% 감소’는 입력한 월평균 매출액으로 단순 비교한 것이고,
+  고용노동부장관의 위기 시점 고시나 부가가치세·소득세 신고 매출과의 차이는 반영하지 않습니다.
+  2027년 기준보수 고시(재검토기한 2026. 12. 31.), 2027년 소상공인 고용보험료 지원사업 공고, 지자체 추가 지원은
+  공표되는 대로 갱신하겠습니다.</p>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>자영업자도 실업급여를 받을 수 있나요?</summary><div class="a"><p>받을 수 있습니다. 근로자를 쓰지 않거나 50명 미만을 쓰는 사업주가 근로복지공단의 승인을 받아 <strong>자영업자 고용보험</strong>에 가입하면, 비자발적으로 폐업하고 폐업일 이전 24개월간 실제 납부 기간이 합산 1년 이상이면 구직급여를 받습니다(고용보험법 제69조의3). 가입은 임의지만, 폐업 전 24개월 중 1년 이상을 납부하고 폐업사유가 인정돼야 하고, 체납 제한에 걸리지 않아야 합니다.</p></div></details><details><summary>보험료는 얼마인가요?</summary><div class="a"><p>본인이 고른 <strong>기준보수 1~7등급</strong>(월 182만~338만원, 26만원 간격)에 보험료율 <strong>2.25%</strong>를 곱합니다(보험료징수법 제49조의2④⑥, 시행령 제56조의19). 1등급 월 40,950원, 4등급 월 58,500원, 7등급 월 76,050원이고 전액 본인 부담입니다. 과세표준·소득과 무관하게 본인이 등급을 고릅니다. 매월 부과분을 다음 달 10일까지 냅니다.</p></div></details><details><summary>등급은 언제 바꿀 수 있나요?</summary><div class="a"><p>해당 보험연도가 끝날 때까지는 바꿀 수 없고, 다음 보험연도 등급을 바꾸려면 <strong>직전 연도의 12월 20일까지</strong> 근로복지공단에 변경을 신청해야 합니다(제49조의2⑤). 신청하지 않으면 종전 등급이 그대로 유지됩니다. 2027년 등급을 바꾸려면 2026년 12월 20일이 마감입니다.</p></div></details><details><summary>폐업 직전에 등급을 올리면 실업급여가 많이 나오나요?</summary><div class="a"><p>아닙니다. 기초일액은 폐업 직전 등급이 아니라 <strong>마지막 폐업일 이전 3년</strong>(피보험기간이 3년 미만이면 전체)의 기준보수를 합산해 총일수로 나눈 금액입니다(제69조의4①). 1등급으로 2년을 내다가 마지막 1년만 7등급으로 올려도 3년 평균 기준보수는 234만원이라 구직급여일액은 46,100원입니다(7등급 일액 66,600원이 아님). 최근 3년(3년 미만이면 전체 기간) 평균이므로 장기간 같은 등급을 유지하는 것이 중요합니다.</p></div></details><details><summary>얼마를 언제까지 받나요?</summary><div class="a"><p>구직급여일액은 <strong>기초일액 × 60%</strong>이고(제69조의5), 소정급여일수는 피보험기간 1년 이상 3년 미만 <strong>120일</strong>, 3년 이상 5년 미만 <strong>150일</strong>, 5년 이상 10년 미만 <strong>180일</strong>, 10년 이상 <strong>210일</strong>입니다(별표 2). 근로자와 달리 나이에 따른 가산이 없고, 연장급여·조기재취업 수당도 없습니다(제69조의2 단서). 실업 신고일부터 7일은 대기기간으로 지급되지 않습니다.</p></div></details><details><summary>근로자 실업급여보다 적나요?</summary><div class="a"><p>같은 월급이라도 다릅니다. 근로자는 이직 전 3개월 평균임금의 60%에 <strong>하한 66,048원·상한 68,100원</strong>이 적용되지만, 자영업자 구직급여에는 그 하한이 적용되지 않습니다(제46조가 제69조의9의 준용 목록에 없음). 1등급 구직급여일액은 35,900원으로 근로자 하한보다 낮고, 7등급은 66,600원입니다. 대신 자영업자는 <strong>근로자 기간을 합산해 소정급여일수가 늘어난 경우 그 늘어난 일수분에만</strong> 최저기초일액 82,560원이 보정됩니다(제69조의4②).</p></div></details><details><summary>어떤 폐업 사유가 인정되나요?</summary><div class="a"><p>고용보험법 시행규칙 제115조의3이 정합니다. ① 폐업한 달의 <strong>직전 6개월 연속 매월 적자</strong>, ② 직전 3개월 월평균 매출이 전년 같은 기간 또는 전년 월평균보다 <strong>20% 이상 감소</strong>, ③ 직전 2분기 대비 계속 감소 추세, ④ 농림어업 연매출 20% 감소, ⑤ 사업조정·통상영향 업종, ⑥ 자연재해·30일 이상 간호·질병·거소 이전·병역·육아 등 정당한 사유가 있습니다. 전직·재창업을 위한 자발적 폐업, 허가 취소·영업정지, 방화·사기 등 중대한 귀책사유는 받을 수 없습니다(제69조의7).</p></div></details><details><summary>보험료를 밀리면 어떻게 되나요?</summary><div class="a"><p>두 가지가 다릅니다. 가입기간 동안 <strong>체납 횟수</strong>가 피보험기간 1~2년 미만 1회, 2~3년 미만 2회, 3년 이상 3회 이상이면 실업급여를 지급하지 않습니다(제69조의8, 시행규칙 별표 2의4). 다만 최초 실업인정일까지 체납 보험료와 연체금을 전부 납부하면 지급합니다. 따로, 보험료를 <strong>계속 6개월간</strong> 내지 않으면 마지막으로 낸 달의 다음 날 보험관계가 소멸합니다(보험료징수법 제49조의2⑩).</p></div></details><details><summary>받을 수 없는 경우는 언제인가요?</summary><div class="a"><p>근로자 50명 이상이거나 부동산임대업 등 제외 업종이면 가입할 수 없고, <strong>65세 이후에 새로 개업</strong>하면 실업급여가 적용되지 않습니다(고용보험법 제10조② — 고용안정·직업능력개발사업만 가입). 가입했더라도 폐업 전 24개월 중 실제 납부 기간이 1년 미만이거나, 폐업사유가 인정되지 않거나, 체납 제한에 걸리면 받을 수 없습니다. 가입 신청일 전 2년 이내에 자영업자 구직급여를 받은 사실이 있으면 가입 자체가 되지 않습니다.</p></div></details><details><summary>소상공인 보험료 지원은 지금도 신청할 수 있나요?</summary><div class="a"><p><strong>2026년 사업은 예산 소진으로 접수가 마감됐습니다</strong>(기존 가입자 2026. 8. 13., 신규 가입자 8. 18.). 2026년 공고 기준으로 1~2등급 80%, 3~4등급 60%, 5~7등급 50%를 최대 5년(60개월)까지 환급했습니다. 2027년 정부 예산안에 199억 원이 반영됐지만 2027년 공고·지원율·접수 기간은 아직 나오지 않았습니다. 공고는 보통 연말~연초에 나오니 소상공인24(sbiz24.kr)에서 확인하세요. 지자체가 따로 추가 지원하는 경우도 있습니다.</p></div></details><details><summary>근로자로 일했던 기간을 합산할 수 있나요?</summary><div class="a"><p>종전에 근로자로 고용됐다가 피보험자격을 상실한 뒤 <strong>3년 이내</strong>에 자영업자로 다시 가입했다면 종전 근로자 피보험기간을 합산할 수 있습니다. 다만 자동이 아니라 <strong>본인이 합산을 원할 때만</strong> 합산하고, 종전 근로자 자격 상실로 구직급여를 받은 기간은 제외합니다(고용보험법 제50조④2호). 합산해 소정급여일수가 늘어나면 늘어난 일수분은 최저기초일액 82,560원~113,500원으로 보정합니다(제69조의4②).</p></div></details><details><summary>계산 결과와 실제 지급액이 다를 수 있나요?</summary><div class="a"><p>네. 이 계산기는 공개된 법령·고시로 산출한 참고값입니다. 실제 수급 자격과 지급액은 고용센터가 폐업 사실, 매출·적자 자료, 체납 내역, 재취업 활동을 확인해 결정합니다. 기초일액의 총일수는 실제 가입·폐업일의 달력 일수(윤년 1,096일 등)에 따라 조금 달라집니다. 정확한 내용은 근로복지공단(1588-0075), 고용노동부 고객상담센터(1350), 주소지 관할 고용센터에서 확인하세요.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="artist-insurance.html">예술인 고용보험 계산기</a></li><li><a href="platform-insurance.html">노무제공자 고용보험 계산기</a></li><li><a href="dual-job.html">겸직·두 사업장 고용보험 계산기</a></li><li><a href="unemployment.html">실업급여 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/법령/고용보험법" rel="nofollow noopener" target="_blank">고용보험법 (제69조의2~제69조의9 — 자영업자인 피보험자에 대한 실업급여 적용의 특례, 제50조③④, 제45조·제46조, 제10조②, 별표 2, 시행 2026. 11. 27.)</a> — 제69조의3 수급 요건, 제69조의4 기초일액·합산 늘어난 일수분 보정, 제69조의5 구직급여일액 60%, 제69조의6·별표 2 소정급여일수 120/150/180/210일, 제69조의7·제69조의8 수급 제한, 제69조의9 준용, 제50조③④ 피보험기간, 제45조④⑤·제46조 최저기초일액·하한·상한, 제10조② 65세 이후 개업</li><li><a href="https://www.law.go.kr/법령/고용보험법시행령" rel="nofollow noopener" target="_blank">고용보험법 시행령 (제68조① — 급여기초 임금일액의 상한액 113,500원, 시행 2026. 9. 18.)</a> — 제68조① 기초일액 상한 113,500원(2026. 1. 1. 이후 이직자, 대통령령 제35934호)</li><li><a href="https://www.law.go.kr/법령/고용보험법시행규칙" rel="nofollow noopener" target="_blank">고용보험법 시행규칙 (제115조의2~제115조의4·별표 2의4, 시행 2026. 9. 18.)</a> — 제115조의2 수급자격 제한(방화·사기 등), 제115조의3 인정되는 폐업사유(직전 6개월 연속 적자, 직전 3개월 월평균 매출 20% 이상 감소 등), 제115조의4·별표 2의4 체납 횟수 제한(1~2년 1회·2~3년 2회·3년 이상 3회)</li><li><a href="https://www.law.go.kr/법령/고용보험및산업재해보상보험의보험료징수등에관한법률" rel="nofollow noopener" target="_blank">고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 (제49조의2 — 자영업자에 대한 특례, 시행 2026. 10. 8.)</a> — 제49조의2① 50명 미만 사업주, ④ 기준보수 선택, ⑤ 다음 보험연도 기준보수 변경은 직전 연도 12월 20일까지, ⑥⑨ 월 보험료 다음 달 10일까지, ⑩ 6개월 연속 미납 시 소멸</li><li><a href="https://www.law.go.kr/법령/고용보험및산업재해보상보험의보험료징수등에관한법률시행령" rel="nofollow noopener" target="_blank">고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행령 (제56조의18·제56조의19, 시행 2025. 12. 23.)</a> — 제56조의18 가입대상 자영업자(사업자등록 등, 신청 전 2년 내 수급 사실 없음, 부동산임대업 등 제외), 제56조의19 보험료율(고용안정·직업능력개발 0.25% + 실업급여 2.0% = 2.25%)</li><li><a href="https://www.law.go.kr/행정규칙/자영업자의고용보험료산정의기초가되는보수액" rel="nofollow noopener" target="_blank">고용노동부 고시 「자영업자의 고용보험료 산정의 기초가 되는 보수액」 (제2022-497호, 2023. 1. 1. 시행)</a> — 1~7등급 1,820,000 ~ 3,380,000원(26만원 간격), 고용안정·직업능력개발사업만 가입한 사람 기준보수 월 2,600,000원, 재검토기한 2023. 1. 1. 기준 매 3년(2026. 12. 31.까지)</li><li><a href="https://www.law.go.kr/행정규칙/2026년적용최저임금고시" rel="nofollow noopener" target="_blank">고용노동부 고시 「2026년 적용 최저임금 고시」 (제2025-47호) — 시간급 10,320원</a> — 최저기초일액 10,320 × 8 = 82,560원, 최저구직급여일액 82,560 × 80% = 66,048원</li><li><a href="https://total.comwel.or.kr/" rel="nofollow noopener" target="_blank">근로복지공단 — 자영업자 고용보험 가입·보험료·실업급여 안내 (2026-12-20 조회)</a> — 등급별 월 보험료(40,950~76,050원)·구직급여일액(35,900~66,600원), 기초일액 산정, 2026년 고용보험료 지원사업 종료 안내</li><li><a href="https://www.mss.go.kr/common/board/Download.do?bcIdx=1064384&cbIdx=310&streFileNm=67141142-f6e6-4421-b382-b5691c102636.pdf" rel="nofollow noopener" target="_blank">중소벤처기업부 공고 제2025-660호 「2026년 소상공인 고용보험료 지원사업」 (2025. 12. 29.)</a> — 지원 대상 소상공인 기준, 1~2등급 80%·3~4등급 60%·5~7등급 50%, 최대 5년(60개월), 신청 월부터 지원, 약 2개월 뒤 환급</li><li><a href="https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117022" rel="nofollow noopener" target="_blank">기업마당 — 2026년 소상공인 고용보험료 지원사업 공고 (2025. 12. 30.)</a> — 사업 개요·신청 방법·문의처(소상공인시장진흥공단 1533-0100, 근로복지공단 1588-0075)</li><li><a href="https://www.korea.kr/news/policyFocusView.do?newsId=148975666&pkgId=49500845" rel="nofollow noopener" target="_blank">대한민국 정책브리핑 — 2027년 중소벤처기업부 예산안 (자영업자 고용보험료 지원 199억 원)</a> — 2027년 예산안에 자영업자 고용보험료 지원 199억 원 편성 — 2027년 공고·지원율은 공표 전</li></ul><p class="updated">기준 확인일 2026-12-20. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-20
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/self-employed-insurance.js?v=20261220"></script>
+<script>
+(function () {
+  var F = 'f-sei';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function row(cells) {
+    return '<tr>' + cells.map(function (c) { return '<td>' + c + '</td>'; }).join('') + '</tr>';
+  }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function num2(v) { return (Math.round(v * 100) / 100).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function pct(v) { return (Math.round(v * 1000) / 10) + '%'; }
+  function read() {
+    return {
+      gradeNow: App.val(F, 'gradeNow') || '4',
+      gradePrev: App.val(F, 'gradePrev') || '1',
+      monthsNow: App.nval(F, 'monthsNow'),
+      totalMonths: App.nval(F, 'totalMonths'),
+      daysOverride: App.nval(F, 'daysOverride'),
+      smallBiz: App.checked(F, 'smallBiz'),
+      supportMode: App.val(F, 'supportMode') || 'support2026',
+      paid24: App.nval(F, 'paid24'),
+      delinquency: App.nval(F, 'delinquency'),
+      paidDelinquent: App.checked(F, 'paidDelinquent'),
+      closureReason: App.val(F, 'closureReason') || 'sales20',
+      revenueRecent: App.nval(F, 'revenueRecent'),
+      revenuePrevSame: App.nval(F, 'revenuePrevSame'),
+      revenuePrevYear: App.nval(F, 'revenuePrevYear'),
+      over50: App.checked(F, 'over50'),
+      excludedBiz: App.checked(F, 'excludedBiz'),
+      noBizReg: App.checked(F, 'noBizReg'),
+      received2y: App.checked(F, 'received2y'),
+      age65: App.checked(F, 'age65'),
+      mergeWorker: App.checked(F, 'mergeWorker'),
+      workerMonths: App.nval(F, 'workerMonths'),
+      workerUsedBenefit: App.checked(F, 'workerUsedBenefit'),
+      workerWage: App.nval(F, 'workerWage')
+    };
+  }
+  function run() {
+    var o = read();
+    var r = CalcSelfEmployed.compute(o);
+    var ins = r.insurance, bas = r.basis, rs = r.reason, elg = r.eligibility, ben = r.benefit, wk = r.worker;
+
+    var verdict = el('verdict');
+    if (elg.eligible) {
+      verdict.textContent = '수급 요건 충족 — ' + bas.gradeNow + '등급 · ' + ben.days + '일';
+      verdict.className = 'verdict ok';
+    } else {
+      verdict.textContent = '수급 요건 미충족 — ' + (elg.failed[0] ? elg.failed[0].split(' ')[0] : '요건 확인 필요');
+      verdict.className = 'verdict no';
+    }
+
+    el('res-label').textContent = '폐업 시 예상 구직급여 총액';
+    el('res-main').textContent = App.comma(ben.total);
+    el('res-caption').textContent = elg.eligible
+      ? ('하루 ' + App.won(ben.daily) + ' × ' + ben.days + '일 · 3년 평균 기준보수 ' + App.won(Math.round(bas.avgMonthlyBase)) +
+         ' · 월 보험료 ' + App.won(ins.monthly) + (ins.monthlySupport ? (' (지원 후 ' + App.won(ins.netMonthly) + ')') : ''))
+      : ('수급 요건을 충족하지 않아 예상 구직급여가 0원입니다 — 아래 자가진단을 확인하세요. (월 보험료 ' + App.won(ins.monthly) + ')');
+
+    // 1) 월 보험료와 국비 지원
+    var iRows = [];
+    iRows.push(row(['선택 등급', esc(bas.gradeNow + '등급 — 기준보수 월 ' + App.won(ins.base))]));
+    iRows.push(row(['월 보험료 = 기준보수 × 2.25%', esc(App.won(ins.monthly))]));
+    iRows.push(row(['— 실업급여 2.0%', esc(App.won(ins.uiPart))]));
+    iRows.push(row(['— 고용안정·직업능력개발 0.25%', esc(App.won(ins.stabPart))]));
+    iRows.push(row(['납부 기한 / 연 보험료', esc('다음 달 10일까지 · 연 ' + App.won(ins.annual))]));
+    iRows.push(row(['소상공인 요건', esc(o.smallBiz ? '충족' : '미충족 — 국비 지원 대상 아님')]));
+    iRows.push(row(['2026년 공고 지원율', esc(ins.supportEnabled ? pct(ins.supportRate) : '미반영 (0%)')]));
+    iRows.push(row(['월 지원액', esc(App.won(ins.monthlySupport))]));
+    iRows.push(row(['환급 후 월 순부담', esc(App.won(ins.netMonthly))]));
+    iRows.push(row(['5년(60개월) 지원 누계', esc(App.won(ins.fiveYearSupport))]));
+    iRows.push(row(['5년 순부담', esc(App.won(ins.fiveYearNet))]));
+    if (o.age65) iRows.push(row(['65세 이후 개업 — 직능개발만 가입', esc('기준보수 월 260만원 × 0.25% = 월 ' + App.won(ins.onlyStabMonthly))]));
+    el('ins-table').innerHTML = table('월 보험료·국비 지원 — 보험료징수법 제49조의2, 시행령 제56조의19, 고시 제2022-497호, 중기부 공고 제2025-660호', ['항목', '값'], iRows);
+
+    // 2) 한눈에 보는 결과
+    var rowsOut = [
+      { k: '월 보험료 (2.25%)', v: App.won(ins.monthly) },
+      { k: '국비 지원 후 월 순부담', v: App.won(ins.netMonthly), cls: ins.monthlySupport > 0 ? 'plus' : '' },
+      { k: '3년 평균 기준보수', v: App.won(Math.round(bas.avgMonthlyBase)) },
+      { k: '기초일액 (평균 기준보수 ÷ 총일수)', v: App.won(Math.round(bas.baseDailyRaw)) },
+      { k: '구직급여일액 (60%)', v: App.won(ben.daily) },
+      { k: '소정급여일수', v: ben.days + '일 (대기기간 7일 별도)' },
+      { k: '예상 구직급여 총액', v: App.won(ben.total), cls: 'sum' },
+      { k: '납부 보험료 누계 (추정)', v: App.won(ben.totalPremium), cls: 'minus' },
+      { k: '순이익 (총 수령 − 납부 보험료)', v: App.won(ben.netProfit), cls: 'sum' },
+      { k: '국비 지원 반영 순이익', v: App.won(ben.netProfitAfterSupport), cls: 'sum' }
+    ];
+    if (ben.extra.applied) {
+      rowsOut.splice(6, 0, { k: '근로자 기간 합산 늘어난 일수', v: ben.extra.extraDays + '일 × ' + App.won(ben.extra.extraDaily) });
+    }
+    App.rows('res-rows', rowsOut);
+
+    // 3) 기초일액·구직급여 계산
+    var uRows = [];
+    uRows.push(row(['폐업 전 24개월 중 실제 납부', esc(elg.paid24 + '개월 (1년 이상 필요)')]));
+    uRows.push(row(['자영업자 고용보험 납부 개월', esc(bas.totalMonths + '개월')]));
+    uRows.push(row(['기초일액 평균 기간', esc(bas.windowMonths + '개월 (' + (bas.totalMonths > 36 ? '마지막 폐업일 이전 3년' : '전체 피보험기간') + ')')]));
+    uRows.push(row(['— 최근 ' + bas.gradeNow + '등급 사용', esc(bas.monthsNow + '개월')]));
+    uRows.push(row(['— 그 이전 ' + bas.gradePrev + '등급 사용', esc(bas.monthsPrev + '개월')]));
+    uRows.push(row(['기준보수 합산', esc(App.won(bas.sumBase))]));
+    uRows.push(row(['기간 총일수', esc(Math.round(bas.totalDays * 100) / 100 + '일 (' + (bas.daysAuto ? '개월 × 365 ÷ 12 자동' : '직접 입력') + ')')]));
+    uRows.push(row(['기초일액 = 합산 ÷ 총일수', esc(num2(bas.baseDailyRaw) + '원')]));
+    uRows.push(row(['구직급여일액 = 기초일액 × 60%', esc(num2(bas.dailyRaw) + '원 → ' + App.won(ben.daily) + ' (100원 미만 버림)')]));
+    uRows.push(row(['폐업 직전 등급만 유지했다면', esc(App.won(bas.pureDaily))]));
+    uRows.push(row(['소정급여일수 (별표 2)', esc(ben.days + '일')]));
+    uRows.push(row(['대기기간', esc('7일 (실업 신고일부터, 제49조·제69조의9)')]));
+    uRows.push(row(['예상 구직급여 총액', esc(App.won(ben.total))]));
+    if (ben.extra.applied) {
+      uRows.push(row(['— 기본 일수분', esc(ben.days + '일 × ' + App.won(ben.daily) + ' = ' + App.won(ben.baseTotal))]));
+      uRows.push(row(['— 합산 늘어난 일수분', esc(ben.extra.extraDays + '일 × ' + App.won(ben.extra.extraDaily) + ' = ' + App.won(ben.extra.extraTotal))]));
+    }
+    uRows.push(row(['납부 보험료 누계 (추정)', esc(App.won(ben.totalPremium) + ' (' + bas.gradeNow + '등급 ' + bas.monthsNow + '개월 + ' + bas.gradePrev + '등급 ' + Math.max(0, bas.totalMonths - bas.monthsNow) + '개월)')]));
+    uRows.push(row(['국비 지원 누계 (2026년 공고 기준)', esc(App.won(ben.supportTotal))]));
+    uRows.push(row(['순이익 (총 수령 − 납부 보험료)', esc(App.won(ben.netProfit))]));
+    uRows.push(row(['국비 지원 반영 순이익', esc(App.won(ben.netProfitAfterSupport))]));
+    if (elg.eligible && ben.totalPremium > 0) uRows.push(row(['수령액 ÷ 납부 보험료', esc((Math.round(ben.benefitMultiple * 100) / 100) + '배')]));
+    el('un-table').innerHTML = table('기초일액·구직급여 — 고용보험법 제69조의4~제69조의6, 별표 2', ['항목', '값'], uRows);
+
+    // 4) 수급 자격 자가진단
+    var kRows = [];
+    elg.checks.forEach(function (c) {
+      kRows.push(row([esc(c.label), (c.ok ? '<strong>충족</strong>' : '<strong>미충족</strong>'), esc(c.detail)]));
+    });
+    kRows.push(row(['폐업 사유', esc(rs.label + ' (' + rs.group + ')'),
+      esc(rs.recognized ? '인정되는 폐업사유' : '수급자격 제한 — 인정되지 않음')]));
+    if (rs.id === 'sales20') {
+      kRows.push(row(['매출 감소율 — 전년 같은 기간 대비', esc(pct(rs.dropSame)), esc(rs.okSame ? '20% 이상 감소 충족' : '20% 미달')]));
+      kRows.push(row(['매출 감소율 — 전년 월평균 대비', esc(pct(rs.dropYear)), esc(rs.okYear ? '20% 이상 감소 충족' : '20% 미달')]));
+    }
+    kRows.push(row(['체납 지급 제한 기준 (별표 2의4)', esc(elg.delinquency + '회 체납 / 기준 ' + elg.limit + '회'),
+      esc(elg.delinquency < elg.limit ? '제한 없음' : (elg.paidDelinquent ? '최초 실업인정일까지 완납해 지급' : '지급 제한 — 최초 실업인정일까지 완납하면 지급'))]));
+    kRows.push(row(['근로 의사·능력, 재취업 노력', esc('계산에 반영되지 않음'), esc('고용센터 실업인정 대상')]));
+    el('check-table').innerHTML = table('수급 자격 자가진단 — 고용보험법 제69조의3·제69조의7·제69조의8, 시행규칙 제115조의3·제115조의4', ['요건', '판정', '내용'], kRows);
+
+    // 5) 근로자 기간 합산·비교
+    var mRows = [];
+    mRows.push(row(['근로자 기간 합산 신청', esc(ben.extra.requested ? '예' : '아니오'),
+      esc('근로자 상실 후 3년 내 자영업자 재취득 + 본인 신청 시에만 합산 (제50조④2호)')]));
+    mRows.push(row(['종전 근로자 피보험기간', esc(ben.extra.months + '개월'), esc(ben.extra.usedBenefit ? '종전 구직급여 수령 기간은 합산 제외' : '')]));
+    mRows.push(row(['합산 후 피보험기간 / 소정급여일수', esc(ben.extra.mergedMonths + '개월 / ' + ben.extra.mergedDays + '일'),
+      esc(ben.extra.extraDays > 0 ? ('늘어난 일수 ' + ben.extra.extraDays + '일') : '지급일수 증가 없음')]));
+    if (ben.extra.extraDays > 0 && !ben.extra.usedBenefit) {
+      mRows.push(row(['늘어난 일수분 기초일액', esc(App.won(Math.round(ben.extra.extraBaseDaily))),
+        esc('최저기초일액 82,560원 ~ 상한 113,500원 보정 (제69조의4②)')]));
+      mRows.push(row(['늘어난 일수분 구직급여일액', esc(App.won(ben.extra.extraDaily)), esc('기초일액 × 60%')]));
+      mRows.push(row(['늘어난 일수분 총액', esc(App.won(ben.extra.extraTotal)), esc(ben.extra.extraDays + '일 × ' + App.won(ben.extra.extraDaily))]));
+    }
+    mRows.push(row(['근로자 비교 — 월 임금 ' + App.won(wk.wage), esc('기초일액 ' + App.won(Math.round(wk.avgDaily)) + ' → 구직급여일액 ' + App.won(wk.daily) + ' (' + wk.applied + ')'),
+      esc('근로자 하한 ' + App.won(wk.minDaily) + ' · 상한 ' + App.won(wk.capDaily) + ' / 내 자영업자 일액 ' + App.won(ben.daily))]));
+    el('merge-table').innerHTML = table('근로자 기간 합산·근로자 비교 — 고용보험법 제50조④2호·제69조의4②·제46조', ['항목', '값', '설명'], mRows);
+
+    // 6) 주의·메모
+    var html = '';
+    var warn = [];
+    r.warnings.forEach(function (w) { warn.push('<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>'); });
+    if (warn.length) html += '<div class="note warn"><strong>확인할 점</strong><ul>' + warn.join('') + '</ul></div>';
+    var notes = [];
+    if (!elg.eligible) notes.push('미충족 항목: ' + elg.failed.map(esc).join(' / '));
+    notes.push('기초일액의 총일수는 개월 수 × 365 ÷ 12(36개월 = 1,095일)로 자동 계산합니다. 실제 달력 일수(윤년 1,096일 등)를 넣으면 그 일수로 다시 계산합니다.');
+    notes.push('구직급여일액은 기초일액 × 60%에서 100원 미만을 버려 표시합니다(근로복지공단 안내표 7개 등급과 일치). 실제 지급액의 끝수 처리는 고용센터 결정을 따릅니다.');
+    notes.push('고용노동부 고시 제2022-497호의 기준보수는 재검토기한이 2026년 12월 31일까지로 2027년 개정 여부는 아직 공표되지 않았습니다.');
+    notes.push('다음 보험연도 등급 변경 신청은 매년 12월 20일까지입니다(보험료징수법 제49조의2⑤).');
+    html += '<div class="note"><strong>알아 둘 점</strong><br>' + notes.join('<br>') + '</div>';
+    html += '<div class="note">이 결과는 공개된 법령·고시와 근로복지공단·소상공인시장진흥공단 안내로 계산한 참고값입니다. 수급 자격과 지급액은 고용센터의 결정을 따릅니다.</div>';
+    el('reason-box').innerHTML = html;
+
+    window.__lastResult = '자영업자 고용보험 · ' + bas.gradeNow + '등급 ' + App.won(ins.monthly) +
+      ' (지원 후 ' + App.won(ins.netMonthly) + ')' +
+      ' · 구직급여일액 ' + App.won(ben.daily) + ' × ' + ben.days + '일 = ' + App.won(ben.total) +
+      ' · 순이익 ' + App.won(ben.netProfit) + ' · ' + (elg.eligible ? '수급 요건 충족' : '수급 요건 미충족') + ' · 바로계산';
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '자영업자 고용보험 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
