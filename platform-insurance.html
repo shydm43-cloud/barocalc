@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>노무제공자 고용보험 계산기 — 2026년 특고·플랫폼 보험료(1.6%)·구직급여·출산전후급여 한 번에</title>
+<meta name="description" content="노무제공자(특고·플랫폼) 고용보험료(직종별 필요경비율 2026-46호, 기준보수 133만원, 1.6% 각 0.8%, 소득확정 곤란 직종 고시 월보수액, 월 상한 649,160원)와 24개월 중 12개월 피보험단위기간·혼합이력 환산·소득감소 30% 이직 4주/2주 대기·단기노무제공자 11일/22일, 출산전후급여 220만원 상한까지 한 화면에서 계산합니다.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/platform-insurance.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="노무제공자 고용보험 계산기 — 2026년 특고·플랫폼 보험료(1.6%)·구직급여·출산전후급여 한 번에">
+<meta property="og:description" content="노무제공자(특고·플랫폼) 고용보험료(직종별 필요경비율 2026-46호, 기준보수 133만원, 1.6% 각 0.8%, 소득확정 곤란 직종 고시 월보수액, 월 상한 649,160원)와 24개월 중 12개월 피보험단위기간·혼합이력 환산·소득감소 30% 이직 4주/2주 대기·단기노무제공자 11일/22일, 출산전후급여 220만원 상한까지 한 화면에서 계산합니다.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/platform-insurance.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="노무제공자 고용보험 계산기 — 2026년 특고·플랫폼 보험료(1.6%)·구직급여·출산전후급여 한 번에">
+<meta name="twitter:description" content="노무제공자(특고·플랫폼) 고용보험료(직종별 필요경비율 2026-46호, 기준보수 133만원, 1.6% 각 0.8%, 소득확정 곤란 직종 고시 월보수액, 월 상한 649,160원)와 24개월 중 12개월 피보험단위기간·혼합이력 환산·소득감소 30% 이직 4주/2주 대기·단기노무제공자 11일/22일, 출산전후급여 220만원 상한까지 한 화면에서 계산합니다.">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험을 계산합니다. 회원가입 없이 무료."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "노무제공자 고용보험료는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "월 보수액에 1.6%를 곱하고 노무제공자와 사업주가 각 0.8%씩 나눠 냅니다. 월 보수액은 사업소득·기타소득에서 비과세소득과 직종별 필요경비(고시 제2026-46호)를 뺀 금액입니다. 월 보수액이 80만원 이상 133만원 미만이면 기준보수 133만원으로 부과해 월 보험료 21,280원(노무제공자 10,640원·사업주 10,640원)이 됩니다. 예를 들어 대리운전 월 총수입 500만원이면 보수 339만원(경비 32.2% 공제) × 1.6% = 54,240원, 노무제공자 부담은 27,120원입니다."}}, {"@type": "Question", "name": "월 보수액 80만원 기준은 필요경비를 빼기 전인가요?", "acceptedAnswer": {"@type": "Answer", "text": "필요경비를 뺀 뒤입니다. 예술인의 가입 기준(경비 공제 전 월평균소득 50만원)과 달리, 노무제공자는 총수입에서 비과세소득과 직종별 필요경비를 뺀 월 보수액이 80만원 이상이어야 그 사업에서 가입됩니다(시행령 제104조의11②). 대리운전(32.2%)은 월 총수입이 약 118만원을 넘어야 월 보수액 80만원을 넘습니다. 둘 이상 계약의 월 보수액을 합산해 80만원 이상이 되면 본인 신청으로 가입할 수 있습니다."}}, {"@type": "Question", "name": "단기노무제공자도 기준보수 133만원을 적용하나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 계약기간이 1개월 미만인 단기노무제공자는 소득 기준 없이 가입하고 기준보수(133만원)를 적용하지 않습니다(고용산재보험료징수법 시행령 제3조①2호). 소득확정 곤란 직종은 노무제공일수 × (고시 월 보수액 ÷ 30)으로 일할 계산합니다. 다만 실무상 단기노무제공자로 신고하는 직종은 방문강사·방과후강사·퀵서비스·대리운전·SW기술자·관광통역안내사·건설기계조종사·골프장캐디 등으로 제한됩니다."}}, {"@type": "Question", "name": "소득확정이 어려운 직종은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "건설기계 조종사(월 2,813,000원), 화물차주 일부(4,310,000원·3,150,000원·4,830,000원), 골프장 캐디(2,699,994원)는 실제 소득 대신 고시 월 보수액이 보험료 기초가 됩니다(고시 제2026-47호). 같은 직종에서 둘 이상 사업주와 계약하면 사업주 수로 나누고, 단기노무제공자는 노무제공일수로 일할 계산하며, 이 금액은 구직급여 기초일액으로도 쓰입니다."}}, {"@type": "Question", "name": "노무제공자 실업급여는 180일이 아니라 12개월이라고요?", "acceptedAnswer": {"@type": "Answer", "text": "맞습니다. 이직일 전 24개월 동안 피보험단위기간이 12개월 이상이어야 하고, 그중 노무제공자로 3개월 이상 가입을 유지해야 합니다(고용보험법 제77조의8①). 근로자·예술인·노무제공자로 섞여 일했다면 노무제공자 월÷12 + 근로자 일÷180 + 예술인 월÷9가 1 이상인지로 봅니다. 1일 구직급여는 기초일액의 60%로, 상한 68,100원·하한 26,600원입니다."}}, {"@type": "Question", "name": "계약을 그만뒀는데 소득이 줄어서 그만뒀습니다. 실업급여를 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "이직일이 속한 달의 직전 3개월 최종계약 소득이 전년도 같은 기간보다 30% 이상 감소했다면 정당한 이직 사유로 인정됩니다(시행령 제104조의15①). 이 경우 대기기간이 일반 7일이 아니라 감소율에 따라 30% 이상 50% 미만은 4주, 50% 이상은 2주가 됩니다. 본인이 그냥 그만둔 경우에는 수급 제한 사유에 해당합니다."}}, {"@type": "Question", "name": "단기노무제공자는 한 달에 10일만 일했는데 실업급여 기간은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "단기노무제공자는 월별 노무제공일이 11일 이상이면 1개월, 10일 이하이면 그 달의 노무제공일을 모두 합쳐 22일로 나눈 값을 피보험기간으로 봅니다(시행령 제104조의15⑥). 예를 들어 10일·10일·5일이면 (10+10+5) ÷ 22 = 1.14개월입니다. 수급 자격을 인정받으려면 인정신청일 전 1개월 노무제공일이 10일 미만이거나 14일간 연속 노무제공내역이 없어야 합니다."}}, {"@type": "Question", "name": "노무제공자 출산전후급여는 얼마까지 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "출산일 직전 1년(상실 중이면 18개월)의 월평균보수 100%를 출산 전후 90일(미숙아 100일·다태아 120일) 동안 지급합니다. 2026년 상한은 매 30일 220만원(90일 660만원·다태아 120일 880만원), 하한은 매 30일 80만원(90일 240만원)입니다(고시 제2025-126호). 출산일 현재 가입 중이면 출산 전까지 3개월, 상실 중이면 18개월 중 3개월 이상의 노무제공자 피보험단위기간이 있어야 하고 출산일부터 12개월 이내에 신청해야 합니다."}}, {"@type": "Question", "name": "보험료 계산 결과가 실제 고지서와 다릅니다.", "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 2026년 고시와 법령으로 계산한 참고값입니다. 실제로는 사업주(또는 노무제공플랫폼사업자)가 매월 신고한 월 보수액으로 보험료를 부과·정산하며, 월 중 취득·상실이 있으면 일할 계산합니다. 산재보험료와 사업장별 합산 부과, 2027년 이후 고시는 근로복지공단의 결정을 따릅니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "노무제공자 고용보험 계산기", "url": "https://shydm43-cloud.github.io/barocalc/platform-insurance.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "노무제공자 고용보험 계산기", "item": "https://shydm43-cloud.github.io/barocalc/platform-insurance.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html" aria-current="page">노무제공자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">노무제공자 고용보험 계산기</span></div>
+    <span class="kicker">노무제공자(특고·플랫폼) 고용보험 · 2026년</span>
+    <h1>노무제공자 고용보험 계산기</h1>
+    <p class="lead">보험설계사·택배기사·대리운전기사·SW기술자 등 노무제공자(특고·플랫폼)는 직종별 필요경비를 뺀 월 보수액의 1.6%(노무제공자·사업주 각 0.8%)를 냅니다. 직종을 고르면 보험료와 기준보수 적용, 소득확정 곤란 직종 고시 금액, 실업급여(24개월 중 12개월)와 출산전후급여까지 한 번에 확인하세요.</p>
+  </div>
+  
+<div class="calc" id="calc">
+  <h2>내 계약 조건으로 계산</h2>
+  <p class="hint">직종과 월 수입(또는 고시 직종의 노무제공일수)을 넣으면 가입 여부·보험료(노무제공자·사업주 몫), 피보험단위기간과 구직급여, 출산전후급여를 한 번에 보여 줍니다.</p>
+  <form id="f-platform" autocomplete="off">
+    <h3 style="margin-top:4px">1. 직종과 소득 — 보험료</h3>
+    <div class="fields">
+      <div class="field full">
+        <label for="job">직종 (시행령 제104조의11① 17개 직종)</label>
+        <select id="job" name="job">
+          <optgroup label="필요경비율 적용 직종 (고시 제2026-46호)">
+            <option value="insurance">보험설계사 (우체국보험 모집 포함) — 28.5%</option>
+            <option value="visit_teacher">방문강사 (학습지·교육교구) — 31.5%</option>
+            <option value="parcel">택배기사 (집화·배송) — 34.6%</option>
+            <option value="loan_agent">대출모집인 — 28.6%</option>
+            <option value="card_agent">신용카드회원모집인 — 29.2%</option>
+            <option value="door_sales">방문판매원 (후원방문판매원 포함) — 19.9%</option>
+            <option value="rental_check">대여제품 방문점검원 — 29.9%</option>
+            <option value="appliance">가전제품 배송·설치기사 — 31.4%</option>
+            <option value="afterschool">방과후학교 강사 — 19.3%</option>
+            <option value="quick">퀵서비스기사 — 19.8%</option>
+            <option value="driving" selected>대리운전기사 — 32.2%</option>
+            <option value="sw">소프트웨어기술자 (SW 프리랜서) — 20.9%</option>
+            <option value="tour_guide">관광통역안내사 — 17.0%</option>
+            <option value="school_bus">어린이통학버스 운전기사 — 24.5%</option>
+            <option value="truck_retail">화물차주 · 유통점포·음식점·구내식당 배송 — 49.9%</option>
+          </optgroup>
+          <optgroup label="소득확정 곤란 직종 — 고시 월 보수액 (고시 제2026-47호)">
+            <option value="construction">건설기계 조종사 — 2,813,000원</option>
+            <option value="truck_containers">화물차주 · 수출입 컨테이너·시멘트·철강재·위험물질 — 4,310,000원</option>
+            <option value="truck_center">화물차주 · 택배 위탁 물류센터 간 운송 — 3,150,000원</option>
+            <option value="truck_auto">화물차주 · 자동차·곡물·사료 운송 — 4,830,000원</option>
+            <option value="caddie">골프장 캐디 — 2,699,994원</option>
+          </optgroup>
+        </select>
+      </div>
+      <div class="field">
+        <label for="income">사업소득 월 총수입 <span class="sub">필요경비 차감 전</span></label>
+        <div class="input-wrap"><input id="income" name="income" type="number" inputmode="numeric" min="0" step="100000" value="5000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="otherIncome">기타소득 월 총수입</label>
+        <div class="input-wrap"><input id="otherIncome" name="otherIncome" type="number" inputmode="numeric" min="0" step="100000" value="0"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="taxFree">비과세소득 <span class="sub">월</span></label>
+        <div class="input-wrap"><input id="taxFree" name="taxFree" type="number" inputmode="numeric" min="0" step="100000" value="0"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="income2">두 번째 계약 월 수입 <span class="sub">소득합산 신청 시</span></label>
+        <div class="input-wrap"><input id="income2" name="income2" type="number" inputmode="numeric" min="0" step="100000" value="0"><span class="unit">원</span></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="multi"><input type="checkbox" id="multi" name="multi">
+          <span>둘 이상 노무제공계약의 월 보수액을 합산해 신청했습니다 (합계 80만원 이상이면 가입, 기준보수 미적용)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="short"><input type="checkbox" id="short" name="short">
+          <span>단기노무제공자입니다 (계약기간 1개월 미만 — 소득 기준 없음, 기준보수 미적용)</span></label>
+      </div>
+      <div class="field">
+        <label for="days">노무제공일수 <span class="sub">단기 + 고시 직종</span></label>
+        <div class="input-wrap"><input id="days" name="days" type="number" inputmode="numeric" min="0" max="31" step="1" value="15"><span class="unit">일</span></div>
+      </div>
+      <div class="field">
+        <label for="employers">같은 직종 사업주 수 <span class="sub">고시 직종</span></label>
+        <div class="input-wrap"><input id="employers" name="employers" type="number" inputmode="numeric" min="1" max="10" step="1" value="1"><span class="unit">곳</span></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="age65"><input type="checkbox" id="age65" name="age65">
+          <span>65세 이후에 새로 체결한 노무제공계약입니다 (고용보험 적용 제외)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="under15"><input type="checkbox" id="under15" name="under15">
+          <span>만 15세 미만입니다 (원칙 제외, 본인 희망 시 임의가입)</span></label>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">2. 구직급여 — 이직 전 24개월 이력</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="laborMonths">노무제공자 피보험 개월 <span class="sub">일반</span></label>
+        <div class="input-wrap"><input id="laborMonths" name="laborMonths" type="number" inputmode="numeric" min="0" max="24" step="1" value="12"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="shortFullMonths">단기: 월 11일 이상 노무제공 달 수</label>
+        <div class="input-wrap"><input id="shortFullMonths" name="shortFullMonths" type="number" inputmode="numeric" min="0" max="24" step="1" value="0"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="shortRestDays">단기: 월 10일 이하 달의 노무제공일 합계</label>
+        <div class="input-wrap"><input id="shortRestDays" name="shortRestDays" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">일</span></div>
+      </div>
+      <div class="field">
+        <label for="workerDays">근로자 피보험단위기간 <span class="sub">혼합이력</span></label>
+        <div class="input-wrap"><input id="workerDays" name="workerDays" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">일</span></div>
+      </div>
+      <div class="field">
+        <label for="artistMonths">예술인 피보험단위기간 <span class="sub">혼합이력</span></label>
+        <div class="input-wrap"><input id="artistMonths" name="artistMonths" type="number" inputmode="numeric" min="0" max="24" step="1" value="0"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="leaveReason">이직 사유</label>
+        <select id="leaveReason" name="leaveReason">
+          <option value="contract_end" selected>계약 기간 만료 · 사업주 사정</option>
+          <option value="income_drop">소득 30% 이상 감소로 이직</option>
+          <option value="voluntary">본인 사정으로 계약 해지</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="income3">직전 3개월 최종계약 소득</label>
+        <div class="input-wrap"><input id="income3" name="income3" type="number" inputmode="numeric" min="0" step="100000" value="2000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="incomePrev">전년 동기 3개월 소득</label>
+        <div class="input-wrap"><input id="incomePrev" name="incomePrev" type="number" inputmode="numeric" min="0" step="100000" value="3000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="annualPay">이직 전 1년간 보수총액</label>
+        <div class="input-wrap"><input id="annualPay" name="annualPay" type="number" inputmode="numeric" min="0" step="1000000" value="30000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="payDays">그 기간의 산정일수 <span class="sub">고용보험 가입일수</span></label>
+        <div class="input-wrap"><input id="payDays" name="payDays" type="number" inputmode="numeric" min="1" max="365" step="1" value="365"><span class="unit">일</span></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="shortFinal"><input type="checkbox" id="shortFinal" name="shortFinal">
+          <span>최종 이직 당시 단기노무제공자였습니다 (인정신청일 전 노무제공일 요건 적용)</span></label>
+      </div>
+      <div class="field">
+        <label for="shortRecentDays">신청일 전 1개월 노무제공일</label>
+        <div class="input-wrap"><input id="shortRecentDays" name="shortRecentDays" type="number" inputmode="numeric" min="0" max="31" step="1" value="8"><span class="unit">일</span></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="shortConsecutive14"><input type="checkbox" id="shortConsecutive14" name="shortConsecutive14">
+          <span>신청일 전 14일간 연속으로 노무제공내역이 없었습니다</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="senior"><input type="checkbox" id="senior" name="senior">
+          <span>이직 당시 50세 이상이거나 장애인입니다 (소정급여일수 가산)</span></label>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">3. 출산전후급여</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="birthStatus">출산일 현재 신분</label>
+        <select id="birthStatus" name="birthStatus">
+          <option value="insured" selected>피보험자 (가입 중)</option>
+          <option value="lost">피보험자 아님 (상실 후)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="birthType">출산 · 유산·사산 구분</label>
+        <select id="birthType" name="birthType">
+          <option value="single" selected>출산 · 단태아 (90일)</option>
+          <option value="premature">출산 · 미숙아 (100일)</option>
+          <option value="multiple">출산 · 다태아 (120일)</option>
+          <option value="loss1">유산·사산 · 임신 15주 이내 (10일)</option>
+          <option value="loss2">유산·사산 · 16~21주 (30일)</option>
+          <option value="loss3">유산·사산 · 22~27주 (60일)</option>
+          <option value="loss4">유산·사산 · 28주 이상 (90일)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="birthMonths">노무제공자 피보험단위기간 <span class="sub">출산 전 3개월 이상</span></label>
+        <div class="input-wrap"><input id="birthMonths" name="birthMonths" type="number" inputmode="numeric" min="0" step="1" value="12"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="birthPay">월평균보수 <span class="sub">출산 직전 1년(상실 18개월)</span></label>
+        <div class="input-wrap"><input id="birthPay" name="birthPay" type="number" inputmode="numeric" min="0" step="100000" value="2000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="birthDate">출산(유산·사산)일 <span class="sub">신청 기한 계산</span></label>
+        <div class="input-wrap"><input id="birthDate" name="birthDate" type="date" value="2026-10-01"></div>
+      </div>
+      <div class="field full">
+        <label class="check" for="birthNoWork"><input type="checkbox" id="birthNoWork" name="birthNoWork" checked>
+          <span>지급기간에 노무제공을 하지 않습니다 (소득이 허용금액 미만이면 인정)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="birthOnTime"><input type="checkbox" id="birthOnTime" name="birthOnTime" checked>
+          <span>출산일부터 12개월 이내에 신청합니다</span></label>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">월 고용보험료 (노무제공자 부담)</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">보험료 산정 내역</h3>
+    <div class="table-scroll" id="ins-table"></div>
+    <h3 style="margin:18px 0 6px">금액 구성</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px">구직급여 계산</h3>
+    <div class="table-scroll" id="un-table"></div>
+    <h3 style="margin:18px 0 6px">요건 체크</h3>
+    <div class="table-scroll" id="check-table"></div>
+    <h3 style="margin:18px 0 6px">출산전후급여</h3>
+    <div class="table-scroll" id="birth-table"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>노무제공자(특고·플랫폼) 고용보험 — 누가 가입하나요?</h2>
+  <p>근로자가 아니면서 다른 사람의 사업을 위해 직접 노무를 제공하고 대가를 받는 <strong>17개 직종</strong>의
+  노무제공자는 <strong>고용보험에 당연가입</strong>됩니다(고용보험법 제77조의6, 시행령 제104조의11).
+  보험료율은 근로자의 실업급여 1.8%와 달리 <strong>1.6%(노무제공자 0.8% + 사업주 0.8%)</strong>이고,
+  고용안정·직업능력개발 부담금은 없습니다. 노무제공자 고용보험은 실업급여와 출산전후급여에만 적용됩니다.</p>
+  <div class="table-scroll"><table><caption>2026년 기준. 기준보수 133만원·필요경비율은 고시 제2026-46호, 상한은 고시 제2025-118호.</caption><thead><tr><th>구분</th><th>일반 노무제공자</th><th>단기노무제공자</th></tr></thead><tbody><tr><td>계약기간</td><td>1개월 이상</td><td>1개월 미만</td></tr><tr><td>가입 소득 기준</td><td>월 보수액 80만원 이상 (필요경비·비과세 공제 후)</td><td>소득 제한 없음 — 모두 당연가입</td></tr><tr><td>둘 이상 계약</td><td>각 계약이 80만원 미만이어도 같은 기간 월 보수액 합산 80만원 이상이면 본인 신청으로 가입</td><td>계약별 적용</td></tr><tr><td>보험료 산정 기준</td><td>월 보수액 (필요경비 공제 후) — 133만원 미만이면 기준보수 133만원</td><td>기준보수 미적용, 실제 보수(고시 직종은 노무제공일수 일할)</td></tr><tr><td>보험료 상한(2026)</td><td>월 649,160원 / 연 7,789,920원 (노무제공자·사업주 각 324,580원)</td><td>같음 (월 보험료 기준)</td></tr></tbody></table></div>
+  <p>다음 경우에는 고용보험이 적용되지 않습니다. <strong>65세 이후에 새로 체결한 노무제공계약</strong>(65세 전부터
+  피보험자격을 유지하던 사람이 계속 체결한 경우는 예외), <strong>월 보수액 80만원 미만</strong>(단기노무제공자·
+  소득합산 신청 제외), <strong>만 15세 미만</strong>(본인이 원하면 임의가입)입니다(법 제77조의6②).
+  공무원·사립학교교직원연금 적용자는 적용 제외입니다.</p>
+</section>
+
+<section>
+  <h2>직종마다 필요경비율이 다릅니다 — 2026. 7. 1. 시행 고시</h2>
+  <p>예술인처럼 일괄 25%를 빼는 것이 아니라, <strong>직종별 필요경비율</strong>을 총수입에서 뺀 금액이
+  월 보수액입니다(고시 제2026-46호, 2026. 7. 1. ~ 2027. 6. 30.). 공제 산식은
+  <strong>{(사업소득 또는 기타소득) − 비과세소득} × 직종별 공제율</strong>이며, 이 고시는 국세청 기준경비율
+  인상에 맞춰 매년 7월 1일 바뀝니다. 이번 개정에서는 보험설계사(26.5%→28.5%), 대출모집인(24.8%→28.6%),
+  가전제품 배송·설치(24.2%→31.4%), 방과후학교 강사(14.9%→19.3%) 등이 올랐고 관광통역안내사는
+  19.4%→17.0%로 내렸습니다.</p>
+  <div class="table-scroll"><table><caption>월 총수입 400만원(비과세 없음) 기준. 월 보수액 = 총수입 × (1 − 필요경비율), 월 보험료 = 월 보수액 × 1.6%, 노무제공자·사업주 각 0.8%(원 단위 절사).</caption><thead><tr><th>직종 (시행령 제104조의11①)</th><th class="num">필요경비율</th><th class="num">월 필요경비</th><th class="num">월 보수액</th><th class="num">월 보험료 1.6%</th><th class="num">노무제공자 0.8%</th><th class="num">사업주 0.8%</th></tr></thead><tbody><tr><td>보험설계사 (우체국보험 모집 포함)</td><td class="num">28.5%</td><td class="num">1,140,000원</td><td class="num">2,860,000원</td><td class="num">45,760원</td><td class="num">22,880원</td><td class="num">22,880원</td></tr><tr><td>방문강사 (학습지·교육교구)</td><td class="num">31.5%</td><td class="num">1,260,000원</td><td class="num">2,740,000원</td><td class="num">43,840원</td><td class="num">21,920원</td><td class="num">21,920원</td></tr><tr><td>택배기사 (집화·배송)</td><td class="num">34.6%</td><td class="num">1,384,000원</td><td class="num">2,616,000원</td><td class="num">41,856원</td><td class="num">20,928원</td><td class="num">20,928원</td></tr><tr><td>대출모집인</td><td class="num">28.6%</td><td class="num">1,144,000원</td><td class="num">2,856,000원</td><td class="num">45,696원</td><td class="num">22,848원</td><td class="num">22,848원</td></tr><tr><td>신용카드회원모집인</td><td class="num">29.2%</td><td class="num">1,168,000원</td><td class="num">2,832,000원</td><td class="num">45,312원</td><td class="num">22,656원</td><td class="num">22,656원</td></tr><tr><td>방문판매원 (후원방문판매원 포함)</td><td class="num">19.9%</td><td class="num">796,000원</td><td class="num">3,204,000원</td><td class="num">51,264원</td><td class="num">25,632원</td><td class="num">25,632원</td></tr><tr><td>대여제품 방문점검원</td><td class="num">29.9%</td><td class="num">1,196,000원</td><td class="num">2,804,000원</td><td class="num">44,864원</td><td class="num">22,432원</td><td class="num">22,432원</td></tr><tr><td>가전제품 배송·설치기사</td><td class="num">31.4%</td><td class="num">1,256,000원</td><td class="num">2,744,000원</td><td class="num">43,904원</td><td class="num">21,952원</td><td class="num">21,952원</td></tr><tr><td>방과후학교 강사</td><td class="num">19.3%</td><td class="num">772,000원</td><td class="num">3,228,000원</td><td class="num">51,648원</td><td class="num">25,824원</td><td class="num">25,824원</td></tr><tr><td>퀵서비스기사</td><td class="num">19.8%</td><td class="num">792,000원</td><td class="num">3,208,000원</td><td class="num">51,328원</td><td class="num">25,664원</td><td class="num">25,664원</td></tr><tr><td>대리운전기사</td><td class="num">32.2%</td><td class="num">1,288,000원</td><td class="num">2,712,000원</td><td class="num">43,392원</td><td class="num">21,696원</td><td class="num">21,696원</td></tr><tr><td>소프트웨어기술자 (SW 프리랜서)</td><td class="num">20.9%</td><td class="num">836,000원</td><td class="num">3,164,000원</td><td class="num">50,624원</td><td class="num">25,312원</td><td class="num">25,312원</td></tr><tr><td>관광통역안내사</td><td class="num">17.0%</td><td class="num">680,000원</td><td class="num">3,320,000원</td><td class="num">53,120원</td><td class="num">26,560원</td><td class="num">26,560원</td></tr><tr><td>어린이통학버스 운전기사</td><td class="num">24.5%</td><td class="num">980,000원</td><td class="num">3,020,000원</td><td class="num">48,320원</td><td class="num">24,160원</td><td class="num">24,160원</td></tr><tr><td>화물차주 · 유통점포·음식점·구내식당 배송</td><td class="num">49.9%</td><td class="num">1,996,000원</td><td class="num">2,004,000원</td><td class="num">32,064원</td><td class="num">16,032원</td><td class="num">16,032원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>소득확정이 어려운 직종 — 실제 소득 대신 고시 월 보수액을 씁니다</h2>
+  <p>건설기계 조종사, 화물차주 일부(고시 제2026-47호 가~바목), 골프장 캐디는 소득 확인이 어려워
+  <strong>고시 월 보수액</strong>이 보험료 산정 기초가 됩니다(고용산재보험료징수법 제48조의3③ 단서).
+  단기노무제공자는 <strong>노무제공일수 × (월 보수액 ÷ 30)</strong>으로 일할 산정하고, 같은 직종에서
+  둘 이상 사업주와 계약해 피보험기간이 겹치면 <strong>사업주 수로 나누어</strong> 산정합니다
+  (고시 제2026-47호 2.다). 이 고시 금액은 구직급여의 <strong>기초일액</strong>으로도 쓰입니다.</p>
+  <div class="table-scroll"><table><caption>고시 월 보수액 × 1.6%(노무제공자·사업주 각 0.8%, 원 단위 절사). 골프장 캐디 2,699,994원 × 1.6% = 43,199.9원 → 각 21,599원, 합계 43,198원.</caption><thead><tr><th>직종 (고시 제2026-47호)</th><th class="num">고시 월 보수액</th><th class="num">기초일액</th><th class="num">월 보험료 1.6%</th><th class="num">노무제공자 0.8%</th><th class="num">사업주 0.8%</th></tr></thead><tbody><tr><td>건설기계 조종사</td><td class="num">2,813,000원</td><td class="num">93,766원</td><td class="num">45,008원</td><td class="num">22,504원</td><td class="num">22,504원</td></tr><tr><td>화물차주 · 수출입 컨테이너·시멘트·철강재·위험물질</td><td class="num">4,310,000원</td><td class="num">143,666원</td><td class="num">68,960원</td><td class="num">34,480원</td><td class="num">34,480원</td></tr><tr><td>화물차주 · 택배 위탁 물류센터 간 운송</td><td class="num">3,150,000원</td><td class="num">105,000원</td><td class="num">50,400원</td><td class="num">25,200원</td><td class="num">25,200원</td></tr><tr><td>화물차주 · 자동차·곡물·사료 운송</td><td class="num">4,830,000원</td><td class="num">161,000원</td><td class="num">77,280원</td><td class="num">38,640원</td><td class="num">38,640원</td></tr><tr><td>골프장 캐디</td><td class="num">2,699,994원</td><td class="num">89,999원</td><td class="num">43,198원</td><td class="num">21,599원</td><td class="num">21,599원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>보험료 — 월 보수액 × 1.6%, 133만원 미만은 기준보수로 부과</h2>
+  <p>월 보수액이 <strong>80만원 이상 133만원 미만</strong>이면 기준보수 <strong>133만원</strong>으로
+  보험료를 부과합니다(고시 제2026-46호). 그래서 월 보수액 80만원인 대리운전기사도 월 보험료
+  21,280원(노무제공자 10,640원)을 냅니다. 다만 <strong>단기노무제공자</strong>와 <strong>둘 이상 계약의
+  월 보수액을 합산해 가입한 노무제공자</strong>는 기준보수를 적용하지 않습니다(고용산재보험료징수법
+  시행령 제3조①2호).</p>
+  <div class="table-scroll"><table><caption>대리운전기사(필요경비 32.2%) 기준. 월 총수입 1,180,000원 × 67.8% = 800,040원으로 80만원을 넘어 가입 대상이 되고, 133만원 미만이라 기준보수 133만원 × 1.6% = 21,280원(각 10,640원)이 부과됩니다.</caption><thead><tr><th>월 총수입 (대리운전 32.2%)</th><th class="num">필요경비</th><th class="num">월 보수액</th><th>가입 · 부과 기준</th><th class="num">월 보험료</th><th class="num">노무제공자 0.8%</th><th>비고</th></tr></thead><tbody><tr><td>1,000,000원</td><td class="num">322,000원</td><td class="num">678,000원</td><td>적용 제외</td><td class="num">0원</td><td class="num">0원</td><td>80만원 미만 → 적용 제외</td></tr><tr><td>1,180,000원</td><td class="num">379,960원</td><td class="num">800,040원</td><td>기준보수 적용</td><td class="num">21,280원</td><td class="num">10,640원</td><td>80만원 경계 — 가입, 기준보수 적용</td></tr><tr><td>1,500,000원</td><td class="num">483,000원</td><td class="num">1,017,000원</td><td>기준보수 적용</td><td class="num">21,280원</td><td class="num">10,640원</td><td>기준보수 133만원 적용</td></tr><tr><td>2,000,000원</td><td class="num">644,000원</td><td class="num">1,356,000원</td><td>실제 보수</td><td class="num">21,696원</td><td class="num">10,848원</td><td>실제 보수로 계산</td></tr><tr><td>5,000,000원</td><td class="num">1,610,000원</td><td class="num">3,390,000원</td><td>실제 보수</td><td class="num">54,240원</td><td class="num">27,120원</td><td>필요경비 32.2% 공제</td></tr><tr><td>60,000,000원</td><td class="num">19,320,000원</td><td class="num">40,680,000원</td><td>실제 보수</td><td class="num">649,160원</td><td class="num">324,580원</td><td>보험료 상한 649,160원</td></tr></tbody></table></div>
+  <p>보험료가 커지면 상한이 적용됩니다. 2026년 노무제공자 월 상한은 <strong>649,160원</strong>
+  (연 7,789,920원)이고, 노무제공자·사업주가 각 324,580원씩 부담합니다(고시 제2025-118호,
+  2026. 1. 1. ~ 12. 31.). 월 보수액 40,572,500원을 넘으면 더 이상 보험료가 늘지 않습니다.</p>
+  <p>같은 기간 여러 사업장과 계약했는데 각 계약의 월 보수액이 80만원에 못 미치면, <strong>본인이 합산을
+  신청</strong>해 합계액이 80만원 이상이 되면 피보험자가 됩니다. 합계액이 80만원 이상이 되는 날이 속하는
+  달의 <strong>다음 달 15일까지</strong> 근로복지공단에 신청해야 합니다(시행령 제104조의11②③).</p>
+</section>
+
+<section>
+  <h2>구직급여 — 근로자 180일이 아니라 '24개월 중 12개월'입니다</h2>
+  <p>노무제공자의 구직급여는 ① 이직일 전 24개월 동안 피보험단위기간이 통산 <strong>12개월 이상</strong>,
+  ② 그중 <strong>노무제공자로 3개월 이상</strong> 가입 유지, ③ 비자발적 이직(계약 만료·사업주 사정 또는
+  소득 <strong>30% 이상</strong> 감소) 등의 요건을 모두 갖춰야 합니다(법 제77조의8①). 근로자·예술인·
+  노무제공자 중 둘 이상으로 일했다면 아래 산정식으로 합산합니다(시행령 제104조의15②).</p>
+  <div class="note"><strong>혼합이력 산정식</strong><br>
+  노무제공자 피보험단위기간(월) ÷ 12 + 근로자 피보험단위기간(일) ÷ 180 + 예술인 피보험단위기간(월) ÷ 9 ≥ 1<br>
+  여기에 <strong>노무제공자 3개월 이상</strong> 요건이 따로 붙습니다. 노무제공자·근로자·예술인으로 동시에
+  가입했다면 노무제공자 기간에만 넣고, 근로자·예술인이 겹치면 노무제공자에게 유리한 쪽만 셉니다
+  (시행령 제104조의15③).</div>
+  <div class="table-scroll"><table><caption>직접 계산 — 노무제공자 월 ÷ 12, 근로자 일 ÷ 180, 예술인 월 ÷ 9로 환산해 더합니다.</caption><thead><tr><th>예시 (24개월 안)</th><th>노무제공자 단위기간</th><th>환산 합계</th><th>12개월 요건</th><th>구직급여</th></tr></thead><tbody><tr><td>노무제공자 12개월</td><td>12.00개월</td><td>1.00</td><td>충족</td><td>가능</td></tr><tr><td>노무제공자 3개월 + 근로자 180일</td><td>3.00개월</td><td>1.25</td><td>충족</td><td>가능</td></tr><tr><td>노무제공자 3개월 + 근로자 60일</td><td>3.00개월</td><td>0.58</td><td>미달</td><td>불가</td></tr><tr><td>노무제공자 6개월 + 근로자 90일</td><td>6.00개월</td><td>1.00</td><td>충족</td><td>가능</td></tr><tr><td>노무제공자 3개월 + 예술인 9개월</td><td>3.00개월</td><td>1.25</td><td>충족</td><td>가능</td></tr><tr><td>노무제공자 3개월 + 예술인 6개월</td><td>3.00개월</td><td>0.92</td><td>미달</td><td>불가</td></tr><tr><td>노무제공자 2개월 + 근로자 180일</td><td>2.00개월</td><td>1.17</td><td>노무제공자 3개월 요건 미달</td><td>불가</td></tr></tbody></table></div>
+  <p><strong>단기노무제공자</strong>는 역월 기준으로 노무제공일이 <strong>월 11일 이상이면 1개월</strong>,
+  10일 이하면 그 달의 노무제공일을 합산해 <strong>22일로 나눈 값</strong>을 피보험기간으로 봅니다
+  (시행령 제104조의15⑥). 예를 들어 1~3월에 각각 11·15·12일이면 3개월, 4~6월에 10·10·5일이면
+  (10+10+5) ÷ 22 = 1.14개월입니다.</p>
+  <div class="table-scroll"><table><caption>시행령 제104조의15⑥ — 단기노무제공자는 월 11일 이상 1개월, 10일 이하 합산일수 ÷ 22.</caption><thead><tr><th>노무제공일 패턴</th><th>노무제공자 단위기간 환산</th><th>12개월 환산</th><th>12개월 요건</th></tr></thead><tbody><tr><td>월 11일 이상 3개월</td><td>3.00개월</td><td>0.25</td><td>미달</td></tr><tr><td>11일 이상 3개월 + 10·10·5일</td><td>4.14개월</td><td>0.34</td><td>미달</td></tr><tr><td>11일 이상 8개월 + 10·10·5일</td><td>9.14개월</td><td>0.76</td><td>미달</td></tr><tr><td>월 11일 미만 10일만</td><td>0.45개월</td><td>0.04</td><td>미달</td></tr></tbody></table></div>
+  <p>단기노무제공자로 마지막 이직한 경우에는 수급자격 인정신청일 전 1개월 노무제공일수가
+  <strong>10일 미만</strong>이거나 신청일 전 <strong>14일간 연속</strong> 노무제공내역이 없어야 합니다
+  (법 제77조의8①6호).</p>
+</section>
+
+<section>
+  <h2>소득감소 이직과 대기기간 — 30% 이상이면 4주, 50% 이상이면 2주</h2>
+  <p>본인이 계약을 정리했더라도 이직일이 속한 달의 직전 3개월 최종계약 소득이 전년도 같은 기간보다
+  <strong>30% 이상 감소</strong>했다면 정당한 이직 사유로 인정됩니다(시행령 제104조의15①). 이때
+  대기기간은 일반 7일이 아니라 <strong>30% 이상 50% 미만은 4주(28일), 50% 이상은 2주(14일)</strong>로
+  달라집니다(같은 조⑤). 소득감소의 두 번째 기준(전년도 월평균보다 30% 이상 적은 달이 최근 12개월 중
+  5개월 이상)은 입력을 단순화해 첫 번째 기준으로만 판정합니다.</p>
+  <div class="table-scroll"><table><caption>시행령 제104조의15①⑤ — 소득감소 이직의 대기기간은 감소율에 따라 4주 또는 2주.</caption><thead><tr><th>전년 동기 300만원 대비</th><th>감소율</th><th>소득감소 인정</th><th>대기기간</th><th>구직급여</th></tr></thead><tbody><tr><td>33.3% 감소</td><td>33.3%</td><td>충족</td><td>28일</td><td>가능</td></tr><tr><td>50% 감소</td><td>50.0%</td><td>충족</td><td>14일</td><td>가능</td></tr><tr><td>16.7% 감소</td><td>16.7%</td><td>미달</td><td>7일</td><td>불가</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>기초일액과 1일 구직급여 — 상한 68,100원, 하한 26,600원</h2>
+  <p>기초일액은 이직일 전 <strong>1년간 신고된 보수총액 ÷ 그 기간의 총 일수</strong>이고,
+  구직급여일액은 그 <strong>60%</strong>입니다(법 제77조의8③⑤). 기준보수를 적용받는 노무제공자는
+  기초일액이 일단위 기준보수(133만원 ÷ 30 = 44,333.33원)보다 낮으면 일단위 기준보수를 기초일액으로
+  봅니다. 그래서 최저 구직급여일액은 44,333.33 × 60% = <strong>26,600원</strong>이고, 상한은
+  근로자와 같은 <strong>68,100원</strong>입니다(시행령 제104조의15④). 단기노무제공자·소득합산
+  노무제공자·소득확정 곤란 직종은 이 하한을 적용하지 않습니다.</p>
+  <div class="table-scroll"><table><caption>노무제공자 · 가입기간 12개월 · 50세 미만 · 계약 만료 이직 · 산정일수 365일 기준. 소정급여일수는 고용보험법 별표 1(120~270일)을 노무제공자 피보험기간에 준용합니다.</caption><thead><tr><th>이직 전 1년 보수총액</th><th class="num">기초일액</th><th class="num">60%</th><th class="num">구직급여일액</th><th class="num">소정급여일수(12개월)</th><th class="num">총액</th></tr></thead><tbody><tr><td>9,000,000원</td><td class="num">44,333원</td><td class="num">26,600원</td><td class="num">26,600원 (하한)</td><td class="num">150일</td><td class="num">3,990,000원</td></tr><tr><td>16,000,000원</td><td class="num">44,333원</td><td class="num">26,600원</td><td class="num">26,600원 (하한)</td><td class="num">150일</td><td class="num">3,990,000원</td></tr><tr><td>25,000,000원</td><td class="num">68,493원</td><td class="num">41,096원</td><td class="num">41,095원 (하한)</td><td class="num">150일</td><td class="num">6,164,250원</td></tr><tr><td>30,000,000원</td><td class="num">82,192원</td><td class="num">49,315원</td><td class="num">49,315원 (하한)</td><td class="num">150일</td><td class="num">7,397,250원</td></tr><tr><td>41,000,000원</td><td class="num">112,329원</td><td class="num">67,397원</td><td class="num">67,397원 (하한)</td><td class="num">150일</td><td class="num">10,109,550원</td></tr><tr><td>45,000,000원</td><td class="num">123,288원</td><td class="num">73,973원</td><td class="num">68,100원 (상한)</td><td class="num">150일</td><td class="num">10,215,000원</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>고시 제2026-47호 기초일액 × 60%, 상한 68,100원. 상한을 넘으면 68,100원으로 계산합니다.</caption><thead><tr><th>소득확정 곤란 직종</th><th class="num">고시 기초일액</th><th class="num">60%</th><th class="num">구직급여일액</th></tr></thead><tbody><tr><td>건설기계 조종사</td><td class="num">93,766원</td><td class="num">56,260원</td><td class="num">56,259원 (기초일액 60%)</td></tr><tr><td>화물차주 · 수출입 컨테이너·시멘트·철강재·위험물질</td><td class="num">143,666원</td><td class="num">86,200원</td><td class="num">68,100원 (상한)</td></tr><tr><td>화물차주 · 택배 위탁 물류센터 간 운송</td><td class="num">105,000원</td><td class="num">63,000원</td><td class="num">63,000원 (기초일액 60%)</td></tr><tr><td>화물차주 · 자동차·곡물·사료 운송</td><td class="num">161,000원</td><td class="num">96,600원</td><td class="num">68,100원 (상한)</td></tr><tr><td>골프장 캐디</td><td class="num">89,999원</td><td class="num">53,999원</td><td class="num">53,999원 (기초일액 60%)</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>고용보험법 제50조·별표 1 — 노무제공자 소정급여일수는 제77조의8⑦·제77조의10에 따라 피보험단위기간(월)으로 산정합니다.</caption><thead><tr><th>이직 당시 연령</th><th>1년 미만</th><th>1년 이상~3년 미만</th><th>3년 이상~5년 미만</th><th>5년 이상~10년 미만</th><th>10년 이상</th></tr></thead><tbody><tr><td>50세 미만</td><td>120일</td><td>150일</td><td>180일</td><td>210일</td><td>240일</td></tr><tr><td>50세 이상 또는 장애인</td><td>120일</td><td>180일</td><td>210일</td><td>240일</td><td>270일</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>출산전후급여 — 상한 월 220만원, 하한 월 80만원 (2026년 고시)</h2>
+  <p>출산·유산·사산을 이유로 노무를 제공할 수 없는 노무제공자에게는 출산전후급여등이 지급됩니다
+  (법 제77조의9). 출산(유산·사산)일 현재 가입 중이면 출산 전까지, 상실 중이면 출산 전
+  <strong>18개월</strong> 동안 노무제공자 피보험단위기간이 <strong>3개월 이상</strong>이어야 합니다
+  (시행령 제104조의16①). 지급기간은 출산의 경우 <strong>90일(미숙아 100일·다태아 120일)</strong>이고,
+  유산·사산은 임신기간에 따라 10·30·60·90일입니다. 출산일부터 <strong>12개월 이내</strong>에 신청해야 합니다.</p>
+  <p>금액은 출산일 직전 1년(상실 중이면 18개월)의 월평균보수 100%를 기준으로 하되, <strong>매 30일
+  220만원</strong>이 상한이고 <strong>매 30일 80만원</strong>이 하한입니다(고시 제2025-126호, 예술인의
+  하한 60만원과 다릅니다). 90일이면 최대 660만원·최소 240만원, 미숙아 100일은 7,333,330원·
+  2,666,660원, 다태아 120일은 880만원·320만원입니다.</p>
+  <div class="table-scroll"><table><caption>고시 제2025-126호 — 30일마다 상한 220만원·하한 80만원. 100일은 30일×3 + 마지막 10일 733,330원(상한)·266,660원(하한) 구조.</caption><thead><tr><th>월평균보수 (30일 기준)</th><th class="num">단태아 90일</th><th class="num">미숙아 100일</th><th class="num">다태아 120일</th></tr></thead><tbody><tr><td>400,000원</td><td class="num">2,400,000원 (하한)</td><td class="num">2,666,660원 (하한)</td><td class="num">3,200,000원 (하한)</td></tr><tr><td>600,000원</td><td class="num">2,400,000원 (하한)</td><td class="num">2,666,660원 (하한)</td><td class="num">3,200,000원 (하한)</td></tr><tr><td>800,000원</td><td class="num">2,400,000원</td><td class="num">2,666,660원</td><td class="num">3,200,000원</td></tr><tr><td>1,200,000원</td><td class="num">3,600,000원</td><td class="num">4,000,000원</td><td class="num">4,800,000원</td></tr><tr><td>2,200,000원</td><td class="num">6,600,000원</td><td class="num">7,333,330원</td><td class="num">8,800,000원</td></tr><tr><td>3,000,000원</td><td class="num">6,600,000원 (상한)</td><td class="num">7,333,330원 (상한)</td><td class="num">8,800,000원 (상한)</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>시행령 제104조의16②(제104조의9② 준용) — 유산·사산한 날부터 계산. 지급기간이 30일 미만이면 일수로 계산합니다.</caption><thead><tr><th>유산·사산 (임신기간)</th><th>지급기간</th><th>지급액</th></tr></thead><tbody><tr><td>임신 15주 이내</td><td>10일</td><td>666,660원 (월 200만원 기준)</td></tr><tr><td>16~21주</td><td>30일</td><td>2,000,000원 (월 200만원 기준)</td></tr><tr><td>22~27주</td><td>60일</td><td>4,000,000원 (월 200만원 기준)</td></tr><tr><td>28주 이상</td><td>90일</td><td>6,000,000원 (월 200만원 기준)</td></tr></tbody></table></div>
+  <p>지급기간에 노무를 제공하면 급여를 받을 수 없지만, 노무제공 소득이 매 30일 기준
+  <strong>직전 1년 월평균보수 × 15/40</strong>(월평균보수 1,333,340원 미만이면 50만원, 400만원 초과면
+  150만원) 미만이거나 자영업 소득이 150만원 미만이면 노무제공을 하지 않은 것으로 봅니다
+  (고시 제2025-128호).</p>
+</section>
+
+<section>
+  <h2>이 계산기가 다루지 않는 것</h2>
+  <p>산재보험료(직종별 요율이 달라 별도), 월 중 취득·상실에 따른 일할 계산과 사업주별 합산 부과,
+  육아휴직급여·육아기 근로시간 단축급여(노무제공자 미적용), 소득감소의 두 번째 기준(전년도 월평균보다
+  30% 이상 적은 달 5개월 이상), 단기노무제공자의 '다른 사업 수급제한 이직 시 90일 이상 종사' 요건,
+  실업인정기간 중 소득 감액, 외국인 체류자격(F-2·F-5·F-6) 판단은 계산에 넣지 않았습니다. 2027년
+  기준보수·필요경비율·보험료 상한 고시는 2026-12-19 기준 공표 전이라 2026년 값만 계산합니다.
+  실제 가입·보험료·급여는 근로복지공단과 관할 고용센터의 결정을 따릅니다.</p>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>노무제공자 고용보험료는 얼마인가요?</summary><div class="a"><p>월 보수액에 <strong>1.6%</strong>를 곱하고 노무제공자와 사업주가 <strong>각 0.8%</strong>씩 나눠 냅니다. 월 보수액은 사업소득·기타소득에서 비과세소득과 <strong>직종별 필요경비</strong>(고시 제2026-46호)를 뺀 금액입니다. 월 보수액이 80만원 이상 133만원 미만이면 기준보수 <strong>133만원</strong>으로 부과해 월 보험료 21,280원(노무제공자 10,640원·사업주 10,640원)이 됩니다. 예를 들어 대리운전 월 총수입 500만원이면 보수 339만원(경비 32.2% 공제) × 1.6% = 54,240원, 노무제공자 부담은 27,120원입니다.</p></div></details><details><summary>월 보수액 80만원 기준은 필요경비를 빼기 전인가요?</summary><div class="a"><p><strong>필요경비를 뺀 뒤</strong>입니다. 예술인의 가입 기준(경비 공제 전 월평균소득 50만원)과 달리, 노무제공자는 총수입에서 비과세소득과 직종별 필요경비를 뺀 월 보수액이 80만원 이상이어야 그 사업에서 가입됩니다(시행령 제104조의11②). 대리운전(32.2%)은 월 총수입이 약 118만원을 넘어야 월 보수액 80만원을 넘습니다. 둘 이상 계약의 월 보수액을 합산해 80만원 이상이 되면 본인 신청으로 가입할 수 있습니다.</p></div></details><details><summary>단기노무제공자도 기준보수 133만원을 적용하나요?</summary><div class="a"><p>아니요. 계약기간이 1개월 미만인 단기노무제공자는 소득 기준 없이 가입하고 기준보수(133만원)를 적용하지 않습니다(고용산재보험료징수법 시행령 제3조①2호). 소득확정 곤란 직종은 노무제공일수 × (고시 월 보수액 ÷ 30)으로 일할 계산합니다. 다만 실무상 단기노무제공자로 신고하는 직종은 방문강사·방과후강사·퀵서비스·대리운전·SW기술자·관광통역안내사·건설기계조종사·골프장캐디 등으로 제한됩니다.</p></div></details><details><summary>소득확정이 어려운 직종은 어떻게 계산하나요?</summary><div class="a"><p>건설기계 조종사(월 2,813,000원), 화물차주 일부(4,310,000원·3,150,000원·4,830,000원), 골프장 캐디(2,699,994원)는 실제 소득 대신 고시 월 보수액이 보험료 기초가 됩니다(고시 제2026-47호). 같은 직종에서 둘 이상 사업주와 계약하면 사업주 수로 나누고, 단기노무제공자는 노무제공일수로 일할 계산하며, 이 금액은 구직급여 기초일액으로도 쓰입니다.</p></div></details><details><summary>노무제공자 실업급여는 180일이 아니라 12개월이라고요?</summary><div class="a"><p>맞습니다. 이직일 전 24개월 동안 피보험단위기간이 <strong>12개월 이상</strong>이어야 하고, 그중 <strong>노무제공자로 3개월 이상</strong> 가입을 유지해야 합니다(고용보험법 제77조의8①). 근로자·예술인·노무제공자로 섞여 일했다면 노무제공자 월÷12 + 근로자 일÷180 + 예술인 월÷9가 1 이상인지로 봅니다. 1일 구직급여는 기초일액의 60%로, 상한 68,100원·하한 26,600원입니다.</p></div></details><details><summary>계약을 그만뒀는데 소득이 줄어서 그만뒀습니다. 실업급여를 받을 수 있나요?</summary><div class="a"><p>이직일이 속한 달의 직전 3개월 최종계약 소득이 전년도 같은 기간보다 <strong>30% 이상 감소</strong>했다면 정당한 이직 사유로 인정됩니다(시행령 제104조의15①). 이 경우 대기기간이 일반 7일이 아니라 감소율에 따라 <strong>30% 이상 50% 미만은 4주, 50% 이상은 2주</strong>가 됩니다. 본인이 그냥 그만둔 경우에는 수급 제한 사유에 해당합니다.</p></div></details><details><summary>단기노무제공자는 한 달에 10일만 일했는데 실업급여 기간은 어떻게 계산하나요?</summary><div class="a"><p>단기노무제공자는 월별 노무제공일이 11일 이상이면 1개월, 10일 이하이면 그 달의 노무제공일을 모두 합쳐 22일로 나눈 값을 피보험기간으로 봅니다(시행령 제104조의15⑥). 예를 들어 10일·10일·5일이면 (10+10+5) ÷ 22 = 1.14개월입니다. 수급 자격을 인정받으려면 인정신청일 전 1개월 노무제공일이 10일 미만이거나 14일간 연속 노무제공내역이 없어야 합니다.</p></div></details><details><summary>노무제공자 출산전후급여는 얼마까지 받을 수 있나요?</summary><div class="a"><p>출산일 직전 1년(상실 중이면 18개월)의 월평균보수 100%를 출산 전후 90일(미숙아 100일·다태아 120일) 동안 지급합니다. 2026년 상한은 매 30일 <strong>220만원</strong>(90일 660만원·다태아 120일 880만원), 하한은 매 30일 <strong>80만원</strong>(90일 240만원)입니다(고시 제2025-126호). 출산일 현재 가입 중이면 출산 전까지 3개월, 상실 중이면 18개월 중 3개월 이상의 노무제공자 피보험단위기간이 있어야 하고 출산일부터 12개월 이내에 신청해야 합니다.</p></div></details><details><summary>보험료 계산 결과가 실제 고지서와 다릅니다.</summary><div class="a"><p>이 계산기는 2026년 고시와 법령으로 계산한 참고값입니다. 실제로는 사업주(또는 노무제공플랫폼사업자)가 매월 신고한 월 보수액으로 보험료를 부과·정산하며, 월 중 취득·상실이 있으면 일할 계산합니다. 산재보험료와 사업장별 합산 부과, 2027년 이후 고시는 근로복지공단의 결정을 따릅니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="artist-insurance.html">예술인 고용보험 계산기</a></li><li><a href="unemployment.html">실업급여 계산기</a></li><li><a href="dual-job.html">겸직·두 사업장 고용보험 계산기</a></li><li><a href="insurance.html">4대보험료 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/법령/고용보험법" rel="nofollow noopener" target="_blank">고용보험법 (법률 제21699호, 시행 2026. 11. 27.) — 노무제공자 특례</a> — 제77조의6(적용·제외), 제77조의7(노무제공플랫폼사업자 특례), 제77조의8(구직급여 — 24개월 중 12개월, 노무제공자 3개월, 소득감소, 기초일액, 60%, 대기기간), 제77조의9(출산전후급여등), 제77조의10(준용)</li><li><a href="https://www.law.go.kr/법령/고용보험법시행령" rel="nofollow noopener" target="_blank">고용보험법 시행령 (대통령령 제36588호, 시행 2026. 9. 18.)</a> — 제104조의11(17개 직종·월 보수액 80만원·둘 이상 계약 합산), 제104조의12(피보험자격 신고·단기노무제공자), 제104조의15(소득감소 30%, 혼합이력 산정식, 상한 68,100원, 대기 4주/2주, 단기 11일/22일), 제104조의16(출산전후급여등 — 3개월, 90·100·120일, 유산·사산 10·30·60·90일)</li><li><a href="https://www.law.go.kr/법령/고용보험및산업재해보상보험의보험료징수등에관한법률" rel="nofollow noopener" target="_blank">고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 (법률 제21532호, 시행 2026. 10. 8.)</a> — 제48조의3(노무제공자의 고용보험 특례 — 월 보수액, 소득확정 곤란 직종 고시, 보험료 상한)</li><li><a href="https://www.law.go.kr/법령/고용보험및산업재해보상보험의보험료징수등에관한법률시행령" rel="nofollow noopener" target="_blank">고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행령 (대통령령 제35935호)</a> — 제3조①2호(기준보수 적용 제외 — 단기노무제공자·소득합산 노무제공자), 제56조의6(요율 1천분의 16, 노무제공자·사업주 각 2분의 1, 상한)</li><li><a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000280688" rel="nofollow noopener" target="_blank">노무제공자의 기준보수 및 보수액에서 제외하는 필요경비 고시 (고용노동부고시 제2026-46호, 2026. 7. 1. 시행)</a> — 기준보수 월 1,330,000원, 15개 직종별 필요경비 공제율(보험설계사 28.5% ~ 어린이통학버스 24.5%), 유효기간 2027. 6. 30.</li><li><a href="https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000280690" rel="nofollow noopener" target="_blank">소득확정이 어려운 직종의 노무제공자에 대한 고용보험료 산정의 기초가 되는 보수액 및 기초일액 고시 (고용노동부고시 제2026-47호, 2026. 7. 1. 시행)</a> — 건설기계 2,813,000원(93,766원), 화물차주 4,310,000원(143,666원)·3,150,000원(105,000원)·4,830,000원(161,000원), 골프장 캐디 2,699,994원(89,999원). 단기 일할·사업주 수 배분</li><li><a href="https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EC%98%88%EC%88%A0%EC%9D%B8%EB%B0%8F%EB%85%B8%EB%AC%B4%EC%A0%9C%EA%B3%B5%EC%9E%90%EC%97%90%EB%8C%80%ED%95%9C%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%A3%8C%EC%9D%98%EC%83%81%ED%95%9C%EC%95%A1%EA%B3%A0%EC%8B%9C" rel="nofollow noopener" target="_blank">예술인 및 노무제공자에 대한 고용보험료의 상한액 고시 (고용노동부고시 제2025-118호, 2026. 1. 1. 시행)</a> — 노무제공자 월 649,160원·연 7,789,920원</li><li><a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271638" rel="nofollow noopener" target="_blank">노무제공자 출산전후급여등 상한액 및 하한액 고시 (고용노동부고시 제2025-126호, 2026. 1. 1. 시행)</a> — 상한 매 30일 220만원(90일 660만원·미숙아 100일 7,333,330원·다태아 120일 880만원), 하한 매 30일 80만원(90일 240만원·미숙아 100일 2,666,660원·다태아 120일 320만원)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=161553597" rel="nofollow noopener" target="_blank">노무제공자의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시 (고용노동부고시 제2025-128호, 2026. 1. 1. 시행)</a> — 노무제공 소득 매 30일 월평균보수 × 15/40(1,333,340원 미만 50만원, 400만원 초과 150만원), 자영업 소득 150만원</li><li><a href="https://ildaum.com/files/2026-%EA%B3%A0%EC%9A%A9%EC%82%B0%EC%9E%AC%EB%B3%B4%ED%97%98-%EC%8B%A4%EB%AC%B4%ED%8E%B8%EB%9E%8C.pdf" rel="nofollow noopener" target="_blank">근로복지공단 — 2026년 산재·고용보험 가입 및 부과업무 실무편람</a> — 노무제공자 월 보수액·기준보수 133만원·필요경비, 소득확정 곤란 직종 고시 월 보수액, 단기노무제공자 신고 직종</li></ul><p class="updated">기준 확인일 2026-12-19. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-19
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/platform.js"></script>
+<script>
+(function () {
+  var F = 'f-platform';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function row(cells) {
+    return '<tr>' + cells.map(function (c) { return '<td>' + c + '</td>'; }).join('') + '</tr>';
+  }
+  function read() {
+    return {
+      job: App.val(F, 'job') || 'driving',
+      income: App.nval(F, 'income'),
+      otherIncome: App.nval(F, 'otherIncome'),
+      taxFree: App.nval(F, 'taxFree'),
+      income2: App.nval(F, 'income2'),
+      multi: App.checked(F, 'multi'),
+      short: App.checked(F, 'short'),
+      employers: App.nval(F, 'employers'),
+      days: App.nval(F, 'days'),
+      age65: App.checked(F, 'age65'),
+      under15: App.checked(F, 'under15'),
+      laborMonths: App.nval(F, 'laborMonths'),
+      shortFullMonths: App.nval(F, 'shortFullMonths'),
+      shortRestDays: App.nval(F, 'shortRestDays'),
+      workerDays: App.nval(F, 'workerDays'),
+      artistMonths: App.nval(F, 'artistMonths'),
+      leaveReason: App.val(F, 'leaveReason') || 'contract_end',
+      income3: App.nval(F, 'income3'),
+      incomePrev: App.nval(F, 'incomePrev'),
+      shortFinal: App.checked(F, 'shortFinal'),
+      shortRecentDays: App.nval(F, 'shortRecentDays'),
+      shortConsecutive14: App.checked(F, 'shortConsecutive14'),
+      annualPay: App.nval(F, 'annualPay'),
+      payDays: App.nval(F, 'payDays'),
+      senior: App.checked(F, 'senior'),
+      birthStatus: App.val(F, 'birthStatus') || 'insured',
+      birthMonths: App.nval(F, 'birthMonths'),
+      birthType: App.val(F, 'birthType') || 'single',
+      birthPay: App.nval(F, 'birthPay'),
+      birthDate: App.val(F, 'birthDate'),
+      birthNoWork: App.checked(F, 'birthNoWork'),
+      birthOnTime: App.checked(F, 'birthOnTime')
+    };
+  }
+  function run() {
+    var o = read();
+    var r = CalcPlatform.compute(o);
+    var ins = r.insurance, un = r.unemployment, b = r.birth;
+    var isShort = ins.short;
+    var typeText = (isShort ? '단기노무제공자' : '일반 노무제공자') + (ins.multi ? ' · 둘 이상 계약 소득합산' : '');
+
+    var verdict = el('verdict');
+    if (ins.eligible) {
+      verdict.textContent = ins.jobName + ' · 고용보험 가입';
+      verdict.className = 'verdict ok';
+    } else {
+      verdict.textContent = ins.jobName + ' · 고용보험 적용 제외';
+      verdict.className = 'verdict no';
+    }
+
+    el('res-label').textContent = isShort ? '해당 월 고용보험료 (노무제공자 부담)' : '월 고용보험료 (노무제공자 부담)';
+    el('res-main').textContent = App.comma(ins.perSide);
+
+    if (ins.eligible) {
+      var cap = ins.fixed ?
+        ('고시 월 보수액 ' + App.won(ins.monthlyIncome) + ' → 월 보험료 ' + App.won(ins.monthlyBill)) :
+        ('월 보수액 ' + App.won(ins.monthlyIncome) + (ins.baseApplied ? ' → 기준보수 133만원 적용' : '') +
+         ' → 월 보험료 ' + App.won(ins.monthlyBill));
+      el('res-caption').textContent = cap + ' (노무제공자 ' + App.won(ins.perSide) + ' · 사업주 ' + App.won(ins.perSide) + ')';
+    } else {
+      el('res-caption').textContent = ins.reasons[0] || '고용보험 적용 대상이 아닙니다.';
+    }
+
+    var insRows = [];
+    insRows.push(['직종', ins.jobName]);
+    insRows.push(['가입 유형', typeText]);
+    if (ins.fixed) {
+      insRows.push(['적용 방식', '소득확정 곤란 직종 — 고시 월 보수액' + (isShort ? ' × 노무제공일수÷30' : '') + (ins.employers > 1 ? ' ÷ 사업주 수 ' + ins.employers : '')]);
+      insRows.push(['고시 월 보수액', App.won(ins.monthlyIncome)]);
+    } else {
+      insRows.push(['총수입 (사업 + 기타 − 비과세)', App.won(ins.gross)]);
+      insRows.push(['필요경비 (' + (ins.rate * 100).toFixed(1) + '%)', '−' + App.won(ins.expense)]);
+      if (ins.multi) insRows.push(['두 번째 계약 월 보수액', App.won(ins.pay2)]);
+      insRows.push(['월 보수액', App.won(ins.monthlyIncome)]);
+    }
+    insRows.push(['기준보수(월 133만원) 적용', ins.baseApplied ? '적용 — 1,330,000원' : '미적용']);
+    insRows.push(['보험료 산정 기준 보수', ins.eligible ? App.won(ins.capApplied ? ins.billPay : ins.appliedPay) : '—']);
+    insRows.push(['보험료율', '1.6% (노무제공자 0.8% + 사업주 0.8%)']);
+    insRows.push(['월 보험료 (부과)', ins.eligible ? App.won(ins.monthlyBill) : '—']);
+    insRows.push(['연 보험료 (부과, 12개월)', ins.eligible ? App.won(ins.monthlyBill * 12) : '—']);
+    insRows.push(['노무제공자 부담 (0.8%)', ins.eligible ? App.won(ins.perSide) : '—']);
+    insRows.push(['사업주 부담 (0.8%)', ins.eligible ? App.won(ins.perSide) : '—']);
+    insRows.push(['실제 납부 합계 (원 단위 절사)', ins.eligible ? App.won(ins.monthlyPayTotal) : '—']);
+    if (ins.capApplied) insRows.push(['상한 적용', '예 — 부과 상한 649,160원 (노무제공자 324,580원)']);
+    el('ins-table').innerHTML = '<table><caption>보험료 산정 — ' + esc(ins.jobName) + '</caption>' +
+      '<thead><tr><th>항목</th><th class="num">금액 · 값</th></tr></thead><tbody>' +
+      insRows.map(function (x) { return row([esc(x[0]), esc(x[1])]); }).join('') + '</tbody></table>';
+
+    var rows = [
+      { k: '가입 판정', v: ins.eligible ? '가입 대상' : '적용 제외', cls: ins.eligible ? 'plus' : 'minus' },
+      { k: '월 보험료 합계', v: App.won(ins.monthlyPayTotal) },
+      { k: '노무제공자 부담', v: App.won(ins.perSide), cls: 'sum' },
+      { k: '사업주 부담', v: App.won(ins.perSide) },
+      { k: '연간 노무제공자 부담(12개월)', v: App.won(ins.annualSide) },
+      { k: '연간 보험료 합계(12개월)', v: App.won(ins.annualTotal) },
+      { k: '1일 구직급여', v: un.eligible ? App.won(un.daily) + ' (' + un.applied + ')' : '수급 불가', cls: un.eligible ? 'plus' : 'minus' },
+      { k: '소정급여일수', v: un.eligible ? un.days + '일' : '—' },
+      { k: '구직급여 총액', v: un.eligible ? App.won(un.total) : '—', cls: un.eligible ? 'plus' : '' },
+      { k: '대기기간', v: un.waitingDays + '일' },
+      { k: '출산전후급여 총액 (' + b.days + '일)', v: b.eligible ? App.won(b.amount) : '지급 요건 미충족', cls: b.eligible ? 'plus' : 'minus' }
+    ];
+    App.rows('res-rows', rows);
+
+    el('un-table').innerHTML = '<table><caption>구직급여 — 2026년 기준</caption>' +
+      '<thead><tr><th>항목</th><th class="num">값</th></tr></thead><tbody>' +
+      row(['노무제공자 피보험단위기간 환산', un.laborMonths.toFixed(2) + '개월' +
+        (un.shortRestDays > 0 ? ' (일반 ' + (un.generalMonths).toFixed(2) + ' + 단기 11일 이상 ' + (un.shortFullMonths).toFixed(2) + ' + ' + un.shortRestDays + '일÷22)' : '')]) +
+      row(['12개월 환산 (노무/12 + 근로자/180 + 예술인/9)', un.weighted.toFixed(2) + (un.meets12 ? ' — 충족' : ' — 미달')]) +
+      row(['노무제공자 3개월 요건', un.meets3 ? '충족' : '미달']) +
+      (un.fixed
+        ? row(['기초일액 (소득확정 곤란 직종 고시)', App.won(un.baseDaily) + ' — 고시 제2026-47호'])
+        : row(['이직 전 1년 보수총액 ÷ 산정일수', App.won(un.baseRaw) + ' (' + App.won(un.annualPay) + ' ÷ ' + un.payDays + '일)'])) +
+      row(['기초일액' + ((un.baseFloorApplies && un.baseDaily > un.baseRaw + 0.01) ? ' (일단위 기준보수 하한 적용)' : ''), App.won(un.baseDaily)]) +
+      row(['1일 구직급여 (60%)', un.eligible ? App.won(un.daily) + ' (' + un.applied + ')' : '—']) +
+      row(['상한 / 하한', App.won(un.capDaily) + ' / ' + App.won(un.floorDaily)]) +
+      row(['소정급여일수', un.eligible ? un.days + '일' : '—']) +
+      row(['대기기간', un.waitingDays + '일 (' + (un.reason === 'income_drop' ? '소득감소 이직 ' + (un.waitingDays === 14 ? '2주' : '4주') : '원칙 7일') + ')']) +
+      row(['구직급여 총액', un.eligible ? App.won(un.total) : '—']) +
+      '</tbody></table>';
+
+    el('check-table').innerHTML = '<table><caption>구직급여 요건 체크</caption>' +
+      '<thead><tr><th>요건</th><th>내용</th><th>판정</th></tr></thead><tbody>' +
+      un.checks.map(function (c) {
+        return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' +
+          (c.ok ? '충족' : '확인 필요') + '</strong></td></tr>';
+      }).join('') + '</tbody></table>';
+
+    var bRows = [];
+    bRows.push(['구분', b.birthTypeName]);
+    bRows.push(['지급기간', b.days + '일']);
+    bRows.push(['출산일 현재 신분', b.statusName]);
+    bRows.push(['피보험단위기간', b.birthMonths + '개월 — ' + (b.monthsOk ? '3개월 이상 충족' : '3개월 미달')]);
+    bRows.push(['월평균보수', App.won(b.birthPay)]);
+    bRows.push(['적용 월액 (상한 220만·하한 80만)', App.won(b.appliedMonthly) + (b.clampType === 'upper' ? ' (상한 적용)' : (b.clampType === 'lower' ? ' (하한 적용)' : ''))]);
+    bRows.push(['예상 지급액', b.eligible ? App.won(b.amount) : '지급 요건 미충족']);
+    bRows.push(['노무제공 소득 허용액 (매 30일)', App.won(b.incomeLimit) + ' 미만']);
+    bRows.push(['자영업 소득 허용액 (매 30일)', App.won(b.selfLimit) + ' 미만']);
+    bRows.push(['신청 기한', b.deadline ? b.deadline + '까지 (출산일부터 12개월)' : '출산일부터 12개월 이내']);
+    el('birth-table').innerHTML = '<table><caption>출산전후급여 — 고시 제2025-126호</caption>' +
+      '<thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>' +
+      bRows.map(function (x) { return row([esc(x[0]), esc(x[1])]); }).join('') + '</tbody></table>';
+
+    var html = '';
+    var warn = [];
+    ins.reasons.forEach(function (x) { warn.push('<li>' + esc(x) + '</li>'); });
+    un.reasons.forEach(function (x) { warn.push('<li>' + esc(x) + '</li>'); });
+    b.reasons.forEach(function (x) { warn.push('<li>' + esc(x) + '</li>'); });
+    if (warn.length) {
+      html += '<div class="note warn"><strong>확인할 점</strong><ul>' + warn.join('') + '</ul></div>';
+    }
+    if (ins.notes.length || r.warnings.length) {
+      html += '<div class="note"><strong>알아 둘 점</strong><br>' +
+        ins.notes.map(esc).join('<br>') +
+        (r.warnings.length ? (ins.notes.length ? '<br>' : '') + r.warnings.map(function (w) { return esc(w.label + ' — ' + w.detail); }).join('<br>') : '') +
+        '</div>';
+    }
+    html += '<div class="note">이 결과는 공개된 법령·고시로 계산한 참고값입니다. 실제 가입·보험료·급여는 근로복지공단과 관할 고용센터의 결정을 따릅니다.</div>';
+    el('reason-box').innerHTML = html;
+
+    window.__lastResult = '노무제공자 고용보험 · ' + ins.jobName +
+      ' · ' + (ins.eligible ? '가입' : '적용 제외') +
+      ' · 노무제공자 부담 ' + App.won(ins.perSide) +
+      ' · 1일 구직급여 ' + (un.eligible ? App.won(un.daily) : '수급 불가') +
+      ' · 출산전후급여 ' + (b.eligible ? App.won(b.amount) : '미충족') + ' · 바로계산';
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '노무제공자 고용보험 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
