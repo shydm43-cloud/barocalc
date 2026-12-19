@@ -85,13 +85,15 @@
   }
 
   // 근로소득세액공제 (소득세법 §59) + 총급여별 한도
+  // §59② 3호: 7천만원 초과 1억 2천만원 이하 = 66만원 - (총급여-7천만원)×1/2 (최소 50만원)
+  // §59② 4호: 1억 2천만원 초과 = 50만원 - (총급여-1억 2천만원)×1/2 (최소 20만원)
   function earnedTaxCredit(tax, total) {
     var raw = tax <= 1300000 ? tax * 0.55 : 715000 + (tax - 1300000) * 0.3;
     var cap;
     if (total <= 33000000) cap = 740000;
     else if (total <= 70000000) cap = Math.max(660000, 740000 - (total - 33000000) * 0.008);
-    else if (total <= 120000000) cap = Math.max(500000, 660000 - (total - 70000000) * 0.005);
-    else cap = Math.max(200000, 500000 - (total - 120000000) * 0.005);
+    else if (total <= 120000000) cap = Math.max(500000, 660000 - (total - 70000000) * 0.5);
+    else cap = Math.max(200000, 500000 - (total - 120000000) * 0.5);
     return Math.max(0, Math.min(raw, cap));
   }
 
