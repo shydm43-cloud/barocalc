@@ -448,7 +448,7 @@
         var drop = (avg - cur) / avg;
         res.dropRate = drop;
         if (drop < RULES.hardshipDrop - 1e-9) {
-          res.reasons.push('총수입금액 감소율이 ' + (Math.round(drop * 1000000) / 10000) + '%로 20%에 못 미칩니다(시행령 제80조의3⑤).');
+          res.reasons.push('총수입금액 감소율이 ' + (Math.floor(drop * 1000000) / 10000) + '%로 20%에 못 미칩니다(시행령 제80조의3⑤).');
         }
       }
       res.ok = res.reasons.length === 0;
