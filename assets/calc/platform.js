@@ -314,14 +314,16 @@
 
     var annualPay = num(o.annualPay);
     var payDays = Math.max(1, num(o.payDays));
-    var baseRaw, baseDaily, baseFloorApplies;
+    var baseRaw, baseDaily, baseFloorApplies, floorApplied;
     if (fixed) {
       baseRaw = job.baseDaily;
       baseDaily = job.baseDaily;
       baseFloorApplies = false;
+      floorApplied = false;
     } else {
       baseRaw = annualPay / payDays;
       baseFloorApplies = !o.short && !o.multi;
+      floorApplied = baseFloorApplies && baseRaw < RULES.baseDaily - 1e-9;
       baseDaily = baseFloorApplies ? Math.max(baseRaw, RULES.baseDaily) : baseRaw;
     }
     var rawDaily = baseDaily * 0.6;
@@ -330,7 +332,7 @@
     var lowClamp = baseFloorApplies ? RULES.uiFloorDaily : 0;
     var daily = Math.floor(clamp(rawDaily, lowClamp, RULES.uiCapDaily) + 1e-9);
     var applied = rawDaily >= RULES.uiCapDaily - 1e-9 ? '상한'
-      : ((baseFloorApplies && baseDaily > RULES.baseDaily - 1e-9) ? '하한' : '기초일액 60%');
+      : (floorApplied ? '하한' : '기초일액 60%');
 
     var senior = !!o.senior;
     var days = benefitDays(monthsAll, senior);
@@ -415,6 +417,7 @@
       payDays: payDays,
       baseRaw: baseRaw,
       baseFloorApplies: baseFloorApplies,
+      floorApplied: floorApplied,
       baseFloor: RULES.baseDaily,
       baseDaily: baseDaily,
       rawDaily: rawDaily,
