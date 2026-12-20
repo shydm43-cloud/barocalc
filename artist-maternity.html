@@ -366,7 +366,7 @@
     }));
 
     var ck = r.compareKinds;
-    var khead = ['구분', ck.map(function (x) { return x.name + (x.selected ? ' (선택)' : ''); })];
+    var khead = ['구분'].concat(ck.map(function (x) { return x.name + (x.selected ? ' (선택)' : ''); }));
     function krow(label, fn) {
       return row([esc(label)].concat(ck.map(function (x) { return fn(x); })));
     }
