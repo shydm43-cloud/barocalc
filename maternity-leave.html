@@ -487,7 +487,7 @@
     if (r.unpaidDays > 0) out.push({ k: '무급 일수', v: r.unpaidDays + '일' });
     out.push({ k: '고용보험 지급 일수', v: r.insurancePay > 0 ? (r.govDays + '일') : '0일 (지급 대상 아님)' });
     if (r.floorApplied) {
-      out.push({ k: '최저임금 하한 보정', v: r.year + '년 최저임금 ' + won(r.minHourly) + ' 기준 → 월 ' + won(r.floorMonthly) + '로 보정' });
+      out.push({ k: '최저임금 하한 보정', v: r.year + '년 최저임금 ' + won(r.minHourly) + ' → 월 ' + won(r.floorMonthly) + ' 기준으로 보정' });
     }
     out.push({ k: '피보험 단위기간 180일', v: r.insured180 ? '충족' : '미충족 — 고용보험 급여 없음' });
     out.push({ k: '신청 기간', v: esc(lp.applyFrom) + ' ~ ' + esc(lp.applyTo) +
