@@ -430,7 +430,7 @@
     out.push({ k: '근속기간', v: esc(svc.label + ' (총 ' + App.comma(svc.totalDays) + '일)') });
     out.push({ k: '발생 연차', v: esc(ent.days + '일' + (ent.override ? ' (직접 입력)' :
       (ent.under1Year ? ' (1년 미만 — 1개월 개근 1일)' :
-        (ent.attendance80 ? (' (15일' + (ent.addedDays > 0 ? ' + 가산 ' + ent.addedDays + '일' : '') + ')') : ' (출근율 80% 미만 — 1개월 개근 1일)')))) });
+        (ent.attendance80 ? (ent.addedDays > 0 ? ' (15일 + 가산 ' + ent.addedDays + '일)' : '') : ' (출근율 80% 미만 — 1개월 개근 1일)')))) });
     out.push({ k: '사용한 연차', v: esc(App.comma(r.usedDays) + '일') });
     out.push({ k: '미사용 연차', v: esc(App.comma(r.unusedDays) + '일'), cls: 'sum' });
     out.push({ k: '월 통상임금', v: esc(App.won(Math.round(w.monthlyTotal)) + (w.includeBonus && w.annualBonus > 0 ? ' (기본급·고정수당 ' + App.won(w.monthlyWage) + ' + 상여 ÷12 ' + App.won(Math.round(w.bonusMonthly)) + ')' : '')) });
