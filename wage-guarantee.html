@@ -57,6 +57,12 @@
     <p class="lead">간이대지급금(퇴직자·재직자)과 도산대지급금을 한 화면에서 계산합니다. 도산 사유일이 2026. 8. 20. 이후면 최종 6개월분, 그 전이면 최종 3개월분을 적용하고, 퇴직 당시 만 나이별 월 상한·700만원 한도·청구 기한을 함께 판정합니다.</p>
   </div>
   
+<style>
+@media (max-width: 720px) {
+  #result .row { flex-wrap: wrap; gap: 2px 12px; }
+  #result .row .v { white-space: normal; text-align: right; overflow-wrap: anywhere; }
+}
+</style>
 <div class="calc" id="calc">
   <h2>내 조건으로 계산</h2>
   <p class="hint">유형을 고르고 체불 내역과 날짜를 넣으면 상한·기한·요건을 판정하고 예상 대지급금과 남는 체불액을
