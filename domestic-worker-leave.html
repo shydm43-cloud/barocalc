@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가사근로자 유급휴일·연차유급휴가 계산기 — 주휴일·공휴일 1일 수당, 연차 15~25일 (2026년 최저임금 10,320원)</title>
+<meta name="description" content="가사근로자의 고용개선 등에 관한 법률 시행령 별표 1 산식으로 가사근로자의 유급휴일 1일 수당과 연차유급휴가 일수·시간·미사용 수당을 계산합니다. 4주 주 평균 실제 근로시간, 주 15시간 미만 적용 제외, 80% 출근 15일·3년 이상 가산 25일 한도, 1시간 미만 올림, 2026년 최저임금 10,320원 미만 경고.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/domestic-worker-leave.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="가사근로자 유급휴일·연차유급휴가 계산기 — 주휴일·공휴일 1일 수당, 연차 15~25일 (2026년 최저임금 10,320원)">
+<meta property="og:description" content="가사근로자의 고용개선 등에 관한 법률 시행령 별표 1 산식으로 가사근로자의 유급휴일 1일 수당과 연차유급휴가 일수·시간·미사용 수당을 계산합니다. 4주 주 평균 실제 근로시간, 주 15시간 미만 적용 제외, 80% 출근 15일·3년 이상 가산 25일 한도, 1시간 미만 올림, 2026년 최저임금 10,320원 미만 경고.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/domestic-worker-leave.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="가사근로자 유급휴일·연차유급휴가 계산기 — 주휴일·공휴일 1일 수당, 연차 15~25일 (2026년 최저임금 10,320원)">
+<meta name="twitter:description" content="가사근로자의 고용개선 등에 관한 법률 시행령 별표 1 산식으로 가사근로자의 유급휴일 1일 수당과 연차유급휴가 일수·시간·미사용 수당을 계산합니다. 4주 주 평균 실제 근로시간, 주 15시간 미만 적용 제외, 80% 출근 15일·3년 이상 가산 25일 한도, 1시간 미만 올림, 2026년 최저임금 10,320원 미만 경고.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/domestic-worker-leave.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/domestic-worker-leave.html", "name": "가사근로자 유급휴일·연차유급휴가 계산기 — 주휴일·공휴일 1일 수당, 연차 15~25일 (2026년 최저임금 10,320원)", "description": "가사근로자의 고용개선 등에 관한 법률 시행령 별표 1 산식으로 가사근로자의 유급휴일 1일 수당과 연차유급휴가 일수·시간·미사용 수당을 계산합니다. 4주 주 평균 실제 근로시간, 주 15시간 미만 적용 제외, 80% 출근 15일·3년 이상 가산 25일 한도, 1시간 미만 올림, 2026년 최저임금 10,320원 미만 경고.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-23"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "가사근로자도 주휴수당·연차수당을 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 가사근로자의 고용개선 등에 관한 법률 제16조는 가사서비스 제공기관의 사용자가 근로기준법 제55조·제60조에 준하는 수준의 유급휴일과 연차유급휴가를 주도록 정하고, 시행령 제7조·[별표 1]이 구체적인 시간 수 산식과 임금 산정기준을 정합니다. 1주간 최소근로시간이 15시간 미만이면 이 유급휴일·연차유급휴가가 적용되지 않습니다(법 제15조②)."}}, {"@type": "Question", "name": "개인적으로 직접 고용한 가사도우미도 해당되나요?", "acceptedAnswer": {"@type": "Answer", "text": "가사근로자법은 가사서비스 제공기관(법 제7조 인증기관)과 근로계약을 체결한 가사근로자가 대상입니다. 가정에서 개인적으로 직접 고용한 가사사용인은 이 법의 적용 대상이 아니고 근로기준법상 가사사용인(제11조)으로 다뤄집니다."}}, {"@type": "Question", "name": "유급휴일 1일 수당은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "(4주간(4주 미만이면 그 기간) 주 평균 실제 근로시간 × 8시간) ÷ 40시간으로 시간 수를 구한 뒤 시간급 임금을 곱합니다(별표 1 제1호라목·마목). 예를 들어 주 평균 20시간이면 20 × 8 ÷ 40 = 4시간이고, 시급이 10,320원이면 4시간 × 10,320원 = 41,280원입니다. 산정한 시간 수가 1시간 미만이면 1시간으로 올립니다."}}, {"@type": "Question", "name": "‘1시간 미만은 1시간으로 올림’이 정확히 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 1 문구는 산정한 시간 수가 1시간 미만인 경우 1시간으로 올림한다고 되어 있습니다. 고용노동부 「가사서비스 제공기관 노무관리 가이드북」·「가사근로자법 매뉴얼」 예시는 19시간 ÷ 40 × 8 = 3.8시간을 4시간으로, 1일 × 19.9시간 ÷ 40 × 8 = 3.98시간을 4시간으로 계산합니다. 이 계산기는 예시처럼 계산 결과를 시간 단위로 올림하고 올림 전 시간·금액도 함께 보여 줍니다."}}, {"@type": "Question", "name": "1년 미만이거나 1년간 80% 미만 출근하면 연차는 며칠인가요?", "acceptedAnswer": {"@type": "Answer", "text": "계속 근로 기간이 1년 미만이거나 1년간 실제 근로한 시간이 연간 제공대상시간의 80% 미만인 경우, 1개월간 제공대상시간을 실제 근로한 달마다 1일의 유급휴가를 줍니다(별표 1 제2호나목). 시간 수는 그 1개월간 실제 근로시간을 해당 기간의 주 수로 나눈 주 평균으로 계산합니다."}}, {"@type": "Question", "name": "3년 이상 근속하면 연차가 어떻게 늘어나나요?", "acceptedAnswer": {"@type": "Answer", "text": "3년 이상 계속 근로한 가사근로자에게는 15일에 최초 1년을 초과하는 계속 근로 연수 매 2년마다 1일을 가산합니다. 총 일수는 25일이 한도입니다(별표 1 제2호다목). 3년 16일, 5년 17일, 10년 19일, 20년 24일, 21년 이상 25일이 됩니다."}}, {"@type": "Question", "name": "공휴일·대체공휴일·노동절도 유급휴일인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 「관공서의 공휴일에 관한 규정」 제2조 각 호(제1호 일요일은 제외)의 공휴일과 같은 영 제3조의 대체공휴일을 유급휴일로 보장해야 합니다. 다만 근로자대표와 서면으로 합의한 경우 특정한 근로일로 대체할 수 있습니다(별표 1 제1호다목). 노동절(5월 1일)은 노동절 제정에 관한 법률상 유급휴일이고, 2026. 5. 1. 시행 관공서 공휴일 규정 개정으로 제2조제6호에 추가됐습니다."}}, {"@type": "Question", "name": "최저임금은 얼마이고 언제 바뀌나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 적용 최저임금은 시간급 10,320원(고용노동부고시 제2025-47호, 2026. 1. 1.~12. 31.), 2027년은 시간급 10,700원(고용노동부고시 제2026-60호, 2027. 1. 1.~12. 31.)입니다. 가사근로자에게도 최저임금법이 적용됩니다(가사근로자법 제6조①). 계산기에 시급을 넣으면 미만 여부를 경고로 표시합니다."}}, {"@type": "Question", "name": "2027년 6월 10일 시행 예정 개정으로 달라지는 점이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "근로기준법 일부개정(법률 제21784호, 2027. 6. 10. 시행)에 따라 가사근로자법 제6조제2항이 인용하는 조문이 ‘제4항부터 제6항까지’로 정비됩니다. 근로기준법 제60조 제5항(연차 분할 청구) 등이 신설된 데 맞춘 인용 정비로, 가사근로자의 유급휴일·연차 일수와 시간 수 산식 자체는 바뀌지 않습니다."}}, {"@type": "Question", "name": "이 계산기 결과가 실제 지급액과 다를 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 이 계산기는 입력한 시급·4주간 실제 근로시간·근속 연수·출근율로 [별표 1] 산식을 적용한 참고값입니다. 제공대상시간 산정, 근로계약상 최소근로시간, 공휴일 대체 서면 합의, 실제 시간급 임금 구성 등에 따라 달라질 수 있으므로 근로계약서와 관할 기관 안내를 함께 확인하세요."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "가사근로자 유급휴일·연차유급휴가 계산기", "url": "https://shydm43-cloud.github.io/barocalc/domestic-worker-leave.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-23", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "가사근로자 유급휴일·연차유급휴가 계산기", "item": "https://shydm43-cloud.github.io/barocalc/domestic-worker-leave.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html" aria-current="page">가사근로자휴가</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">가사근로자 유급휴일·연차유급휴가 계산기</span></div>
+    <span class="kicker">가사근로자법 시행령 제7조·별표 1 · 2026년 최저임금 10,320원</span>
+    <h1>가사근로자 유급휴일·연차유급휴가 계산기</h1>
+    <p class="lead">가사서비스 제공기관과 근로계약을 맺은 가사근로자에게도 유급휴일과 연차유급휴가가 있습니다. 시급과 4주간 실제 근로시간 합계를 넣으면 시행령 [별표 1] 산식으로 주휴일·공휴일 1일 수당(올림 전·후)과 연차유급휴가 일수·시간·미수령 수당을 한 번에 확인할 수 있습니다.</p>
+  </div>
+  
+<div class="calc" id="calc">
+  <h2>내 조건으로 가사근로자 유급휴일·연차 계산</h2>
+  <p class="hint">시급과 4주간 실제 근로시간 합계를 넣으면 주 평균 실제 근로시간과 유급휴일 1일 수당(올림 전·후), 연차유급휴가 일수·시간·미사용 수당을 시행령 별표 1 산식으로 계산합니다.</p>
+  <form id="f-dwl" autocomplete="off">
+    <h3 style="margin-top:4px">1. 시급과 근무시간</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="hourlyWage">시급 <span class="sub">2026년 최저임금 10,320원</span></label>
+        <div class="input-wrap"><input id="hourlyWage" name="hourlyWage" type="number" inputmode="numeric" min="0" step="10" value="10320"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="totalHours">4주간 실제 근로시간 합계 <span class="sub">주 20시간이면 80시간</span></label>
+        <div class="input-wrap"><input id="totalHours" name="totalHours" type="number" inputmode="decimal" min="0" step="1" value="80"><span class="unit">시간</span></div>
+      </div>
+      <div class="field">
+        <label for="weeks">산정 기간 <span class="sub">4주 미만 근로면 그 기간</span></label>
+        <select id="weeks" name="weeks">
+          <option value="4" selected>4주</option>
+          <option value="3">3주</option>
+          <option value="2">2주</option>
+          <option value="1">1주</option>
+        </select>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">2. 연차유급휴가 (근속·출근율)</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="years">계속 근로 기간 <span class="sub">3년 이상 매 2년 +1일</span></label>
+        <div class="input-wrap"><input id="years" name="years" type="number" inputmode="decimal" min="0" step="1" value="3"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="annualProvided">연간 제공대상시간 <span class="sub">1년간 고지된 가사서비스 제공시간</span></label>
+        <div class="input-wrap"><input id="annualProvided" name="annualProvided" type="number" inputmode="numeric" min="0" step="1" value="1040"><span class="unit">시간</span></div>
+      </div>
+      <div class="field">
+        <label for="annualActual">1년간 실제 근로시간 <span class="sub">제공대상시간의 80% 이상이면 15일</span></label>
+        <div class="input-wrap"><input id="annualActual" name="annualActual" type="number" inputmode="numeric" min="0" step="1" value="1040"><span class="unit">시간</span></div>
+      </div>
+      <div class="field">
+        <label for="monthsWorked">1개월 만근 월수 <span class="sub">1년 미만·80% 미만일 때 1개월 1일</span></label>
+        <div class="input-wrap"><input id="monthsWorked" name="monthsWorked" type="number" inputmode="numeric" min="0" max="12" step="1" value="6"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="unusedDays">미사용 연차일수 <span class="sub">부여 연차 중 쓰지 않은 일수</span></label>
+        <div class="input-wrap"><input id="unusedDays" name="unusedDays" type="number" inputmode="decimal" min="0" step="0.5" value="0"><span class="unit">일</span></div>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">유급휴일 1일 수당</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px">적용 요건 체크</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px">주 평균 근로시간별 비교 — 내 시급 기준</h3>
+    <div class="table-scroll" id="tbl-weekly"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>가사근로자에게도 유급휴일과 연차유급휴가가 있습니다</h2>
+  <p><strong>가사근로자</strong>는 가사서비스 제공기관의 사용자와 근로계약을 체결하고 이용자에게 가사서비스(청소·세탁·주방일·보호·양육 등)를
+  제공하는 사람입니다(가사근로자의 고용개선 등에 관한 법률 제2조제4호). 이 법은 2022년 6월 16일 시행됐고, 가사근로자법 제16조는
+  사용자가 근로기준법 제55조·제60조에 준하는 수준의 <strong>유급휴일과 연차유급휴가</strong>를 주도록 정합니다.</p>
+  <ul>
+    <li><strong>적용 대상</strong> — 가사서비스 제공기관(법 제7조 인증기관)과 근로계약을 맺은 가사근로자. 가정에서 개인적으로 직접 고용한
+      가사사용인은 가사근로자법 적용 대상이 아니고 근로기준법상 가사사용인(제11조)으로 다뤄집니다.</li>
+    <li><strong>최소근로시간 1주 15시간</strong> — 원칙은 15시간 이상이지만 가사근로자의 명시적인 의사가 있거나 경영상 불가피한 경우에는
+      15시간 미만으로 정할 수 있습니다(법 제15조①). <strong>1주간 최소근로시간이 15시간 미만이면 제16조(유급휴일·연차유급휴가)가 적용되지
+      않습니다</strong>(법 제15조②).</li>
+    <li><strong>최저임금법 적용</strong> — 가사근로자는 근로기준법·최저임금법 등이 적용되지 않는 가사사용인으로 보지 않습니다(법 제6조①).
+      2026년 최저임금은 시간급 <strong>10,320원</strong>, 2027년은 <strong>10,700원</strong>입니다.</li>
+    <li><strong>위반 시 벌칙</strong> — 유급휴일·연차유급휴가를 주지 않거나 청구한 시기에 주지 않으면 2년 이하의 징역 또는 2천만원 이하의
+      벌금입니다(법 제26조①).</li>
+  </ul>
+  <div class="note"><strong>제공대상시간이란?</strong> 사용자가 가사근로자에게 고지한 이용계약상 가사서비스 제공시간에서 근로계약에 명시된
+  근로조건(가사서비스 제공 가능 요일·날짜, 시간대 및 지역)에 맞지 않는 시간을 뺀 시간입니다(법 제11조제3항·제14조, 별표 1 제1호나목).</div>
+</section>
+
+<section>
+  <h2>유급휴일 — 주휴일·공휴일·대체공휴일·노동절</h2>
+  <p>시행령 제7조와 [별표 1] 제1호의 유급휴일 기준은 다음과 같습니다.</p>
+  <ol>
+    <li><strong>주휴일</strong> — 사용자는 가사근로자에게 <strong>1주일에 평균 1회 이상</strong>의 유급휴일을 보장해야 합니다.
+      제공대상시간을 <strong>1주간 실제 근로한</strong> 가사근로자에게 줍니다(별표 1 제1호가목·나목).</li>
+    <li><strong>공휴일·대체공휴일</strong> — 「관공서의 공휴일에 관한 규정」 제2조 각 호(제1호 일요일은 제외)의 공휴일과 같은 영 제3조의
+      대체공휴일을 유급휴일로 보장해야 합니다. 다만 <strong>근로자대표와 서면으로 합의</strong>한 경우 특정한 근로일로 대체할 수
+      있습니다(별표 1 제1호다목).</li>
+    <li><strong>노동절(5월 1일)</strong> — 「노동절 제정에 관한 법률」(법률 제21134호, 2025. 11. 11. 전부개정)이 5월 1일을 노동절로 하고
+      이 날을 근로기준법에 따른 유급휴일로 정합니다. 2026. 5. 1. 시행된 「공휴일에 관한 법률」 개정(법률 제21543호)과 「관공서의 공휴일에
+      관한 규정」 개정(대통령령 제36290호)으로 노동절이 관공서 공휴일 제2조제6호에도 들어갔습니다. 국경일 규정이 정비되면서 국경일
+      (국경일에 관한 법률 — 3·1절·제헌절·광복절·개천절·한글날)도 같은 규정 제2조제2호에 포함됩니다. 고용노동부는 노동절을
+      다른 날로 임의 대체할 수 없다고 안내합니다(2026. 4. 16. 보도자료).</li>
+  </ol>
+  <h3>유급휴일 1일 임금 계산식</h3>
+  <p>유급휴일에 지급하는 임금은 아래 계산식으로 산정한 <strong>시간 수</strong>에 <strong>시간급 임금</strong>을 곱한 일급 임금입니다.
+  산정한 시간 수가 <strong>1시간 미만이면 1시간으로 올림</strong>합니다(별표 1 제1호라목·마목).</p>
+  <div class="note"><strong>유급휴일 시간 수 = (4주간(4주 미만으로 근로하는 경우에는 그 기간) 주 평균 실제 근로시간 × 8시간) ÷ 40시간</strong><br>
+  예: 주 평균 실제 근로시간 20시간 → 20 × 8 ÷ 40 = 4시간 → 4시간 × 시간급 임금.</div>
+  <p>별표 1 문구는 “1시간 미만인 경우에는 1시간으로 올림”이라고 되어 있지만, 고용노동부 「가사서비스 제공기관 노무관리 가이드북」과
+  「가사근로자법 매뉴얼」의 예시는 아래처럼 <strong>계산 결과를 시간 단위로 올림</strong>(소수점 이하 올림)해서 계산합니다.
+  이 계산기도 예시와 같은 방식으로 올림하고, 올림 전 시간·금액을 함께 보여 줍니다.</p>
+  <div class="table-scroll"><table><caption>고용노동부 「가사근로자법 매뉴얼」(2022. 6.) 27쪽 예시 — 월~금 매일 4시간(주 20시간) 근로, 주휴일 일요일, 1년 미만 가사근로자가 7/30 공휴일에 쉰 경우.</caption><thead><tr><th>구분</th><th>계산</th><th class="num">수당 (시급 10,320원)</th></tr></thead><tbody><tr><td>주휴일 — 4주간 실제 근로 76시간(주 19시간)</td><td>19 × 8 ÷ 40 = 3.8시간 → <strong>4시간</strong></td><td class="num">41,280원</td></tr><tr><td>공휴일 — 4주간 실제 근로 80시간(주 20시간)</td><td>20 × 8 ÷ 40 = 4시간 → <strong>4시간</strong></td><td class="num">41,280원</td></tr><tr><td>연차 1일 — 1개월 실제 근로 88시간(주 19.9시간)</td><td>1일 × 19.9 × 8 ÷ 40 = 3.98시간 → <strong>4시간</strong></td><td class="num">41,280원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>연차유급휴가 — 15일, 3년 이상 가산(최대 25일), 1년 미만·80% 미만은 월 1일</h2>
+  <p>[별표 1] 제2호의 연차유급휴가 기준은 다음과 같습니다.</p>
+  <ol>
+    <li><strong>1년 이상 · 출근율 80% 이상</strong> — 1년간 실제 근로한 시간이 연간 제공대상시간의 <strong>80퍼센트 이상</strong>인
+      가사근로자에게 <strong>15일</strong>의 유급휴가를 줍니다(별표 1 제2호가목).</li>
+    <li><strong>1년 미만 또는 80% 미만</strong> — 계속하여 근로한 기간이 1년 미만이거나 1년간 실제 근로시간이 연간 제공대상시간의
+      80% 미만인 가사근로자가 <strong>1개월간 제공대상시간을 실제 근로한 경우 1일</strong>의 유급휴가를 줍니다(제2호나목).</li>
+    <li><strong>3년 이상 가산</strong> — 3년 이상 계속하여 근로한 가사근로자에게는 15일(가목)에 <strong>최초 1년을 초과하는 계속 근로 연수
+      매 2년마다 1일</strong>을 가산합니다. 가산휴가를 포함한 총 일수는 <strong>25일 한도</strong>입니다(제2호다목).
+      예: 3년 16일, 4년 16일, 5년 17일, 7년 18일, 10년 19일, 15년 22일, 20년 24일, 21년 이상 25일.</li>
+  </ol>
+  <h3>연차유급휴가 시간 수 계산식</h3>
+  <p>연차유급휴가는 위 일수를 기준으로 아래 계산식에 따라 <strong>시간 단위</strong>로 주며, 1시간 미만은 1시간으로 올림합니다
+  (별표 1 제2호라목·마목). 임금은 산정한 시간 수에 시간급 임금을 곱합니다(제2호사목).</p>
+  <div class="note"><strong>연차유급휴가 시간 수 = (연차 유급휴가 일수 × 주 평균 실제 근로시간 × 8시간) ÷ 40시간</strong><br>
+  예: 주 평균 20시간, 연차 15일 → 15 × 20 × 8 ÷ 40 = 60시간 → 60시간 × 시간급 임금.</div>
+  <p><strong>주 평균 실제 근로시간</strong>은 연차 15일(가목)의 경우 <strong>연간 실제 근로시간을 해당 기간의 주 수로 나눈 시간</strong>,
+  1개월 만근 1일(나목)의 경우 <strong>1개월간 실제 근로시간을 해당 기간의 주 수로 나눈 시간</strong>입니다(제2호바목).
+  매뉴얼 예시는 “88시간 ÷ 31일 × 7일 = 19.9시간”처럼 계산합니다.</p>
+  <p>연차유급휴가는 가사근로자가 <strong>청구한 시기</strong>에 주어야 하고, 청구한 시기에 주는 것이 사업 운영에 막대한 지장을 주는
+  경우에만 그 시기를 변경할 수 있습니다(법 제16조③).</p>
+  <div class="note warn"><strong>2027. 6. 10. 시행 예정 개정</strong> — 근로기준법 일부개정(법률 제21784호, 2026. 6. 9. 공포, 2027. 6. 10. 시행)에
+  따라 가사근로자법 제6조제2항의 인용 조항이 “제4항부터 제6항까지”로 정비됩니다(같은 날 시행, 타법개정). 이는 연차유급휴가 분할 청구 등
+  근로기준법 개정 조문을 반영한 <strong>인용 정비</strong>이며, 가사근로자의 유급휴일·연차 일수와 시간 수 산식은 바뀌지 않습니다.
+  현재 시행 중인 가사근로자법은 2022. 6. 16. 시행 법률 제18285호, 시행령은 2024. 12. 31. 시행 대통령령 제35172호입니다.</div>
+</section>
+
+<section>
+  <h2>근속 연수별 연차유급휴가 일수</h2>
+  <p>3년 이상 계속 근로하면 최초 1년을 초과하는 계속 근로 연수 매 2년마다 1일이 가산되고, 21년 이상은 25일 한도에 도달합니다.
+  아래 시간·수당은 주 평균 20시간·시급 10,320원 기준입니다.</p>
+  <div class="table-scroll"><table><caption>[별표 1] 제2호 가목~다목. 1년 미만·80% 미만 출근은 1개월 만근 1일로 따로 계산합니다.</caption><thead><tr><th>계속 근로 연수</th><th class="num">연차 일수</th><th class="num">가산 일수</th><th class="num">시간 (주 20시간)</th><th class="num">수당 (시급 10,320원)</th></tr></thead><tbody><tr><td>1년</td><td class="num"><strong>15일</strong></td><td class="num">—</td><td class="num">60시간</td><td class="num">619,200원</td></tr><tr><td>2년</td><td class="num"><strong>15일</strong></td><td class="num">—</td><td class="num">60시간</td><td class="num">619,200원</td></tr><tr><td>3년</td><td class="num"><strong>16일</strong></td><td class="num">+1일</td><td class="num">64시간</td><td class="num">660,480원</td></tr><tr><td>4년</td><td class="num"><strong>16일</strong></td><td class="num">+1일</td><td class="num">64시간</td><td class="num">660,480원</td></tr><tr><td>5년</td><td class="num"><strong>17일</strong></td><td class="num">+2일</td><td class="num">68시간</td><td class="num">701,760원</td></tr><tr><td>6년</td><td class="num"><strong>17일</strong></td><td class="num">+2일</td><td class="num">68시간</td><td class="num">701,760원</td></tr><tr><td>7년</td><td class="num"><strong>18일</strong></td><td class="num">+3일</td><td class="num">72시간</td><td class="num">743,040원</td></tr><tr><td>8년</td><td class="num"><strong>18일</strong></td><td class="num">+3일</td><td class="num">72시간</td><td class="num">743,040원</td></tr><tr><td>10년</td><td class="num"><strong>19일</strong></td><td class="num">+4일</td><td class="num">76시간</td><td class="num">784,320원</td></tr><tr><td>12년</td><td class="num"><strong>20일</strong></td><td class="num">+5일</td><td class="num">80시간</td><td class="num">825,600원</td></tr><tr><td>15년</td><td class="num"><strong>22일</strong></td><td class="num">+7일</td><td class="num">88시간</td><td class="num">908,160원</td></tr><tr><td>18년</td><td class="num"><strong>23일</strong></td><td class="num">+8일</td><td class="num">92시간</td><td class="num">949,440원</td></tr><tr><td>20년</td><td class="num"><strong>24일</strong></td><td class="num">+9일</td><td class="num">96시간</td><td class="num">990,720원</td></tr><tr><td>21년</td><td class="num"><strong>25일</strong></td><td class="num">+10일</td><td class="num">100시간</td><td class="num">1,032,000원</td></tr><tr><td>25년</td><td class="num"><strong>25일</strong></td><td class="num">+10일</td><td class="num">100시간</td><td class="num">1,032,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>주 평균 근로시간별 유급휴일·연차 비교 — 2026년 최저임금 10,320원 기준</h2>
+  <p>주 평균 실제 근로시간이 달라지면 같은 시급이라도 유급휴일 1일 수당과 연차 시간·수당이 어떻게 달라지는지 보여 줍니다.
+  주 15시간 미만은 법 제15조②에 따라 유급휴일·연차유급휴가가 적용되지 않아 15시간부터 실었습니다.</p>
+  <div class="table-scroll"><table><caption>시급 10,320원(2026년 최저임금) 기준. 연차 15일은 1년 이상 80% 이상, 16일은 3년 이상 계속 근로한 경우입니다.</caption><thead><tr><th>주 평균 실제 근로시간</th><th class="num">유급휴일 시간 (올림 전 → 후)</th><th class="num">유급휴일 1일 수당</th><th class="num">연차 15일 시간</th><th class="num">연차 15일 수당</th><th class="num">연차 16일(3년) 시간</th><th class="num">연차 16일 수당</th></tr></thead><tbody><tr><td>15시간</td><td class="num">3 → 3시간</td><td class="num">30,960원</td><td class="num">45시간</td><td class="num">464,400원</td><td class="num">48시간</td><td class="num">495,360원</td></tr><tr><td>20시간</td><td class="num">4 → 4시간</td><td class="num">41,280원</td><td class="num">60시간</td><td class="num">619,200원</td><td class="num">64시간</td><td class="num">660,480원</td></tr><tr><td>25시간</td><td class="num">5 → 5시간</td><td class="num">51,600원</td><td class="num">75시간</td><td class="num">774,000원</td><td class="num">80시간</td><td class="num">825,600원</td></tr><tr><td>30시간</td><td class="num">6 → 6시간</td><td class="num">61,920원</td><td class="num">90시간</td><td class="num">928,800원</td><td class="num">96시간</td><td class="num">990,720원</td></tr><tr><td>40시간</td><td class="num">8 → 8시간</td><td class="num">82,560원</td><td class="num">120시간</td><td class="num">1,238,400원</td><td class="num">128시간</td><td class="num">1,320,960원</td></tr></tbody></table></div>
+  <p>고용노동부 예시처럼 4주간 실제 근로시간 합계를 4로 나눈 값이 주 평균 실제 근로시간입니다. 예를 들어 2~5주차 실제 근로시간 합이
+  76시간이면 76 ÷ 4 = 19시간/주이고, 유급휴일 시간은 19 × 8 ÷ 40 = 3.8시간 → <strong>4시간</strong>으로 올림합니다.</p>
+</section>
+
+<section>
+  <h2>최저임금 — 2026년 10,320원, 2027년 10,700원</h2>
+  <p>가사근로자에게도 최저임금법이 적용됩니다(가사근로자법 제6조①). 2026년 적용 최저임금은 시간급 <strong>10,320원</strong>이고,
+  2027년 적용 최저임금은 2026년보다 380원(3.7%) 오른 시간급 <strong>10,700원</strong>으로 확정·고시됐습니다.</p>
+  <div class="table-scroll"><table><caption>업종 구분 없이 모든 사업장에 동일하게 적용됩니다. 월 환산액은 주 40시간·주당 유급주휴 8시간을 포함한 209시간 기준입니다.</caption><thead><tr><th>적용 연도</th><th class="num">시간급</th><th class="num">월 환산액 (209시간)</th><th>근거 고시</th><th>적용 기간</th></tr></thead><tbody><tr><td>2026년</td><td class="num">10,320원</td><td class="num">2,156,880원</td><td>고용노동부고시 제2025-47호 (2025. 8. 5.)</td><td>2026. 1. 1. ~ 12. 31.</td></tr><tr><td>2027년</td><td class="num">10,700원</td><td class="num">2,236,300원</td><td>고용노동부고시 제2026-60호 (2026. 8. 5.)</td><td>2027. 1. 1. ~ 12. 31.</td></tr></tbody></table></div>
+  <p>이 계산기는 입력한 시급이 10,320원보다 낮으면 <strong>2026년 최저임금 미만</strong> 경고를, 10,320원 이상 10,700원 미만이면
+  <strong>2027년 최저임금 미만</strong> 안내를 표시합니다.</p>
+</section>
+
+<section>
+  <h2>이 계산기가 다루지 않는 것</h2>
+  <ul>
+    <li>가정에서 개인적으로 직접 고용한 가사사용인은 가사근로자법 적용 대상이 아닙니다(근로기준법 제11조).</li>
+    <li>법 제15조②의 15시간 기준은 <strong>1주간 최소근로시간</strong>(근로계약서에 적힌 시간)입니다. 이 계산기는 입력한 주 평균 실제
+      근로시간으로 판정하므로, 근로계약상 최소근로시간과 다르면 계약서를 기준으로 다시 확인하세요.</li>
+    <li>제공대상시간 산정(근로계약에 명시된 근로조건에 맞지 않는 시간 제외)과 근로자대표 서면 합의에 따른 공휴일 대체 여부는 직접
+      확인해야 합니다.</li>
+    <li>연차 15일의 주 평균 실제 근로시간은 원칙적으로 연간 실제 근로시간 ÷ 해당 기간 주 수로 산정합니다(별표 1 제2호바목).
+      이 계산기는 입력한 4주간 주 평균 실제 근로시간(4주 합계 ÷ 주 수)으로 계산하므로, 연간 기준과 차이가 크면 연간 실제 근로시간으로
+      나눈 값을 참고하세요.</li>
+    <li>4대보험·퇴직금·최저임금 위반 신고 등 다른 권리는 각 기관 안내를 확인하세요. 일반 근로자의 주휴수당·연차수당은
+      <a href="weekly-allowance.html">주휴수당 계산기</a>·<a href="annual-leave.html">연차수당 계산기</a>를 보세요.</li>
+    <li>법령·최저임금이 바뀌면 이 페이지의 계산과 기준 확인일을 갱신합니다.</li>
+  </ul>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>가사근로자도 주휴수당·연차수당을 받나요?</summary><div class="a"><p>네. 가사근로자의 고용개선 등에 관한 법률 제16조는 가사서비스 제공기관의 사용자가 근로기준법 제55조·제60조에 준하는 수준의 유급휴일과 연차유급휴가를 주도록 정하고, 시행령 제7조·[별표 1]이 구체적인 시간 수 산식과 임금 산정기준을 정합니다. 1주간 최소근로시간이 15시간 미만이면 이 유급휴일·연차유급휴가가 적용되지 않습니다(법 제15조②).</p></div></details><details><summary>개인적으로 직접 고용한 가사도우미도 해당되나요?</summary><div class="a"><p>가사근로자법은 가사서비스 제공기관(법 제7조 인증기관)과 근로계약을 체결한 <strong>가사근로자</strong>가 대상입니다. 가정에서 개인적으로 직접 고용한 가사사용인은 이 법의 적용 대상이 아니고 근로기준법상 가사사용인(제11조)으로 다뤄집니다.</p></div></details><details><summary>유급휴일 1일 수당은 어떻게 계산하나요?</summary><div class="a"><p><strong>(4주간(4주 미만이면 그 기간) 주 평균 실제 근로시간 × 8시간) ÷ 40시간</strong>으로 시간 수를 구한 뒤 시간급 임금을 곱합니다(별표 1 제1호라목·마목). 예를 들어 주 평균 20시간이면 20 × 8 ÷ 40 = 4시간이고, 시급이 10,320원이면 4시간 × 10,320원 = 41,280원입니다. 산정한 시간 수가 1시간 미만이면 1시간으로 올립니다.</p></div></details><details><summary>‘1시간 미만은 1시간으로 올림’이 정확히 무엇인가요?</summary><div class="a"><p>별표 1 문구는 산정한 시간 수가 1시간 미만인 경우 1시간으로 올림한다고 되어 있습니다. 고용노동부 「가사서비스 제공기관 노무관리 가이드북」·「가사근로자법 매뉴얼」 예시는 19시간 ÷ 40 × 8 = 3.8시간을 <strong>4시간</strong>으로, 1일 × 19.9시간 ÷ 40 × 8 = 3.98시간을 4시간으로 계산합니다. 이 계산기는 예시처럼 계산 결과를 시간 단위로 올림하고 올림 전 시간·금액도 함께 보여 줍니다.</p></div></details><details><summary>1년 미만이거나 1년간 80% 미만 출근하면 연차는 며칠인가요?</summary><div class="a"><p>계속 근로 기간이 1년 미만이거나 1년간 실제 근로한 시간이 연간 제공대상시간의 80% 미만인 경우, <strong>1개월간 제공대상시간을 실제 근로한 달마다 1일</strong>의 유급휴가를 줍니다(별표 1 제2호나목). 시간 수는 그 1개월간 실제 근로시간을 해당 기간의 주 수로 나눈 주 평균으로 계산합니다.</p></div></details><details><summary>3년 이상 근속하면 연차가 어떻게 늘어나나요?</summary><div class="a"><p>3년 이상 계속 근로한 가사근로자에게는 15일에 <strong>최초 1년을 초과하는 계속 근로 연수 매 2년마다 1일</strong>을 가산합니다. 총 일수는 25일이 한도입니다(별표 1 제2호다목). 3년 16일, 5년 17일, 10년 19일, 20년 24일, 21년 이상 25일이 됩니다.</p></div></details><details><summary>공휴일·대체공휴일·노동절도 유급휴일인가요?</summary><div class="a"><p>네. 「관공서의 공휴일에 관한 규정」 제2조 각 호(제1호 일요일은 제외)의 공휴일과 같은 영 제3조의 대체공휴일을 유급휴일로 보장해야 합니다. 다만 근로자대표와 서면으로 합의한 경우 특정한 근로일로 대체할 수 있습니다(별표 1 제1호다목). 노동절(5월 1일)은 노동절 제정에 관한 법률상 유급휴일이고, 2026. 5. 1. 시행 관공서 공휴일 규정 개정으로 제2조제6호에 추가됐습니다.</p></div></details><details><summary>최저임금은 얼마이고 언제 바뀌나요?</summary><div class="a"><p>2026년 적용 최저임금은 시간급 <strong>10,320원</strong>(고용노동부고시 제2025-47호, 2026. 1. 1.~12. 31.), 2027년은 시간급 <strong>10,700원</strong>(고용노동부고시 제2026-60호, 2027. 1. 1.~12. 31.)입니다. 가사근로자에게도 최저임금법이 적용됩니다(가사근로자법 제6조①). 계산기에 시급을 넣으면 미만 여부를 경고로 표시합니다.</p></div></details><details><summary>2027년 6월 10일 시행 예정 개정으로 달라지는 점이 있나요?</summary><div class="a"><p>근로기준법 일부개정(법률 제21784호, 2027. 6. 10. 시행)에 따라 가사근로자법 제6조제2항이 인용하는 조문이 ‘제4항부터 제6항까지’로 정비됩니다. 근로기준법 제60조 제5항(연차 분할 청구) 등이 신설된 데 맞춘 인용 정비로, 가사근로자의 유급휴일·연차 일수와 시간 수 산식 자체는 바뀌지 않습니다.</p></div></details><details><summary>이 계산기 결과가 실제 지급액과 다를 수 있나요?</summary><div class="a"><p>네. 이 계산기는 입력한 시급·4주간 실제 근로시간·근속 연수·출근율로 [별표 1] 산식을 적용한 참고값입니다. 제공대상시간 산정, 근로계약상 최소근로시간, 공휴일 대체 서면 합의, 실제 시간급 임금 구성 등에 따라 달라질 수 있으므로 근로계약서와 관할 기관 안내를 함께 확인하세요.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="annual-leave.html">연차수당 계산기</a></li><li><a href="weekly-allowance.html">주휴수당 계산기</a></li><li><a href="maternity-leave.html">출산·배우자·난임휴가 급여 계산기</a></li><li><a href="birth-leave.html">출산전후휴가 급여 계산기</a></li><li><a href="salary.html">연봉 실수령액 계산기</a></li><li><a href="year-end-tax.html">연말정산 환급액 계산기</a></li><li><a href="insurance.html">4대보험료 계산기</a></li><li><a href="severance.html">퇴직금 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/법령/가사근로자의%20고용개선%20등에%20관한%20법률" rel="nofollow noopener" target="_blank">가사근로자의 고용개선 등에 관한 법률 (법률 제18285호, 시행 2022. 6. 16. / 2027. 6. 10. 시행 예정 개정: 법률 제21784호, 2026. 6. 9., 타법개정)</a> — 제6조①(근로기준법·최저임금법 등 적용), 제11조③·제14조(제공대상시간), 제15조(최소근로시간 15시간·15시간 미만 제16조 적용 제외), 제16조(유급휴일 및 연차유급휴가), 제26조①(2년 이하 징역·2천만원 이하 벌금)</li><li><a href="https://www.law.go.kr/법령/가사근로자의%20고용개선%20등에%20관한%20법률%20시행령" rel="nofollow noopener" target="_blank">가사근로자의 고용개선 등에 관한 법률 시행령 (대통령령 제35172호, 시행 2024. 12. 31.)</a> — 제7조(유급휴일 및 연차 유급휴가), [별표 1] 유급휴일·연차 유급휴가 산정기준(1주 평균 1회 유급휴일, (4주 주 평균 실제 근로시간 × 8) ÷ 40, 연차 15일·3년 이상 매 2년 +1일·25일 한도·1개월 만근 1일, 1시간 미만 올림)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=147198725&gubun=" rel="nofollow noopener" target="_blank">가사근로자의 고용개선 등에 관한 법률 시행령 [별표 1] 유급휴일 및 연차 유급휴가의 구체적인 산정기준 등 (제7조 관련)</a> — 국가법령정보센터 별표 1 원문</li><li><a href="https://www.law.go.kr/법령/근로기준법" rel="nofollow noopener" target="_blank">근로기준법 제55조(유급휴일)·제60조(연차 유급휴가)</a> — 가사근로자법 제16조①이 준용하는 수준 — 15일·3년 이상 계속 근로 연수 매 2년 +1일·25일 한도</li><li><a href="https://www.law.go.kr/법령/관공서의%20공휴일에%20관한%20규정" rel="nofollow noopener" target="_blank">관공서의 공휴일에 관한 규정 (대통령령 제36290호, 2026. 4. 30. 일부개정, 시행 2026. 5. 11.)</a> — 제2조 제1호 일요일, 제2호 국경일, 제6호 노동절(5월 1일) 신설, 제3조 대체공휴일</li><li><a href="https://www.law.go.kr/법령/노동절%20제정에%20관한%20법률" rel="nofollow noopener" target="_blank">노동절 제정에 관한 법률 (법률 제21134호, 2025. 11. 11. 전부개정, 시행 2025. 11. 11.)</a> — 5월 1일을 노동절로 하고, 이 날을 「근로기준법」에 따른 유급휴일로 한다</li><li><a href="https://www.law.go.kr/법령/공휴일에%20관한%20법률" rel="nofollow noopener" target="_blank">공휴일에 관한 법률 (법률 제21543호, 2026. 4. 9. 일부개정, 시행 2026. 5. 1.)</a> — 제2조 제5호 노동절(5월 1일) 신설</li><li><a href="https://www.easylaw.go.kr/CSP/FlDownload.do?flSeq=1690792181657" rel="nofollow noopener" target="_blank">고용노동부 — 「가사서비스 제공기관 노무관리 가이드북」(2022. 6.)</a> — 유급휴일·연차유급휴가 계산식, 근속년수별 연차 일수, 예시(19시간 → 3.8 → 4시간)</li><li><a href="https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1810&ccfNo=4&cciNo=1&cnpClsNo=1" rel="nofollow noopener" target="_blank">찾기쉬운 생활법령정보 — 가사근로자 휴일 및 휴가 등</a> — 가사근로자의 유급휴일·연차유급휴가·15시간 미만 적용 제외 안내</li><li><a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000262710&chrClsCd=010201" rel="nofollow noopener" target="_blank">2026년 적용 최저임금 고시 (고용노동부고시 제2025-47호, 2025. 8. 5.)</a> — 시간급 10,320원, 월 환산 2,156,880원, 2026. 1. 1.~12. 31.</li><li><a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283564" rel="nofollow noopener" target="_blank">2027년 적용 최저임금 고시 (고용노동부고시 제2026-60호, 2026. 8. 5.)</a> — 시간급 10,700원, 월 환산 2,236,300원, 2027. 1. 1.~12. 31.</li><li><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19254" rel="nofollow noopener" target="_blank">고용노동부 — 노동절이 휴일 대체가 되지 않는 것은 기존과 동일합니다 (2026. 4. 16. 보도자료)</a> — 노동절(5월 1일)은 노동절 제정에 관한 법률에 따라 특정일 유급휴일 — 임의 대체 불가 안내</li></ul><p class="updated">기준 확인일 2026-12-23. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-23
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/domestic-worker-leave.js?v=20261223"></script>
+<script>
+(function () {
+  var F = 'f-dwl';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function numtxt(n, d) {
+    var dd = d == null ? 2 : d;
+    var p = Math.pow(10, dd);
+    var v = Math.round((Number(n) || 0) * p) / p;
+    if (Math.abs(v - Math.round(v)) < 1e-9) return App.comma(Math.round(v));
+    return String(v);
+  }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function read() {
+    return {
+      hourlyWage: App.nval(F, 'hourlyWage'),
+      totalHours: App.nval(F, 'totalHours'),
+      weeks: Number(App.val(F, 'weeks') || 4),
+      years: App.nval(F, 'years'),
+      annualProvided: App.nval(F, 'annualProvided'),
+      annualActual: App.nval(F, 'annualActual'),
+      monthsWorked: App.nval(F, 'monthsWorked'),
+      unusedDays: App.nval(F, 'unusedDays')
+    };
+  }
+  function checksTable(r) {
+    return table('적용 요건 체크 — 가사근로자법 제15조·시행령 별표 1', ['요건', '내용', '판정'], r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' +
+        (c.ok ? '충족' : '미충족') + '</strong></td></tr>';
+    }));
+  }
+  function weeklyTable(r) {
+    var rows = r.compareWeekly.map(function (x) {
+      return '<tr><td>' + x.weeklyHours + '시간</td>' +
+        '<td>' + numtxt(x.holidayRawHours) + ' → ' + x.holidayHours + '시간</td>' +
+        '<td>' + won(x.holidayAmount) + '</td>' +
+        '<td>' + x.leaveHours15 + '시간</td>' +
+        '<td>' + won(x.leaveAmount15) + '</td>' +
+        '<td>' + x.leaveHours16 + '시간</td>' +
+        '<td>' + won(x.leaveAmount16) + '</td></tr>';
+    });
+    return table('주 평균 실제 근로시간별 비교 — 내 시급 ' + won(r.hourlyWage) + ' 기준',
+      ['주 평균', '유급휴일 (올림 전→후)', '유급휴일 1일 수당', '연차 15일 시간', '연차 15일 수당', '연차 16일(3년) 시간', '연차 16일 수당'], rows);
+  }
+  function warningsHtml(r) {
+    var html = '';
+    if (r.warnings.length) {
+      html += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    html += '<div class="note">이 결과는 가사근로자의 고용개선 등에 관한 법률 제15조·제16조, 같은 법 시행령 제7조·[별표 1], ' +
+      '최저임금 고시(2026년 10,320원·2027년 10,700원)로 계산한 참고값입니다. 실제 임금은 근로계약 내용과 관할 기관의 판단에 따라 다를 수 있습니다.</div>';
+    return html;
+  }
+  function run() {
+    var o = read();
+    var r = CalcDomesticWorkerLeave.compute(o);
+    var verdict = el('verdict');
+
+    if (!r.ok) {
+      verdict.textContent = '입력을 확인하세요';
+      verdict.className = 'verdict no';
+      el('res-label').textContent = '유급휴일 1일 수당';
+      el('res-main').textContent = '0';
+      el('res-caption').textContent = r.errors[0] || '';
+      App.rows('res-rows', [
+        { k: '안내', v: esc(r.errors[0] || '') },
+        { k: '결과', v: '0원', cls: 'sum' }
+      ]);
+      el('tbl-checks').innerHTML = '';
+      el('tbl-weekly').innerHTML = '';
+      el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+      window.__lastResult = '가사근로자 유급휴일·연차 계산기 — 입력을 확인하세요 · 바로계산';
+      return;
+    }
+
+    if (r.excluded) {
+      verdict.textContent = '주 15시간 미만 — 유급휴일·연차유급휴가 적용 제외';
+      verdict.className = 'verdict no';
+      el('res-label').textContent = '유급휴일 1일 수당';
+      el('res-main').textContent = '0';
+      el('res-caption').textContent = '주 평균 실제 근로시간 ' + r.weeklyAvgText + '시간 (' + numtxt(r.totalHours) +
+        '시간 ÷ ' + numtxt(r.weeks) + '주) — 15시간 미만이므로 가사근로자법 제15조②에 따라 제16조(유급휴일·연차유급휴가)가 적용되지 않습니다.';
+      App.rows('res-rows', [
+        { k: '주 평균 실제 근로시간', v: esc(r.weeklyAvgText + '시간 (' + numtxt(r.totalHours) + '시간 ÷ ' + numtxt(r.weeks) + '주)') },
+        { k: '적용 여부', v: '적용 제외 (1주 15시간 미만)' },
+        { k: '유급휴일 1일 수당', v: '0원', cls: 'sum' },
+        { k: '연차유급휴가', v: '0일 · 0시간 · 0원' }
+      ]);
+      el('tbl-checks').innerHTML = checksTable(r);
+      el('tbl-weekly').innerHTML = weeklyTable(r);
+      el('reason-box').innerHTML = warningsHtml(r);
+      window.__lastResult = '가사근로자 유급휴일·연차 — 주 평균 ' + r.weeklyAvgText + '시간 · 주 15시간 미만 적용 제외 · 바로계산';
+      return;
+    }
+
+    verdict.textContent = '주 15시간 이상 — 유급휴일·연차유급휴가 적용';
+    verdict.className = 'verdict ok';
+    el('res-label').textContent = '유급휴일 1일 수당 (올림 후 ' + r.holidayHours + '시간)';
+    el('res-main').textContent = App.comma(r.holidayAmount);
+    el('res-caption').textContent = '주 평균 실제 근로시간 ' + r.weeklyAvgText + '시간 (' + numtxt(r.totalHours) +
+      '시간 ÷ ' + numtxt(r.weeks) + '주) · 올림 전 ' + numtxt(r.holidayRawHours) + '시간 → 올림 후 ' + r.holidayHours +
+      '시간 × 시급 ' + won(r.hourlyWage) + ' · 연차 ' + r.leaveDays + '일 = ' + r.leaveHours + '시간 (' + won(r.leaveAmount) + ')';
+
+    var rows = [
+      { k: '주 평균 실제 근로시간', v: esc(r.weeklyAvgText + '시간 (' + numtxt(r.totalHours) + '시간 ÷ ' + numtxt(r.weeks) + '주)') },
+      { k: '시급', v: esc(won(r.hourlyWage) + (r.belowMinWage2026 ? ' (2026년 최저임금 10,320원 미만)' : (r.belowMinWage2027 ? ' (2027년 최저임금 10,700원 미만)' : ' (최저임금 이상)'))) },
+      { k: '유급휴일 산정 시간 (올림 전)', v: esc(numtxt(r.holidayRawHours) + '시간') },
+      { k: '유급휴일 산정 시간 (올림 후)', v: esc(r.holidayHours + '시간' + (r.holidayMinApplied ? ' (1시간 미만 → 1시간)' : '')) },
+      { k: '유급휴일 1일 수당 (올림 후)', v: won(r.holidayAmount), cls: 'sum' },
+      { k: '유급휴일 1일 수당 (올림 전 참고)', v: esc(won(r.holidayRawAmount) + ' (올림 차이 +' + won(r.holidayCeilAmount) + ')') },
+      { k: '연차유급휴가 일수', v: esc(r.leaveDays + '일 — ' + r.leaveRule) },
+      { k: '연차유급휴가 시간', v: esc(r.leaveHours + '시간 (올림 전 ' + numtxt(r.leaveRawHours) + '시간)') },
+      { k: '연차유급휴가 수당', v: won(r.leaveAmount) },
+      { k: '미사용 연차일수', v: esc(numtxt(r.unusedDays) + '일' + (r.unusedExceeded ? ' (부여 ' + r.leaveDays + '일로 제한)' : '')) },
+      { k: '미사용 연차 수당', v: won(r.unusedAmount), cls: 'plus' }
+    ];
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksTable(r);
+    el('tbl-weekly').innerHTML = weeklyTable(r);
+    el('reason-box').innerHTML = warningsHtml(r);
+
+    window.__lastResult = '가사근로자 유급휴일·연차 — 주 평균 ' + r.weeklyAvgText + '시간 · 시급 ' + won(r.hourlyWage) +
+      ' · 유급휴일 1일 ' + won(r.holidayAmount) + ' (' + numtxt(r.holidayRawHours) + '→' + r.holidayHours + '시간)' +
+      ' · 연차 ' + r.leaveDays + '일 ' + r.leaveHours + '시간 ' + won(r.leaveAmount) +
+      ' · 미사용 ' + numtxt(r.unusedDays) + '일 ' + won(r.unusedAmount) + ' · 바로계산';
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '가사근로자 유급휴일·연차유급휴가 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
