@@ -358,8 +358,8 @@
       el('res-caption').textContent = '주 평균 실제 근로시간 ' + r.weeklyAvgText + '시간 (' + numtxt(r.totalHours) +
         '시간 ÷ ' + numtxt(r.weeks) + '주) — 15시간 미만이므로 가사근로자법 제15조②에 따라 제16조(유급휴일·연차유급휴가)가 적용되지 않습니다.';
       App.rows('res-rows', [
-        { k: '주 평균 실제 근로시간', v: esc(r.weeklyAvgText + '시간 (' + numtxt(r.totalHours) + '시간 ÷ ' + numtxt(r.weeks) + '주)') },
-        { k: '적용 여부', v: '적용 제외 (1주 15시간 미만)' },
+        { k: '주 평균 실제 근로시간', v: esc(r.weeklyAvgText + '시간 (' + numtxt(r.totalHours) + '÷' + numtxt(r.weeks) + '주)') },
+        { k: '적용 여부', v: '적용 제외 (주 15시간 미만)' },
         { k: '유급휴일 1일 수당', v: '0원', cls: 'sum' },
         { k: '연차유급휴가', v: '0일 · 0시간 · 0원' }
       ]);
@@ -378,17 +378,24 @@
       '시간 ÷ ' + numtxt(r.weeks) + '주) · 올림 전 ' + numtxt(r.holidayRawHours) + '시간 → 올림 후 ' + r.holidayHours +
       '시간 × 시급 ' + won(r.hourlyWage) + ' · 연차 ' + r.leaveDays + '일 = ' + r.leaveHours + '시간 (' + won(r.leaveAmount) + ')';
 
+    var minwageText = r.belowMinWage2026 ? '2026년 미만' : (r.belowMinWage2027 ? '2026년 충족 · 2027년 미만' : '충족');
+    var ruleShort = r.leaveRuleKey === 'monthlyFirstYear' ? ('1년 미만 · ' + r.monthsWorked + '개월')
+      : (r.leaveRuleKey === 'monthlyUnder80' ? ('80% 미만 · ' + r.monthsWorked + '개월')
+        : (r.leaveExtraDays > 0 ? ('15일 + 가산 ' + r.leaveExtraDays + '일') : '15일'));
+    var leaveHoursText = r.leaveHours + '시간' + (r.leaveRawHours !== r.leaveHours ? ' (올림 전 ' + numtxt(r.leaveRawHours) + ')' : '');
     var rows = [
-      { k: '주 평균 실제 근로시간', v: esc(r.weeklyAvgText + '시간 (' + numtxt(r.totalHours) + '시간 ÷ ' + numtxt(r.weeks) + '주)') },
-      { k: '시급', v: esc(won(r.hourlyWage) + (r.belowMinWage2026 ? ' (2026년 최저임금 10,320원 미만)' : (r.belowMinWage2027 ? ' (2027년 최저임금 10,700원 미만)' : ' (최저임금 이상)'))) },
+      { k: '주 평균 실제 근로시간', v: esc(r.weeklyAvgText + '시간 (' + numtxt(r.totalHours) + '÷' + numtxt(r.weeks) + '주)') },
+      { k: '시급', v: esc(won(r.hourlyWage)) },
+      { k: '최저임금 (2026년 10,320원)', v: esc(minwageText) },
       { k: '유급휴일 산정 시간 (올림 전)', v: esc(numtxt(r.holidayRawHours) + '시간') },
-      { k: '유급휴일 산정 시간 (올림 후)', v: esc(r.holidayHours + '시간' + (r.holidayMinApplied ? ' (1시간 미만 → 1시간)' : '')) },
+      { k: '유급휴일 산정 시간 (올림 후)', v: esc(r.holidayHours + '시간') },
       { k: '유급휴일 1일 수당 (올림 후)', v: won(r.holidayAmount), cls: 'sum' },
-      { k: '유급휴일 1일 수당 (올림 전 참고)', v: esc(won(r.holidayRawAmount) + ' (올림 차이 +' + won(r.holidayCeilAmount) + ')') },
-      { k: '연차유급휴가 일수', v: esc(r.leaveDays + '일 — ' + r.leaveRule) },
-      { k: '연차유급휴가 시간', v: esc(r.leaveHours + '시간 (올림 전 ' + numtxt(r.leaveRawHours) + '시간)') },
+      { k: '유급휴일 1일 수당 (올림 전)', v: esc(won(r.holidayRawAmount) + ' (+' + won(r.holidayCeilAmount) + ')') },
+      { k: '연차유급휴가 일수', v: esc(r.leaveDays + '일') },
+      { k: '연차 산정', v: esc(ruleShort) },
+      { k: '연차유급휴가 시간', v: esc(leaveHoursText) },
       { k: '연차유급휴가 수당', v: won(r.leaveAmount) },
-      { k: '미사용 연차일수', v: esc(numtxt(r.unusedDays) + '일' + (r.unusedExceeded ? ' (부여 ' + r.leaveDays + '일로 제한)' : '')) },
+      { k: '미사용 연차일수', v: esc(numtxt(r.unusedDays) + '일' + (r.unusedExceeded ? ' (부여 ' + r.leaveDays + '일 이내)' : '')) },
       { k: '미사용 연차 수당', v: won(r.unusedAmount), cls: 'plus' }
     ];
     App.rows('res-rows', rows);
