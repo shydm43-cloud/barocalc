@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>교원 명예퇴직수당 계산기 — 2026년 교원 봉급표 [별표 11]·정년 만 62세·2월말/8월말 (세전)</title>
+<meta name="description" content="유·초·중·고·특수학교 교원의 명예퇴직수당을 2026년 [별표 11] 봉급표와 「국가공무원 명예퇴직수당 등 지급 규정」 [별표 1]로 계산합니다. 출생연월로 정년퇴직일(만 62세·2월말/8월말)과 정년잔여월수, 본봉×68%×0.5, 1~5년·5~10년·10년 초과 90개월 상한, 1~40호봉·근속가봉을 반영합니다.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/teacher-honorary-retirement.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="교원 명예퇴직수당 계산기 — 2026년 교원 봉급표 [별표 11]·정년 만 62세·2월말/8월말 (세전)">
+<meta property="og:description" content="유·초·중·고·특수학교 교원의 명예퇴직수당을 2026년 [별표 11] 봉급표와 「국가공무원 명예퇴직수당 등 지급 규정」 [별표 1]로 계산합니다. 출생연월로 정년퇴직일(만 62세·2월말/8월말)과 정년잔여월수, 본봉×68%×0.5, 1~5년·5~10년·10년 초과 90개월 상한, 1~40호봉·근속가봉을 반영합니다.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/teacher-honorary-retirement.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="교원 명예퇴직수당 계산기 — 2026년 교원 봉급표 [별표 11]·정년 만 62세·2월말/8월말 (세전)">
+<meta name="twitter:description" content="유·초·중·고·특수학교 교원의 명예퇴직수당을 2026년 [별표 11] 봉급표와 「국가공무원 명예퇴직수당 등 지급 규정」 [별표 1]로 계산합니다. 출생연월로 정년퇴직일(만 62세·2월말/8월말)과 정년잔여월수, 본봉×68%×0.5, 1~5년·5~10년·10년 초과 90개월 상한, 1~40호봉·근속가봉을 반영합니다.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/teacher-honorary-retirement.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/teacher-honorary-retirement.html", "name": "교원 명예퇴직수당 계산기 — 2026년 교원 봉급표 [별표 11]·정년 만 62세·2월말/8월말 (세전)", "description": "유·초·중·고·특수학교 교원의 명예퇴직수당을 2026년 [별표 11] 봉급표와 「국가공무원 명예퇴직수당 등 지급 규정」 [별표 1]로 계산합니다. 출생연월로 정년퇴직일(만 62세·2월말/8월말)과 정년잔여월수, 본봉×68%×0.5, 1~5년·5~10년·10년 초과 90개월 상한, 1~40호봉·근속가봉을 반영합니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-24"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "교원 명예퇴직수당은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "퇴직 당시 월봉급액(봉급표상 본봉 × 68%)의 반액 × 정년잔여월수로 계산합니다(「국가공무원 명예퇴직수당 등 지급 규정」 [별표 1]). 정년잔여기간이 1년 이상 5년 이내면 잔여월수를 그대로, 5년 초과 10년 이내면 60 + (잔여월수 − 60) ÷ 2를, 10년을 넘으면 10년인 사람과 같은 금액(인정 90개월)을 적용합니다. 최종 금액은 10원 미만 절사합니다."}}, {"@type": "Question", "name": "교원 정년은 몇 세이고 정년퇴직일은 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "「교육공무원법」 제47조에 따라 교육공무원의 정년은 만 62세입니다(「고등교육법」 제14조 교원인 교육공무원은 65세). 정년에 이른 날이 3~8월 사이면 그 해 8월 31일, 9월~다음 해 2월 사이면 다음 해 2월 말일에 당연히 퇴직합니다. 그래서 3~8월생은 62세가 되는 해 8월 31일, 9~2월생은 2월 말일이 정년퇴직일입니다. 2월 29일생은 62세가 되는 해 2월 28일입니다."}}, {"@type": "Question", "name": "재직기간 20년과 정년잔여 1년은 어떻게 세나요?", "acceptedAnswer": {"@type": "Answer", "text": "재직기간은 「공무원연금법」 제25조제1항부터 제3항까지에 따른 재직기간(연금 불입기간 기준)으로 20년 이상이어야 하고, 정년퇴직일부터 최소 1년 전에 스스로 퇴직해야 합니다. 정년잔여월수는 명예퇴직일의 다음 달 1일부터 정년퇴직일까지를 월 단위로 세므로 12개월 이상이어야 지급 대상입니다."}}, {"@type": "Question", "name": "정년잔여기간이 10년을 넘으면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "[별표 1] 제3호에 따라 정년잔여기간이 10년인 사람의 금액과 같은 금액만 지급하고, 10년을 초과하는 기간에는 수당을 지급하지 않습니다. 즉 정년잔여월수가 120개월을 넘어도 인정월수는 90개월이 상한입니다."}}, {"@type": "Question", "name": "봉급표상 봉급액의 68%는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "「공무원보수규정」 부칙 제5조제3항과 명예퇴직수당 지급 규정 [별표 1] 비고 3에 따라, 호봉제 적용대상 공무원의 명예퇴직수당 산정 대상 월봉급액은 봉급표상 봉급액(본봉)의 68%입니다. 여기에 다시 반액(×0.5)을 곱하므로 결과적으로 본봉의 34%를 기준으로 잔여월수를 곱합니다."}}, {"@type": "Question", "name": "2026년 교원 봉급표와 근속가봉은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 「공무원보수규정」 [별표 11] 교원 봉급표는 1호봉 2,041,500원~40호봉 6,205,700원입니다. 40호봉을 받고 근무성적이 양호하면 정기승급일이 속하는 달부터 근속가봉 81,000원이 가산되며 최대 10회(근1~근10호봉, 6,286,700~7,015,700원)까지 오릅니다(제30조의2제2항). 이 페이지의 계산기에 1~40호봉과 근1~근10호봉이 모두 들어 있습니다."}}, {"@type": "Question", "name": "명예퇴직 신청만 하면 수당이 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 예산의 범위에서 교원 수급 사정을 고려한 교육공무원인사위원회 심의로 지급대상자를 정합니다. 요건을 갖추고 신청해도 예산·수급 사정에 따라 대상자가 되지 않을 수 있고, 지급대상자로 결정된 뒤에는 인사위원회 개최 이후 철회가 불가한 시도가 많습니다. 2027년 2월말 정기분 신청은 시도별로 2026년 11월에 마감됐고, 다음 정기분은 2027년 8월말(신청은 2027년 4월경 예정)입니다."}}, {"@type": "Question", "name": "공립과 사립 교원의 명예퇴직수당은 같은가요?", "acceptedAnswer": {"@type": "Answer", "text": "사립학교 교원은 「사립학교법」 제60조의3에 따라 정관으로 지급대상·지급액·절차를 정합니다. 교육청이 재정결함보조금을 지원하는 학교법인은 보조금 산정에 「국가공무원 명예퇴직수당 등 지급 규정」 [별표 1]과 같은 산식을 쓰는 경우가 많지만, 지급 주체는 학교법인이고 정관에 따라 세부 기준이 다를 수 있습니다. 사립교원은 사학연금 퇴직급여 등과 합산과세될 수 있으니 기관 원천징수 내역을 확인하세요."}}, {"@type": "Question", "name": "어떤 경우 명예퇴직수당을 받을 수 없나요?", "acceptedAnswer": {"@type": "Answer", "text": "재직기간 20년 미만, 정년잔여 1년 미만이면 대상이 아닙니다. 또 징계의결·징계처분 요구 중이거나 승진임용 제한기간 중인 사람, 형사사건으로 기소 중이거나 감사·수사 중인 사람, 이미 명예퇴직수당을 받은 사람 등은 지급 대상에서 제외됩니다(지급 규정 제3조제3항). 지급 후 재직 중 사유로 금고 이상의 형을 받거나 경력직공무원 등으로 재임용되면 환수됩니다(국가공무원법 제74조의2제3항)."}}, {"@type": "Question", "name": "받은 금액은 세금을 떼나요? 세후로는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "표시 금액은 세전입니다. 명예퇴직수당은 소득세법상 퇴직소득으로 과세되며, 근속연수 공제·환산급여에 따라 퇴직소득세·지방소득세를 뗀 뒤 지급합니다. 근속연수가 길면 세액이 0원이 될 수도 있습니다. 정확한 세후 금액은 소속 기관(또는 세무사)에 원천징수 계산을 요청하세요. 이 계산기는 각종 수당과 연금 퇴직급여는 포함하지 않습니다."}}, {"@type": "Question", "name": "2027년 봉급표가 바뀌면 금액이 달라지나요?", "acceptedAnswer": {"@type": "Answer", "text": "예. 인사혁신처가 2026년 12월 22일 「공무원보수규정」 일부개정령안(총보수 인상안)을 입법예고했고 국무회의는 12월 29일 예정입니다. 2026년 12월 24일 기준 2027년 교원 봉급표 금액은 확정·공포 전이라 이 계산기는 2026년 확정 봉급표로만 계산합니다. 2027년 1월 1일 이후 지급분부터 새 봉급표가 적용되면, 확정된 금액으로 다시 계산해야 합니다."}}, {"@type": "Question", "name": "특별승진 대상이면 어느 호봉으로 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "[별표 1]은 특별승진하는 사람의 경우 특별승진 직전의 월봉급액을 기준으로 하도록 괄호로 정하고 있습니다. 따라서 명예퇴직 특별승진 대상자라면 특별승진 후 호봉이 아니라 특별승진 직전 호봉을 선택해 계산하시고, 정확한 기준은 소속 교육청 공고를 확인하세요."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "교원 명예퇴직수당 계산기", "url": "https://shydm43-cloud.github.io/barocalc/teacher-honorary-retirement.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-24", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "교원 명예퇴직수당 계산기", "item": "https://shydm43-cloud.github.io/barocalc/teacher-honorary-retirement.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html" aria-current="page">교원명퇴수당</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">교원 명예퇴직수당 계산기</span></div>
+    <span class="kicker">교육공무원법 제47조 · 국가공무원 명예퇴직수당 등 지급 규정 [별표 1] · 2026년 공무원보수규정 [별표 11]</span>
+    <h1>교원 명예퇴직수당 계산기</h1>
+    <p class="lead">유치원·초등학교·중학교·고등학교·특수학교 교원의 예상 명예퇴직수당(세전)을 계산합니다. 출생연월로 정년퇴직일(만 62세, 2월 말일/8월 31일)과 정년잔여월수를 자동으로 구하고, 2026년 교원 봉급표 [별표 11](1~40호봉 + 근속가봉 근1~근10호봉)에서 봉급액을 가져와 본봉 × 68% × 0.5 × 구간별 인정월수(10년 초과 90개월 상한)로 산정합니다.</p>
+  </div>
+  
+<div class="calc" id="calc">
+  <h2>내 조건으로 교원 명예퇴직수당 계산</h2>
+  <p class="hint">출생연도·월, 재직기간, 호봉(2026년 [별표 11] 봉급표), 희망 명예퇴직일을 넣으면 정년퇴직일·정년잔여월수·예상 명예퇴직수당(세전)을 계산합니다.</p>
+  <form id="f-thr" autocomplete="off">
+    <h3 style="margin-top:4px">1. 출생연월 · 재직기간</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="birthYear">출생연도 <span class="sub">만 62세가 정년 (교육공무원법 제47조)</span></label>
+        <div class="input-wrap"><input id="birthYear" name="birthYear" type="number" inputmode="numeric" min="1940" max="2014" step="1" value="1970"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="birthMonth">출생월 <span class="sub">3~8월생 8월 31일 · 9~2월생 2월 말일</span></label>
+        <select id="birthMonth" name="birthMonth">
+          <option value="1">1월</option><option value="2">2월</option><option value="3">3월</option><option value="4">4월</option>
+          <option value="5" selected>5월</option><option value="6">6월</option><option value="7">7월</option><option value="8">8월</option>
+          <option value="9">9월</option><option value="10">10월</option><option value="11">11월</option><option value="12">12월</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="serviceYears">연금법상 재직기간 (년) <span class="sub">공무원연금법상 총재직기간 · 20년 이상이어야 대상</span></label>
+        <div class="input-wrap"><input id="serviceYears" name="serviceYears" type="number" inputmode="numeric" min="0" max="60" step="1" value="32"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="serviceMonths">재직기간 (월) <span class="sub">0~11개월</span></label>
+        <div class="input-wrap"><input id="serviceMonths" name="serviceMonths" type="number" inputmode="numeric" min="0" max="11" step="1" value="0"><span class="unit">개월</span></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">2. 호봉 · 봉급액 (2026년 [별표 11])</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="grade">2026년 교원 봉급표 호봉 <span class="sub">1~40호봉 · 근1~근10호봉(근속가봉 81,000원) · 직접 입력</span></label>
+        <select id="grade" name="grade">
+          <option value="1">1호봉 — 2,041,500원</option>
+          <option value="2">2호봉 — 2,103,300원</option>
+          <option value="3">3호봉 — 2,166,000원</option>
+          <option value="4">4호봉 — 2,228,500원</option>
+          <option value="5">5호봉 — 2,291,500원</option>
+          <option value="6">6호봉 — 2,354,400원</option>
+          <option value="7">7호봉 — 2,416,600원</option>
+          <option value="8">8호봉 — 2,478,600원</option>
+          <option value="9">9호봉 — 2,495,600원</option>
+          <option value="10">10호봉 — 2,516,700원</option>
+          <option value="11">11호봉 — 2,538,300원</option>
+          <option value="12">12호봉 — 2,585,900원</option>
+          <option value="13">13호봉 — 2,657,500원</option>
+          <option value="14">14호봉 — 2,773,700원</option>
+          <option value="15">15호봉 — 2,889,700원</option>
+          <option value="16">16호봉 — 3,006,200원</option>
+          <option value="17">17호봉 — 3,121,000원</option>
+          <option value="18">18호봉 — 3,241,500원</option>
+          <option value="19">19호봉 — 3,361,200원</option>
+          <option value="20">20호봉 — 3,481,000원</option>
+          <option value="21">21호봉 — 3,600,700원</option>
+          <option value="22">22호봉 — 3,733,600원</option>
+          <option value="23">23호봉 — 3,865,300원</option>
+          <option value="24">24호봉 — 3,997,500원</option>
+          <option value="25">25호봉 — 4,129,400원</option>
+          <option value="26">26호봉 — 4,261,900원</option>
+          <option value="27">27호봉 — 4,400,100원</option>
+          <option value="28">28호봉 — 4,538,000원</option>
+          <option value="29">29호봉 — 4,682,100원</option>
+          <option value="30">30호봉 — 4,826,800원</option>
+          <option value="31">31호봉 — 4,971,100원</option>
+          <option value="32">32호봉 — 5,115,200원</option>
+          <option value="33">33호봉 — 5,261,600원</option>
+          <option value="34">34호봉 — 5,407,500원</option>
+          <option value="35">35호봉 — 5,553,600원</option>
+          <option value="36">36호봉 — 5,699,100원</option>
+          <option value="37">37호봉 — 5,825,700원</option>
+          <option value="38">38호봉 — 5,952,500원</option>
+          <option value="39" selected>39호봉 — 6,079,500원</option>
+          <option value="40">40호봉 — 6,205,700원</option>
+          <option value="41">근1호봉 — 6,286,700원</option>
+          <option value="42">근2호봉 — 6,367,700원</option>
+          <option value="43">근3호봉 — 6,448,700원</option>
+          <option value="44">근4호봉 — 6,529,700원</option>
+          <option value="45">근5호봉 — 6,610,700원</option>
+          <option value="46">근6호봉 — 6,691,700원</option>
+          <option value="47">근7호봉 — 6,772,700원</option>
+          <option value="48">근8호봉 — 6,853,700원</option>
+          <option value="49">근9호봉 — 6,934,700원</option>
+          <option value="50">근10호봉 — 7,015,700원</option>
+          <option value="custom">직접 입력 (봉급표상 봉급액 직접 넣기)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="customSalary">직접 입력 시 봉급표상 봉급액(본봉) <span class="sub">호봉 «직접 입력»을 골랐을 때만 사용 · 원 단위</span></label>
+        <div class="input-wrap"><input id="customSalary" name="customSalary" type="number" inputmode="numeric" min="1" max="50000000" step="100" value="6079500"><span class="unit">원</span></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">3. 희망 명예퇴직일</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="termPreset">정기분 빠른 선택 <span class="sub">2월 말일 · 8월 31일</span></label>
+        <select id="termPreset" name="termPreset">
+          <option value="2027-02-28" selected>2027년 2월 말일 (2027-02-28)</option>
+          <option value="2027-08-31">2027년 8월 31일</option>
+          <option value="2028-02-29">2028년 2월 말일 (2028-02-29)</option>
+          <option value="2028-08-31">2028년 8월 31일</option>
+          <option value="2029-02-28">2029년 2월 말일 (2029-02-28)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="retireDate">희망 명예퇴직일 <span class="sub">직접 입력 가능 · 정년잔여월수는 다음 달 1일부터 계산</span></label>
+        <input id="retireDate" name="retireDate" type="date" value="2027-02-28">
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">예상 명예퇴직수당 (세전)</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px">적용 요건 체크</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px">퇴직 시기별 비교 — 2월말·8월말 최대 5개 학기</h3>
+    <div class="table-scroll" id="tbl-terms"></div>
+    <h3 style="margin:18px 0 6px">잔여기간별 조견표 — 내 호봉 기준</h3>
+    <div class="table-scroll" id="tbl-remain"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>교원 명예퇴직수당은 이렇게 계산됩니다</h2>
+  <p><strong>교원 명예퇴직수당</strong>은 「국가공무원 명예퇴직수당 등 지급 규정」(시행 2026. 10. 2., 대통령령 제36728호) 제4조·[별표 1]에 따라
+  <strong>퇴직 당시 월봉급액의 반액 × 정년잔여월수(구간별 가중)</strong>로 산정합니다. 교육공무원에게는 같은 규정과
+  「교육공무원 명예퇴직수당 지급에 관한 특례규정」(교육부훈령)이 함께 적용되고, 정년은 「교육공무원법」 제47조에 따라
+  <strong>만 62세</strong>(「고등교육법」 제14조 교원인 교육공무원은 65세)이며 퇴직일은 <strong>2월 말일 또는 8월 31일</strong>입니다.</p>
+  <ul>
+    <li><strong>월봉급액 = 봉급표상 봉급액(본봉) × 68%</strong> — 「공무원보수규정」 부칙 제5조제3항에 따라 호봉제 적용대상 공무원의
+      월봉급액은 봉급표상 봉급액의 68퍼센트를 적용합니다(별표 1 비고 3).</li>
+    <li><strong>반액 = 월봉급액 × 0.5</strong> — 정리하면 <strong>본봉 × 34%</strong>입니다. 예: 39호봉 본봉 6,079,500원 →
+      월봉급액 4,134,060원 → 반액 2,067,030원.</li>
+    <li><strong>정년잔여월수</strong> — 명예퇴직일의 <strong>다음 달 1일</strong>부터 정년퇴직일까지를 월 단위로 셉니다(별표 1 비고 1).</li>
+    <li><strong>구간별 산식</strong> —
+      1년 이상 5년 이내는 <strong>반액 × 잔여월수</strong>,
+      5년 초과 10년 이내는 <strong>반액 × [60 + (잔여월수 − 60) ÷ 2]</strong>,
+      10년 초과는 <strong>정년잔여 10년인 사람과 같은 금액(인정 90개월 상한)</strong>입니다.</li>
+    <li><strong>절사</strong> — 최종 금액은 <strong>10원 미만 절사</strong>합니다. 일부 시도교육청 신청서 작성방법은 원단위 절사로 안내되어
+      있어(부산광역시교육청 공고) 차이는 최대 9원입니다.</li>
+  </ul>
+  <div class="note">이 페이지는 2026년 1월 2일 개정된 「공무원보수규정」 [별표 11] 유치원·초등학교·중학교·고등학교 교원 등의 봉급표(1~40호봉)와
+  제30조의2 근속가봉(81,000원 × 최대 10회)으로 계산합니다. 유·초·중·고·특수학교 교원과 같은 봉급표를 적용받는 교육전문직 등이 대상이며,
+  국립대학 교원(별표 12)은 이 표가 아닙니다.</div>
+</section>
+
+<section>
+  <h2>지급 대상 요건 — 재직 20년 이상 · 정년퇴직일 1년 전까지 자진 퇴직</h2>
+  <p>「국가공무원 명예퇴직수당 등 지급 규정」 제3조제1항제6호에 따라 <strong>교육공무원</strong>(교장 외에 임용기간을 정하여 임용되는 사람은 제외)으로서
+  다음 두 요건을 모두 갖춘 사람이 <strong>스스로 퇴직</strong>하는 경우 지급 대상이 됩니다.</p>
+  <ol>
+    <li><strong>재직기간 20년 이상</strong> — 「공무원연금법」 제25조제1항부터 제3항까지의 규정에 따른 재직기간(연금 불입기간 기준)이 20년(240개월) 이상.
+      명예퇴직일 기준으로 공무원연금공단의 총재직기간 조회 내역으로 확인합니다.</li>
+    <li><strong>정년퇴직일부터 최소 1년 전에 자진 퇴직</strong> — 정년잔여월수가 12개월 이상이어야 합니다(정년잔여기간 1년 이상).</li>
+  </ol>
+  <p>여기에 더해 <strong>예산의 범위</strong>에서 교원 수급 사정을 고려한 교육공무원인사위원회(사립은 학교법인·교육청) 심의로 지급대상자를 정하므로,
+  요건을 갖추고 신청해도 대상자로 결정되지 않을 수 있습니다. 임기제공무원은 지급 대상이 아닙니다.</p>
+
+  <h3>교원 정년과 정년퇴직일 — 「교육공무원법」 제47조</h3>
+  <p>① 교육공무원의 정년은 <strong>만 62세</strong>이고, ② 정년에 이른 날(만 62세가 되는 생일)이 <strong>3월에서 8월 사이</strong>에 있으면 그 해
+  <strong>8월 31일</strong>에, <strong>9월에서 다음 해 2월 사이</strong>에 있으면 <strong>다음 해 2월 말일</strong>에 각각 당연히 퇴직합니다.
+  그래서 3~8월생은 만 62세가 되는 해 8월 31일, 9~2월생은 62세가 되는 해이거나 그 다음 해의 2월 말일이 정년퇴직일이 됩니다.
+  2월 29일생은 62세가 되는 해의 2월 28일이 정년퇴직일입니다(법제처 법령해석 24-0944, 2025. 2. 7.).</p>
+  <div class="table-scroll"><table><caption>교육공무원법 제47조(시행 2026. 11. 20., 법률 제21656호) · 이 계산기는 출생연도·월만으로 정년퇴직일을 자동 계산합니다.</caption><thead><tr><th>출생연월</th><th class="num">정년퇴직일</th><th>적용 규칙</th></tr></thead><tbody><tr><td>1970년 5월생</td><td class="num">2032년 8월 31일</td><td>3~8월생 → 만 62세 해 8월 31일</td></tr><tr><td>1970년 8월생</td><td class="num">2032년 8월 31일</td><td>3~8월생 → 만 62세 해 8월 31일</td></tr><tr><td>1970년 9월생</td><td class="num">2033년 2월 28일</td><td>9~12월생 → 다음 해 2월 말일</td></tr><tr><td>1970년 12월생</td><td class="num">2033년 2월 28일</td><td>9~12월생 → 다음 해 2월 말일</td></tr><tr><td>1971년 1월생</td><td class="num">2033년 2월 28일</td><td>1~2월생 → 만 62세 해 2월 말일</td></tr><tr><td>1971년 2월생</td><td class="num">2033년 2월 28일</td><td>1~2월생 → 만 62세 해 2월 말일</td></tr><tr><td>1972년 2월생</td><td class="num">2034년 2월 28일</td><td>1~2월생 → 만 62세 해 2월 말일</td></tr><tr><td>1982년 3월생</td><td class="num">2044년 8월 31일</td><td>3~8월생 → 만 62세 해 8월 31일</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>산식 — 정년잔여월수 구간별 (「국가공무원 명예퇴직수당 등 지급 규정」 [별표 1])</h2>
+  <div class="table-scroll"><table><caption>월봉급액 = 봉급표상 봉급액(본봉) × 68% · 반액 = 월봉급액 × 0.5 · 정년잔여월수는 퇴직일 다음 달 1일부터 정년퇴직일까지.</caption><thead><tr><th>정년잔여기간</th><th class="num">잔여월수</th><th>산정기준</th><th class="num">인정월수</th><th>39호봉 예시</th></tr></thead><tbody><tr><td>1년 이상 ~ 5년 이내</td><td class="num">12 ~ 60개월</td><td>반액 × 정년잔여월수</td><td class="num">정년잔여월수 그대로</td><td>2,067,030원 × 60 = 124,021,800원 <span class="sub">(5년)</span></td></tr><tr><td>5년 초과 ~ 10년 이내</td><td class="num">61 ~ 120개월</td><td>반액 × [60 + (정년잔여월수 − 60) ÷ 2]</td><td class="num">60 + 초과분의 절반</td><td>66개월 → 63개월 인정 = 130,222,890원 <span class="sub">(5년 6개월)</span></td></tr><tr><td>10년 초과</td><td class="num">121개월 이상</td><td>정년잔여 10년인 사람과 같은 금액</td><td class="num">90개월 상한</td><td>반액 × 90 = 186,032,700원 <span class="sub">(10년 = 11년 이상 동일)</span></td></tr></tbody></table></div>
+  <p>예를 들어 39호봉(본봉 6,079,500원 · 반액 2,067,030원)으로 정년잔여월수가 66개월(5년 6개월)이면
+  5년 초과 10년 이내 구간이라 인정월수는 60 + (66 − 60) ÷ 2 = <strong>63개월</strong>,
+  수당은 2,067,030원 × 63개월 = <strong>130,222,890원</strong>입니다(세전).</p>
+  <div class="note warn"><strong>상한에 주의</strong> — 정년잔여기간이 10년(120개월)을 넘으면 10년인 사람의 금액(반액 × 90개월)과 같은 금액만 지급하고
+  초과 기간에는 수당을 지급하지 않습니다. 예: 32호봉(본봉 5,115,200원 · 반액 1,739,168원)으로 정년잔여 186개월이어도
+  인정월수는 90개월, 수당은 <strong>156,525,120원</strong>입니다.</div>
+</section>
+
+<section>
+  <h2>정년잔여월수 — «퇴직일의 다음 달 1일»부터 정년퇴직일까지</h2>
+  <p>[별표 1] 비고 1은 정년잔여기간을 <strong>퇴직일의 다음 달 1일</strong>을 기준으로 산정하도록 합니다. 종전에는 퇴직일 기준으로
+  15일 이상은 1개월, 15일 미만은 계산하지 않았는데, 지금은 다음 달 1일부터 정년일까지를 월 단위로 셉니다.
+  정기 명예퇴직일이 2월 말일·8월 31일이면 다음 달 1일이 3월 1일·9월 1일이라 잔여월수가 딱 떨어집니다.</p>
+  <div class="table-scroll"><table><caption>1970년 5월생(정년 2032년 8월 31일) · 호봉·재직기간과 관계없이 퇴직일만 바꾼 예시.</caption><thead><tr><th>명예퇴직일</th><th class="num">기산일</th><th class="num">정년퇴직일</th><th class="num">정년잔여월수</th><th class="num">기간</th><th>구간</th></tr></thead><tbody><tr><td>2027년 2월 28일</td><td class="num">2027년 3월 1일</td><td class="num">2032년 8월 31일</td><td class="num">66개월</td><td class="num">5년 6개월</td><td>5~10년</td></tr><tr><td>2027년 8월 31일</td><td class="num">2027년 9월 1일</td><td class="num">2032년 8월 31일</td><td class="num">60개월</td><td class="num">5년</td><td>1~5년</td></tr><tr><td>2028년 2월 29일</td><td class="num">2028년 3월 1일</td><td class="num">2032년 8월 31일</td><td class="num">54개월</td><td class="num">4년 6개월</td><td>1~5년</td></tr><tr><td>2028년 8월 31일</td><td class="num">2028년 9월 1일</td><td class="num">2032년 8월 31일</td><td class="num">48개월</td><td class="num">4년</td><td>1~5년</td></tr><tr><td>2029년 2월 28일</td><td class="num">2029년 3월 1일</td><td class="num">2032년 8월 31일</td><td class="num">42개월</td><td class="num">3년 6개월</td><td>1~5년</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>2026년 교원 봉급표 — 「공무원보수규정」 [별표 11] 1~40호봉 + 근속가봉</h2>
+  <p>유치원·초등학교·중학교·고등학교 교원 등(별표 11 적용대상)의 2026년 월 봉급액(본봉)입니다. 2026년 공무원 보수는 전체 3.5% 인상됐고,
+  교원 봉급표도 2026년 1월 2일 개정령으로 시행 중입니다(인사혁신처 2026년 공무원 봉급표).</p>
+  <div class="table-scroll"><table><caption>공무원보수규정 [별표 11] 유치원·초등학교·중학교·고등학교 교원 등의 봉급표(2026. 1. 2. 개정) · 월 지급액, 단위 원.</caption><thead><tr><th>호봉</th><th class="num">월 봉급액</th><th>호봉</th><th class="num">월 봉급액</th></tr></thead><tbody><tr><td>1호봉</td><td class="num">2,041,500원</td><td>21호봉</td><td class="num">3,600,700원</td></tr><tr><td>2호봉</td><td class="num">2,103,300원</td><td>22호봉</td><td class="num">3,733,600원</td></tr><tr><td>3호봉</td><td class="num">2,166,000원</td><td>23호봉</td><td class="num">3,865,300원</td></tr><tr><td>4호봉</td><td class="num">2,228,500원</td><td>24호봉</td><td class="num">3,997,500원</td></tr><tr><td>5호봉</td><td class="num">2,291,500원</td><td>25호봉</td><td class="num">4,129,400원</td></tr><tr><td>6호봉</td><td class="num">2,354,400원</td><td>26호봉</td><td class="num">4,261,900원</td></tr><tr><td>7호봉</td><td class="num">2,416,600원</td><td>27호봉</td><td class="num">4,400,100원</td></tr><tr><td>8호봉</td><td class="num">2,478,600원</td><td>28호봉</td><td class="num">4,538,000원</td></tr><tr><td>9호봉</td><td class="num">2,495,600원</td><td>29호봉</td><td class="num">4,682,100원</td></tr><tr><td>10호봉</td><td class="num">2,516,700원</td><td>30호봉</td><td class="num">4,826,800원</td></tr><tr><td>11호봉</td><td class="num">2,538,300원</td><td>31호봉</td><td class="num">4,971,100원</td></tr><tr><td>12호봉</td><td class="num">2,585,900원</td><td>32호봉</td><td class="num">5,115,200원</td></tr><tr><td>13호봉</td><td class="num">2,657,500원</td><td>33호봉</td><td class="num">5,261,600원</td></tr><tr><td>14호봉</td><td class="num">2,773,700원</td><td>34호봉</td><td class="num">5,407,500원</td></tr><tr><td>15호봉</td><td class="num">2,889,700원</td><td>35호봉</td><td class="num">5,553,600원</td></tr><tr><td>16호봉</td><td class="num">3,006,200원</td><td>36호봉</td><td class="num">5,699,100원</td></tr><tr><td>17호봉</td><td class="num">3,121,000원</td><td>37호봉</td><td class="num">5,825,700원</td></tr><tr><td>18호봉</td><td class="num">3,241,500원</td><td>38호봉</td><td class="num">5,952,500원</td></tr><tr><td>19호봉</td><td class="num">3,361,200원</td><td>39호봉</td><td class="num">6,079,500원</td></tr><tr><td>20호봉</td><td class="num">3,481,000원</td><td>40호봉</td><td class="num">6,205,700원</td></tr></tbody></table></div>
+  <h3>근속가봉 — 40호봉 이후 매년 81,000원, 최대 10회(근1~근10호봉)</h3>
+  <p>최고호봉(40호봉)을 받고 근무성적이 양호한 교원 등에게는 승급기간을 초과할 때마다 정기승급일이 속하는 달부터
+  <strong>근속가봉 81,000원</strong>을 가산하며, 가산 횟수는 <strong>10회를 넘지 못합니다</strong>(「공무원보수규정」 제30조의2제2항, 2026년 기준).
+  근속가봉은 별표 11의 별도 표가 아니라 40호봉 봉급액에 81,000원씩 더한 금액입니다(근10호봉 = 40호봉 + 810,000원).</p>
+  <div class="table-scroll"><table><caption>공무원보수규정 제30조의2제2항 · 40호봉 6,205,700원 + 81,000원 × n (n = 1~10) · 근속가봉도 봉급표상 봉급액이므로 68%를 적용합니다.</caption><thead><tr><th>호봉</th><th class="num">월 봉급액</th><th>호봉</th><th class="num">월 봉급액</th></tr></thead><tbody><tr><td>근1호봉</td><td class="num">6,286,700원</td><td>근2호봉</td><td class="num">6,367,700원</td></tr><tr><td>근3호봉</td><td class="num">6,448,700원</td><td>근4호봉</td><td class="num">6,529,700원</td></tr><tr><td>근5호봉</td><td class="num">6,610,700원</td><td>근6호봉</td><td class="num">6,691,700원</td></tr><tr><td>근7호봉</td><td class="num">6,772,700원</td><td>근8호봉</td><td class="num">6,853,700원</td></tr><tr><td>근9호봉</td><td class="num">6,934,700원</td><td>근10호봉</td><td class="num">7,015,700원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>계산 예시 — 39호봉 · 재직 32년 · 2027년 2월말 퇴직</h2>
+  <p>1970년 5월생(정년 2032년 8월 31일) · 연금법상 재직기간 32년 · 2027년 2월 28일 명예퇴직을 가정하면 아래 순서로 계산됩니다.</p>
+  <ol>
+    <li>정년잔여월수: 2027년 3월 1일 ~ 2032년 8월 31일 = <strong>66개월</strong> (5년 6개월)</li>
+    <li>구간: 5년 초과 10년 이내 → 인정월수 60 + (66 − 60) ÷ 2 = <strong>63개월</strong></li>
+    <li>월봉급액: 본봉 6,079,500원 × 68% = 4,134,060원 → 반액 <strong>2,067,030원</strong></li>
+    <li>명예퇴직수당: 2,067,030원 × 63개월 = <strong>130,222,890원</strong> (10원 미만 절사, 세전)</li>
+  </ol>
+  <p>같은 조건에서 퇴직일을 2027년 8월 31일로 미루면 정년잔여월수가 60개월로 줄어 인정월수 60개월,
+  수당은 <strong>124,021,800원</strong>이 됩니다. 반대로 정년 바로 1년 전(2031년 8월 31일)이면 잔여 12개월 ·
+  인정 12개월로 <strong>24,804,360원</strong>입니다.</p>
+  <div class="note warn"><strong>대상이 아닌 경우</strong> — 정년잔여가 1년 미만이면(예: 2032년 2월 29일 → 6개월) 또는
+  재직기간이 20년에 못 미치면(예: 19년 11개월 → 239개월) 지급 대상이 아니어서 계산 결과가 0원으로 표시됩니다.</div>
+</section>
+
+<section>
+  <h2>퇴직 시기별 비교 — 2027년 2월말부터 5개 학기 (39호봉 기준)</h2>
+  <p>같은 호봉·재직기간이라도 퇴직 시기가 반년 늦어질 때마다 정년잔여월수와 수당이 줄어듭니다. 계산기에서 내 조건을 넣으면 같은 표가 내 호봉으로 바뀝니다.</p>
+  <div class="table-scroll"><table><caption>1970년 5월생(정년 2032년 8월 31일) · 39호봉(본봉 6,079,500원) · 반액 2,067,030원 · 재직 32년 가정 · 10원 미만 절사.</caption><thead><tr><th>명예퇴직일</th><th class="num">정년잔여월수</th><th class="num">수당지급 인정월수</th><th class="num">예상 명예퇴직수당 (세전)</th></tr></thead><tbody><tr><td>2027년 2월말(28일) <strong>(내 선택)</strong></td><td class="num">66개월 (5년 6개월)</td><td class="num">63개월</td><td class="num">130,222,890원</td></tr><tr><td>2027년 8월말(31일)</td><td class="num">60개월 (5년)</td><td class="num">60개월</td><td class="num">124,021,800원</td></tr><tr><td>2028년 2월말(29일)</td><td class="num">54개월 (4년 6개월)</td><td class="num">54개월</td><td class="num">111,619,620원</td></tr><tr><td>2028년 8월말(31일)</td><td class="num">48개월 (4년)</td><td class="num">48개월</td><td class="num">99,217,440원</td></tr><tr><td>2029년 2월말(28일)</td><td class="num">42개월 (3년 6개월)</td><td class="num">42개월</td><td class="num">86,815,260원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>잔여기간별 조견표 — 39호봉 기준</h2>
+  <p>정년까지 남은 기간이 1년~10년일 때 받을 수 있는 금액입니다. 10년을 넘는 기간은 10년과 같은 금액(인정 90개월)입니다.</p>
+  <div class="table-scroll"><table><caption>39호봉(본봉 6,079,500원 · 반액 2,067,030원) 기준 · 재직 20년 이상 가정 · 세전, 10원 미만 절사.</caption><thead><tr><th>정년잔여기간</th><th class="num">정년잔여월수</th><th class="num">인정월수</th><th class="num">예상 명예퇴직수당 (세전)</th></tr></thead><tbody><tr><td>1년</td><td class="num">12개월</td><td class="num">12개월</td><td class="num">24,804,360원</td></tr><tr><td>2년</td><td class="num">24개월</td><td class="num">24개월</td><td class="num">49,608,720원</td></tr><tr><td>3년</td><td class="num">36개월</td><td class="num">36개월</td><td class="num">74,413,080원</td></tr><tr><td>4년</td><td class="num">48개월</td><td class="num">48개월</td><td class="num">99,217,440원</td></tr><tr><td>5년</td><td class="num">60개월</td><td class="num">60개월</td><td class="num">124,021,800원</td></tr><tr><td>6년</td><td class="num">72개월</td><td class="num">66개월</td><td class="num">136,423,980원</td></tr><tr><td>7년</td><td class="num">84개월</td><td class="num">72개월</td><td class="num">148,826,160원</td></tr><tr><td>8년</td><td class="num">96개월</td><td class="num">78개월</td><td class="num">161,228,340원</td></tr><tr><td>9년</td><td class="num">108개월</td><td class="num">84개월</td><td class="num">173,630,520원</td></tr><tr><td>10년</td><td class="num">120개월</td><td class="num">90개월</td><td class="num">186,032,700원</td></tr><tr><td>10년 초과 (11년) — 상한</td><td class="num">132개월 (120개월 기준)</td><td class="num">90개월</td><td class="num">186,032,700원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>공립 vs 사립 — 지급 주체와 근거가 다릅니다</h2>
+  <div class="table-scroll"><table><caption>사립학교 교원은 「사립학교법」 제60조의3에 따라 지급대상 범위·지급액·절차를 정관으로 정하므로 법인마다 세부 기준이 다를 수 있습니다.</caption><thead><tr><th>구분</th><th>공립(국·공립학교) 교원</th><th>사립학교 교원</th></tr></thead><tbody><tr><td>근거</td><td>국가공무원 명예퇴직수당 등 지급 규정 · 교육공무원 명예퇴직수당 지급에 관한 특례규정</td><td>사립학교법 제60조의3 + 해당 학교법인 정관</td></tr><tr><td>요건</td><td>연금법상 재직기간 20년 이상 + 정년퇴직일 1년 전까지 자진 퇴직</td><td>20년 이상 근속 + 정년 전 자진 퇴직 (정관에 세부 기준)</td></tr><tr><td>산식</td><td>별표 1 산정표(본봉 × 68% × 0.5 × 구간별 인정월수)</td><td>교육청 재정결함보조금은 별표 1과 같은 산식으로 산정(예: 부산광역시교육청 2027년 2월말 보조금 지원 계획)</td></tr><tr><td>지급 주체</td><td>시도교육청(교육지원청·학교를 거쳐 지급)</td><td>학교법인(교육청 보조금 + 법인 부담, 법인 정관 절차)</td></tr><tr><td>결정</td><td>교육공무원인사위원회 심의</td><td>학교법인 이사회·정관 절차 + 교육청 심의</td></tr></tbody></table></div>
+  <div class="note warn"><strong>사학연금 합산과세</strong> — 사립교원은 학교(법인)가 지급하는 명예퇴직수당과 사학연금공단이 지급하는 퇴직급여(퇴직일시금·퇴직연금일시금·퇴직수당 등)를
+  <strong>합산해 퇴직소득세를 정산</strong>하는 경우가 있습니다. 법인이 1차로 명예퇴직수당에 대한 세금을 원천징수했다면 그 원천징수영수증을 사학연금공단에 통보해
+  2차 정산을 받게 되므로, 공단에 합산과세 가능 여부를 확인하세요.</div>
+</section>
+
+<section>
+  <h2>지급 제한 사유와 환수 — 신청 전에 확인하세요</h2>
+  <p><strong>지급 대상에서 제외되는 경우</strong>(지급 규정 제3조제3항, 시도교육청 공고 기준)</p>
+  <ul>
+    <li>수사기관의 수사 결과 통보로 징계의결을 요구해야 하는 사람, 징계처분·징계의결이 요구 중이거나 징계처분으로 <strong>승진임용 제한기간</strong> 중인 사람
+      (강등·정직 18개월, 감봉 12개월, 견책 6개월 등)</li>
+    <li><strong>형사사건으로 기소 중</strong>인 사람, 감사원 등 감사기관·검찰·경찰 등 수사기관에서 비위 조사나 수사 중인 사람</li>
+    <li>이미 이 규정이나 다른 법령에 따라 <strong>명예퇴직수당·공로퇴직수당 등을 받은 사실</strong>이 있는 사람</li>
+    <li>경력직공무원·정무직공무원이 되기 위해 퇴직하기로 예정된 사람, 신청 후 승진 등으로 지급대상 공무원 외의 신분으로 변동된 사람 등</li>
+  </ul>
+  <p><strong>지급 후 환수되는 경우</strong>(「국가공무원법」 제74조의2제3항)</p>
+  <ul>
+    <li>재직 중의 사유로 <strong>금고 이상의 형</strong>을 받은 경우</li>
+    <li>재직 중 뇌물·알선수재 등(형법 제129조~제132조)으로 금고 이상의 형의 선고유예를 받은 경우</li>
+    <li>재직 중 직무와 관련된 횡령·배임(형법 제355조·제356조)으로 300만원 이상 벌금형이 확정되거나 금고 이상의 형의 선고유예를 받은 경우</li>
+    <li>경력직공무원 등으로 <strong>재임용</strong>되는 경우, 수당을 초과해 받거나 지급대상이 아닌 사람이 받은 경우</li>
+    <li>(사립) 재정결함보조금을 지원받는 사립학교의 정규교원·직원으로 재임용되는 경우 — 조례로 환수</li>
+  </ul>
+  <p>지급대상자로 결정된 뒤 명예퇴직일까지 제외 사유가 생기면 결정이 취소됩니다. 형벌사실은 명예퇴직 후 5년까지(재판 계류 중이면 종결 시까지) 확인합니다.
+  이 계산기는 지급 제한 사유 여부를 판정하지 않으니 소속 교육청(학교법인) 인사 담당자에게 확인하세요.</p>
+</section>
+
+<section>
+  <h2>세전 기준 — 퇴직소득세와 연금과의 관계</h2>
+  <ul>
+    <li>표시된 금액은 모두 <strong>세전</strong>이며, 실제 지급액은 퇴직소득세·지방소득세를 공제한 금액입니다. 명예퇴직수당은 소득세법상
+      <strong>퇴직소득</strong>으로 과세되고, 근속연수 공제·환산급여·환산산출세액을 거쳐 세액이 정해집니다(근속연수가 길면 세액이 0원이 될 수도 있습니다).</li>
+    <li>공무원연금(공무원연금공단)의 퇴직급여·퇴직수당은 연금기관에서 별도로 지급되며, 명예퇴직수당과 퇴직급여의 과세·원천징수는 기관 안내를 확인하세요.</li>
+    <li>사립교원은 사학연금 퇴직급여 등과 <strong>합산과세</strong>될 수 있습니다(위 «공립 vs 사립» 참고).</li>
+    <li>이 계산기는 봉급표상 본봉만 사용하고, 각종 수당(직급보조비·정근수당·성과상여금·담임수당 등)은 포함하지 않습니다. 명예퇴직수당 산정의
+      월봉급액은 별표 1 비고 3에 따라 <strong>봉급표상 봉급액(본봉)</strong>만으로 계산합니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>2027년 봉급표는 아직 확정 전 · 신청 일정</h2>
+  <ul>
+    <li><strong>2027년 봉급표 미확정</strong> — 인사혁신처는 2026년 12월 22일 「공무원보수규정」 일부개정령안을 입법예고했습니다(총보수 인상안, 호봉별 봉급표 금액은 미공개, 국무회의 12월 29일 예정).
+      2026년 12월 24일 기준 호봉별 봉급표 금액은 확정·공포되지 않았으므로 이 계산기는 <strong>2026년 확정 봉급표</strong>로만 계산합니다.
+      2027년 1월 1일 이후 지급분부터 새 봉급표가 적용되면 실제 퇴직일 기준 봉급액이 달라질 수 있습니다.</li>
+    <li><strong>신청 일정</strong> — 2027년 2월말 정기분 신청은 서울·부산·경남 등 시도별로 2026년 11월에 마감됐습니다. 다음 정기분은 <strong>2027년 8월말</strong>이며
+      신청 기간은 2027년 4월경으로 예정됩니다(시도교육청마다 다름). 지급대상자 결정 후에는 인사위원회 개최 이후 철회가 불가한 시도가 많으니 신청 전에 신중히 판단하세요.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>이 계산기가 다루지 않는 것 · 확인할 점</h2>
+  <ul>
+    <li><strong>지급 제한 사유 판정</strong> — 징계·수사·기소 이력, 이미 받은 명예퇴직수당 여부는 스스로 확인해야 합니다.</li>
+    <li><strong>수당·퇴직급여</strong> — 정근수당·직급보조비·성과상여금 등 각종 수당과 공무원연금·사학연금 퇴직급여(퇴직수당·퇴직연금)는 포함하지 않습니다.</li>
+    <li><strong>특별승진 반영</strong> — 명예퇴직 특별승진 대상자는 특별승진 직전 월봉급액을 기준으로 하므로(별표 1 제1호 괄호), 특별승진 후 호봉이 아니라
+      <strong>특별승진 직전</strong> 호봉을 선택하세요.</li>
+    <li><strong>호봉</strong> — 퇴직일 기준(정기승급 반영 후) 호봉을 선택하세요. 2027년 1월 승급·봉급표 개정은 반영되지 않았습니다.</li>
+    <li><strong>국립대학 교원·장학관 등</strong> — 「고등교육법」 제14조 교원인 교육공무원(별표 12, 정년 65세)은 이 계산 대상이 아닙니다.</li>
+    <li><strong>사립학교</strong> — 정관이 별표 1과 다른 지급기준을 둘 수 있으므로, 계산 결과는 참고값이고 실제 지급액은 학교법인 확인이 필요합니다.</li>
+    <li>이 페이지의 계산 결과는 세전 참고값이며, 실제 지급액은 소속 교육청(학교법인)의 지급대상자 결정과 퇴직일 기준 봉급액에 따라 달라질 수 있습니다.</li>
+  </ul>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>교원 명예퇴직수당은 어떻게 계산하나요?</summary><div class="a"><p>퇴직 당시 <strong>월봉급액(봉급표상 본봉 × 68%)의 반액 × 정년잔여월수</strong>로 계산합니다(「국가공무원 명예퇴직수당 등 지급 규정」 [별표 1]). 정년잔여기간이 1년 이상 5년 이내면 잔여월수를 그대로, 5년 초과 10년 이내면 60 + (잔여월수 − 60) ÷ 2를, 10년을 넘으면 10년인 사람과 같은 금액(인정 90개월)을 적용합니다. 최종 금액은 10원 미만 절사합니다.</p></div></details><details><summary>교원 정년은 몇 세이고 정년퇴직일은 언제인가요?</summary><div class="a"><p>「교육공무원법」 제47조에 따라 교육공무원의 정년은 <strong>만 62세</strong>입니다(「고등교육법」 제14조 교원인 교육공무원은 65세). 정년에 이른 날이 3~8월 사이면 그 해 <strong>8월 31일</strong>, 9월~다음 해 2월 사이면 <strong>다음 해 2월 말일</strong>에 당연히 퇴직합니다. 그래서 3~8월생은 62세가 되는 해 8월 31일, 9~2월생은 2월 말일이 정년퇴직일입니다. 2월 29일생은 62세가 되는 해 2월 28일입니다.</p></div></details><details><summary>재직기간 20년과 정년잔여 1년은 어떻게 세나요?</summary><div class="a"><p>재직기간은 「공무원연금법」 제25조제1항부터 제3항까지에 따른 재직기간(연금 불입기간 기준)으로 <strong>20년 이상</strong>이어야 하고, 정년퇴직일부터 최소 <strong>1년 전</strong>에 스스로 퇴직해야 합니다. 정년잔여월수는 명예퇴직일의 <strong>다음 달 1일</strong>부터 정년퇴직일까지를 월 단위로 세므로 12개월 이상이어야 지급 대상입니다.</p></div></details><details><summary>정년잔여기간이 10년을 넘으면 어떻게 되나요?</summary><div class="a"><p>[별표 1] 제3호에 따라 정년잔여기간이 10년인 사람의 금액과 같은 금액만 지급하고, 10년을 초과하는 기간에는 수당을 지급하지 않습니다. 즉 정년잔여월수가 120개월을 넘어도 <strong>인정월수는 90개월</strong>이 상한입니다.</p></div></details><details><summary>봉급표상 봉급액의 68%는 무엇인가요?</summary><div class="a"><p>「공무원보수규정」 부칙 제5조제3항과 명예퇴직수당 지급 규정 [별표 1] 비고 3에 따라, 호봉제 적용대상 공무원의 명예퇴직수당 산정 대상 <strong>월봉급액은 봉급표상 봉급액(본봉)의 68%</strong>입니다. 여기에 다시 반액(×0.5)을 곱하므로 결과적으로 본봉의 34%를 기준으로 잔여월수를 곱합니다.</p></div></details><details><summary>2026년 교원 봉급표와 근속가봉은 얼마인가요?</summary><div class="a"><p>2026년 「공무원보수규정」 [별표 11] 교원 봉급표는 1호봉 2,041,500원~40호봉 6,205,700원입니다. 40호봉을 받고 근무성적이 양호하면 정기승급일이 속하는 달부터 <strong>근속가봉 81,000원</strong>이 가산되며 최대 10회(근1~근10호봉, 6,286,700~7,015,700원)까지 오릅니다(제30조의2제2항). 이 페이지의 계산기에 1~40호봉과 근1~근10호봉이 모두 들어 있습니다.</p></div></details><details><summary>명예퇴직 신청만 하면 수당이 나오나요?</summary><div class="a"><p>아니요. 예산의 범위에서 교원 수급 사정을 고려한 <strong>교육공무원인사위원회 심의</strong>로 지급대상자를 정합니다. 요건을 갖추고 신청해도 예산·수급 사정에 따라 대상자가 되지 않을 수 있고, 지급대상자로 결정된 뒤에는 인사위원회 개최 이후 철회가 불가한 시도가 많습니다. 2027년 2월말 정기분 신청은 시도별로 2026년 11월에 마감됐고, 다음 정기분은 2027년 8월말(신청은 2027년 4월경 예정)입니다.</p></div></details><details><summary>공립과 사립 교원의 명예퇴직수당은 같은가요?</summary><div class="a"><p>사립학교 교원은 「사립학교법」 제60조의3에 따라 <strong>정관</strong>으로 지급대상·지급액·절차를 정합니다. 교육청이 재정결함보조금을 지원하는 학교법인은 보조금 산정에 「국가공무원 명예퇴직수당 등 지급 규정」 [별표 1]과 같은 산식을 쓰는 경우가 많지만, 지급 주체는 학교법인이고 정관에 따라 세부 기준이 다를 수 있습니다. 사립교원은 사학연금 퇴직급여 등과 <strong>합산과세</strong>될 수 있으니 기관 원천징수 내역을 확인하세요.</p></div></details><details><summary>어떤 경우 명예퇴직수당을 받을 수 없나요?</summary><div class="a"><p>재직기간 20년 미만, 정년잔여 1년 미만이면 대상이 아닙니다. 또 징계의결·징계처분 요구 중이거나 승진임용 제한기간 중인 사람, 형사사건으로 기소 중이거나 감사·수사 중인 사람, 이미 명예퇴직수당을 받은 사람 등은 지급 대상에서 제외됩니다(지급 규정 제3조제3항). 지급 후 재직 중 사유로 금고 이상의 형을 받거나 경력직공무원 등으로 재임용되면 환수됩니다(국가공무원법 제74조의2제3항).</p></div></details><details><summary>받은 금액은 세금을 떼나요? 세후로는 얼마인가요?</summary><div class="a"><p>표시 금액은 <strong>세전</strong>입니다. 명예퇴직수당은 소득세법상 <strong>퇴직소득</strong>으로 과세되며, 근속연수 공제·환산급여에 따라 퇴직소득세·지방소득세를 뗀 뒤 지급합니다. 근속연수가 길면 세액이 0원이 될 수도 있습니다. 정확한 세후 금액은 소속 기관(또는 세무사)에 원천징수 계산을 요청하세요. 이 계산기는 각종 수당과 연금 퇴직급여는 포함하지 않습니다.</p></div></details><details><summary>2027년 봉급표가 바뀌면 금액이 달라지나요?</summary><div class="a"><p>예. 인사혁신처가 2026년 12월 22일 「공무원보수규정」 일부개정령안(총보수 인상안)을 입법예고했고 국무회의는 12월 29일 예정입니다. 2026년 12월 24일 기준 2027년 교원 봉급표 금액은 확정·공포 전이라 이 계산기는 <strong>2026년 확정 봉급표</strong>로만 계산합니다. 2027년 1월 1일 이후 지급분부터 새 봉급표가 적용되면, 확정된 금액으로 다시 계산해야 합니다.</p></div></details><details><summary>특별승진 대상이면 어느 호봉으로 계산하나요?</summary><div class="a"><p>[별표 1]은 특별승진하는 사람의 경우 <strong>특별승진 직전</strong>의 월봉급액을 기준으로 하도록 괄호로 정하고 있습니다. 따라서 명예퇴직 특별승진 대상자라면 특별승진 후 호봉이 아니라 특별승진 직전 호봉을 선택해 계산하시고, 정확한 기준은 소속 교육청 공고를 확인하세요.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="school-staff-pay.html">교육공무직원(학교비정규직) 급여·근속수당 계산기</a></li><li><a href="salary.html">연봉 실수령액 계산기</a></li><li><a href="severance.html">퇴직금 계산기</a></li><li><a href="annual-leave.html">연차수당 계산기</a></li><li><a href="year-end-tax.html">연말정산 환급액 계산기</a></li><li><a href="insurance.html">4대보험료 계산기</a></li><li><a href="unemployment.html">실업급여 계산기</a></li><li><a href="loan.html">대출 이자 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261002&lsiSeq=290347" rel="nofollow noopener" target="_blank">국가공무원 명예퇴직수당 등 지급 규정 (시행 2026. 10. 2., 대통령령 제36728호) — 제3조·제4조·[별표 1]</a> — 지급대상(재직기간 20년 이상·정년퇴직일 1년 전 자진 퇴직), [별표 1] 지급액 산정표(반액×잔여월수 / 60+(잔여-60)/2 / 10년 초과 90개월 상한), 비고 1(퇴직일 다음 달 1일 기준)·비고 3(봉급표상 봉급액의 68%)</li><li><a href="https://law.go.kr/admRulLsInfoP.do?admRulSeq=576" rel="nofollow noopener" target="_blank">교육공무원 명예퇴직수당 지급에 관한 특례규정 (교육부훈령 제511호, 시행 1994. 12. 1.)</a> — 교육공무원 명예퇴직수당 지급 시행계획·인사위원회 심의 등 특례</li><li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C47%EC%A1%B0&lsNm=%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B2%95&mode=11" rel="nofollow noopener" target="_blank">교육공무원법 제47조(정년) (시행 2026. 11. 20., 법률 제21656호)</a> — ① 정년 만 62세(고등교육법 제14조 교원 65세) ② 정년에 이른 날이 3~8월이면 8월 31일, 9월~다음 해 2월이면 다음 해 2월 말일 당연퇴직</li><li><a href="https://www.law.go.kr/expcInfoP.do?expcSeq=340723" rel="nofollow noopener" target="_blank">법제처 법령해석 24-0944 (2025. 2. 7.) — 윤년 2월 29일 출생 교육공무원의 정년퇴직일</a> — 2월 29일 출생 교육공무원의 당연퇴직일은 62세가 되는 해의 2월 28일</li><li><a href="https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylBrNo=00&bylCls=BE&bylEfYd=20261002&bylEfYdYn=Y&bylNo=0011&lsNm=%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B3%B4%EC%88%98%EA%B7%9C%EC%A0%95&lsiSeq=290321" rel="nofollow noopener" target="_blank">공무원보수규정 [별표 11] 유치원·초등학교·중학교·고등학교 교원 등의 봉급표 (2026. 1. 2. 개정)</a> — 1호봉 2,041,500원 ~ 40호봉 6,205,700원 (2026년 월 지급액)</li><li><a href="https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1014835735" rel="nofollow noopener" target="_blank">공무원보수규정 제30조의2(근속가봉) (시행 2026. 8. 1., 대통령령 제36547호)</a> — 별표 11 봉급표 적용 교원 등에게 근속가봉 81,000원, 가산 횟수 10회 한도(근1~근10호봉)</li><li><a href="https://www.mpm.go.kr/mpm/info/resultPay/bizSalary/2026/" rel="nofollow noopener" target="_blank">인사혁신처 — 2026년 직종별 공무원 봉급표</a> — 2026년 [별표 11] 교원 봉급표 1~40호봉 원문 대조</li><li><a href="https://www.mpm.go.kr/mpm/lawStat/infoLaw/lawMaking/?boardId=bbs_0000000000000040&category=&cntId=1317&mode=view" rel="nofollow noopener" target="_blank">인사혁신처 공고 제2026-670호 — 「공무원보수규정」 일부개정령안 입법예고 (2026. 12. 22.)</a> — 2027년 공무원 보수 인상안 입법예고 · 인상률·호봉별 봉급표 금액은 2026-12-24 기준 확정 전(국무회의 12. 29. 예정)</li><li><a href="https://www.pen.go.kr/upload/main/na/bbs_2342/ntt_1150175/doc_23ffv01c7=9ev25=46vad=90v11=fe17vcb5cvfcd9_v7107.pdf" rel="nofollow noopener" target="_blank">부산광역시교육청 공고 제2025-455호 — 2026년도 2월말 교육공무원 명예퇴직수당 지급 시행 계획 (2025. 10. 14.)</a> — 요건·지급 제한 사유·인사위원회 심의·환수, 산정표(본봉×68%×0.5×잔여월수), 신청서 작성방법(원단위 절사, 정년잔여는 명퇴일 다음 달 1일부터)</li><li><a href="https://www.pen.go.kr/upload/main/na/bbs_2342/ntt_1181803/doc_15cbvd891=c9v18=4avd1=b8vea=8806v8837vd755_v7314.pdf" rel="nofollow noopener" target="_blank">부산광역시교육청 공고 제2026-494호 — 2027년도 2월말 사립학교교원 명예퇴직수당보조금 지원 계획 (2026. 10. 14.)</a> — 사립학교법 제60조의3·학교법인 정관, 보조금은 [별표 1]로 산정, 지급 주체는 학교법인, 지급 시 소득세·주민세 공제 후 지급</li><li><a href="http://nbedu.sen.go.kr/CMS/admininfo/admininfo01/admininfo0102/1360201_4146.html" rel="nofollow noopener" target="_blank">서울특별시남부교육지원청 — 2027년 2월말 교육공무원 명예퇴직 시행 계획 안내 (2026. 10. 29.)</a> — 2027년 2월말 정기분 신청기간 2026. 11. 23.~11. 26. · 인사위원회 이후 철회 불가</li><li><a href="https://www.cbe.go.kr/upload/cbe/na/bbs_1762/2025/10/B8B5A36A-2425-3D01-9D6A-7196FBC836F2.pdf" rel="nofollow noopener" target="_blank">충청북도교육청 공고 제2025-304호 — 2026년 2월말 교육공무원 및 사립교원 명예퇴직수당 지급 신청 공고 (2025. 10. 17.)</a> — 교육공무원·사립교원 공통 요건(2026. 2. 28. 기준 20년 이상 근속·1년 이상 잔여), 사립 보조금 절차</li><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20261002&lsiSeq=290777" rel="nofollow noopener" target="_blank">사립학교법 제60조의3(명예퇴직) (시행 2026. 10. 2., 법률 제21857호)</a> — 사립학교 교원 20년 이상 근속·정년 전 자진 퇴직 — 지급대상 범위·지급액·절차는 정관</li><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?ancYnChk=&chrClsCd=010202&lsJoLnkSeq=1016833627" rel="nofollow noopener" target="_blank">국가공무원법 제74조의2(명예퇴직 등) (시행 2026. 12. 3., 법률 제21753호)</a> — ③ 명예퇴직수당 환수 사유(금고 이상의 형, 뇌물 관련 선고유예, 300만원 이상 벌금형, 재임용 등)</li><li><a href="https://www.tp.or.kr/tp-kr/cntnts/i-928/web.do" rel="nofollow noopener" target="_blank">한국사학연금공단(사학연금) — 퇴직소득 과세체계 안내</a> — 소속기관이 지급하는 명예퇴직수당은 퇴직소득 과세대상 — 사학연금 퇴직급여·퇴직수당과 합산 정산</li></ul><p class="updated">기준 확인일 2026-12-24. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-24
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/teacher-honorary-retirement.js?v=20261224"></script>
+<script>
+(function () {
+  var F = 'f-thr';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function num(n) {
+    var v = Math.round((Number(n) || 0) * 100) / 100;
+    if (Math.abs(v - Math.round(v)) < 1e-9) return App.comma(Math.round(v));
+    return String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function read() {
+    var gv = App.val(F, 'grade');
+    var g = gv === 'custom' ? 'custom' : (gv === '' ? 39 : Number(gv));
+    var bmv = App.val(F, 'birthMonth');
+    return {
+      birthYear: App.nval(F, 'birthYear'),
+      birthMonth: (bmv === '' || bmv === null || bmv === undefined) ? 5 : Number(bmv),
+      serviceYears: App.nval(F, 'serviceYears'),
+      serviceMonths: App.nval(F, 'serviceMonths'),
+      grade: g,
+      customSalary: App.nval(F, 'customSalary'),
+      retireDate: App.val(F, 'retireDate')
+    };
+  }
+  function checksTable(r) {
+    return table('적용 요건 체크 — 국가공무원 명예퇴직수당 등 지급 규정 제3조·교육공무원법 제47조', ['요건', '내용', '판정'], r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' +
+        (c.ok ? '충족' : '미충족') + '</strong></td></tr>';
+    }));
+  }
+  function termsTable(r) {
+    var rows = (r.compareTerms || []).map(function (t) {
+      return '<tr' + (t.selected ? ' class="hi"' : '') + '><td>' + esc(t.label) + '</td>' +
+        '<td>' + t.remainMonths + '개월 (' + esc(t.remainLabel) + ')</td>' +
+        '<td>' + t.recognizedMonths + '개월' + (t.capped ? ' (상한)' : '') + '</td>' +
+        '<td>' + (t.eligible ? won(t.amount) : '미대상') + '</td></tr>';
+    });
+    return table('퇴직 시기별 비교 — ' + r.gradeLabel + ' · 본봉 ' + won(r.salary) + ' · 재직 ' + r.serviceLabel + ' 기준', ['명예퇴직일', '정년잔여월수', '인정월수', '예상 명예퇴직수당 (세전)'], rows);
+  }
+  function remainTable(r) {
+    var rows = (r.remainTable || []).map(function (x) {
+      return '<tr><td>' + esc(x.yearsLabel) + (x.capped ? ' — 상한' : '') + '</td>' +
+        '<td>' + x.remainMonths + '개월' + (x.capped ? ' (120개월 기준)' : '') + '</td>' +
+        '<td>' + x.recognizedMonths + '개월</td><td>' + won(x.amount) + '</td></tr>';
+    });
+    return table('잔여기간별 조견표 — ' + r.gradeLabel + ' · 반액 ' + won(r.halfPay) + ' 기준', ['정년잔여기간', '정년잔여월수', '인정월수', '예상 명예퇴직수당 (세전)'], rows);
+  }
+  function warningsHtml(r) {
+    var html = '';
+    if (r.warnings.length) {
+      html += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    html += '<div class="note">이 결과는 「국가공무원 명예퇴직수당 등 지급 규정」 [별표 1]과 2026년 「공무원보수규정」 [별표 11]·제30조의2를 적용한 세전 참고값입니다. ' +
+      '실제 지급액은 소속 교육청(학교법인)의 지급대상자 결정·퇴직일 기준 봉급액·퇴직소득세에 따라 달라질 수 있습니다.</div>';
+    return html;
+  }
+  function run() {
+    var o = read();
+    var r = CalcTeacherHonoraryRetirement.compute(o);
+    var verdict = el('verdict');
+
+    if (!r.ok) {
+      verdict.textContent = '입력을 확인하세요';
+      verdict.className = 'verdict no';
+      el('res-label').textContent = '예상 명예퇴직수당 (세전)';
+      el('res-main').textContent = '0';
+      el('res-caption').textContent = r.errors[0] || '';
+      App.rows('res-rows', [
+        { k: '안내', v: esc(r.errors[0] || '') },
+        { k: '결과', v: '0원', cls: 'sum' }
+      ]);
+      el('tbl-checks').innerHTML = '';
+      el('tbl-terms').innerHTML = '';
+      el('tbl-remain').innerHTML = '';
+      el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+      window.__lastResult = '교원 명예퇴직수당 계산기 — 입력을 확인하세요 · 바로계산';
+      return;
+    }
+
+    var jn = r.jeongnyeon;
+    var rt = r.retire;
+    el('res-label').textContent = '예상 명예퇴직수당 (세전)';
+
+    if (!r.eligible) {
+      verdict.textContent = !r.eligibleService
+        ? '재직기간 20년 미만 — 지급 대상 아님'
+        : '정년잔여 1년 미만 — 지급 대상 아님';
+      verdict.className = 'verdict no';
+      el('res-main').textContent = '0';
+      el('res-caption').textContent = r.serviceLabel + ' 재직 · 정년퇴직일 ' + jn.label + ' · 정년잔여 ' +
+        r.remainMonths + '개월 (' + r.remainLabel + ') · 지급 대상 요건 미충족 · 세전';
+      App.rows('res-rows', [
+        { k: '봉급표상 봉급액 (본봉)', v: won(r.salary) },
+        { k: '월봉급액 (본봉 × 68%)', v: won(r.monthlyPay) },
+        { k: '반액 (월봉급액 × 0.5)', v: won(r.halfPay) },
+        { k: '정년퇴직 예정일', v: jn.label },
+        { k: '희망 명예퇴직일', v: rt.label },
+        { k: '정년잔여월수', v: r.remainMonths + '개월 (' + r.remainLabel + ')' },
+        { k: '연금법상 재직기간', v: r.serviceLabel + ' (' + r.serviceMonths + '개월)' },
+        { k: '지급 대상 판정', v: '미대상 — 0원', cls: 'minus' },
+        { k: '예상 명예퇴직수당 (세전)', v: '0원', cls: 'sum' }
+      ]);
+      el('tbl-checks').innerHTML = checksTable(r);
+      el('tbl-terms').innerHTML = termsTable(r);
+      el('tbl-remain').innerHTML = remainTable(r);
+      el('reason-box').innerHTML = warningsHtml(r);
+      window.__lastResult = '교원 명예퇴직수당 — 지급 대상 아님 · 잔여 ' + r.remainMonths + '개월 · 재직 ' + r.serviceLabel + ' · 0원 · 바로계산';
+      return;
+    }
+
+    verdict.textContent = '지급 대상 — 예상 명예퇴직수당 (' + r.band.short + ')';
+    verdict.className = 'verdict ok';
+    el('res-main').textContent = App.comma(r.amount);
+    el('res-caption').textContent = r.gradeLabel + ' (본봉 ' + won(r.salary) + ') · 정년 ' + jn.label +
+      ' · 정년잔여 ' + r.remainMonths + '개월 (' + r.remainLabel + ') → 인정 ' + r.recognizedMonths + '개월' +
+      (r.cappedBy10Years ? ' (90개월 상한)' : '') + ' · 10원 미만 절사 · 세전';
+
+    var rows = [];
+    rows.push({ k: '봉급표상 봉급액 (본봉)', v: won(r.salary) + (r.salarySource === 'custom' ? ' (직접 입력)' : '') });
+    rows.push({ k: '월봉급액 (본봉 × 68%)', v: won(r.monthlyPay) });
+    rows.push({ k: '반액 (월봉급액 × 0.5)', v: won(r.halfPay) + ' (본봉 × 34%)' });
+    rows.push({ k: '정년퇴직 예정일', v: jn.label });
+    rows.push({ k: '희망 명예퇴직일', v: rt.label });
+    rows.push({ k: '정년잔여월수', v: r.remainMonths + '개월 (' + r.remainLabel + ')' });
+    rows.push({ k: '구간', v: r.band.label });
+    rows.push({ k: '수당지급 인정월수', v: r.recognizedMonths + '개월' + (r.cappedBy10Years ? ' (90개월 상한)' : '') });
+    rows.push({ k: '연금법상 재직기간', v: r.serviceLabel + ' (' + r.serviceMonths + '개월)' });
+    rows.push({ k: '계산식', v: '반액 ' + won(r.halfPay) + ' × ' + r.recognizedMonths + '개월' });
+    rows.push({ k: '절사 전 금액', v: won(r.amountRaw) });
+    rows.push({ k: '예상 명예퇴직수당 (세전)', v: won(r.amount), cls: 'sum plus' });
+    if (r.amountWon !== r.amount) rows.push({ k: '원단위 절사 시 (참고)', v: won(r.amountWon) });
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksTable(r);
+    el('tbl-terms').innerHTML = termsTable(r);
+    el('tbl-remain').innerHTML = remainTable(r);
+    el('reason-box').innerHTML = warningsHtml(r);
+
+    window.__lastResult = '교원 명예퇴직수당 — ' + r.gradeLabel + ' (본봉 ' + won(r.salary) + ') · 정년 ' + jn.label +
+      ' · 정년잔여 ' + r.remainMonths + '개월 → 인정 ' + r.recognizedMonths + '개월 · 반액 ' + won(r.halfPay) +
+      ' × ' + r.recognizedMonths + ' = ' + won(r.amount) + ' (세전) · 재직 ' + r.serviceLabel + ' · 바로계산';
+  }
+  App.bind(F, run);
+  var preset = el('termPreset'), dateEl = el('retireDate');
+  if (preset && dateEl) {
+    preset.addEventListener('change', function () {
+      if (preset.value && preset.value !== 'custom') { dateEl.value = preset.value; }
+      run();
+    });
+  }
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '교원 명예퇴직수당 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
