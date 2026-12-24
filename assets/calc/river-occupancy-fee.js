@@ -367,7 +367,7 @@
         var m1 = vesselMonthly(k, gradeKey, 'power', k === 'barge' ? 10 : 5, false).monthly;
         var m2 = vesselMonthly(k, gradeKey, 'nonpower', k === 'barge' ? 10 : 5, false).monthly;
         return {
-          key: k, label: vv.short, selected: k === vesselKey,
+          key: k, label: vv.short + (k === 'rubber' ? ' (5인승 이상)' : ''), selected: k === vesselKey,
           powerText: !vv.usesPower && !vv.bracket && !vv.zero ? '—' : (vv.bracket ? '10톤' : comma(m1) + '원'),
           nonpowerText: vv.usesPower ? comma(m2) + '원' : '—',
           baseText: vv.zero ? '납부한 것으로 봄' : (vv.bracket ? '톤수 구간별' : comma(m1) + '원')
