@@ -505,13 +505,13 @@
     rows.push({ k: '계약기간', v: r.start.label + ' ~ ' + r.lastWork.label });
     rows.push({ k: '계속근로일수', v: App.comma(r.totalDays) + '일' + (r.priorDays > 0 ? ' (이번 계약 ' + App.comma(r.currentDays) + '일 + 이전 동일교 ' + App.comma(r.priorDays) + '일)' : '') });
     rows.push({ k: '계속근로연수', v: r.serviceYears.toFixed(4) + '년' });
-    rows.push({ k: '퇴직일(면직일)', v: r.retireDay.label + (r.retireType === 'resign' ? ' (중도퇴직 — 마지막 근무일 다음 날)' : ' (계약만료 — 마지막 근무일)') });
+    rows.push({ k: '퇴직일(면직일)', v: r.retireDay.label + (r.retireType === 'resign' ? ' (중도퇴직)' : ' (계약만료)') });
     rows.push({ k: '3개월 월정임금 합계', v: won(r.wages3m) });
     rows.push({ k: '비월정임금 1년 합계', v: won(r.nonMonthlyAnnual) + ' × 3/12 = ' + won(r.nonMonthly3m) });
     rows.push({ k: '3개월 임금 총액', v: won(r.totalWages3m) });
     rows.push({ k: '3개월 총일수', v: App.comma(r.days3m) + '일' });
     rows.push({ k: '1일 평균임금', v: num(r.avgDaily) + '원' });
-    rows.push({ k: '1일 통상임금', v: num(r.ordinaryDaily) + '원' + (r.ordinaryMode === 'monthly' ? ' (월 ' + won(r.monthlyOrdinary) + ' ÷ ' + r.monthlyHours + '시간 × ' + r.dailyHours + '시간)' : ' (직접 입력)') });
+    rows.push({ k: '1일 통상임금', v: num(r.ordinaryDaily) + '원' + (r.ordinaryMode === 'monthly' ? ' (' + r.monthlyHours + '시간 기준)' : ' (직접 입력)') });
     rows.push({ k: '적용 1일 임금 (큰 값)', v: num(r.appliedDaily) + '원 (' + (r.appliedSource === 'ordinary' ? '통상임금 적용' : '평균임금 적용') + ')' });
 
     if (r.eligible) {
@@ -584,7 +584,7 @@
     rows.push({ k: '강사수당', v: App.comma(r.rate) + '원 × ' + App.comma(r.totalHours) + '시간 = ' + won(r.basePay) });
     rows.push({ k: '주당 주휴시간', v: r.eligibleWeekly ? (num(r.weeklyHolidayHours) + '시간 (주 ' + r.weeklyHours + ' ÷ 40 × 8)') : '0시간 (주 15시간 미만)' });
     rows.push({ k: '주당 주휴수당', v: won(r.weeklyHolidayPay) + (r.eligibleWeekly ? '' : ' — 주 15시간 미만') });
-    rows.push({ k: '주휴 인정 주수', v: r.fullWeeks + '주' + (r.remHours > 0 ? ' (나머지 ' + r.remHours + '시간 제외)' : '') });
+    rows.push({ k: '주휴 인정 주수', v: r.eligibleWeekly ? (r.fullWeeks + '주' + (r.remHours > 0 ? ' (나머지 ' + r.remHours + '시간 제외)' : '')) : '0주 (주 15시간 미만)' });
     rows.push({ k: '주휴수당 합계', v: won(r.holidayPayTotal) });
     rows.push({ k: '세전 합계', v: won(r.total), cls: 'sum plus' });
     rows.push({ k: '실질 시급', v: num(r.effectiveHourly) + '원 (합계 ÷ 총 근무시간)' });
