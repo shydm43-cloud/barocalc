@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하천점용료 계산기 2026 — 공작물·토지·선박·토석 채취 점용료 (하천법 시행령 별표 3)</title>
+<meta name="description" content="하천법 시행령 [별표 3](시행 2026. 9. 18., 대통령령 제36676호)으로 하천점용료를 계산합니다. 공작물 3/100, 농작물 경작·관로 2.5/100, 내수면어업 0.75/100, 야적장 5/100, 선박·유선·고무보트·부선 월액(갑지·을지·병지)과 톤수 가산, 토석·사력 도매가격의 15/100, 1년 미만 월할·일할, 5천원 미만 면제, 전년도 대비 5% 상한, 분할납부까지. 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/river-occupancy-fee.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="하천점용료 계산기 2026 — 공작물·토지·선박·토석 채취 점용료 (하천법 시행령 별표 3)">
+<meta property="og:description" content="하천법 시행령 [별표 3](시행 2026. 9. 18., 대통령령 제36676호)으로 하천점용료를 계산합니다. 공작물 3/100, 농작물 경작·관로 2.5/100, 내수면어업 0.75/100, 야적장 5/100, 선박·유선·고무보트·부선 월액(갑지·을지·병지)과 톤수 가산, 토석·사력 도매가격의 15/100, 1년 미만 월할·일할, 5천원 미만 면제, 전년도 대비 5% 상한, 분할납부까지. 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/river-occupancy-fee.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="하천점용료 계산기 2026 — 공작물·토지·선박·토석 채취 점용료 (하천법 시행령 별표 3)">
+<meta name="twitter:description" content="하천법 시행령 [별표 3](시행 2026. 9. 18., 대통령령 제36676호)으로 하천점용료를 계산합니다. 공작물 3/100, 농작물 경작·관로 2.5/100, 내수면어업 0.75/100, 야적장 5/100, 선박·유선·고무보트·부선 월액(갑지·을지·병지)과 톤수 가산, 토석·사력 도매가격의 15/100, 1년 미만 월할·일할, 5천원 미만 면제, 전년도 대비 5% 상한, 분할납부까지. 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/river-occupancy-fee.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/river-occupancy-fee.html", "name": "하천점용료 계산기 2026 — 공작물·토지·선박·토석 채취 점용료 (하천법 시행령 별표 3)", "description": "하천법 시행령 [별표 3](시행 2026. 9. 18., 대통령령 제36676호)으로 하천점용료를 계산합니다. 공작물 3/100, 농작물 경작·관로 2.5/100, 내수면어업 0.75/100, 야적장 5/100, 선박·유선·고무보트·부선 월액(갑지·을지·병지)과 톤수 가산, 토석·사력 도매가격의 15/100, 1년 미만 월할·일할, 5천원 미만 면제, 전년도 대비 5% 상한, 분할납부까지. 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-24"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "하천점용료란 무엇이고, 누가 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "하천구역 안에서 토지·하천시설을 점용하거나 공작물을 설치·변경하고, 토석·모래·자갈을 채취하거나 선박을 운항하는 등 하천법 제33조제1항의 행위를 하려면 하천관리청의 하천점용허가를 받아야 하고, 허가를 받은 자는 점용료등을 냅니다(하천법 제37조제1항). 산정기준은 「하천법 시행령」 [별표 3]에 있고, 금액·징수방법은 그 범위 안에서 시·도 조례로 정합니다. 매년 한 번에 징수하는 것이 원칙입니다."}}, {"@type": "Question", "name": "공작물을 설치하면 점용료가 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "공작물의 설치(국가·지방자치단체에 귀속되는 공작물 제외)는 연간 점용면적 × 토지가격의 3/100입니다(별표 3 제1호). 예를 들어 점용면적 100㎡, 토지가격 100,000원/㎡라면 100 × 100,000 × 3% = 300,000원입니다."}}, {"@type": "Question", "name": "농작물 경작·관로 매설·야적장 요율은 각각 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "토지(하천부지) 점용의 요율은 농작물 경작 2.5/100, 식물 식재 2.5/100, 광업(골재채취 제외) 2.5/100, 내수면어업 0.75/100, 관로 등 매설 2.5/100, 야적장 5/100, 그 밖의 목적 1.5/100입니다(별표 3 제2호). 같은 100㎡·100,000원/㎡·1년 조건에서 경작은 250,000원, 관로는 250,000원, 야적장은 500,000원, 내수면어업은 75,000원입니다. 다만 시·도지사가 조례로 부과비율을 낮게 조정할 수 있습니다(비고 2)."}}, {"@type": "Question", "name": "토지가격은 어떻게 정하나요?", "acceptedAnswer": {"@type": "Answer", "text": "[별표 3] 비고 3에 따라 「부동산 가격공시 및 감정평가에 관한 법률」 제3조제1항에 따라 국토교통부장관이 가장 최근 공시한 표준지공시지가를 기준으로, 같은 법 제9조제2항의 토지가격비준표를 사용해 산출합니다. 비교표를 적용하기 곤란하면 직선거리 인근 유사토지의 토지가격 등을 고려해 시·도지사가 결정할 수 있습니다. 실제 적용 단가는 하천관리청 산정 자료·고지서에서 확인하세요."}}, {"@type": "Question", "name": "1년 미만으로 점용하면 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 3 비고 4: 연액으로 산정하는 경우 기간이 1년 미만이면 매 1개월을 1/12년으로 하고, 1개월 미만의 끝수는 매 1일을 1/365년으로 합니다. 예를 들어 6개월이면 연액의 6/12 = 150,000원이고, 6개월 15일이면 6/12 + 15/365 = 0.5411년으로 162,328원입니다."}}, {"@type": "Question", "name": "면적에 1㎡ 미만 끝수가 있으면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 3 비고 5: 점용면적에 1㎡ 미만의 끝수가 있으면 이를 계산하지 않습니다(절사). 다만 총점용면적이 1㎡ 미만인 경우에는 1㎡로 봅니다. 100.9㎡는 100㎡로 계산하고, 0.1㎡는 1㎡로 계산합니다. 예를 들어 0.1㎡·토지가격 1,000,000원/㎡·공작물 3%이면 1㎡ 기준 30,000원입니다."}}, {"@type": "Question", "name": "5천원 미만이면 정말 안 내도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 3 비고 1: 1건의 점용료등이 5천원 미만인 경우에는 그 금액은 없는 것으로 봅니다. 예를 들어 내수면어업으로 1㎡·10,000원/㎡이면 75원이 계산되지만 5천원 미만이라 0원이 됩니다."}}, {"@type": "Question", "name": "전년도보다 점용료가 갑자기 오르면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제42조제3항: 해당 연도의 점용료등이 전년도의 점용료등보다 5퍼센트 이상 증가할 때에는 전년도보다 5퍼센트 증가된 금액으로 결정하여야 합니다. 골재채취를 목적으로 하는 허가는 제외입니다. 전년도 200,000원이면 상한은 210,000원이라, 계산액 300,000원은 210,000원으로 조정됩니다. 전년도 290,000원이면 상한(304,500원)보다 계산액이 작아 300,000원 그대로입니다."}}, {"@type": "Question", "name": "선박·유선·고무보트 점용료는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 3 제4호는 지역등급(갑지·을지·병지)별 월액 정액입니다. 5톤 이하 기준 도선·정기여객선은 갑지 20,000원·을지 10,000원·병지 6,000원, 유선은 갑지 동력선 100,000원·무동력선 50,000원 / 을지 60,000원·30,000원 / 병지 20,000원·10,000원입니다. 고무보트는 유선(나목)에 준하고 4인승 이하는 나목의 반액입니다. 자체동력 레저기구는 동력선의 반액, 견인 무동력 기구는 무동력선의 반액입니다. 지역등급은 도지사가 결정·고시합니다."}}, {"@type": "Question", "name": "5톤을 넘는 선박은 얼마가 더 붙나요?", "acceptedAnswer": {"@type": "Answer", "text": "5톤 초과 여객선은 5톤 증가할 때마다 5톤 요금의 반액을, 5톤 초과 유선은 1톤 증가할 때마다 5톤 요금의 1/10을 가산합니다. 예를 들어 갑지 15톤 여객선은 월 20,000 + 2회 × 10,000 = 40,000원, 12개월 480,000원이고, 갑지 10톤 동력선 유선은 월 100,000 + 5 × 10,000 = 150,000원, 12개월 1,800,000원입니다. 부선·골재수송선은 400톤 초과 시 100톤 증가할 때마다 16,000원을 가산합니다."}}, {"@type": "Question", "name": "토석·사력 채취 점용료는 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 3 제5호: 해당 시·도의 전년도 10월 중 2회 조사한 토석·사력 도매가격 평균값의 15/100입니다. 조사기관이 없는 지역은 담당공무원 또는 농협·상공회의소·골재협회 등 2개 기관 이상 조사 가격의 평균값을 씁니다. 예를 들어 도매가격 15,000원/㎥로 1,000㎥를 채취하면 15,000,000원 × 15% = 2,250,000원입니다. 골재채취 목적에는 전년도 대비 5% 상한을 적용하지 않습니다."}}, {"@type": "Question", "name": "분할납부가 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제42조제2항: 원칙은 매년 전액 1회 징수입니다. 다만 ①납부의무자가 「중소기업기본법」 제2조의 중소기업자이거나 ②점용료등이 50만원을 초과하는 경우(골재채취 목적은 채취기간 6개월 이상만 해당)에는 남은 금액에 「국유재산법 시행령」 제30조제5항 후단의 이자를 붙여 연 4회의 범위에서 시·도 조례로 정하는 바에 따라 분할 납부하게 할 수 있습니다. 이자율과 분할 횟수는 관할 시·도 조례를 확인하세요."}}, {"@type": "Question", "name": "감면되는 경우는 어떤 것이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "하천법 제37조제5항·시행령 제44조: 공용·공공용 등 공익을 목적으로 하는 비영리사업(재해응급복구, 하천관리청 하천공사, 국가기관·시·도지사의 도로 유지·보수, 국가·지자체 귀속 공작물, 사립학교법 학교법인, 지하철 건설 법인, 군작전·국가안보)은 전액 면제이고, 전기공급·전기통신·송유관·가스공급·열수송시설 설치 사업은 2분의 1 감면입니다. 재해 등 특별한 사정으로 본래 점용 목적을 달성할 수 없으면 하천관리청이 정하는 비율에 따라 감면합니다."}}, {"@type": "Question", "name": "허가 없이 점용하면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "하천법 제37조제3항: 하천점용허가를 받지 않고 하천을 점용·사용한 자에게는 그 점용료등의 100분의 120에 상당하는 금액을 변상금으로 징수할 수 있습니다. 기본 예시 점용료 300,000원 기준이면 변상금 참고값은 360,000원입니다. 변상금의 실제 금액·징수방법은 시·도 조례로 정합니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "하천점용료 계산기", "url": "https://shydm43-cloud.github.io/barocalc/river-occupancy-fee.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-24", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "하천점용료 계산기", "item": "https://shydm43-cloud.github.io/barocalc/river-occupancy-fee.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html" aria-current="page">하천점용료</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">하천점용료 계산기</span></div>
+    <span class="kicker">하천법 제33조·제37조 · 시행령 제42조·제44조·[별표 3] · 시행 2026. 9. 18., 대통령령 제36676호</span>
+    <h1>하천점용료 계산기</h1>
+    <p class="lead">하천구역 안에서 공작물을 설치하거나 토지를 점용하고, 선박을 운항하거나 토석·사력을 채취할 때 내는 하천점용료를 「하천법 시행령」 [별표 3]으로 계산합니다. 목적별 요율(3/100·2.5/100·0.75/100·5/100·1.5/100), 선박 월액과 톤수 가산, 도매가격의 15/100, 1년 미만 월할·일할, 5천원 미만 면제, 전년도 대비 5% 상한, 분할납부까지 함께 보여 줍니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">① 토지·공작물, ② 선박·레저기구, ③ 토석·사력 채취 중 하나를 고르면 아래 입력칸이 바뀝니다. 입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-rv" autocomplete="off">
+    <div class="field full">
+      <label>계산 종류</label>
+      <div class="seg">
+        <input type="radio" id="rv-mode-land" name="mode" value="land" checked><label for="rv-mode-land">① 토지·공작물 점용</label>
+        <input type="radio" id="rv-mode-vessel" name="mode" value="vessel"><label for="rv-mode-vessel">② 선박·레저기구 운항</label>
+        <input type="radio" id="rv-mode-agg" name="mode" value="aggregate"><label for="rv-mode-agg">③ 토석·사력 채취</label>
+      </div>
+    </div>
+
+    <div id="grp-land">
+      <h3>1. 점용 목적 · 면적 · 기간</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="purpose">점용 목적 <span class="sub">하천법 시행령 별표 3</span></label>
+          <select id="purpose" name="purpose">
+            <option value="structure" selected>공작물의 설치 — 토지가격의 3/100 (국가·지자체 귀속 제외)</option>
+            <option value="facility">하천시설의 점용 — 제1호 준용 3/100</option>
+            <option value="crop">농작물의 경작 — 2.5/100</option>
+            <option value="plant">식물의 식재 — 2.5/100</option>
+            <option value="mining">광업(골재채취 제외) — 2.5/100 (토석·자갈 채취 시 제5호 가산)</option>
+            <option value="fishery">내수면어업 — 0.75/100</option>
+            <option value="pipe">관로 등의 매설 — 2.5/100</option>
+            <option value="yard">야적장 — 5/100</option>
+            <option value="leisure">스케이트장·유선장·도선장·계류장·운동장·풀장·대기장·탈의장 — 5/100</option>
+            <option value="other">그 밖의 목적의 토지 점용 — 1.5/100</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="landPrice">토지가격 <span class="sub">표준지공시지가·토지가격비준표로 산출 (원/㎡)</span></label>
+          <div class="input-wrap"><input id="landPrice" name="landPrice" type="number" inputmode="numeric" min="1" step="1000" value="100000"><span class="unit">원/㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="area">점용면적 <span class="sub">1㎡ 미만 끝수 절사 · 총 1㎡ 미만은 1㎡</span></label>
+          <div class="input-wrap"><input id="area" name="area" type="number" inputmode="decimal" min="0.1" step="1" value="100"><span class="unit">㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="termMode">점용기간</label>
+          <select id="termMode" name="termMode">
+            <option value="year" selected>1년 (연액)</option>
+            <option value="short">1년 미만 (개월·일 환산)</option>
+          </select>
+        </div>
+        <div class="field" id="grp-short" style="display:none">
+          <label for="shortMonths">1년 미만 — 개월 <span class="sub">1개월 = 1/12년</span></label>
+          <div class="input-wrap"><input id="shortMonths" name="shortMonths" type="number" inputmode="numeric" min="0" max="11" step="1" value="6"><span class="unit">개월</span></div>
+        </div>
+        <div class="field" id="grp-days" style="display:none">
+          <label for="shortDays">1개월 미만 일수 <span class="sub">1일 = 1/365년</span></label>
+          <div class="input-wrap"><input id="shortDays" name="shortDays" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"><span class="unit">일</span></div>
+        </div>
+        <div class="field">
+          <label for="localRatio">시·도 조례 부과비율 <span class="sub">기준 100% · 조례로 낮게 조정 가능 (비고 2)</span></label>
+          <div class="input-wrap"><input id="localRatio" name="localRatio" type="number" inputmode="numeric" min="0" max="100" step="1" value="100"><span class="unit">%</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="grp-vessel" style="display:none">
+      <h3>1. 선박·기구 · 지역등급 · 톤수</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="vessel">선박·기구 <span class="sub">하천법 시행령 별표 3 제4호</span></label>
+          <select id="vessel" name="vessel">
+            <option value="ferry">도선 및 5톤 이하 정기여객선 (차량도선 포함)</option>
+            <option value="yacht" selected>유선 — 5톤 이하 (동력선·무동력선)</option>
+            <option value="rubber">고무보트 (나목 준용 · 4인승 이하는 반액)</option>
+            <option value="boatReg">「수상레저안전법」 사업등록선박 (나목 준용)</option>
+            <option value="leisureSelf">레저기구 — 자체동력으로 움직이는 기구 (동력선의 반액)</option>
+            <option value="leisureTowed">레저기구 — 견인이 필요한 무동력 기구 (무동력선의 반액)</option>
+            <option value="barge">부선(유선시설 제외) 및 골재수송선</option>
+            <option value="port">항만법 항만·마리나항만 이용 선박 (해당 사용료 납부 시 납부로 봄)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="grade">지역등급 <span class="sub">도지사 결정 고시</span></label>
+          <select id="grade" name="grade">
+            <option value="gap" selected>갑지</option>
+            <option value="eul">을지</option>
+            <option value="byeong">병지</option>
+          </select>
+        </div>
+        <div class="field" id="grp-power">
+          <label for="power">동력 여부</label>
+          <select id="power" name="power">
+            <option value="power" selected>동력선</option>
+            <option value="nonpower">무동력선</option>
+          </select>
+        </div>
+        <div class="field" id="grp-ton">
+          <label for="tonnage">톤수 <span class="sub">5톤 초과부터 가산 · 부선은 구간별</span></label>
+          <div class="input-wrap"><input id="tonnage" name="tonnage" type="number" inputmode="decimal" min="0.1" step="1" value="5"><span class="unit">톤</span></div>
+        </div>
+        <div class="field" id="grp-seats" style="display:none">
+          <label for="seats4">고무보트 승선 인원</label>
+          <select id="seats4" name="seats4">
+            <option value="no" selected>5인승 이상 — 나목 준용</option>
+            <option value="yes">4인승 이하 — 나목의 반액</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="vmonths">운항 기간 (개월)</label>
+          <div class="input-wrap"><input id="vmonths" name="vmonths" type="number" inputmode="numeric" min="1" max="120" step="1" value="12"><span class="unit">개월</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="grp-aggregate" style="display:none">
+      <h3>1. 토석·사력 도매가격 · 채취량 · 기간</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="unitPrice">도매가격 평균값 <span class="sub">전년도 10월 중 2회 조사 평균 (원/㎥)</span></label>
+          <div class="input-wrap"><input id="unitPrice" name="unitPrice" type="number" inputmode="numeric" min="1" step="100" value="15000"><span class="unit">원/㎥</span></div>
+        </div>
+        <div class="field">
+          <label for="qty">채취량</label>
+          <div class="input-wrap"><input id="qty" name="qty" type="number" inputmode="numeric" min="1" step="10" value="1000"><span class="unit">㎥</span></div>
+        </div>
+        <div class="field">
+          <label for="aggMonths">채취기간 <span class="sub">골재채취 분할납부는 6개월 이상</span></label>
+          <div class="input-wrap"><input id="aggMonths" name="aggMonths" type="number" inputmode="numeric" min="1" max="120" step="1" value="6"><span class="unit">개월</span></div>
+        </div>
+      </div>
+    </div>
+
+    <h3>4. 감면 · 납부 조건</h3>
+    <div class="fields">
+      <div class="field full">
+        <label for="relief">감면 사유 <span class="sub">법 제37조⑤ · 시행령 제44조</span></label>
+        <select id="relief" name="relief">
+          <option value="none" selected>해당 없음</option>
+          <option value="exempt">공용·공공용 등 비영리사업 — 전액 면제</option>
+          <option value="utility">전기공급·전기통신·송유관·가스공급·열수송시설 설치 사업 — 2분의 1 감면</option>
+        </select>
+      </div>
+      <div class="field" id="grp-prev">
+        <label for="prevFee">전년도 납부한 점용료 <span class="sub">전년도 대비 5% 상한 판정 (골재채취 제외)</span></label>
+        <div class="input-wrap"><input id="prevFee" name="prevFee" type="number" inputmode="numeric" min="0" step="1000" value="0"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="sme">중소기업자 여부 <span class="sub">「중소기업기본법」 제2조</span></label>
+        <select id="sme" name="sme">
+          <option value="no" selected>아니오</option>
+          <option value="yes">예 — 중소기업자 (50만원 이하도 분할납부 가능)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">하천점용료 (납부할 금액)</span>
+      <span class="value" id="res-main">0</span><small>원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px" id="h-checks">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px" id="h-terms">목적별 요금 비교</h3>
+    <div class="table-scroll" id="tbl-terms"></div>
+    <h3 style="margin:18px 0 6px" id="h-remain">기간·톤수별 비교</h3>
+    <div class="table-scroll" id="tbl-remain"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>하천점용료란 — 하천을 점용·사용한 대가로 매년 내는 돈</h2>
+  <p><strong>「하천법」 제33조제1항</strong>은 하천구역 안에서 ①토지의 점용, ②하천시설의 점용, ③공작물의 신축·개축·변경,
+  ④토지의 굴착·성토·절토 등 형질변경, ⑤토석·모래·자갈의 채취, ⑥그 밖에 하천의 보전·관리에 장애가 될 수 있는 행위(대통령령)를 하려면
+  <strong>하천관리청의 허가(하천점용허가)</strong>를 받아야 한다고 정합니다. 제37조제1항은 하천점용허가를 받은 자로부터
+  <strong>토지의 점용료, 그 밖의 하천사용료(점용료등)</strong>를 징수할 수 있다고 정하고, 같은 조 제4항은 그 금액과 징수방법을
+  대통령령의 범위 안에서 시·도의 조례로 정하도록 위임합니다.</p>
+  <p>구체적인 산정기준은 <strong>「하천법 시행령」 제42조제1항과 [별표 3]</strong>에 있습니다(현행 시행령은 <strong>2026. 9. 18. 시행,
+  대통령령 제36676호</strong>). 점용 목적별로 토지가격에 곱하는 요율이 다르고(공작물 3/100, 농작물 경작·관로 매설 2.5/100,
+  내수면어업 0.75/100, 야적장 5/100, 그 밖의 목적 1.5/100 등), 선박·부선은 월액 정액, 토석·사력은 도매가격의 15/100입니다.</p>
+  <div class="note">
+    <strong>이 계산기가 쓰는 공식 (별표 3)</strong><br>
+    · <strong>토지·공작물 등</strong>: 연간 점용료 = 절사한 점용면적(㎡) × 토지가격(원/㎡) × 목적별 요율(3/100·2.5/100·0.75/100·5/100·1.5/100)<br>
+    · <strong>1년 미만</strong>: 1개월을 1/12년, 1개월 미만 끝수는 매 1일을 1/365년으로 환산 (비고 4)<br>
+    · <strong>선박·레저기구</strong>: 지역등급별 월액(갑·을·병지) × 개월 수 + 톤수 초과 가산<br>
+    · <strong>토석·사력</strong>: 채취량 × 전년도 10월 조사 도매가격 평균값 × 15/100<br>
+    · 공통: 시·도 조례 부과비율(낮게 조정 가능) · 감면 · <strong>1건 5천원 미만은 없는 것으로 봄</strong> · 전년도 대비 <strong>5% 상한</strong>(골재채취 제외)
+  </div>
+  <ul>
+    <li><strong>매년 징수 원칙</strong> — 하천관리청은 점용료등의 전액을 매년 한 번에 징수합니다. 다만 납부의무자가 중소기업자이거나 점용료등이 50만원을 초과하는 경우(골재채취 목적은 채취기간 6개월 이상만)에는 연 4회 범위에서 시·도 조례로 정하는 바에 따라 분할 납부하게 할 수 있습니다(시행령 제42조②).</li>
+    <li><strong>2026. 9. 18. 시행령 개정</strong> — 같은 날 시행 하천법·시행령 개정으로 점용료 등의 <strong>신용카드·직불카드 납부</strong> 근거가 새로 생겼습니다(법 제37조의2, 시행령 제44조의2). 납부대행수수료는 납부대행 금액의 1천분의 10을 넘지 못합니다.</li>
+    <li><strong>무허가 점용</strong> — 하천점용허가 없이 하천을 점용·사용하면 점용료등의 <strong>100분의 120</strong>에 상당하는 금액을 변상금으로 징수할 수 있습니다(법 제37조③).</li>
+    <li><strong>변상금 예시</strong> — 점용료가 3,000,000원(공작물 1,000㎡ · 100,000원/㎡ · 3/100)이면 무허가 점용 시 변상금 참고값은 3,600,000원입니다.</li>
+    <li><strong>사유 하천구역 예외</strong> — 사유(私有)로 되어 있는 하천구역 안에서 토지 점용·공작물 설치·형질변경·채취·기타 행위(제33조①1·3~6호)를 하는 경우에는 점용료등을 징수하지 않습니다(법 제37조① 단서).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>토지·공작물 점용 — 목적별 요율과 토지가격</h2>
+  <p>[별표 3]은 연간 점용면적에 <strong>토지가격</strong>을 곱하는 요율을 목적별로 정합니다. 국가·지방자치단체에 귀속되는
+  공작물을 설치하는 경우는 제1호(3/100)에서 제외됩니다. 하천시설의 점용은 제1호에 준하여 3/100을 적용합니다.</p>
+  <div class="table-scroll"><table><caption>하천법 시행령 [별표 3] 점용료등 산정기준 (시행 2026. 9. 18., 대통령령 제36676호) · 조례 비율·감면 전</caption><thead><tr><th>구분 (별표 3)</th><th class="num">요율</th><th class="num">연간 점용료 — 100㎡ · 100,000원/㎡ · 1년</th><th>근거</th></tr></thead><tbody><tr><td><strong>공작물의 설치 (국가·지방자치단체 귀속 공작물 제외)</strong></td><td class="num">3/100</td><td class="num">300,000원</td><td>별표 3 제1호</td></tr><tr><td><strong>하천시설의 점용 (제1호에 준함)</strong></td><td class="num">3/100</td><td class="num">300,000원</td><td>별표 3 제3호 — 제1호 준용</td></tr><tr><td><strong>농작물의 경작</strong></td><td class="num">2.5/100</td><td class="num">250,000원</td><td>별표 3 제2호 가목</td></tr><tr><td><strong>식물의 식재</strong></td><td class="num">2.5/100</td><td class="num">250,000원</td><td>별표 3 제2호 나목</td></tr><tr><td><strong>광업 (골재채취 제외 · 토석·자갈 채취 시 제5호 가산)</strong></td><td class="num">2.5/100</td><td class="num">250,000원</td><td>별표 3 제2호 다목</td></tr><tr><td><strong>내수면어업</strong></td><td class="num">0.75/100</td><td class="num">75,000원</td><td>별표 3 제2호 라목</td></tr><tr><td><strong>관로 등의 매설</strong></td><td class="num">2.5/100</td><td class="num">250,000원</td><td>별표 3 제2호 마목</td></tr><tr><td><strong>야적장</strong></td><td class="num">5/100</td><td class="num">500,000원</td><td>별표 3 제2호 바목</td></tr><tr><td><strong>스케이트장·유선장·도선장·계류장(부유식)·운동장·풀장·대기장·탈의장 (매점 포함)</strong></td><td class="num">5/100</td><td class="num">500,000원</td><td>별표 3 제7호</td></tr><tr><td><strong>그 밖의 목적의 토지 점용</strong></td><td class="num">1.5/100</td><td class="num">150,000원</td><td>별표 3 제2호 사목</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>토지가격이란</strong> — 「부동산 가격공시 및 감정평가에 관한 법률」 제3조제1항에 따라 국토교통부장관이 가장 최근 공시한 <strong>표준지공시지가</strong>를 기준으로, 같은 법 제9조제2항의 <strong>토지가격비준표</strong>를 써서 산출합니다. 비교표를 적용하기 곤란하면 직선거리 인근 유사토지 가격 등을 고려해 시·도지사가 결정할 수 있습니다(비고 3).</li>
+    <li><strong>시·도 조례로 낮게 조정 가능</strong> — 시·도지사는 별표 3 기준의 범위에서 시·도 조례로 부과비율을 낮게 조정할 수 있습니다(비고 2). 예를 들어 부산광역시 기장군은 농작물 경작을 토지가격의 1/100로 안내하고 있어, 같은 토지·면적이라도 관할 시·도 조례에 따라 금액이 달라집니다. 계산기의 <strong>조례 부과비율</strong>에 해당 시·도 비율을 넣으면 반영됩니다.</li>
+    <li><strong>광업의 특례</strong> — 광업(골재채취 제외) 목적의 토지 점용은 2.5/100이지만, 하천구역 안의 토석·자갈 등을 채취할 때에는 제5호의 요금(도매가격 평균값의 15/100)을 <strong>가산</strong>합니다(제2호 다목).</li>
+    <li><strong>유원·체육시설 등</strong> — 스케이트장, 유선장·도선장 및 계류장(부유식), 운동장·풀장·대기장·탈의장(매점 포함)은 토지가격의 <strong>5/100</strong>입니다(제7호).</li>
+    <li><strong>그 밖의 점용</strong> — 제8호는 전 각 호의 기준에 준하여 시·도 조례로 정합니다. 이 계산기에서는 대표적으로 제2호 사목(1.5/100)을 선택지로 두었으니, 관할 조례의 실제 기준을 확인하세요.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>선박·레저기구의 운항 — 갑지·을지·병지 월액과 톤수 가산</h2>
+  <p>[별표 3] 제4호는 선박·레저기구의 점용료를 <strong>월액 정액</strong>으로 정합니다. 지역등급(갑지·을지·병지)은
+  수익성을 고려하여 <strong>도지사가 결정·고시</strong>합니다(제4호 사목). 아래 표는 5톤 이하 기준 월액입니다.</p>
+  <div class="table-scroll"><table><caption>5톤 이하 기준 월액 · 톤수 초과 가산 전 · 시·도 조례·도지사 고시 지역등급 확인 필요</caption><thead><tr><th>선박·기구 (별표 3 제4호)</th><th class="num">갑지</th><th class="num">을지</th><th class="num">병지</th><th>비고</th></tr></thead><tbody><tr><td><strong>도선 및 5톤 이하 정기여객선 (차량도선 포함)</strong></td><td class="num">20,000원</td><td class="num">10,000원</td><td class="num">6,000원</td><td>5톤 초과 시 5톤마다 5톤 요금의 반액 가산</td></tr><tr><td><strong>유선 — 동력선 (5톤 이하)</strong></td><td class="num">100,000원</td><td class="num">60,000원</td><td class="num">20,000원</td><td>5톤 초과 시 1톤마다 5톤 요금의 1/10 가산</td></tr><tr><td><strong>유선 — 무동력선 (5톤 이하)</strong></td><td class="num">50,000원</td><td class="num">30,000원</td><td class="num">10,000원</td><td>5톤 초과 시 1톤마다 5톤 요금의 1/10 가산</td></tr><tr><td><strong>사업등록선박 — 동력선 (나목 준용)</strong></td><td class="num">100,000원</td><td class="num">60,000원</td><td class="num">20,000원</td><td>「수상레저안전법」 사업등록선박은 나목에 준함</td></tr><tr><td><strong>고무보트 — 동력선 (5인승 이상, 나목 준용)</strong></td><td class="num">100,000원</td><td class="num">60,000원</td><td class="num">20,000원</td><td>4인승 이하 고무보트는 나목의 반액</td></tr><tr><td><strong>고무보트 — 4인승 이하 · 동력선</strong></td><td class="num">50,000원</td><td class="num">30,000원</td><td class="num">10,000원</td><td>나목의 반액</td></tr><tr><td><strong>고무보트 — 4인승 이하 · 무동력선</strong></td><td class="num">25,000원</td><td class="num">15,000원</td><td class="num">5,000원</td><td>나목의 반액</td></tr><tr><td><strong>레저기구 — 자체동력으로 움직이는 기구</strong></td><td class="num">50,000원</td><td class="num">30,000원</td><td class="num">10,000원</td><td>나목 동력선의 반액</td></tr><tr><td><strong>레저기구 — 견인이 필요한 무동력 기구</strong></td><td class="num">25,000원</td><td class="num">15,000원</td><td class="num">5,000원</td><td>나목 무동력선의 반액</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>별표 3 제4호 마목 · 400톤 초과 시 100톤 증가할 때마다 16,000원 가산</caption><thead><tr><th>부선(유선시설 제외) 및 골재수송선 — 톤수 구간</th><th class="num">월액</th></tr></thead><tbody><tr><td>50톤 미만</td><td class="num">40,000원</td></tr><tr><td>50톤 이상 ~ 100톤 미만</td><td class="num">50,000원</td></tr><tr><td>100톤 이상 ~ 200톤 미만</td><td class="num">70,000원</td></tr><tr><td>200톤 이상 ~ 300톤 미만</td><td class="num">90,000원</td></tr><tr><td>300톤 이상 ~ 400톤 이하</td><td class="num">110,000원</td></tr><tr><td>400톤 초과</td><td class="num">110,000원 + 100톤 증가할 때마다 16,000원 가산</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>도선·정기여객선</strong> — 도선 및 5톤 이하 정기여객선(차량도선은 배액)은 갑지 20,000원·을지 10,000원·병지 6,000원입니다. <strong>5톤 초과 여객선은 5톤 증가할 때마다 5톤 요금의 반액</strong>을 가산합니다(가목).</li>
+    <li><strong>유선</strong> — 5톤 이하 유선은 갑지 동력선 100,000원·무동력선 50,000원 / 을지 60,000원·30,000원 / 병지 20,000원·10,000원입니다. <strong>5톤 초과 유선은 1톤 증가할 때마다 5톤 요금의 1/10</strong>을 가산합니다(나목).</li>
+    <li><strong>고무보트</strong> — 나목(유선)에 준합니다. 다만 <strong>4인승 이하 고무보트는 나목의 반액</strong>입니다(다목).</li>
+    <li><strong>레저기구</strong> — 고무보트 외에 「수상레저안전법」에 따른 사업등록선박은 나목에 준하고, 그 밖의 레저기구는 자체동력으로 움직이는 기구는 나목 동력선의 반액, 견인이 필요한 무동력 기구는 나목 무동력선의 반액입니다(라목).</li>
+    <li><strong>항만·마리나항만 이용 선박</strong> — 「항만법」에 따른 항만(예선·도선용 선박 등 다른 선박의 운항을 위해 필요한 선박과 관공선 포함) 및 「마리나항만의 조성 및 관리 등에 관한 법률」에 따른 마리나항만을 이용하는 선박은 해당 법령에 따라 사용료를 납부한 경우(면제받은 경우 포함)에는 <strong>하천점용료를 납부한 것으로 봅니다</strong>(바목).</li>
+  </ul>
+  <div class="note warn"><strong>톤수 가산 처리</strong> — 이 계산기는 5톤·1톤·100톤을 넘는 초과분을 해당 단위마다 <strong>올림</strong>하여 가산합니다(예: 15톤 여객선 = 5톤 초과 10톤 → 5톤 단위 2회). 시·도 조례나 하천관리청 운영 기준에 따라 끝수 처리 방식이 다를 수 있으니 고지서 금액을 확인하세요.</div>
+</section>
+
+<section>
+  <h2>토석·사력의 채취 — 도매가격 평균값의 15/100</h2>
+  <p>토석·사력의 채취에는 <strong>해당 시·도의 전년도 10월 중 2회 조사한 토석·사력 도매가격 평균값의 15/100</strong>을 적용합니다(제5호 가목).
+  조사기관이 없는 지역은 담당공무원이 조사한 가격 또는 「농업협동조합법」에 따른 지역농업협동조합·농업협동조합중앙회,
+  「상공회의소법」에 따른 상공회의소, 「골재채취법」에 따른 골재협회 등 <strong>2개 기관 이상</strong>이 조사한 가격의 평균값을 씁니다(나목).</p>
+  <ul>
+    <li><strong>매년 초 고시</strong> — 조사는 2개 지역 이상에서 하고, 매년 초 해당 연도에 적용할 지역별 사용료를 시·도지사의 조정을 받아 <strong>시장·군수가 고시</strong>합니다. 가격 안정을 위해 필요하다고 인정되면 시·도지사가 결정금액 이하로 낮출 수 있습니다(다목).</li>
+    <li><strong>5% 상한 제외</strong> — 골재채취를 목적으로 하는 하천점용허가에는 전년도 대비 <strong>5% 상한을 적용하지 않습니다</strong>(시행령 제42조③ 단서).</li>
+    <li><strong>분할납부 요건</strong> — 골재채취 목적은 <strong>채취기간이 6개월 이상</strong>인 경우에만 분할납부 대상이 됩니다(시행령 제42조② 단서).</li>
+    <li><strong>죽목·갈대·하천산출물</strong> — 죽목·갈대·목초 및 그 밖의 하천산출물 채취는 점용이 수반되지 않으면 제5호에 준하고(15/100), 점용이 수반되면 제2호(토지 점용 목적별 요율)에 준합니다(제6호).</li>
+    <li><strong>예시</strong> — 도매가격 15,000원/㎥로 1,000㎥를 채취하면 15,000,000원 × 15/100 = 2,250,000원입니다. 전기·전기통신·송유관·가스·열수송시설 사업으로 2분의 1 감면을 받으면 1,125,000원이 됩니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>면적·기간 계산과 공통 규칙 — 비고 1~5</h2>
+  <ul>
+    <li><strong>1건 5천원 미만은 없는 것으로 봄</strong> — 1건의 점용료등이 5천원 미만인 경우에는 그 금액은 없는 것으로 봅니다(비고 1).</li>
+    <li><strong>조례로 부과비율 낮게 조정</strong> — 시·도지사는 위 기준의 범위에서 시·도 조례로 부과비율을 낮게 조정할 수 있습니다(비고 2).</li>
+    <li><strong>1년 미만 환산</strong> — 점용료를 연액으로 산정하는 경우 산정기간이 1년 미만이면 <strong>매 1개월을 1/12년</strong>으로 하고, <strong>1개월 미만의 끝수는 매 1일을 1/365년</strong>으로 합니다(비고 4).</li>
+    <li><strong>면적 끝수 절사</strong> — 점용면적에 1㎡ 미만의 끝수가 있으면 이를 계산하지 않습니다. 다만 총점용면적이 1㎡ 미만인 경우에는 <strong>1㎡로 봅니다</strong>(비고 5).</li>
+    <li><strong>전년도 대비 5% 상한</strong> — 하천관리청은 해당 연도의 점용료등이 전년도의 점용료등보다 <strong>5퍼센트 이상 증가할 때</strong>에는 전년도보다 5퍼센트 증가된 금액으로 점용료등을 결정하여야 합니다. 골재채취 목적은 제외입니다(시행령 제42조③).</li>
+    <li><strong>감면</strong> — 공용·공공용 등 공익을 목적으로 하는 비영리사업(재해응급복구, 하천관리청 하천공사, 국가기관·시·도지사의 도로 유지·보수, 국가·지자체 귀속 공작물, 사립학교법 학교법인, 지하철 건설 법인, 군작전·국가안보)은 <strong>전액 면제</strong>, 전기공급·전기통신·송유관·가스공급·열수송시설 설치 사업은 <strong>2분의 1 감면</strong>입니다. 재해 등 특별한 사정이 있으면 하천관리청이 정하는 비율에 따라 감면합니다(법 제37조⑤, 시행령 제44조).</li>
+    <li><strong>분할납부</strong> — 원칙은 매년 전액 1회 징수. 중소기업자이거나 점용료등이 50만원을 초과하는 경우(골재채취는 채취기간 6개월 이상)에는 남은 금액에 「국유재산법 시행령」 제30조제5항 후단에 따른 이자를 붙여 연 4회 범위에서 시·도 조례로 정하는 바에 따라 분할 납부하게 할 수 있습니다(시행령 제42조②).</li>
+    <li><strong>감면·분할 납부 외의 징수 사항</strong>은 시·도 조례로 정합니다(시행령 제42조④).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>목적별 점용료 — 같은 조건에서 비교</h2>
+  <p>토지가격 100,000원/㎡, 점용면적 100㎡, 1년, 조례 부과비율 100%, 감면 없음 조건에서 목적별 연간 점용료입니다.
+  가운데 <strong>요율</strong>이 곱해지는 금액은 모두 같고(100㎡ × 100,000원 = 10,000,000원), 요율만 달라집니다.</p>
+  <div class="table-scroll"><table><caption>하천법 시행령 [별표 3] · 원 미만 절사 · 감면 전</caption><thead><tr><th>사례 (기본 100㎡ · 100,000원/㎡ · 1년)</th><th>별표 3 근거</th><th>계산식</th><th class="num">연간 기준액</th><th class="num">납부할 점용료</th></tr></thead><tbody><tr><td>공작물의 설치 — 100㎡ · 100,000원/㎡ · 1년</td><td>제1호 3/100</td><td>3/100 × 100㎡ × 100,000원/㎡</td><td class="num">300,000원</td><td class="num">300,000원</td></tr><tr><td>농작물의 경작 — 같은 조건</td><td>제2호 가목 2.5/100</td><td>2.5/100 × 100㎡ × 100,000원/㎡</td><td class="num">250,000원</td><td class="num">250,000원</td></tr><tr><td>내수면어업 — 같은 조건</td><td>제2호 라목 0.75/100</td><td>0.75/100 × 100㎡ × 100,000원/㎡</td><td class="num">75,000원</td><td class="num">75,000원</td></tr><tr><td>관로 등의 매설 — 같은 조건</td><td>제2호 마목 2.5/100</td><td>2.5/100 × 100㎡ × 100,000원/㎡</td><td class="num">250,000원</td><td class="num">250,000원</td></tr><tr><td>야적장 — 같은 조건</td><td>제2호 바목 5/100</td><td>5/100 × 100㎡ × 100,000원/㎡</td><td class="num">500,000원</td><td class="num">500,000원</td></tr><tr><td>스케이트장·계류장·운동장 등 — 같은 조건</td><td>제7호 5/100</td><td>5/100 × 100㎡ × 100,000원/㎡</td><td class="num">500,000원</td><td class="num">500,000원</td></tr><tr><td>그 밖의 목적 — 같은 조건</td><td>제2호 사목 1.5/100</td><td>1.5/100 × 100㎡ × 100,000원/㎡</td><td class="num">150,000원</td><td class="num">150,000원</td></tr><tr><td>광업(골재채취 제외) — 같은 조건</td><td>제2호 다목 2.5/100 (토석·자갈 채취 시 제5호 가산)</td><td>2.5/100 × 100㎡ × 100,000원/㎡</td><td class="num">250,000원</td><td class="num">250,000원</td></tr><tr><td>하천시설의 점용 — 같은 조건</td><td>제3호 (제1호 준용 3/100)</td><td>3/100 × 100㎡ × 100,000원/㎡</td><td class="num">300,000원</td><td class="num">300,000원</td></tr><tr><td>식물의 식재 — 같은 조건</td><td>제2호 나목 2.5/100</td><td>2.5/100 × 100㎡ × 100,000원/㎡</td><td class="num">250,000원</td><td class="num">250,000원</td></tr></tbody></table></div>
+  <p>기본 예시(공작물 설치, 100㎡, 100,000원/㎡)는 100㎡ × 100,000원/㎡ × 3/100 = <strong>300,000원</strong>입니다.
+  같은 조건에서 농작물 경작은 250,000원, 내수면어업은 75,000원, 야적장은 500,000원입니다.</p>
+</section>
+
+<section>
+  <h2>기간·조례·감면·상한을 바꾸면 얼마가 되나</h2>
+  <div class="table-scroll"><table><caption>시행령 별표 3 비고 1~5 · 시행령 제42조②③ · 법 제37조⑤</caption><thead><tr><th>바꾸는 조건 (기본 예시: 공작물 100㎡ · 100,000원/㎡)</th><th>근거</th><th>계산</th><th class="num">납부할 점용료</th></tr></thead><tbody><tr><td>1년 미만 — 6개월</td><td>비고 4: 1개월 = 1/12년</td><td>6/12 = 0.5년</td><td class="num">300,000원 × 0.5 = 150,000원</td></tr><tr><td>1년 미만 — 6개월 15일</td><td>비고 4: 1개월 미만 끝수는 1일 = 1/365년</td><td>6/12 + 15/365 = 0.5411년</td><td class="num">162,328원</td></tr><tr><td>조례 부과비율 50%</td><td>비고 2: 시·도 조례로 낮게 조정</td><td>300,000원 × 50%</td><td class="num">150,000원</td></tr><tr><td>전기·전기통신·송유관·가스·열수송 시설 사업</td><td>법 제37조⑤2·시행령 제44조③2: 2분의 1 감면</td><td>300,000원 × 1/2</td><td class="num">150,000원</td></tr><tr><td>공용·공공용 등 비영리사업</td><td>법 제37조⑤1·시행령 제44조③1: 전액 면제</td><td>감면 전 300,000원 → 면제</td><td class="num">0원</td></tr><tr><td>전년도 납부액 200,000원</td><td>시행령 제42조③: 전년도 × 1.05 = 210,000원 상한</td><td>계산액 300,000원 → 상한 210,000원</td><td class="num">210,000원</td></tr><tr><td>전년도 납부액 290,000원</td><td>전년도 × 1.05 = 304,500원 이하라 상한 미적용</td><td>300,000원 그대로</td><td class="num">300,000원</td></tr><tr><td>점용면적 100.9㎡</td><td>비고 5: 1㎡ 미만 끝수 절사</td><td>100.9㎡ → 100㎡</td><td class="num">300,000원</td></tr><tr><td>총점용면적 0.1㎡ (1㎡ 미만)</td><td>비고 5 단서: 총점용면적이 1㎡ 미만이면 1㎡로 봄</td><td>토지가격 1,000,000원/㎡ · 공작물 3% → 1㎡ × 1,000,000 × 3%</td><td class="num">30,000원</td></tr><tr><td>내수면어업 1㎡ · 10,000원/㎡ (75원)</td><td>비고 1: 1건 점용료 5천원 미만은 없는 것으로 봄</td><td>75원 < 5,000원</td><td class="num">0원</td></tr></tbody></table></div>
+  <p class="muted">전년도 납부액 200,000원인 경우 계산액 300,000원은 전년도 × 1.05 = 210,000원을 넘으므로 210,000원으로 상한이 적용됩니다.
+  반대로 전년도 납부액이 290,000원이면 상한액 304,500원보다 계산액이 작아 300,000원 그대로입니다.</p>
+</section>
+
+<section>
+  <h2>선박·레저기구·토석 채취 예시</h2>
+  <p>모든 선박 예시는 12개월(또는 표시한 개월 수), 감면 없음 기준입니다. 지역등급과 톤수, 동력 여부를 바꾸면 금액이 달라집니다.</p>
+  <div class="table-scroll"><table><caption>하천법 시행령 [별표 3] 제4호 — 월액 × 개월 수 · 톤수 초과 가산 반영 · 감면 전</caption><thead><tr><th>사례</th><th>조건</th><th>기간</th><th class="num">납부할 점용료</th></tr></thead><tbody><tr><td>도선·정기여객선 갑지 5톤 · 12개월</td><td>갑지 · 5톤 · 월 20,000원</td><td>12개월</td><td class="num">240,000원</td></tr><tr><td>도선·정기여객선 갑지 15톤 · 12개월 (5톤 초과 10톤 → 2회 × 10,000원)</td><td>갑지 · 15톤 · 월 40,000원 (5톤 초과 10톤 → 5톤마다 2회 × 10,000원)</td><td>12개월</td><td class="num">480,000원</td></tr><tr><td>도선·정기여객선 병지 5톤 · 1개월</td><td>병지 · 5톤 · 월 6,000원</td><td>1개월</td><td class="num">6,000원</td></tr><tr><td>유선 동력선 갑지 5톤 · 12개월 (계산기 기본)</td><td>갑지 · 동력선 · 5톤 · 월 100,000원</td><td>12개월</td><td class="num">1,200,000원</td></tr><tr><td>유선 동력선 갑지 10톤 · 12개월 (1톤마다 10,000원 × 5)</td><td>갑지 · 동력선 · 10톤 · 월 150,000원 (5톤 초과 5톤 → 1톤마다 5회 × 10,000원)</td><td>12개월</td><td class="num">1,800,000원</td></tr><tr><td>유선 무동력선 을지 5톤 · 12개월</td><td>을지 · 무동력선 · 5톤 · 월 30,000원</td><td>12개월</td><td class="num">360,000원</td></tr><tr><td>고무보트 을지 동력선 5인승 이상 · 12개월</td><td>을지 · 동력선 · 5톤 · 월 60,000원</td><td>12개월</td><td class="num">720,000원</td></tr><tr><td>고무보트 을지 동력선 4인승 이하 (나목의 반액) · 12개월</td><td>을지 · 동력선 · 5톤 · 월 30,000원</td><td>12개월</td><td class="num">360,000원</td></tr><tr><td>자체동력 레저기구 갑지 · 12개월 (동력선의 반액)</td><td>갑지 · 동력선 · 5톤 · 월 50,000원</td><td>12개월</td><td class="num">600,000원</td></tr><tr><td>견인 무동력 레저기구 갑지 · 12개월 (무동력선의 반액)</td><td>갑지 · 동력선 · 5톤 · 월 25,000원</td><td>12개월</td><td class="num">300,000원</td></tr><tr><td>부선·골재수송선 80톤 · 12개월</td><td>갑지 · 80톤 · 월 50,000원 (50톤 이상 ~ 100톤 미만)</td><td>12개월</td><td class="num">600,000원</td></tr><tr><td>부선·골재수송선 350톤 · 12개월</td><td>갑지 · 350톤 · 월 110,000원 (300톤 이상 ~ 400톤 이하)</td><td>12개월</td><td class="num">1,320,000원</td></tr><tr><td>부선·골재수송선 550톤 · 12개월 (400톤 초과 150톤 → 2회 × 16,000원)</td><td>갑지 · 550톤 · 월 142,000원 (400톤 초과 + 100톤마다 16,000원 × 2)</td><td>12개월</td><td class="num">1,704,000원</td></tr><tr><td>항만·마리나항만 이용 선박 — 해당 법령 사용료 납부 시</td><td>하천점용료를 납부한 것으로 봄 (별표 3 제4호 바목)</td><td>12개월</td><td class="num">0원</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>하천법 시행령 [별표 3] 제5호 — 5% 상한 적용 제외 · 중소기업자 여부는 계산기에서 선택</caption><thead><tr><th>토석·사력 채취 사례</th><th>채취가액</th><th>요율</th><th class="num">점용료</th><th class="num">납부할 금액</th><th>분할납부</th></tr></thead><tbody><tr><td>도매가격 15,000원/㎥ · 1,000㎥ (기본)</td><td>1,000㎥ × 15,000원 = 15,000,000원</td><td>15/100</td><td class="num">2,250,000원</td><td class="num">2,250,000원</td><td>채취기간 6개월 · 분할 가능</td></tr><tr><td>도매가격 15,000원/㎥ · 100㎥</td><td>100㎥ × 15,000원 = 1,500,000원</td><td>15/100</td><td class="num">225,000원</td><td class="num">225,000원</td><td>채취기간 6개월 · 분할 불가</td></tr><tr><td>도매가격 15,000원/㎥ · 10,000㎥</td><td>10,000㎥ × 15,000원 = 150,000,000원</td><td>15/100</td><td class="num">22,500,000원</td><td class="num">22,500,000원</td><td>채취기간 6개월 · 분할 가능</td></tr></tbody></table></div>
+  <p>기본 선박 예시(유선 동력선 갑지 5톤, 12개월)는 월 100,000원 × 12개월 = <strong>1,200,000원</strong>입니다.
+  10톤이면 5톤 초과 5톤 → 1톤마다 10,000원 × 5 = 50,000원이 더해져 월 150,000원, 12개월 <strong>1,800,000원</strong>입니다.
+  토석·사력 기본 예시(15,000원/㎥ · 1,000㎥)는 15,000,000원 × 15/100 = <strong>2,250,000원</strong>이고, 채취기간 6개월 이상이라 분할납부 대상입니다.</p>
+</section>
+
+<section>
+  <h2>이 계산기가 다루지 않는 것 · 확인할 점</h2>
+  <ul>
+    <li><strong>참고값입니다</strong> — 시·도 조례가 별표 3 범위 안에서 부과비율·징수방법을 정하고, 실제 부과액은 하천관리청의 고지서로 확정됩니다. 이 계산기는 입력한 토지가격·면적·요율·조례 비율로 산정한 참고값입니다.</li>
+    <li><strong>토지가격 산정</strong> — 표준지공시지가와 토지가격비준표로 산출한 실제 적용 토지가격(원/㎡)은 하천관리청 산정 자료·고지서에서 확인해 입력하세요.</li>
+    <li><strong>시·도 조례 차이</strong> — 부과비율 인하, 징수 시기, 분할납부 횟수·이자, 감면 기준은 시·도 조례와 시·도지사 조정, 시장·군수 고시에 따릅니다.</li>
+    <li><strong>지역등급(갑지·을지·병지)</strong> — 선박·유선의 지역등급은 도지사가 수익성을 고려해 결정·고시합니다. 거주·운항 지역의 고시 등급을 확인하세요.</li>
+    <li><strong>톤수 가산 끝수</strong> — 초과분을 단위마다 올림해 계산했습니다. 조례·관리청 운영 기준이 다를 수 있습니다.</li>
+    <li><strong>감면 해당 여부</strong> — 공용·공공용 비영리사업, 전기·통신·송유관·가스·열수송 사업 해당 여부는 하천관리청이 허가 시 판단합니다. 재해 등 특별한 사정에 따른 감면 비율은 관리청이 정합니다.</li>
+    <li><strong>법적 판단</strong> — 점용허가 대상·면적·목적 분류, 감면·변상금이 다툼이 되면 관할 하천관리청(국가하천은 유역·지방환경청 또는 시·도지사, 지방하천은 시·도지사)이나 행정사·법무사에게 확인하세요. 이 페이지는 특정 사안에 대한 법률 자문이 아닙니다.</li>
+  </ul>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>하천점용료란 무엇이고, 누가 내나요?</summary><div class="a"><p>하천구역 안에서 토지·하천시설을 점용하거나 공작물을 설치·변경하고, 토석·모래·자갈을 채취하거나 선박을 운항하는 등 하천법 제33조제1항의 행위를 하려면 하천관리청의 <strong>하천점용허가</strong>를 받아야 하고, 허가를 받은 자는 <strong>점용료등</strong>을 냅니다(하천법 제37조제1항). 산정기준은 「하천법 시행령」 [별표 3]에 있고, 금액·징수방법은 그 범위 안에서 시·도 조례로 정합니다. 매년 한 번에 징수하는 것이 원칙입니다.</p></div></details><details><summary>공작물을 설치하면 점용료가 얼마인가요?</summary><div class="a"><p>공작물의 설치(국가·지방자치단체에 귀속되는 공작물 제외)는 <strong>연간 점용면적 × 토지가격의 3/100</strong>입니다(별표 3 제1호). 예를 들어 점용면적 100㎡, 토지가격 100,000원/㎡라면 100 × 100,000 × 3% = <strong>300,000원</strong>입니다.</p></div></details><details><summary>농작물 경작·관로 매설·야적장 요율은 각각 얼마인가요?</summary><div class="a"><p>토지(하천부지) 점용의 요율은 농작물 경작 2.5/100, 식물 식재 2.5/100, 광업(골재채취 제외) 2.5/100, 내수면어업 0.75/100, 관로 등 매설 2.5/100, 야적장 5/100, 그 밖의 목적 1.5/100입니다(별표 3 제2호). 같은 100㎡·100,000원/㎡·1년 조건에서 경작은 250,000원, 관로는 250,000원, 야적장은 500,000원, 내수면어업은 75,000원입니다. 다만 시·도지사가 조례로 부과비율을 낮게 조정할 수 있습니다(비고 2).</p></div></details><details><summary>토지가격은 어떻게 정하나요?</summary><div class="a"><p>[별표 3] 비고 3에 따라 「부동산 가격공시 및 감정평가에 관한 법률」 제3조제1항에 따라 국토교통부장관이 가장 최근 공시한 <strong>표준지공시지가</strong>를 기준으로, 같은 법 제9조제2항의 <strong>토지가격비준표</strong>를 사용해 산출합니다. 비교표를 적용하기 곤란하면 직선거리 인근 유사토지의 토지가격 등을 고려해 시·도지사가 결정할 수 있습니다. 실제 적용 단가는 하천관리청 산정 자료·고지서에서 확인하세요.</p></div></details><details><summary>1년 미만으로 점용하면 어떻게 계산하나요?</summary><div class="a"><p>별표 3 비고 4: 연액으로 산정하는 경우 기간이 1년 미만이면 <strong>매 1개월을 1/12년</strong>으로 하고, <strong>1개월 미만의 끝수는 매 1일을 1/365년</strong>으로 합니다. 예를 들어 6개월이면 연액의 6/12 = 150,000원이고, 6개월 15일이면 6/12 + 15/365 = 0.5411년으로 <strong>162,328원</strong>입니다.</p></div></details><details><summary>면적에 1㎡ 미만 끝수가 있으면 어떻게 되나요?</summary><div class="a"><p>별표 3 비고 5: 점용면적에 1㎡ 미만의 끝수가 있으면 이를 계산하지 않습니다(절사). 다만 총점용면적이 1㎡ 미만인 경우에는 <strong>1㎡로 봅니다</strong>. 100.9㎡는 100㎡로 계산하고, 0.1㎡는 1㎡로 계산합니다. 예를 들어 0.1㎡·토지가격 1,000,000원/㎡·공작물 3%이면 1㎡ 기준 <strong>30,000원</strong>입니다.</p></div></details><details><summary>5천원 미만이면 정말 안 내도 되나요?</summary><div class="a"><p>별표 3 비고 1: <strong>1건의 점용료등이 5천원 미만인 경우에는 그 금액은 없는 것으로 봅니다</strong>. 예를 들어 내수면어업으로 1㎡·10,000원/㎡이면 75원이 계산되지만 5천원 미만이라 <strong>0원</strong>이 됩니다.</p></div></details><details><summary>전년도보다 점용료가 갑자기 오르면 어떻게 되나요?</summary><div class="a"><p>시행령 제42조제3항: 해당 연도의 점용료등이 전년도의 점용료등보다 <strong>5퍼센트 이상 증가할 때</strong>에는 전년도보다 5퍼센트 증가된 금액으로 결정하여야 합니다. 골재채취를 목적으로 하는 허가는 제외입니다. 전년도 200,000원이면 상한은 210,000원이라, 계산액 300,000원은 <strong>210,000원</strong>으로 조정됩니다. 전년도 290,000원이면 상한(304,500원)보다 계산액이 작아 300,000원 그대로입니다.</p></div></details><details><summary>선박·유선·고무보트 점용료는 얼마인가요?</summary><div class="a"><p>별표 3 제4호는 지역등급(갑지·을지·병지)별 월액 정액입니다. 5톤 이하 기준 도선·정기여객선은 갑지 20,000원·을지 10,000원·병지 6,000원, 유선은 갑지 동력선 100,000원·무동력선 50,000원 / 을지 60,000원·30,000원 / 병지 20,000원·10,000원입니다. 고무보트는 유선(나목)에 준하고 <strong>4인승 이하는 나목의 반액</strong>입니다. 자체동력 레저기구는 동력선의 반액, 견인 무동력 기구는 무동력선의 반액입니다. 지역등급은 도지사가 결정·고시합니다.</p></div></details><details><summary>5톤을 넘는 선박은 얼마가 더 붙나요?</summary><div class="a"><p>5톤 초과 여객선은 <strong>5톤 증가할 때마다 5톤 요금의 반액</strong>을, 5톤 초과 유선은 <strong>1톤 증가할 때마다 5톤 요금의 1/10</strong>을 가산합니다. 예를 들어 갑지 15톤 여객선은 월 20,000 + 2회 × 10,000 = 40,000원, 12개월 <strong>480,000원</strong>이고, 갑지 10톤 동력선 유선은 월 100,000 + 5 × 10,000 = 150,000원, 12개월 <strong>1,800,000원</strong>입니다. 부선·골재수송선은 400톤 초과 시 100톤 증가할 때마다 16,000원을 가산합니다.</p></div></details><details><summary>토석·사력 채취 점용료는 어떻게 계산하나요?</summary><div class="a"><p>별표 3 제5호: 해당 시·도의 전년도 10월 중 2회 조사한 토석·사력 <strong>도매가격 평균값의 15/100</strong>입니다. 조사기관이 없는 지역은 담당공무원 또는 농협·상공회의소·골재협회 등 2개 기관 이상 조사 가격의 평균값을 씁니다. 예를 들어 도매가격 15,000원/㎥로 1,000㎥를 채취하면 15,000,000원 × 15% = <strong>2,250,000원</strong>입니다. 골재채취 목적에는 전년도 대비 5% 상한을 적용하지 않습니다.</p></div></details><details><summary>분할납부가 되나요?</summary><div class="a"><p>시행령 제42조제2항: 원칙은 매년 전액 1회 징수입니다. 다만 ①납부의무자가 「중소기업기본법」 제2조의 <strong>중소기업자</strong>이거나 ②점용료등이 <strong>50만원을 초과</strong>하는 경우(골재채취 목적은 <strong>채취기간 6개월 이상</strong>만 해당)에는 남은 금액에 「국유재산법 시행령」 제30조제5항 후단의 이자를 붙여 <strong>연 4회의 범위</strong>에서 시·도 조례로 정하는 바에 따라 분할 납부하게 할 수 있습니다. 이자율과 분할 횟수는 관할 시·도 조례를 확인하세요.</p></div></details><details><summary>감면되는 경우는 어떤 것이 있나요?</summary><div class="a"><p>하천법 제37조제5항·시행령 제44조: 공용·공공용 등 공익을 목적으로 하는 비영리사업(재해응급복구, 하천관리청 하천공사, 국가기관·시·도지사의 도로 유지·보수, 국가·지자체 귀속 공작물, 사립학교법 학교법인, 지하철 건설 법인, 군작전·국가안보)은 <strong>전액 면제</strong>이고, 전기공급·전기통신·송유관·가스공급·열수송시설 설치 사업은 <strong>2분의 1 감면</strong>입니다. 재해 등 특별한 사정으로 본래 점용 목적을 달성할 수 없으면 하천관리청이 정하는 비율에 따라 감면합니다.</p></div></details><details><summary>허가 없이 점용하면 어떻게 되나요?</summary><div class="a"><p>하천법 제37조제3항: 하천점용허가를 받지 않고 하천을 점용·사용한 자에게는 그 점용료등의 <strong>100분의 120</strong>에 상당하는 금액을 변상금으로 징수할 수 있습니다. 기본 예시 점용료 300,000원 기준이면 변상금 참고값은 <strong>360,000원</strong>입니다. 변상금의 실제 금액·징수방법은 시·도 조례로 정합니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li><li><a href="acquisition-tax.html">주택 취득세 계산기</a></li><li><a href="real-estate-fee.html">부동산 중개보수 계산기</a></li><li><a href="property-tax.html">재산세</a></li><li><a href="salary.html">연봉 실수령액 계산기</a></li><li><a href="year-end-tax.html">연말정산 환급액 계산기</a></li><li><a href="insurance.html">4대보험료 계산기</a></li><li><a href="severance.html">퇴직금 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%95%98%EC%B2%9C%EB%B2%95" rel="nofollow noopener" target="_blank">국가법령정보센터 — 하천법 (시행 2026. 9. 18., 법률 제21471호)</a> — 제33조 하천점용허가 대상, 제37조 점용료등의 징수·변상금 120%·시·도 조례 위임·감면, 제37조의2 신용카드 등 납부</li><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%95%98%EC%B2%9C%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9" rel="nofollow noopener" target="_blank">국가법령정보센터 — 하천법 시행령 (시행 2026. 9. 18., 대통령령 제36676호)</a> — 제42조 점용료등의 징수(①별표 3, ②분할납부, ③전년도 대비 5% 상한, ④시·도 조례), 제43조 변상금, 제44조 감면, 제44조의2 신용카드 납부</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=169271279" rel="nofollow noopener" target="_blank">국가법령정보센터 — 하천법 시행령 [별표 3] 점용료등 산정기준(제42조제1항 관련)</a> — 공작물 3/100, 토지 점용 2.5·0.75·5·1.5/100, 하천시설 3/100, 선박 월액(갑·을·병지·톤수 가산), 부선 구간, 토석·사력 15/100, 비고 1~5</li><li><a href="https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=131293" rel="nofollow noopener" target="_blank">국가법령정보센터 연계정보 — 하천법 시행령 제42조 점용료등의 징수 (시행 2026. 9. 18.)</a> — 제42조 현행 조문 원문 — 연 4회 분할납부 대상(중소기업자·50만원 초과·골재채취 6개월 이상), 전년도 대비 5% 상한</li><li><a href="https://www.taxcanvas.kr/core/law/0053702026091536676/history/2026-09-18/articles/0042001" rel="nofollow noopener" target="_blank">택스캔버스 — 하천법 시행령 제42조·제44조 (대통령령 제36676호, 시행 2026. 9. 18.)</a> — 제42조·제43조·제44조·제44조의2 · 별표 3 목록 · 2026. 9. 18. 시행 개정 내용</li><li><a href="https://govbrief.kr/scan/005370/42/" rel="nofollow noopener" target="_blank">정부 브리핑(govbrief) — 하천법 시행령 제42조 별표 3 원문</a> — 별표 3 현행 본문 — 비고 1(5천원 미만), 비고 2(조례 인하), 비고 3(표준지공시지가·토지가격비준표), 비고 4(월할·일할), 비고 5(면적 절사·1㎡ 미만 1㎡)</li><li><a href="https://www.gijang.go.kr/index.gijang?menuCd=DOM_000000104003017000" rel="nofollow noopener" target="_blank">부산광역시 기장군 — 하천 점 사용 (허가 목적별 연간 사용료율 안내)</a> — 지자체 조례로 부과비율을 낮게 조정한 예 — 농작물 경작 1/100, 그 밖의 목적 1.5/100 등 (2023-09-15 최종수정)</li><li><a href="https://hwangadmin.com/guides/river-occupancy-permit/" rel="nofollow noopener" target="_blank">황윤상 행정사 — 하천점용허가 신청 방법, 소하천 점용허가·점용료·처리기간</a> — 하천구분·관리청 확인, 점용 목적별 첨부서류, 점용료 기준(공작물 3/100·경작·관로 2.5/100·야적장 5/100), 시·도 조례 인하·5% 상한 안내 (2026-10-14)</li></ul><p class="updated">기준 확인일 2026-12-24. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-24
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/river-occupancy-fee.js?v=20261224b"></script>
+<script>
+(function () {
+  var F = 'f-rv';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleGroups() {
+    var m = App.val(F, 'mode') || 'land';
+    el('grp-land').style.display = (m === 'land') ? '' : 'none';
+    el('grp-vessel').style.display = (m === 'vessel') ? '' : 'none';
+    el('grp-aggregate').style.display = (m === 'aggregate') ? '' : 'none';
+    var short = (m === 'land' && App.val(F, 'termMode') === 'short');
+    el('grp-short').style.display = short ? '' : 'none';
+    el('grp-days').style.display = short ? '' : 'none';
+    var v = App.val(F, 'vessel') || 'yacht';
+    el('grp-power').style.display = (v === 'yacht' || v === 'rubber' || v === 'boatReg') ? '' : 'none';
+    el('grp-ton').style.display = (v === 'ferry' || v === 'yacht' || v === 'rubber' || v === 'boatReg' || v === 'barge') ? '' : 'none';
+    el('grp-seats').style.display = (v === 'rubber') ? '' : 'none';
+    el('grp-prev').style.display = (m === 'aggregate') ? 'none' : '';
+  }
+  function read() {
+    var m = App.val(F, 'mode') || 'land';
+    return {
+      mode: m,
+      purpose: App.val(F, 'purpose') || 'structure',
+      landPrice: App.nval(F, 'landPrice'),
+      area: App.nval(F, 'area'),
+      termMode: App.val(F, 'termMode') || 'year',
+      months: m === 'vessel' ? App.nval(F, 'vmonths') : (m === 'aggregate' ? App.nval(F, 'aggMonths') : App.nval(F, 'shortMonths')),
+      days: App.nval(F, 'shortDays'),
+      localRatio: App.nval(F, 'localRatio'),
+      vessel: App.val(F, 'vessel') || 'yacht',
+      grade: App.val(F, 'grade') || 'gap',
+      power: App.val(F, 'power') || 'power',
+      tonnage: App.nval(F, 'tonnage'),
+      seats4: App.val(F, 'seats4') || 'no',
+      unitPrice: App.nval(F, 'unitPrice'),
+      qty: App.nval(F, 'qty'),
+      relief: App.val(F, 'relief') || 'none',
+      prevFee: App.nval(F, 'prevFee'),
+      sme: App.val(F, 'sme') || 'no'
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      var badge = c.ok ? '확인' : '해당 없음';
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + badge + '</strong></td></tr>';
+    });
+    return table('적용 기준 확인 — 하천법 시행령 제42조·제44조·[별표 3]', ['기준', '내용', '판정'], rows);
+  }
+  function termsHtml(r) {
+    if (r.mode === 'land') {
+      var rows = r.termsTable.map(function (x) {
+        return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + '</td><td>' + esc(x.rateText) + '</td><td>' + won(x.annual) + '</td></tr>';
+      });
+      return table(r.tableNotes.termsCaption || '', ['점용 목적', '요율', '연간 점용료'], rows);
+    }
+    if (r.mode === 'vessel') {
+      var vr = r.termsTable.map(function (x) {
+        return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + '</td><td>' + esc(x.baseText) + '</td><td>' + esc(x.nonpowerText) + '</td></tr>';
+      });
+      return table(r.tableNotes.termsCaption || '', ['선박·기구', '동력선 / 기본 월액', '무동력선 월액'], vr);
+    }
+    var ar = r.termsTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + '</td><td>' + esc(x.rateText) + '</td><td>' + won(x.annual) + '</td></tr>';
+    });
+    return table(r.tableNotes.termsCaption || '', ['채취량', '요율', '점용료'], ar);
+  }
+  function remainHtml(r) {
+    if (r.mode === 'vessel' && r.remainTable.length && r.remainTable[0].monthly !== undefined) {
+      var rows = r.remainTable.map(function (x) {
+        return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + '</td><td>' + won(x.monthly) + '</td><td>' + won(x.fee) + '</td></tr>';
+      });
+      return table(r.tableNotes.remainCaption || '', ['톤수', '월액', '합계'], rows);
+    }
+    if (r.mode === 'aggregate') {
+      var arows = r.remainTable.map(function (x) {
+        return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + '</td><td>' + (x.split ? '<strong>분할 가능</strong>' : '분할 불가 (1회 납부)') + '</td><td>' + won(x.fee) + '</td></tr>';
+      });
+      return table(r.tableNotes.remainCaption || '', ['채취기간', '분할납부', '점용료'], arows);
+    }
+    var daysExplain = r.mode === 'land' ? r.tableNotes.remainCaption : r.tableNotes.remainCaption;
+    var rows2 = r.remainTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + '</td><td>' + esc(String(x.factor)) + '</td><td>' + won(x.fee) + '</td></tr>';
+    });
+    return table(daysExplain || '', ['기간', '환산', '점용료'], rows2);
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '하천점용료 (납부할 금액)';
+    el('res-main').textContent = '0';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-terms').innerHTML = '';
+    el('tbl-remain').innerHTML = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '하천점용료 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcRiverOccupancyFee.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    var verdict = el('verdict');
+    var rows = [];
+
+    el('h-checks').textContent = '적용 기준 확인';
+    el('res-label').textContent = '하천점용료 (납부할 금액)';
+
+    if (r.mode === 'land') {
+      el('h-terms').textContent = '목적별 연간 점용료 비교';
+      el('h-remain').textContent = '기간별 점용료 비교 (연액 개월 비례)';
+      rows.push({ k: '점용 목적', v: r.purposeLabel + ' (' + r.purposeNote + ')' });
+      rows.push({ k: '적용 요율', v: '토지가격의 ' + r.rateText });
+      rows.push({ k: '토지가격 · 점용면적', v: App.comma(r.landPrice) + '원/㎡ · ' + App.comma(r.areaApplied) + '㎡' + (r.areaFloored ? ' (입력 ' + r.areaIn + '㎡, 1㎡ 미만 절사)' : '') });
+      rows.push({ k: '연간 기준액', v: App.comma(r.areaApplied) + '㎡ × ' + App.comma(r.landPrice) + '원 × ' + r.rateText + ' = ' + won(r.annualRaw) });
+      if (r.termMode === 'short') {
+        rows.push({ k: '1년 미만 기간 환산', v: r.months + '개월 ' + r.days + '일 → ' + r.termFactor + '년 (' + r.months + '/12 + ' + r.days + '/365)' });
+        rows.push({ k: '기간 환산 점용료', v: won(r.baseFee) });
+      }
+      if (r.localRatio !== 100) rows.push({ k: '조례 부과비율', v: r.localRatio + '% → ' + won(r.localFee) });
+      rows.push({ k: '감면 전 점용료', v: won(r.amountBeforeRelief) });
+      if (r.reliefKind !== 'none') {
+        rows.push({ k: r.reliefKind === 'exempt' ? '감면 (전액 면제)' : '감면 (2분의 1)', v: '-' + won(r.amountBeforeRelief - r.amountAfterRelief) + ' — ' + r.reliefLabel, cls: 'minus' });
+      }
+      if (r.capApplied) {
+        rows.push({ k: '전년도 대비 5% 상한', v: '전년도 ' + won(r.prevFee) + ' × 1.05 = ' + won(r.capLimit) + ' → ' + won(r.capLimit) + '으로 조정' });
+      }
+      if (r.smallExempted) rows.push({ k: '5천원 미만 면제', v: won(r.preSmall) + ' → 없는 것으로 봄', cls: 'minus' });
+      rows.push({ k: '하천점용료 (납부할 금액)', v: won(r.final), cls: 'sum plus' });
+      rows.push({ k: '분할납부', v: r.splitEligible ? '가능 — 연 4회 범위 (' + r.splitReason + ')' : r.splitReason });
+      rows.push({ k: '무허가 점용 시 변상금 참고', v: '점용료의 120% = ' + won(r.penalty) });
+      verdict.textContent = r.final === 0 ? '납부할 점용료 0원' : '하천점용료 산정 결과';
+      verdict.className = 'verdict ok';
+      el('res-main').textContent = App.comma(r.final);
+      el('res-caption').textContent = r.purposeShort + ' · ' + App.comma(r.areaApplied) + '㎡ · ' + App.comma(r.landPrice) + '원/㎡ · ' + r.rateText +
+        (r.termMode === 'short' ? ' · ' + r.termFactor + '년' : ' · 1년') + (r.reliefKind !== 'none' ? ' · 감면 반영' : '') +
+        (r.capApplied ? ' · 5% 상한' : '') + (r.smallExempted ? ' · 5천원 미만 면제' : '');
+      window.__lastResult = '하천점용료 — ' + r.purposeShort + ' · ' + App.comma(r.areaApplied) + '㎡ × ' + App.comma(r.landPrice) + '원/㎡ × ' + r.rateText +
+        (r.termMode === 'short' ? ' × ' + r.termFactor + '년' : '') + ' → ' + won(r.final) +
+        (r.capApplied ? ' (전년도 대비 5% 상한 ' + won(r.capLimit) + ' 적용)' : '') + ' · 바로계산';
+    } else if (r.mode === 'vessel') {
+      el('h-terms').textContent = '등급별 선박 종류 월액';
+      el('h-remain').textContent = r.remainTable.length && r.remainTable[0].monthly !== undefined ? '톤수별 월액·합계' : '기간별 납부액';
+      rows.push({ k: '선박·기구', v: r.vesselLabel });
+      rows.push({ k: '지역등급', v: r.gradeLabel + (r.vessel !== 'ferry' && r.vessel !== 'barge' && r.vessel !== 'leisureSelf' && r.vessel !== 'leisureTowed' && r.vessel !== 'port' ? ' · ' + r.powerLabel : '') });
+      if (r.vessel !== 'port' && r.vessel !== 'leisureSelf' && r.vessel !== 'leisureTowed') rows.push({ k: '톤수', v: App.comma(r.tonnage) + '톤' + (r.vessel === 'rubber' ? (r.seats4 ? ' · 4인승 이하 (나목의 반액)' : ' · 5인승 이상') : '') });
+      if (r.vesselMonths) rows.push({ k: '운항 기간', v: r.vesselMonths + '개월' });
+      rows.push({ k: '월액 구성', v: '기본 ' + won(r.monthlyBase) + (r.monthlyAdd ? ' + 톤수 가산 ' + won(r.monthlyAdd) + ' (' + r.vesselAddLabel + ')' : (r.vesselAddLabel ? ' — ' + r.vesselAddLabel : '')) });
+      rows.push({ k: '월액', v: won(r.monthlyFee) + ' × ' + r.vesselMonths + '개월 = ' + won(r.amountBeforeRelief) });
+      if (r.reliefKind !== 'none') rows.push({ k: r.reliefKind === 'exempt' ? '감면 (전액 면제)' : '감면 (2분의 1)', v: '-' + won(r.amountBeforeRelief - r.amountAfterRelief), cls: 'minus' });
+      if (r.capApplied) rows.push({ k: '전년도 대비 5% 상한', v: '전년도 ' + won(r.prevFee) + ' × 1.05 = ' + won(r.capLimit) + '으로 조정' });
+      if (r.smallExempted) rows.push({ k: '5천원 미만 면제', v: won(r.preSmall) + ' → 없는 것으로 봄', cls: 'minus' });
+      rows.push({ k: '하천점용료 (납부할 금액)', v: won(r.final), cls: 'sum plus' });
+      rows.push({ k: '분할납부', v: r.splitEligible ? '가능 — 연 4회 범위 (' + r.splitReason + ')' : r.splitReason });
+      rows.push({ k: '무허가 점용 시 변상금 참고', v: '점용료의 120% = ' + won(r.penalty) });
+      verdict.textContent = r.vessel === 'port' ? '항만·마리나 이용 선박 — 납부로 봄' : (r.final === 0 ? '납부할 점용료 0원' : '하천점용료 산정 결과');
+      verdict.className = r.final === 0 ? 'verdict ok' : 'verdict ok';
+      el('res-main').textContent = App.comma(r.final);
+      el('res-caption').textContent = r.vesselShort + ' · ' + r.gradeLabel + ' · 월 ' + App.comma(r.monthlyFee) + '원 × ' + r.vesselMonths + '개월' +
+        (r.reliefKind !== 'none' ? ' · 감면 반영' : '') + (r.capApplied ? ' · 5% 상한' : '') + (r.smallExempted ? ' · 5천원 미만 면제' : '');
+      window.__lastResult = '하천점용료 — ' + r.vesselShort + ' · ' + r.gradeLabel + ' · 월 ' + App.comma(r.monthlyFee) + '원 × ' + r.vesselMonths + '개월 = ' + won(r.final) + ' · 바로계산';
+    } else {
+      el('h-terms').textContent = '채취량별 토석·사력 점용료';
+      el('h-remain').textContent = '채취기간별 분할납부 가능 여부';
+      rows.push({ k: '채취 대상', v: '토석·사력 (별표 3 제5호)' });
+      rows.push({ k: '도매가격 평균값', v: App.comma(r.unitPrice) + '원/㎥' });
+      rows.push({ k: '채취량', v: App.comma(r.qty) + '㎥' });
+      rows.push({ k: '채취가액', v: App.comma(r.qty) + '㎥ × ' + App.comma(r.unitPrice) + '원 = ' + won(r.totalValue) });
+      rows.push({ k: '적용 요율', v: '15/100 (골재채취 — 5% 상한 적용 제외)' });
+      rows.push({ k: '점용료 (감면 전)', v: won(r.amountBeforeRelief) });
+      if (r.reliefKind !== 'none') rows.push({ k: r.reliefKind === 'exempt' ? '감면 (전액 면제)' : '감면 (2분의 1)', v: '-' + won(r.amountBeforeRelief - r.amountAfterRelief), cls: 'minus' });
+      if (r.smallExempted) rows.push({ k: '5천원 미만 면제', v: won(r.preSmall) + ' → 없는 것으로 봄', cls: 'minus' });
+      rows.push({ k: '하천점용료 (납부할 금액)', v: won(r.final), cls: 'sum plus' });
+      rows.push({ k: '채취기간', v: r.aggMonths + '개월' });
+      rows.push({ k: '분할납부', v: r.splitEligible ? '가능 — 연 4회 범위 (' + r.splitReason + ')' : r.splitReason });
+      rows.push({ k: '무허가 점용 시 변상금 참고', v: '점용료의 120% = ' + won(r.penalty) });
+      verdict.textContent = r.final === 0 ? '납부할 점용료 0원' : '하천점용료 산정 결과';
+      verdict.className = 'verdict ok';
+      el('res-main').textContent = App.comma(r.final);
+      el('res-caption').textContent = '토석·사력 ' + App.comma(r.qty) + '㎥ × ' + App.comma(r.unitPrice) + '원/㎥ × 15/100' +
+        (r.reliefKind !== 'none' ? ' · 감면 반영' : '') + (r.smallExempted ? ' · 5천원 미만 면제' : '') + ' · 채취기간 ' + r.aggMonths + '개월';
+      window.__lastResult = '하천점용료 — 토석·사력 ' + App.comma(r.qty) + '㎥ × ' + App.comma(r.unitPrice) + '원/㎥ × 15/100 = ' + won(r.final) + ' · 바로계산';
+    }
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-terms').innerHTML = termsHtml(r);
+    el('tbl-remain').innerHTML = remainHtml(r);
+
+    var warnHtml = '';
+    if (r.warnings && r.warnings.length) {
+      warnHtml += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    warnHtml += '<div class="note">이 결과는 「하천법」 제33조·제37조, 「하천법 시행령」(시행 2026. 9. 18., 대통령령 제36676호) 제42조·제44조·[별표 3]으로 산정한 참고값입니다. ' +
+      '실제 부과액은 관할 시·도 조례와 하천관리청 고지서에 따릅니다.</div>';
+    el('reason-box').innerHTML = warnHtml;
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '하천점용료 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
