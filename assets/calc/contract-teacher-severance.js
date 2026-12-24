@@ -460,13 +460,16 @@
         detail: '주휴수당은 1주간 근로관계가 존속되고 그 주의 소정근로일을 개근한 주에 발생합니다. 결근이 있는 주는 주휴수당이 없고, 지각·조퇴는 있어도 지급합니다(지침).'
       },
       {
-        key: 'weeks', label: '주휴 인정 주수', ok: fullWeeks > 0,
-        detail: '총 근무시간 ' + comma(totalHoursIn) + '시간 ÷ 주 ' + weeklyHoursIn + '시간 = ' + fullWeeks + '주 만근' +
-          (remHours > 0 ? (' (나머지 ' + remHours + '시간은 만근 주가 아니어서 주휴 제외)') : '')
+        key: 'weeks', label: '주휴 인정 주수', ok: eligibleWeekly && fullWeeks > 0,
+        detail: (!eligibleWeekly ? '주 15시간 미만이라 주휴수당 없음'
+          : ('총 근무시간 ' + comma(totalHoursIn) + '시간 ÷ 주 ' + weeklyHoursIn + '시간 = ' + fullWeeks + '주 만근' +
+            (remHours > 0 ? (' (나머지 ' + remHours + '시간은 만근 주가 아니어서 주휴 제외)') : '')))
       },
       {
         key: 'formula', label: '주휴수당 산식', ok: true,
-        detail: '(1주 총 소정근로시간 ' + weeklyHoursIn + ' ÷ 40) × 8 × 약정시급 ' + comma(rate) + '원 = 주당 ' + comma(round2(weeklyHolidayPay)) + '원'
+        detail: !eligibleWeekly
+          ? ('(1주 총 소정근로시간 ' + weeklyHoursIn + ' ÷ 40) × 8 × 약정시급 ' + comma(rate) + '원은 주 15시간 미만이라 적용되지 않아 주휴수당 0원')
+          : ('(1주 총 소정근로시간 ' + weeklyHoursIn + ' ÷ 40) × 8 × 약정시급 ' + comma(rate) + '원 = 주당 ' + comma(round2(weeklyHolidayPay)) + '원')
       }
     ];
 
