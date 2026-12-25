@@ -384,7 +384,7 @@
       key: 'formula',
       label: '산정식 — ' + comma(notice.base) + '원/ha × ' + numText(areaHa) + 'ha = ' + comma(baseFee) + '원',
       ok: true,
-      detail: '전용면적 ' + numText(areaSqm) + '㎡ × ' + round4(perSqm) + '원/㎡ = ' + numText(round4(baseRaw)) + '원 → 10원 미만 절사 ' + comma(baseFee) + '원 (법 제23조⑨ · 고시 제2026-112호)'
+      detail: '전용면적 ' + numText(areaSqm) + '㎡ × ' + round4(perSqm) + '원/㎡ = ' + numText(round4(baseRaw)) + '원 → 10원 미만 절사 ' + comma(baseFee) + '원 (법 제23조⑨ · ' + notice.short + ')'
     });
     checks.push({
       key: 'relief',
