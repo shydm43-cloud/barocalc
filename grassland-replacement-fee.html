@@ -420,7 +420,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="assets/app.js"></script>
 
-<script src="assets/calc/grassland-replacement-fee.js?v=20261225b"></script>
+<script src="assets/calc/grassland-replacement-fee.js?v=20261225c"></script>
 <script>
 (function () {
   var F = 'f-gr';
@@ -487,7 +487,7 @@
     var rows = r.areaTable.map(function (x) {
       return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + x.ha + 'ha</td><td>' + App.comma(x.area) + '㎡</td><td>' + won(x.amount) + '</td><td>' + won(x.after) + '</td></tr>';
     });
-    return table('면적별 예상 대체초지조성비 — 고시 ' + r.noticeShort + ' · 감면 후는 현재 선택(' + r.reliefShort + ', ' + pctv(r.reliefRate) + ') 기준 · 10원 미만 절사', ['면적', '면적(㎡)', '부과금액 (감면 전)', '감면 후 납부액'], rows);
+    return table('면적별 예상 대체초지조성비 — 고시 ' + r.noticeShort + ' · 감면 후 납부액은 현재 선택(' + r.reliefShort + ') 기준 · 10원 미만 절사', ['면적', '면적(㎡)', '부과금액 (감면 전)', '감면 후 납부액'], rows);
   }
   function reliefHtml(r) {
     var rows = r.reliefTable.map(function (x) {
@@ -517,7 +517,7 @@
         '<tr><td>환급</td><td>「환급 대상 면적」에 사업 중단·면적 감소로 환급받을 면적을 넣으면 시행령 제16조의2⑦의 환급 참고액을 보여 줍니다.</td></tr>'
       ]);
     }
-    rows.push('<tr><td>당초 납부액 (' + esc(r.reliefShort) + ', ' + pctv(r.reliefRate) + ')</td><td>' + won(r.final) + '</td></tr>');
+    rows.push('<tr><td>당초 납부액 (' + esc(r.reliefShort) + ')</td><td>' + won(r.final) + '</td></tr>');
     if (r.hasNewRelief) {
       rows.push('<tr><td>용도변경 후 감면 (' + esc(r.newReliefShort) + ', ' + pctv(r.newReliefRate) + ') 적용 금액</td><td>' + won(r.newAmount) + '</td></tr>');
       rows.push('<tr class="hi"><td><strong>용도변경 추가 납부액</strong></td><td><strong>' + (r.additional > 0 ? won(r.additional) : '0원 (감면이 높아지거나 같아 추가 납부 없음)') + '</strong></td></tr>');
@@ -590,9 +590,9 @@
     verdict.className = 'verdict ok';
     el('res-main').textContent = App.comma(r.final);
     el('res-caption').textContent = r.noticeShort + ' (' + r.noticeDate + ' 시행) · ' + numv(r.areaSqm) + '㎡ (' + numv(r.areaHa) + 'ha) · ' + r.reliefShort +
-      (r.reliefKey !== 'none' ? ' ' + pctv(r.reliefRate) : '') + ' · ' + r.kindShort + ' 기준 벌금 상한 ' + won(r.penaltyMax);
+      ' · ' + r.kindShort + ' 기준 벌금 상한 ' + won(r.penaltyMax);
     window.__lastResult = '대체초지조성비 — ' + r.noticeShort + ' · ' + numv(r.areaSqm) + '㎡ → ' + won(r.final) +
-      (r.reliefKey !== 'none' ? ' (감면 ' + pctv(r.reliefRate) + ' ' + r.reliefShort + ')' : '') +
+      (r.reliefKey !== 'none' ? ' (감면 ' + r.reliefShort + ')' : '') +
       (r.splitEligible ? ' · 분할납부 선납 30% ' + won(r.prepay) : '') + ' · 바로계산';
 
     App.rows('res-rows', rows);
