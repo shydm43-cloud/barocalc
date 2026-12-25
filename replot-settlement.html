@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>환지 청산금 계산기 2026 — 비례율·권리면적·평균부담률 (도시개발법 시행규칙 제26조·제29조)</title>
+<meta name="description" content="도시개발법 시행규칙 제26조·제27조의2·제29조와 도시개발업무지침 4-1-4로 환지 청산금을 계산합니다. 권리가액(비례율 × 환지 전 평가액), 권리면적(권리가액 ÷ 평면환지단가), 청산금((환지면적 − 권리면적) × 청산단가), 징수·교부 판정, 실제 감보율, 과소토지(주거 60·상업 150·공업 150·녹지 200㎡), 사업 전체 비례율·평균부담률 50% 한도(소유자 2/3 동의), 면적식 평균 토지부담률 50·60% 구간, 징수위탁 수수료 4%, 소멸시효 5년까지. 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/replot-settlement.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="환지 청산금 계산기 2026 — 비례율·권리면적·평균부담률 (도시개발법 시행규칙 제26조·제29조)">
+<meta property="og:description" content="도시개발법 시행규칙 제26조·제27조의2·제29조와 도시개발업무지침 4-1-4로 환지 청산금을 계산합니다. 권리가액(비례율 × 환지 전 평가액), 권리면적(권리가액 ÷ 평면환지단가), 청산금((환지면적 − 권리면적) × 청산단가), 징수·교부 판정, 실제 감보율, 과소토지(주거 60·상업 150·공업 150·녹지 200㎡), 사업 전체 비례율·평균부담률 50% 한도(소유자 2/3 동의), 면적식 평균 토지부담률 50·60% 구간, 징수위탁 수수료 4%, 소멸시효 5년까지. 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/replot-settlement.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="환지 청산금 계산기 2026 — 비례율·권리면적·평균부담률 (도시개발법 시행규칙 제26조·제29조)">
+<meta name="twitter:description" content="도시개발법 시행규칙 제26조·제27조의2·제29조와 도시개발업무지침 4-1-4로 환지 청산금을 계산합니다. 권리가액(비례율 × 환지 전 평가액), 권리면적(권리가액 ÷ 평면환지단가), 청산금((환지면적 − 권리면적) × 청산단가), 징수·교부 판정, 실제 감보율, 과소토지(주거 60·상업 150·공업 150·녹지 200㎡), 사업 전체 비례율·평균부담률 50% 한도(소유자 2/3 동의), 면적식 평균 토지부담률 50·60% 구간, 징수위탁 수수료 4%, 소멸시효 5년까지. 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 공유수면 점용·사용료(인공구조물·취수·토석·준설토 배출), 생태계보전부담금(용도지역·생태·자연도 계수·감면·반환), 대체초지조성비(초지전용·경운초지 단가·감면·분할납부·보증서 예치), 환지 청산금·비례율(권리면적·평균부담률·과소토지·감보율), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/replot-settlement.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/replot-settlement.html", "name": "환지 청산금 계산기 2026 — 비례율·권리면적·평균부담률 (도시개발법 시행규칙 제26조·제29조)", "description": "도시개발법 시행규칙 제26조·제27조의2·제29조와 도시개발업무지침 4-1-4로 환지 청산금을 계산합니다. 권리가액(비례율 × 환지 전 평가액), 권리면적(권리가액 ÷ 평면환지단가), 청산금((환지면적 − 권리면적) × 청산단가), 징수·교부 판정, 실제 감보율, 과소토지(주거 60·상업 150·공업 150·녹지 200㎡), 사업 전체 비례율·평균부담률 50% 한도(소유자 2/3 동의), 면적식 평균 토지부담률 50·60% 구간, 징수위탁 수수료 4%, 소멸시효 5년까지. 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-25"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "환지 청산금이란 무엇이고, 언제 확정되나요?", "acceptedAnswer": {"@type": "Answer", "text": "「도시개발법」 제41조제1항: 환지를 정하거나 그 대상에서 제외한 경우 그 과부족분은 종전의 토지 및 환지의 위치·지목·면적·토질·수리·이용 상황·환경, 그 밖의 사항을 종합적으로 고려하여 금전으로 청산합니다. 청산금은 환지처분을 하는 때에 결정되고(제41조②), 환지처분이 공고된 날의 다음 날에 확정됩니다(제42조⑥). 환지를 정하지 아니한 토지(법 제30조·제31조)에 대해서는 환지처분 전이라도 청산금을 교부할 수 있습니다(제46조① 단서)."}}, {"@type": "Question", "name": "청산금은 어떤 공식으로 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "① 권리가액 = 비례율 × 환지 전 토지·건축물의 평가액(시행규칙 제26조⑤) ② 권리면적 = 권리가액 ÷ 평면환지단가(업무지침 4-1-4(3)) ③ 청산금 = (환지면적 − 권리면적) × 청산단가(업무지침 4-1-4(4))입니다. 예: 종전 330㎡·1,000,000원/㎡·비례율 100%·환지 200㎡·환지 후 2,000,000원/㎡ → 권리가액 330,000,000원, 권리면적 165㎡, 청산면적 35㎡, 청산금 70,000,000원(징수)입니다."}}, {"@type": "Question", "name": "징수(낼 돈)와 교부(받을 돈)는 어떻게 갈리나요?", "acceptedAnswer": {"@type": "Answer", "text": "청산금 = (환지면적 − 권리면적) × 청산단가에서 청산면적이 플러스면 받은 환지가 권리면적보다 크므로 소유자가 시행자에게 징수(납부)되고, 마이너스면 받은 환지가 권리면적보다 작으므로 시행자가 소유자에게 교부(수령)합니다. 같은 기본 조건에서 환지예정지가 200㎡면 70,000,000원을 내고, 150㎡면 30,000,000원을 받으며, 165㎡면 청산금이 0원입니다."}}, {"@type": "Question", "name": "비례율은 무엇이고 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행규칙 제26조제4항제2호: 비례율 = {[조성되는 토지·건축물의 평가액 합계(공공시설·무상 공급 제외) − 총사업비] ÷ 환지 전 토지·건축물의 평가액 합계(제27조⑤ 각 호 토지·제27조⑦ 건축물 제외)} × 100. 비례율 100%면 조성 후 평가액에서 총사업비를 뺀 금액이 환지 전 평가액과 같아 권리가액이 종전 평가액과 같아집니다. 기본 조건에서 비례율 80%면 권리면적 132㎡·청산금 136,000,000원으로 늘고, 130%면 권리면적 214.5㎡로 교부 29,000,000원이 됩니다."}}, {"@type": "Question", "name": "평가식 평균부담률 공식과 50% 한도는?", "acceptedAnswer": {"@type": "Answer", "text": "시행규칙 제26조제4항제1호: 평균부담률 = [총사업비 ÷ (권리가액의 합계 + 체비지 평가액의 합계)] × 100. 평가식 평균부담률은 50%를 초과할 수 없고(제27조의2② 본문), 환지계획구역의 토지 소유자 총수의 3분의 2 이상이 동의(시행자가 조합인 경우 총회에서 의결권 총수의 3분의 2 이상 동의)하면 초과할 수 있습니다(단서). 기본 예시(600억·200억·400억·체비지 60억)는 비례율 100%, 평균부담률 43.48%로 정상, 총사업비 240억이면 57.14%로 50%를 넘습니다."}}, {"@type": "Question", "name": "평가식에는 60% 단계가 없나요? 면적식과 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 면적식 평균 토지부담률은 50% → 지정권자가 인정하는 경우 60%까지 → 60% 초과는 소유자 총수 3분의 2 이상 동의(시행규칙 제29조②)로 단계가 셋이지만, 평가식 평균부담률은 50%를 넘으면 곧바로 소유자 총수 3분의 2 이상 동의가 필요합니다(제27조의2②). 또 환지설계는 평가식이 원칙이고, 면적식은 환지지정으로 인한 토지 이동이 경미하거나 기반시설의 단순한 정비 등의 경우에만 적용할 수 있으며, 입체 환지는 반드시 평가식입니다(시행규칙 제27조③)."}}, {"@type": "Question", "name": "면적식 평균 토지부담률(감보율) 공식은?", "acceptedAnswer": {"@type": "Answer", "text": "시행규칙 제29조제3항: 평균 토지부담률 = [(보류지 면적 − 제27조제5항 각 호에 해당하는 토지의 면적) ÷ (환지계획구역 면적 − 같은 호 토지의 면적)] × 100. 구역 100,000㎡·보류지 35,000㎡·제외 0㎡면 (35,000 − 0) ÷ (100,000 − 0) × 100 = 35%로 50% 이하 정상이고, 내 종전 토지가 1,000㎡면 예상 환지면적은 650㎡입니다. 보류지가 55,000㎡면 55%(지정권자 인정 필요), 65,000㎡면 65%(소유자 총수 2/3 이상 동의 필요)입니다."}}, {"@type": "Question", "name": "공식에서 빼는 면적(제27조 제5항 각 호 토지)은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행규칙 제27조제5항 각 호: ① 법 제66조제1항·제2항에 따라 시행자에게 무상귀속되는 토지 ② 시행자가 소유하는 토지(조합이 아닌 시행자가 환지를 지정받을 목적으로 소유한 토지는 제외). 이 토지는 다른 토지의 환지로 정해야 하는 토지입니다. 평가식 비례율에서는 조성 후 평가액에서 공공시설·무상 공급 토지·건축물을, 환지 전 평가액에서 이 토지들과 제27조⑦ 건축물을 뺍니다. 면적식 부담률 공식에서는 보류지 면적과 구역 면적에서 함께 뺍니다."}}, {"@type": "Question", "name": "과소토지 기준 면적은 얼마이고 무엇을 기준으로 판정하나요?", "acceptedAnswer": {"@type": "Answer", "text": "과소토지 여부는 권리면적을 기준으로 판단하고(시행령 제62조① 후단), 기준 면적은 「건축법 시행령」 제80조의 주거지역 60㎡ · 상업지역 150㎡ · 공업지역 150㎡ · 녹지지역 200㎡ · 그 밖의 지역 60㎡입니다. 기존 건축물이 없는 경우 등에는 규약·정관·시행규정으로 따로 정할 수 있고(제62조②), 업무지침 4-1-6은 기존 건축물이 없는 주거지역의 범위를 150㎡ 이상 500㎡ 이하로 정합니다. 기본 권리면적 165㎡는 녹지지역 기준 200㎡에만 해당합니다."}}, {"@type": "Question", "name": "청산금은 언제까지 내야 하나요? 연체하면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행자는 환지처분이 공고된 후에 확정된 청산금을 징수하거나 교부합니다(법 제46조①). 업무지침 4-9-1은 청산금의 징수·교부를 환지처분일부터 1년 이내에 완료하도록 정합니다. 내지 않으면 행정청인 시행자는 국세·지방세 체납처분의 예로 징수하고, 행정청이 아닌 시행자는 특별자치도지사·시장·군수·구청장에게 징수를 위탁할 수 있습니다(제46조③). 연체료는 조합 정관·시행규정에 따릅니다."}}, {"@type": "Question", "name": "분할징수하면 이자는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "청산금은 대통령령으로 정하는 바에 따라 이자를 붙여 분할징수하거나 분할교부할 수 있습니다(법 제46조②). 시행령 제68조는 이자율을 규약·정관 또는 시행규정에서 정하도록 하고, 업무지침 4-9-2는 일반시중은행 대출금리 이하로 정합니다. 이자율 적용기준일은 일시 납부는 납부고지일, 분할납부는 분할납부금의 납부일 현재입니다(4-9-3). 이 계산기는 분할징수 이자를 반영하지 않습니다."}}, {"@type": "Question", "name": "징수위탁 수수료 100분의 4는 누가 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제46조제3항은 행정청이 아닌 시행자가 지자체에 청산금 징수를 위탁할 수 있고 이 경우 제16조제5항을 준용합니다. 제16조제5항은 조합이 지자체가 징수한 금액의 100분의 4에 해당하는 금액을 그 지자체에 지급하도록 정합니다. 즉 시행자(조합) 부담이고 납부자가 더 내는 금액이 아닙니다. 기본 예시(징수 70,000,000원)의 참고값은 2,800,000원입니다."}}, {"@type": "Question", "name": "청산금을 받을 권리·징수할 권리에 시효가 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "있습니다. 법 제47조: 청산금을 받을 권리나 징수할 권리를 5년간 행사하지 아니하면 시효로 소멸합니다. 청산금을 받을 자가 주소 불분명 등의 이유로 받을 수 없거나 받기를 거부하면 그 청산금을 공탁할 수 있습니다(법 제46조④)."}}, {"@type": "Question", "name": "평가 기준 시점은 언제인가요? 시행규칙과 업무지침이 다른데요.", "acceptedAnswer": {"@type": "Answer", "text": "시행규칙 제27조의2①은 평가액을 최초 환지계획인가 시를 기준으로 정하고 변경할 수 없게 하며, 업무지침 4-1-4(5)는 정리 전 가격을 실시계획인가 시점, 정리 후 가격을 환지처분 시점 기준으로 정하되 평가 시기는 환지계획 수립 전에 하도록 합니다. 환지처분 시 청산금 결정을 위한 추가 감정평가는 적정하지 않다는 해석이 있고(국토교통부 도시경제과-394, 2018. 2. 7.), 청산단가는 환지처분 시점을 기준으로 재평가한 환지단가라는 해석이 있습니다(도시경제과-64, 2016. 5. 24.). 인가권자 기준을 확인하세요."}}, {"@type": "Question", "name": "청산단가를 환지 후 단가와 다르게 넣을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. ① 탭의 「청산단가」를 비우면 환지 후 평가단가를 권리면적과 청산금에 함께 씁니다. 환지처분 시점에 재평가된 청산단가를 알고 있으면 그 값을 넣으세요. 예: 기본 조건에서 청산단가 2,500,000원/㎡를 넣으면 권리면적은 165㎡ 그대로이고 청산금만 35㎡ × 2,500,000원/㎡ = 87,500,000원이 됩니다."}}, {"@type": "Question", "name": "실제 감보율과 평균 토지부담률은 같은가요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 평가식에서 계산기의 실제 감보율은 (종전 면적 − 환지면적) ÷ 종전 면적 × 100으로, 면적이 실제로 얼마나 줄었는지를 보여 줍니다(기본 예시 39.39%, 단순 참고). 면적식 평균 토지부담률은 시행규칙 제29조③의 공식으로 산정하는 비율(기본 예시 35%)입니다. 평가식에는 면적식의 감보율 공식이 적용되지 않습니다."}}, {"@type": "Question", "name": "감가보상금이란 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제45조: 행정청인 시행자는 도시개발사업의 시행으로 사업 시행 후의 토지 가액의 총액이 사업 시행 전의 토지 가액의 총액보다 줄어든 경우 그 차액에 해당하는 감가보상금을 대통령령으로 정하는 기준에 따라 종전의 토지 소유자나 임차권자등에게 지급하여야 합니다. 이 계산기는 감가보상금을 다루지 않습니다."}}, {"@type": "Question", "name": "계산 결과와 실제 환지계획의 금액이 다르면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 청산금·권리면적·비례율·평균부담률은 환지계획 인가와 환지처분 공고 내용이 우선합니다. 시행자(조합·지자체)의 환지계획서·청산금 명세와 인가권자의 인가 내용을 확인하고, 용도지역·평가단가·환지면적·청산단가·비례율 입력값을 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "환지 청산금 계산기", "url": "https://shydm43-cloud.github.io/barocalc/replot-settlement.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-25", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "환지 청산금 계산기", "item": "https://shydm43-cloud.github.io/barocalc/replot-settlement.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html">하천점용료</a><a href="public-waters-fee.html">공유수면료</a><a href="ecosystem-conservation-fee.html">생태보전부담금</a><a href="grassland-replacement-fee.html">대체초지조성비</a><a href="replot-settlement.html" aria-current="page">환지청산금</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">환지 청산금 계산기</span></div>
+    <span class="kicker">도시개발법 제41조·제42조·제46조·제47조 · 시행규칙 제26조·제27조·제27조의2·제29조 (시행 2026. 11. 23., 국토교통부령 제1641호) · 업무지침 4-1-4 (국토교통부훈령 제1992호)</span>
+    <h1>환지 청산금 계산기</h1>
+    <p class="lead">환지 방식 도시개발사업에서 내 토지에 붙는 청산금(징수·교부)을 「도시개발법 시행규칙」 제26조·제27조의2·제29조와 「도시개발업무지침」 4-1-4의 공식으로 계산합니다. 종전 토지면적(㎡·평)·평가단가·비례율·환지예정지 면적·환지 후 평가단가를 넣으면 권리가액, 권리면적, 청산면적, 청산금, 실제 감보율, 과소토지 해당 여부를 바로 보여 주고, 사업 전체 비례율·평균부담률(50% 한도·소유자 2/3 동의)과 면적식 평균 토지부담률(50·60% 구간)도 함께 계산합니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">① 내 토지 청산금(평가식), ② 사업 전체 비례율·평균부담률(평가식), ③ 면적식 평균 토지부담률(감보율) 중 하나를 고르면 아래 입력칸이 바뀝니다. 입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-rs" autocomplete="off">
+    <div class="field full">
+      <label>계산 종류</label>
+      <div class="seg">
+        <input type="radio" id="rs-mode-assess" name="mode" value="assessment" checked><label for="rs-mode-assess">① 내 토지 청산금 (평가식)</label>
+        <input type="radio" id="rs-mode-project" name="mode" value="project"><label for="rs-mode-project">② 사업 전체 비례율·평균부담률</label>
+        <input type="radio" id="rs-mode-area" name="mode" value="area"><label for="rs-mode-area">③ 면적식 평균 토지부담률</label>
+      </div>
+    </div>
+
+    <div id="grp-assess">
+      <h3>1. 내 종전 토지</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="prevArea">종전 토지면적 <span class="sub" id="prev-conv">1평 = 3.305785㎡</span></label>
+          <div class="input-wrap"><input id="prevArea" name="prevArea" type="number" inputmode="decimal" min="0" step="any" value="330"><span class="unit" id="prev-unit-label">㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="prevAreaUnit">면적 단위 (종전)</label>
+          <select id="prevAreaUnit" name="prevAreaUnit">
+            <option value="sqm" selected>제곱미터 (㎡)</option>
+            <option value="pyeong">평 (1평 = 3.305785㎡)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="priceMode">종전 평가액 입력 방법</label>
+          <select id="priceMode" name="priceMode">
+            <option value="unit" selected>평가단가 (원/㎡)</option>
+            <option value="total">총액 직접 입력 (원)</option>
+          </select>
+        </div>
+        <div class="field" id="grp-prevprice">
+          <label for="prevPrice">종전 평가단가 <span class="sub">용도지역·지목별 공시지가·감정평가</span></label>
+          <div class="input-wrap"><input id="prevPrice" name="prevPrice" type="number" inputmode="numeric" min="0" step="1000" value="1000000"><span class="unit">원/㎡</span></div>
+        </div>
+        <div class="field" id="grp-prevtotal" style="display:none">
+          <label for="prevTotal">종전 평가액 총액 <span class="sub">토지평가협의회 결정 평가액</span></label>
+          <div class="input-wrap"><input id="prevTotal" name="prevTotal" type="number" inputmode="numeric" min="0" step="1000000" value="330000000"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="ratio">비례율 <span class="sub">② 탭에서 산정하거나 환지계획 인가서 값</span></label>
+          <div class="input-wrap"><input id="ratio" name="ratio" type="number" inputmode="decimal" min="0" step="0.01" value="100"><span class="unit">%</span></div>
+        </div>
+      </div>
+
+      <h3>2. 환지예정지 · 청산단가 · 과소토지</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="newArea">환지예정지 면적 <span class="sub">종후 토지 면적</span></label>
+          <div class="input-wrap"><input id="newArea" name="newArea" type="number" inputmode="decimal" min="0" step="any" value="200"><span class="unit" id="new-unit-label">㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="newAreaUnit">면적 단위 (환지)</label>
+          <select id="newAreaUnit" name="newAreaUnit">
+            <option value="sqm" selected>제곱미터 (㎡)</option>
+            <option value="pyeong">평 (1평 = 3.305785㎡)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="newPrice">환지 후 평가단가 <span class="sub">평면환지단가 — 권리면적 계산</span></label>
+          <div class="input-wrap"><input id="newPrice" name="newPrice" type="number" inputmode="numeric" min="0" step="1000" value="2000000"><span class="unit">원/㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="settlePrice">청산단가 <span class="sub">선택 — 비우면 환지 후 단가와 동일</span></label>
+          <div class="input-wrap"><input id="settlePrice" name="settlePrice" type="number" inputmode="numeric" min="0" step="1000" value=""><span class="unit">원/㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="zone">용도지역 <span class="sub">과소토지 기준 — 건축법 시행령 제80조</span></label>
+          <select id="zone" name="zone">
+            <option value="residential" selected>주거지역 — 기준 60㎡</option>
+            <option value="commercial">상업지역 — 기준 150㎡</option>
+            <option value="industrial">공업지역 — 기준 150㎡</option>
+            <option value="green">녹지지역 — 기준 200㎡</option>
+            <option value="other">그 밖의 지역 — 기준 60㎡</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div id="grp-project" style="display:none">
+      <h3>1. 사업 전체 평가액 · 총사업비 (원)</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="postValue">조성 토지·건축물 평가액 합계 <span class="sub">공공시설·무상으로 공급되는 토지·건축물은 제외</span></label>
+          <div class="input-wrap"><input id="postValue" name="postValue" type="number" inputmode="numeric" min="0" step="100000000" value="60000000000"><span class="unit">원</span></div>
+        </div>
+        <div class="field full">
+          <label for="totalCost">총사업비 <span class="sub">보상비·공사비·조사설계비·용역비·사업관리비 등</span></label>
+          <div class="input-wrap"><input id="totalCost" name="totalCost" type="number" inputmode="numeric" min="0" step="100000000" value="20000000000"><span class="unit">원</span></div>
+        </div>
+        <div class="field full">
+          <label for="preValue">환지 전 토지·건축물 평가액 합계 <span class="sub">제27조 제5항 각 호 토지·제27조 제7항 건축물은 제외</span></label>
+          <div class="input-wrap"><input id="preValue" name="preValue" type="number" inputmode="numeric" min="0" step="100000000" value="40000000000"><span class="unit">원</span></div>
+        </div>
+      </div>
+      <h3>2. 평균부담률 · 내 권리가액 연동</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="reserveValue">체비지 평가액 합계 <span class="sub">환지로 정하지 않은 보류지 중 체비지의 평가액</span></label>
+          <div class="input-wrap"><input id="reserveValue" name="reserveValue" type="number" inputmode="numeric" min="0" step="10000000" value="6000000000"><span class="unit">원</span></div>
+        </div>
+        <div class="field full">
+          <label for="myPre">내 종전 토지 평가액 <span class="sub">선택 — 넣으면 비례율로 내 권리가액을 연동</span></label>
+          <div class="input-wrap"><input id="myPre" name="myPre" type="number" inputmode="numeric" min="0" step="1000000" value="300000000"><span class="unit">원</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="grp-area" style="display:none">
+      <h3>1. 환지계획구역 · 보류지 면적 (㎡)</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="zoneArea">환지계획구역 면적</label>
+          <div class="input-wrap"><input id="zoneArea" name="zoneArea" type="number" inputmode="decimal" min="0" step="any" value="100000"><span class="unit">㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="retainedArea">보류지 면적 <span class="sub">체비지·공공시설 용지 등</span></label>
+          <div class="input-wrap"><input id="retainedArea" name="retainedArea" type="number" inputmode="decimal" min="0" step="any" value="35000"><span class="unit">㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="excludedArea">제27조 제5항 각 호 토지 면적 <span class="sub">무상귀속·시행자 소유 토지 — 빼는 면적</span></label>
+          <div class="input-wrap"><input id="excludedArea" name="excludedArea" type="number" inputmode="decimal" min="0" step="any" value="0"><span class="unit">㎡</span></div>
+        </div>
+      </div>
+      <h3>2. 내 토지 — 예상 환지면적 · 과소토지</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="myPrevArea">내 종전 토지면적 <span class="sub">선택</span></label>
+          <div class="input-wrap"><input id="myPrevArea" name="myPrevArea" type="number" inputmode="decimal" min="0" step="any" value="1000"><span class="unit">㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="zone3">용도지역 <span class="sub">과소토지 기준</span></label>
+          <select id="zone3" name="zone3">
+            <option value="residential" selected>주거지역 — 기준 60㎡</option>
+            <option value="commercial">상업지역 — 기준 150㎡</option>
+            <option value="industrial">공업지역 — 기준 150㎡</option>
+            <option value="green">녹지지역 — 기준 200㎡</option>
+            <option value="other">그 밖의 지역 — 기준 60㎡</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">징수 청산금 (내가 낼 금액)</span>
+      <span class="value" id="res-main">0</span><small id="res-unit">원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px" id="h-checks">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px" id="h-sens">비례율 민감도</h3>
+    <div class="table-scroll" id="tbl-sens"></div>
+    <h3 style="margin:18px 0 6px" id="h-second">환지 후 단가 민감도</h3>
+    <div class="table-scroll" id="tbl-second"></div>
+    <h3 style="margin:18px 0 6px" id="h-zone">용도지역별 과소토지 기준</h3>
+    <div class="table-scroll" id="tbl-zone"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>환지 청산금이란 — 환지처분 때 과부족을 돈으로 정산</h2>
+  <p><strong>「도시개발법」 제41조제1항</strong>은 환지를 정하거나 그 대상에서 제외한 경우 그 <strong>과부족분(過不足分)</strong>을
+  종전의 토지 및 환지의 위치·지목·면적·토질·수리·이용 상황·환경, 그 밖의 사항을 종합적으로 고려하여
+  <strong>금전으로 청산</strong>하도록 정하고 있습니다. 청산금은 <strong>환지처분을 하는 때에 결정</strong>되고(제41조②),
+  <strong>환지처분이 공고된 날의 다음 날에 확정</strong>됩니다(제42조⑥). 환지를 정하지 아니한 토지(법 제30조·제31조)에 대해서는
+  환지처분 전이라도 청산금을 교부할 수 있습니다(제46조① 단서).</p>
+  <div class="note">
+    <strong>이 계산기가 쓰는 공식 (시행규칙 제26조⑤ · 업무지침 4-1-4)</strong><br>
+    · 권리가액 = <strong>비례율 × 환지 전 토지·건축물의 평가액</strong> (시행규칙 제26조⑤)<br>
+    · 권리면적 = <strong>권리가액 ÷ 평면환지단가</strong> (업무지침 4-1-4(3)) · 평면환지단가 = 종후 토지의 평가액 ÷ 환지면적 (4-1-4(1)①)<br>
+    · 청산금 = <strong>(환지면적 − 권리면적) × 청산단가</strong> (업무지침 4-1-4(4)) · 청산단가 = 환지처분 시점을 기준으로 재평가한 환지단가<br>
+    · 예: 종전 330㎡ · 1,000,000원/㎡ · 비례율 100% · 환지 200㎡ · 환지 후 2,000,000원/㎡ →
+    권리가액 330,000,000원 ÷ 2,000,000원/㎡ = 권리면적 165㎡ → 청산면적 35㎡ × 2,000,000원/㎡ =
+    <strong>70,000,000원 (징수 — 소유자가 시행자에게 납부)</strong>
+  </div>
+  <ul>
+    <li><strong>징수와 교부의 갈림길</strong> — 청산금 = (환지면적 − 권리면적) × 청산단가에서 청산면적이 <strong>＋(플러스)</strong>면 소유자가 받은 환지가 권리면적보다 크므로 소유자가 시행자에게 <strong>징수(납부)</strong>되고, <strong>−(마이너스)</strong>면 받은 환지가 권리면적보다 작으므로 시행자가 소유자에게 <strong>교부(수령)</strong>합니다. 0이면 청산금이 없습니다.</li>
+    <li><strong>원문 시행 정보</strong> — 「도시개발법」 [시행 2026. 7. 1.] [법률 제21447호, 2026. 3. 5., 타법개정] · 「도시개발법 시행령」 [시행 2026. 7. 1.] [대통령령 제36424호, 2026. 6. 23., 타법개정] · 「도시개발법 시행규칙」 [시행 2026. 11. 23.] [국토교통부령 제1641호, 2026. 11. 23., 일부개정] · 「도시개발업무지침」 [시행 2026. 10. 1.] [국토교통부훈령 제1992호].</li>
+    <li><strong>환지 계획에 담는 것</strong> — 환지 설계(환지예정지도·환지전후대비도·과부족면적표시도·환지전후 평가단가 표시도), 필지별 환지 명세, 필지별·권리별 청산 대상 토지 명세, 체비지·보류지 명세, 평균부담률 및 비례율과 그 계산서(평가식 한정), 토지평가협의회 심의 결과(법 제28조①, 시행규칙 제26조①·③).</li>
+    <li><strong>평가</strong> — 조성토지등의 가격은 대통령령으로 정하는 공인평가기관(감정평가법인등, 시행령 제59조)이 평가하고, <strong>토지평가협의회의 심의</strong>를 거쳐 결정합니다(법 제28조③). 협의회 구성·운영은 규약·정관·시행규정으로 정합니다(제28조④).</li>
+  </ul>
+  <div class="table-scroll"><table><caption>청산금 부호와 징수·교부 — 도시개발업무지침 4-1-4(4) · 기본 조건(330㎡·1,000,000원/㎡·비례율 100%·환지 후 2,000,000원/㎡) 기준 예시</caption><thead><tr><th>구분</th><th>청산면적 (환지 − 권리)</th><th>청산금 부호</th><th>처분</th></tr></thead><tbody><tr><td>받은 환지가 권리면적보다 큼</td><td>＋ (예: 35㎡)</td><td>＋ 70,000,000원</td><td>징수 — 소유자가 시행자에게 납부</td></tr><tr><td>받은 환지가 권리면적보다 작음</td><td>− (예: −15㎡)</td><td>− 30,000,000원</td><td>교부 — 시행자가 소유자에게 지급</td></tr><tr><td>환지면적 = 권리면적</td><td>0㎡</td><td>0원</td><td>청산금 없음</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>내 토지 청산금 계산 예시 — 시행규칙 제26조⑤ · 업무지침 4-1-4(3)(4) · 시행령 제62조 (계산 엔진 실행값)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>기본 — 330㎡ · 1,000,000원/㎡ · 비례율 100% · 환지 200㎡ · 2,000,000원/㎡</td><td>규칙 제26조⑤ · 지침 4-1-4(3)(4)</td><td>권리가액 330,000,000 ÷ 2,000,000 = 165㎡ → (200 − 165) × 2,000,000 = 70,000,000 (징수)</td><td class="num"><strong>70,000,000원</strong></td></tr><tr><td>비례율 80% — 같은 조건</td><td>비례율 ↓</td><td>권리가액 264,000,000원 → 권리면적 132㎡ → 청산 68㎡ × 2,000,000 = 136,000,000</td><td class="num">136,000,000원</td></tr><tr><td>비례율 110% — 같은 조건</td><td>비례율 ↑</td><td>권리가액 363,000,000원 → 권리면적 181.5㎡ → 청산 18.5㎡ × 2,000,000 = 37,000,000</td><td class="num">37,000,000원</td></tr><tr><td>비례율 130% — 같은 조건</td><td>권리면적 > 환지면적</td><td>권리면적 214.5㎡ → 청산면적 −14.5㎡ × 2,000,000 = −29,000,000 → 교부 29,000,000</td><td class="num">교부 29,000,000원</td></tr><tr><td>환지예정지 150㎡ — 비례율 100%</td><td>지침 4-1-4(4)</td><td>권리면적 165㎡ > 환지 150㎡ → (150 − 165) × 2,000,000 = −30,000,000 → 교부 30,000,000</td><td class="num">교부 30,000,000원</td></tr><tr><td>환지예정지 165㎡ — 권리면적과 같음</td><td>과부족 없음</td><td>(165 − 165) × 2,000,000 = 0 → 청산금 없음</td><td class="num">0원</td></tr><tr><td>청산단가 2,500,000원/㎡ 별도 입력</td><td>지침 4-1-4(4) 재평가 단가</td><td>35㎡ × 2,500,000 = 87,500,000 (권리면적은 환지 후 단가 2,000,000원/㎡로 그대로 165㎡)</td><td class="num">87,500,000원</td></tr><tr><td>종전 평가액 총액 330,000,000원 직접 입력</td><td>단가 자동 역산</td><td>단가 1,000,000원/㎡ → 기본과 같음 70,000,000</td><td class="num">70,000,000원</td></tr><tr><td>종전 100평(330.5785㎡) — 평 단위 입력</td><td>1평 = 3.305785㎡</td><td>330.5785㎡ × 1,000,000 = 330,578,500 → 권리면적 165.28925㎡ → 청산 34.71075㎡ × 2,000,000 = 69,421,500</td><td class="num">69,421,500원</td></tr><tr><td>녹지지역 기준(200㎡) — 기본 권리면적 165㎡</td><td>시행령 제62조① · 건축법 시행령 제80조</td><td>권리면적 165㎡ < 200㎡ → 과소토지 해당 (35㎡ 부족)</td><td class="num">해당 (35㎡ 부족)</td></tr><tr><td>비례율 30% — 권리면적 49.5㎡ (주거 60㎡)</td><td>법 제31조 과소토지</td><td>330,000,000 × 30% = 99,000,000 ÷ 2,000,000 = 49.5㎡ < 60㎡ → 과소토지 해당</td><td class="num">해당 · 청산 301,000,000원</td></tr><tr><td>징수위탁 수수료 참고 (100분의 4) — 기본 징수 70,000,000</td><td>법 제46조③ → 제16조⑤</td><td>70,000,000 × 4% = 2,800,000 (시행자 부담)</td><td class="num">2,800,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>비례율 — 사업 전체의 권리가액 지수</h2>
+  <p>비례율은 환지 전 토지·건축물의 평가액이 환지를 통해 얼마로 바뀌는지(사업비를 뺀 뒤)를 보여 주는 지수로,
+  <strong>시행규칙 제26조제4항제2호</strong>가 계산식을 정합니다. 환지계획에는 평균부담률 및 비례율과 그 계산서를 포함합니다(제26조③2호).</p>
+  <div class="note">
+    <strong>비례율 = {[도시개발사업으로 조성되는 토지·건축물의 평가액 합계(공공시설 또는 무상으로 공급되는 토지·건축물의 평가액 합계를 제외한다) − 총사업비] ÷ 환지 전 토지·건축물의 평가액 합계(제27조제5항 각 호에 해당하는 토지 및 같은 조 제7항에 해당하는 건축물의 평가액 합계를 제외한다)} × 100</strong><br>
+    <strong>평균부담률 = [총사업비 ÷ (권리가액의 합계 + 체비지 평가액의 합계)] × 100</strong><br>
+    <strong>권리가액 = 비례율 × 환지 전 토지·건축물의 평가액</strong>
+  </div>
+  <ul>
+    <li><strong>비례율 100%</strong> — 조성 후 평가액에서 총사업비를 뺀 금액이 환지 전 평가액과 같다는 뜻입니다. 이때 권리가액은 내 종전 평가액과 같아집니다(예: 330,000,000원 → 330,000,000원).</li>
+    <li><strong>비례율 100% 미만</strong> — 사업비 부담이 커서 권리가액이 종전 평가액보다 작아집니다. 같은 조건에서 비례율 80%면 권리가액 264,000,000원, 권리면적 132㎡, 청산금은 136,000,000원으로 늘어납니다.</li>
+    <li><strong>비례율 100% 초과</strong> — 조성 후 평가액이 커서 권리가액이 종전 평가액보다 커집니다. 비례율 130%면 권리면적 214.5㎡가 되어 환지예정지 200㎡보다 커지므로 오히려 교부 청산금 29,000,000원이 됩니다.</li>
+    <li><strong>빼는 항목</strong> — 조성 후 평가액에서는 공공시설 또는 무상으로 공급되는 토지·건축물의 평가액을 빼고, 환지 전 평가액에서는 시행규칙 제27조⑤ 각 호 토지(법 제66조①·② 무상귀속 토지, 시행자 소유 토지)와 제27조⑦ 건축물(평면 환지에서 환지처분 당시 이전·제거된 건축물 등)의 평가액을 뺍니다.</li>
+    <li><strong>내 토지에 적용</strong> — 내 권리가액 = 비례율 × 내 종전 토지·건축물 평가액입니다(제26조⑤). 계산기 ② 탭에서 「내 종전 토지 평가액」을 넣으면 비례율로 내 권리가액이 바로 연동됩니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>비례율 민감도 — 종전 330㎡ · 1,000,000원/㎡ · 환지 200㎡ · 환지 후 2,000,000원/㎡ 기준 (계산 엔진 실행값)</caption><thead><tr><th>비례율</th><th>권리가액</th><th>권리면적 (환지 후 2,000,000원/㎡)</th><th>청산면적</th><th class="num">청산금 (＋ 징수 / − 교부)</th></tr></thead><tbody><tr><td>80%</td><td>264,000,000원</td><td>132㎡</td><td>68㎡</td><td class="num">136,000,000원</td></tr><tr><td>90%</td><td>297,000,000원</td><td>148.5㎡</td><td>51.5㎡</td><td class="num">103,000,000원</td></tr><tr><td>100%</td><td>330,000,000원</td><td>165㎡</td><td>35㎡</td><td class="num">70,000,000원</td></tr><tr><td>110%</td><td>363,000,000원</td><td>181.5㎡</td><td>18.5㎡</td><td class="num">37,000,000원</td></tr><tr><td>120%</td><td>396,000,000원</td><td>198㎡</td><td>2㎡</td><td class="num">4,000,000원</td></tr><tr><td>130%</td><td>429,000,000원</td><td>214.5㎡</td><td>-14.5㎡</td><td class="num">-29,000,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>평균부담률 50% 한도 — 평가식과 면적식 규정이 다르다</h2>
+  <p>평균부담률은 총사업비를 권리가액 합계와 체비지 평가액 합계로 나눈 비율로, 토지 소유자가 사업비를 얼마나 부담하는지를 보여 줍니다.
+  <strong>평가식</strong>(시행규칙 제26조④1호)의 평균부담률은 <strong>50퍼센트를 초과할 수 없고</strong>, 환지계획구역의 토지 소유자 총수의
+  <strong>3분의 2 이상이 동의</strong>(시행자가 조합인 경우 총회에서 의결권 총수의 3분의 2 이상 동의)하는 경우에만 초과할 수 있습니다(제27조의2②).
+  반면 <strong>면적식</strong>의 평균 토지부담률(제29조②)은 50% → <strong>지정권자가 인정하는 경우 60%까지</strong> → 60% 초과는 소유자 총수 3분의 2 이상 동의 시 가능으로
+  단계가 하나 더 있습니다. 평가식에는 60% 단계가 없다는 점을 주의하세요.</p>
+  <div class="table-scroll"><table><caption>평가식 평균부담률과 면적식 평균 토지부담률의 한도 비교 (2026-12-25 원문 대조)</caption><thead><tr><th>구분</th><th>근거</th><th>한도와 예외</th><th>비고</th></tr></thead><tbody><tr><td>평가식 평균부담률</td><td>규칙 제26조④1호 · 제27조의2②</td><td>50% 초과 불가 → 소유자 총수 2/3 이상 동의(조합은 총회 의결권 총수 2/3) 시 초과 가능</td><td>60% 단계 없음</td></tr><tr><td>면적식 평균 토지부담률</td><td>규칙 제29조②·③</td><td>50% 초과 불가 → 지정권자 인정 시 60%까지 → 60% 초과는 소유자 총수 2/3 이상 동의 시 가능</td><td>50 · 60 · 60% 초과 3단계</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>계산 예시 ①</strong> — 조성 후 600억 · 총사업비 200억 · 환지 전 400억 → 비례율 (600 − 200) ÷ 400 × 100 = <strong>100%</strong>, 권리가액 합계 400억. 체비지 평가액 60억이면 평균부담률 200 ÷ (400 + 60) × 100 = <strong>43.48%</strong>로 50% 이하 정상입니다.</li>
+    <li><strong>계산 예시 ②</strong> — 같은 조건에서 총사업비가 240억이면 비례율 (600 − 240) ÷ 400 × 100 = 90%, 권리가액 합계 360억, 평균부담률 240 ÷ (360 + 60) × 100 = <strong>57.14%</strong>가 되어 50%를 넘으므로 소유자 총수 2/3 이상 동의가 필요합니다.</li>
+    <li><strong>총사업비의 범위</strong> — 미분할 혼용방식으로 사업을 시행할 경우에는 환지대상만 따로 떼지 않고 전체 사업구역의 총사업비로 산정하는 것이 적정하다는 국토교통부 해석이 있습니다(국토교통부 도시재생과-1982, 2014. 8. 21.).</li>
+    <li><strong>체비지와 보류지</strong> — 시행자는 사업에 필요한 경비에 충당하거나 정하는 목적을 위해 일정한 토지를 환지로 정하지 않고 <strong>보류지</strong>로 정할 수 있고, 그중 일부를 <strong>체비지</strong>로 정해 경비에 충당합니다(법 제34조①). 체비지의 처분·관리는 법 제44조를 따릅니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>사업 전체 비례율·평균부담률 예시 — 시행규칙 제26조④1호·2호·⑤ (계산 엔진 실행값)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>기본 — 조성 후 600억 · 총사업비 200억 · 환지 전 400억 · 체비지 60억</td><td>규칙 제26조④1호·2호</td><td>비례율 (600 − 200) ÷ 400 × 100 = 100% · 평균부담률 200 ÷ (400 + 60) × 100 = 43.48%</td><td class="num">비례율 100% · 평균부담률 43.48%</td></tr><tr><td>총사업비 160억 — 같은 조건</td><td>총사업비 ↓</td><td>비례율 (600 − 160) ÷ 400 × 100 = 110% · 평균부담률 160 ÷ (440 + 60) × 100 = 32.00%</td><td class="num">비례율 110% · 평균부담률 32.00%</td></tr><tr><td>총사업비 240억 — 같은 조건</td><td>50% 한도 초과</td><td>비례율 (600 − 240) ÷ 400 × 100 = 90% · 평균부담률 240 ÷ (360 + 60) × 100 = 57.14% → 소유자 총수 2/3 이상 동의 필요</td><td class="num">비례율 90% · 평균부담률 57.14%</td></tr><tr><td>내 종전 토지 평가액 3억 — 비례율 100%</td><td>규칙 제26조⑤</td><td>300,000,000 × 100% = 300,000,000 (내 권리가액)</td><td class="num">300,000,000원</td></tr><tr><td>내 종전 토지 평가액 3억 — 총사업비 240억(비례율 90%)</td><td>비례율 연동</td><td>300,000,000 × 90% = 270,000,000 (내 권리가액)</td><td class="num">270,000,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>권리면적과 과소토지 — 권리면적 기준, 용도지역별 60~200㎡</h2>
+  <p>권리면적은 권리가액을 평면환지단가로 나눈 면적(업무지침 4-1-4(3)①)으로, 소유자가 환지계획에 따라 환지가 이루어질 경우
+  도시개발사업으로 조성되는 토지에서 받을 수 있는 토지의 면적입니다(시행령 제62조①). 환지 대상에서 제외된 토지(법 제30조·제31조)도
+  권리면적은 정해야 합니다(시행규칙 제26조②, 업무지침 4-1-5).</p>
+  <p><strong>과소토지 여부는 권리면적을 기준으로 판단</strong>하고(시행령 제62조① 후단), 기준이 되는 면적은 「건축법 시행령」 제80조에서 정하는 면적입니다.
+  다만 기존 건축물이 없는 경우 등 다음 사유가 있으면 국토교통부장관이 정하는 바에 따라 규약·정관 또는 시행규정으로 기준을 따로 정할 수 있습니다(시행령 제62조②).</p>
+  <div class="table-scroll"><table><caption>도시개발법 시행령 제62조①이 인용한 건축법 시행령 제80조 용도지역별 면적 (2026-12-25 원문 대조)</caption><thead><tr><th>용도지역 (건축법 시행령 제80조)</th><th class="num">과소토지 기준 면적</th><th>근거</th><th>기본 권리면적 165㎡ 판정</th></tr></thead><tbody><tr><td>주거지역</td><td class="num"><strong>60㎡</strong></td><td>건축법 시행령 제80조 제1호</td><td>권리면적 165㎡ → 해당 없음</td></tr><tr><td>상업지역</td><td class="num"><strong>150㎡</strong></td><td>건축법 시행령 제80조 제2호</td><td>권리면적 165㎡ → 해당 없음</td></tr><tr><td>공업지역</td><td class="num"><strong>150㎡</strong></td><td>건축법 시행령 제80조 제3호</td><td>권리면적 165㎡ → 해당 없음</td></tr><tr><td>녹지지역</td><td class="num"><strong>200㎡</strong></td><td>건축법 시행령 제80조 제4호</td><td>권리면적 165㎡ → 해당</td></tr><tr><td>그 밖의 지역</td><td class="num"><strong>60㎡</strong></td><td>건축법 시행령 제80조 제5호</td><td>권리면적 165㎡ → 해당 없음</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>시행령 제62조②의 별도 기준 사유 5가지</strong> — ① 기존 건축물이 없는 경우 ② 환지로 지정할 토지의 필지수가 도시개발사업으로 조성되는 토지의 필지수보다 많은 경우 ③ 지구단위계획에서 정하는 획지의 최소 규모가 기준보다 큰 경우 ④ 시행령 제43조②2호의 미분할 혼용방식 ⑤ 그 밖에 시행자가 환지 계획상 기준 면적으로 환지하기 곤란하다고 인정하는 토지.</li>
+    <li><strong>기존 건축물이 없는 경우</strong> — 업무지침 4-1-6은 주거지역의 경우 <strong>150제곱미터 이상 500제곱미터 이하</strong>의 범위를 말한다고 정합니다.</li>
+    <li><strong>과소토지의 처분</strong> — 시행자는 면적이 작은 토지는 과소토지가 되지 않도록 면적을 늘려 환지를 정하거나 환지 대상에서 제외할 수 있고(법 제31조①), 2명 이상의 토지·건축물 소유자의 신청을 받아 환지 후 하나의 토지에 <strong>공유로 환지</strong>를 지정할 수 있습니다(시행규칙 제27조⑧).</li>
+    <li><strong>분할환지의 최소 면적</strong> — 하나의 환지 전 토지를 2 이상의 환지 후 토지로 분할 환지할 때 각각의 권리면적은 과소토지 기준 규모 이상이어야 합니다(시행규칙 제27조⑪). 집합건물의 대지사용권에 해당하는 토지지분은 분할환지할 수 없습니다(⑫).</li>
+    <li><strong>과소토지 판정 예시</strong> — 기본 권리면적 165㎡는 주거·상업·공업·그 밖의 지역 기준에는 해당하지 않지만 <strong>녹지지역 기준 200㎡</strong>에는 35㎡ 부족해 해당합니다. 비례율이 30%로 낮아 권리면적이 49.5㎡가 되면 주거지역 기준 60㎡에도 해당합니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>면적식 환지 — 평균 토지부담률(감보율) 공식</h2>
+  <p>환지설계는 <strong>평가식이 원칙</strong>이고, 면적식은 환지지정으로 인한 토지의 이동이 경미하거나 기반시설의 단순한 정비 등의 경우에만 적용할 수 있습니다(시행규칙 제27조③).
+  하나의 환지계획구역에는 같은 방식을 적용하고, 입체 환지를 시행하면 반드시 평가식입니다(같은 항). 면적식은 환지 전 토지의 위치에 환지를 지정하는 것이 원칙입니다(제29조⑤).</p>
+  <div class="note">
+    <strong>평균 토지부담률 = [(보류지 면적 − 시행규칙 제27조제5항 각 호에 해당하는 토지의 면적) ÷ (환지계획구역 면적 − 같은 호에 해당하는 토지의 면적)] × 100</strong> (시행규칙 제29조③)<br>
+    · 예: 구역 100,000㎡ · 보류지 35,000㎡ · 제외 0㎡ → (35,000 − 0) ÷ (100,000 − 0) × 100 = <strong>35%</strong> → 50% 이하 정상<br>
+    · 제외 토지: 법 제66조①·②에 따라 시행자에게 무상귀속되는 토지, 시행자가 소유하는 토지(조합이 아닌 시행자가 환지를 지정받을 목적으로 소유한 토지는 제외) — 시행규칙 제27조⑤ 각 호
+  </div>
+  <div class="table-scroll"><table><caption>면적식 평균 토지부담률 예시 — 시행규칙 제29조①~③ (계산 엔진 실행값)</caption><thead><tr><th>조건</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>기본 — 구역 100,000㎡ · 보류지 35,000㎡ · 제외 0㎡</td><td>규칙 제29조③</td><td>(35,000 − 0) ÷ (100,000 − 0) × 100 = 35% → 50% 이하 정상</td><td class="num">35.00% · 정상</td></tr><tr><td>보류지 55,000㎡ — 같은 조건</td><td>지정권자 인정</td><td>(55,000 − 0) ÷ 100,000 × 100 = 55% → 50% 초과 60% 이하 → 지정권자 인정 필요</td><td class="num">55.00% · 지정권자 인정</td></tr><tr><td>보류지 65,000㎡ — 같은 조건</td><td>소유자 2/3 동의</td><td>(65,000 − 0) ÷ 100,000 × 100 = 65% → 60% 초과 → 소유자 총수 2/3 이상 동의 필요</td><td class="num">65.00% · 동의 필요</td></tr><tr><td>보류지 45,000㎡ · 제27조 제5항 각 호 토지 10,000㎡ 제외</td><td>규칙 제29조③ 공식</td><td>(45,000 − 10,000) ÷ (100,000 − 10,000) × 100 = 35 ÷ 90 × 100 = 38.89%</td><td class="num">38.89% · 정상</td></tr><tr><td>내 종전 토지 1,000㎡ — 부담률 35%</td><td>예상 환지면적</td><td>1,000 × (1 − 0.35) = 650㎡ (감보 350㎡) → 주거지역 기준 60㎡ 이상 → 해당 없음</td><td class="num">650㎡</td></tr><tr><td>내 종전 토지 90㎡ — 부담률 35%</td><td>과소토지</td><td>90 × 0.65 = 58.5㎡ < 주거지역 기준 60㎡ → 과소토지 해당 (1.5㎡ 부족)</td><td class="num">58.5㎡ · 해당</td></tr><tr><td>녹지지역 · 내 종전 토지 250㎡ — 부담률 35%</td><td>과소토지 (녹지 200㎡)</td><td>250 × 0.65 = 162.5㎡ < 녹지지역 기준 200㎡ → 과소토지 해당 (37.5㎡ 부족)</td><td class="num">162.5㎡ · 해당</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>구간별 판정</strong> — 50% 이하 정상 / 50% 초과 60% 이하 지정권자 인정 필요 / 60% 초과 소유자 총수 2/3 이상 동의 필요(시행규칙 제29조②).</li>
+    <li><strong>차등 산정</strong> — 기존 시가지·주택밀집지역 등 이용도가 높은 지역과 저지대·임야 등 이용도가 낮은 지역은 토지부담률을 차등 산정하되, 사업시행 전부터 기반시설이 갖추어진 주택지는 토지부담률을 최소화합니다(제29조①2호).</li>
+    <li><strong>간선도로</strong> — 환지계획구역 외부와 연결되는 도로 중 너비 25미터 이상의 간선도로는 토지 소유자가 부지를 부담하고 관할 지방자치단체가 공사비를 보조하여 건설할 수 있습니다(제29조⑥).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>청산금의 결정·징수·교부 — 분할징수·징수위탁·소멸시효</h2>
+  <p>청산금은 환지처분을 하는 때에 결정되어(법 제41조②) 환지처분 공고일의 다음 날 확정되고(제42조⑥),
+  시행자는 환지처분이 공고된 후에 확정된 청산금을 징수하거나 교부합니다(제46조①). 업무지침 4-9-1은 청산금의 징수·교부를
+  <strong>환지처분일로부터 1년 이내</strong>에 완료하도록 정합니다.</p>
+  <div class="table-scroll"><table><caption>청산금의 결정·징수·교부 절차 — 도시개발법 제41조·제42조·제45조~제47조 · 시행령 제68조 · 업무지침 제9장 (2026-12-25 원문 대조)</caption><thead><tr><th>구분</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>확정</td><td>청산금은 환지처분이 공고된 날의 다음 날에 확정</td><td>법 제42조⑥</td></tr><tr><td>징수·교부</td><td>환지처분 공고 후 징수·교부. 환지를 정하지 아니하는 토지(법 제30조·제31조)는 환지처분 전에도 교부 가능</td><td>법 제46조① · 업무지침 4-9-1(환지처분일부터 1년 이내)</td></tr><tr><td>분할징수·분할교부</td><td>대통령령으로 정하는 바에 따라 이자를 붙여 분할징수·분할교부 가능. 이자율은 규약·정관·시행규정 — 업무지침은 일반시중은행 대출금리 이하로 정함</td><td>법 제46조② · 시행령 제68조 · 업무지침 4-9-2·4-9-3</td></tr><tr><td>징수위탁</td><td>행정청인 시행자는 국세·지방세 체납처분의 예로 징수. 행정청이 아닌 시행자는 특별자치도지사·시장·군수·구청장에게 징수 위탁 — 제16조⑤ 준용: 조합은 지자체가 징수한 금액의 100분의 4를 지급</td><td>법 제46조③ · 제16조⑤</td></tr><tr><td>공탁</td><td>청산금을 받을 자가 주소 불분명 등으로 받을 수 없거나 받기를 거부하면 공탁 가능</td><td>법 제46조④</td></tr><tr><td>소멸시효</td><td>청산금을 받을 권리나 징수할 권리를 5년간 행사하지 않으면 시효로 소멸</td><td>법 제47조</td></tr><tr><td>감가보상금</td><td>행정청인 시행자는 사업 시행 후 토지 가액의 총액이 사업 시행 전보다 줄어든 경우 차액에 해당하는 감가보상금을 지급</td><td>법 제45조</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>징수위탁 수수료는 시행자 부담</strong> — 조합이 시·군·구에 청산금 징수를 위탁해 지자체가 징수하면, 조합이 지자체에 징수 금액의 100분의 4를 지급합니다(법 제16조⑤). 소유자가 더 내는 금액이 아닙니다. 기본 예시(징수 70,000,000원) 기준 참고값은 2,800,000원입니다.</li>
+    <li><strong>분할징수 이자율</strong> — 시행규칙이 아닌 <strong>규약·정관 또는 시행규정</strong>이 정합니다(시행령 제68조①). 업무지침 4-9-2는 일반시중은행 대출금리 이하로, 4-9-3은 이자율 적용기준일(일시 납부는 납부고지일, 분할납부는 분할납부금의 납부일 현재)을 정합니다. 이 계산기는 분할징수 이자를 반영하지 않습니다.</li>
+    <li><strong>대법원 판례</strong> — 도시개발사업조합의 청산금 부과처분에 따르는 청산금 청구는 행정소송법상 당사자소송의 대상이고, 지자체가 징수위탁에 응하지 않는 등의 특별한 사정이 있는 경우에는 조합이 직접 당사자소송으로 청구할 수 있다고 본 판결이 있습니다(대법원 2017. 4. 28. 선고 2013다1211).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>평가 기준 시점 — 시행규칙과 업무지침의 해석 차이</h2>
+  <p>이 계산기에서 가장 먼저 확인해야 할 부분은 <strong>언제 기준의 평가액을 쓰는지</strong>입니다. 시행규칙과 업무지침이 다르게 표현하고 있습니다.</p>
+  <ul>
+    <li><strong>시행규칙 제27조의2①</strong> — 환지설계 시 적용되는 토지·건축물의 평가액은 <strong>최초 환지계획인가 시</strong>를 기준으로 정하고 변경할 수 없으며, 환지 후 평가액은 실시계획의 변경으로 평가 요인이 변경된 경우에만 환지계획의 변경인가를 받아 변경할 수 있습니다.</li>
+    <li><strong>업무지침 4-1-4(5)</strong> — 정리 전 가격은 <strong>실시계획인가 시점</strong>(도시개발사업으로 인한 도시·군관리계획 결정·변경결정 등을 반영하지 않은 사업 이전 상태)을 기준으로, 정리 후 가격은 <strong>환지처분 시점</strong>을 기준으로 정하되, 평가 시기는 환지계획 수립 전에 하여야 합니다.</li>
+    <li><strong>청산단가의 의미</strong> — 업무지침 4-1-4(4)의 청산단가는 환지처분 시점을 기준으로 재평가한 환지단가이며, 환지처분 이후 대상 토지를 감정평가하여 결정된 토지 금액을 단위(㎡)당 토지가격으로 환산해 과·부족 면적에 곱한 금액이 청산금이라는 해석이 있습니다(국토교통부 도시경제과-64, 2016. 5. 24.).</li>
+    <li><strong>추가 감정평가는 부적정</strong> — 환지계획 수립 전 감정평가업자의 평가와 토지평가협의회 심의를 거쳐 정한 가격이 기준이며, 환지처분 시 청산금 결정을 위한 감정평가를 새로 실시하는 것은 적정하지 않다는 해석이 있습니다(국토교통부 도시경제과-394, 2018. 2. 7.).</li>
+  </ul>
+  <div class="note warn"><strong>이 계산기는 참고값입니다.</strong> 실제 청산금·권리면적·비례율·평균부담률은 환지계획 인가와 환지처분 공고 내용이 우선합니다. 평가 기준 시점과 청산단가는 환지계획 인가권자(시·도지사·시장·군수)와 시행자(조합·지자체)에게 확인하세요.</div>
+</section>
+
+<section>
+  <h2>공통 예시와 계산 결과</h2>
+  <div class="table-scroll"><table><caption>2026-12-25 원문 대조 기준 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>기본 — 330㎡ · 1,000,000원/㎡ · 비례율 100% · 환지 200㎡ · 2,000,000원/㎡</td><td>규칙 제26조⑤ · 지침 4-1-4(3)(4)</td><td>권리가액 330,000,000 ÷ 2,000,000 = 165㎡ → (200 − 165) × 2,000,000 = 70,000,000 (징수)</td><td class="num"><strong>70,000,000원</strong></td></tr><tr><td>기본 — 조성 후 600억 · 총사업비 200억 · 환지 전 400억 · 체비지 60억</td><td>규칙 제26조④1호·2호</td><td>비례율 (600 − 200) ÷ 400 × 100 = 100% · 평균부담률 200 ÷ (400 + 60) × 100 = 43.48%</td><td class="num">비례율 100% · 평균부담률 43.48%</td></tr><tr><td>기본 — 구역 100,000㎡ · 보류지 35,000㎡ · 제외 0㎡</td><td>규칙 제29조③</td><td>(35,000 − 0) ÷ (100,000 − 0) × 100 = 35% → 50% 이하 정상</td><td class="num">35.00% · 정상</td></tr><tr><td>교부 청산금 — 환지예정지 150㎡ · 권리면적 165㎡</td><td>지침 4-1-4(4)</td><td>(150 − 165) × 2,000,000 = −30,000,000 → 시행자가 소유자에게 교부</td><td class="num">교부 30,000,000원</td></tr><tr><td>청산금 없음 — 환지예정지 165㎡</td><td>과부족 없음</td><td>(165 − 165) × 2,000,000 = 0</td><td class="num">0원</td></tr><tr><td>청산단가 별도 2,500,000원/㎡</td><td>지침 4-1-4(4) · 도시경제과-64</td><td>35㎡ × 2,500,000 = 87,500,000</td><td class="num">87,500,000원</td></tr><tr><td>평균부담률 50% 초과 — 총사업비 240억</td><td>규칙 제27조의2②</td><td>평균부담률 57.14% → 소유자 총수 2/3 이상 동의 필요</td><td class="num">57.14%</td></tr><tr><td>면적식 55% — 보류지 55,000㎡</td><td>규칙 제29조②</td><td>50% 초과 60% 이하 → 지정권자 인정 필요</td><td class="num">55.00%</td></tr><tr><td>면적식 65% — 보류지 65,000㎡</td><td>규칙 제29조②</td><td>60% 초과 → 소유자 총수 2/3 이상 동의 필요</td><td class="num">65.00%</td></tr></tbody></table></div>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>환지 청산금이란 무엇이고, 언제 확정되나요?</summary><div class="a"><p>「도시개발법」 제41조제1항: 환지를 정하거나 그 대상에서 제외한 경우 그 과부족분은 종전의 토지 및 환지의 위치·지목·면적·토질·수리·이용 상황·환경, 그 밖의 사항을 종합적으로 고려하여 <strong>금전으로 청산</strong>합니다. 청산금은 환지처분을 하는 때에 결정되고(제41조②), <strong>환지처분이 공고된 날의 다음 날에 확정</strong>됩니다(제42조⑥). 환지를 정하지 아니한 토지(법 제30조·제31조)에 대해서는 환지처분 전이라도 청산금을 교부할 수 있습니다(제46조① 단서).</p></div></details><details><summary>청산금은 어떤 공식으로 계산하나요?</summary><div class="a"><p>① 권리가액 = <strong>비례율 × 환지 전 토지·건축물의 평가액</strong>(시행규칙 제26조⑤) ② 권리면적 = <strong>권리가액 ÷ 평면환지단가</strong>(업무지침 4-1-4(3)) ③ 청산금 = <strong>(환지면적 − 권리면적) × 청산단가</strong>(업무지침 4-1-4(4))입니다. 예: 종전 330㎡·1,000,000원/㎡·비례율 100%·환지 200㎡·환지 후 2,000,000원/㎡ → 권리가액 330,000,000원, 권리면적 165㎡, 청산면적 35㎡, 청산금 <strong>70,000,000원</strong>(징수)입니다.</p></div></details><details><summary>징수(낼 돈)와 교부(받을 돈)는 어떻게 갈리나요?</summary><div class="a"><p>청산금 = (환지면적 − 권리면적) × 청산단가에서 청산면적이 <strong>플러스</strong>면 받은 환지가 권리면적보다 크므로 소유자가 시행자에게 <strong>징수(납부)</strong>되고, <strong>마이너스</strong>면 받은 환지가 권리면적보다 작으므로 시행자가 소유자에게 <strong>교부(수령)</strong>합니다. 같은 기본 조건에서 환지예정지가 200㎡면 70,000,000원을 내고, 150㎡면 30,000,000원을 받으며, 165㎡면 청산금이 0원입니다.</p></div></details><details><summary>비례율은 무엇이고 어떻게 계산하나요?</summary><div class="a"><p>시행규칙 제26조제4항제2호: 비례율 = {[조성되는 토지·건축물의 평가액 합계(공공시설·무상 공급 제외) − 총사업비] ÷ 환지 전 토지·건축물의 평가액 합계(제27조⑤ 각 호 토지·제27조⑦ 건축물 제외)} × 100. 비례율 100%면 조성 후 평가액에서 총사업비를 뺀 금액이 환지 전 평가액과 같아 권리가액이 종전 평가액과 같아집니다. 기본 조건에서 비례율 80%면 권리면적 132㎡·청산금 136,000,000원으로 늘고, 130%면 권리면적 214.5㎡로 교부 29,000,000원이 됩니다.</p></div></details><details><summary>평가식 평균부담률 공식과 50% 한도는?</summary><div class="a"><p>시행규칙 제26조제4항제1호: 평균부담률 = <strong>[총사업비 ÷ (권리가액의 합계 + 체비지 평가액의 합계)] × 100</strong>. 평가식 평균부담률은 <strong>50%를 초과할 수 없고</strong>(제27조의2② 본문), 환지계획구역의 토지 소유자 총수의 <strong>3분의 2 이상이 동의</strong>(시행자가 조합인 경우 총회에서 의결권 총수의 3분의 2 이상 동의)하면 초과할 수 있습니다(단서). 기본 예시(600억·200억·400억·체비지 60억)는 비례율 100%, 평균부담률 43.48%로 정상, 총사업비 240억이면 57.14%로 50%를 넘습니다.</p></div></details><details><summary>평가식에는 60% 단계가 없나요? 면적식과 무엇이 다른가요?</summary><div class="a"><p>네. 면적식 평균 토지부담률은 50% → 지정권자가 인정하는 경우 60%까지 → 60% 초과는 소유자 총수 3분의 2 이상 동의(시행규칙 제29조②)로 단계가 셋이지만, 평가식 평균부담률은 50%를 넘으면 곧바로 소유자 총수 3분의 2 이상 동의가 필요합니다(제27조의2②). 또 환지설계는 평가식이 원칙이고, 면적식은 환지지정으로 인한 토지 이동이 경미하거나 기반시설의 단순한 정비 등의 경우에만 적용할 수 있으며, 입체 환지는 반드시 평가식입니다(시행규칙 제27조③).</p></div></details><details><summary>면적식 평균 토지부담률(감보율) 공식은?</summary><div class="a"><p>시행규칙 제29조제3항: <strong>평균 토지부담률 = [(보류지 면적 − 제27조제5항 각 호에 해당하는 토지의 면적) ÷ (환지계획구역 면적 − 같은 호 토지의 면적)] × 100</strong>. 구역 100,000㎡·보류지 35,000㎡·제외 0㎡면 (35,000 − 0) ÷ (100,000 − 0) × 100 = <strong>35%</strong>로 50% 이하 정상이고, 내 종전 토지가 1,000㎡면 예상 환지면적은 650㎡입니다. 보류지가 55,000㎡면 55%(지정권자 인정 필요), 65,000㎡면 65%(소유자 총수 2/3 이상 동의 필요)입니다.</p></div></details><details><summary>공식에서 빼는 면적(제27조 제5항 각 호 토지)은 무엇인가요?</summary><div class="a"><p>시행규칙 제27조제5항 각 호: ① 법 제66조제1항·제2항에 따라 시행자에게 무상귀속되는 토지 ② 시행자가 소유하는 토지(조합이 아닌 시행자가 환지를 지정받을 목적으로 소유한 토지는 제외). 이 토지는 다른 토지의 환지로 정해야 하는 토지입니다. 평가식 비례율에서는 조성 후 평가액에서 공공시설·무상 공급 토지·건축물을, 환지 전 평가액에서 이 토지들과 제27조⑦ 건축물을 뺍니다. 면적식 부담률 공식에서는 보류지 면적과 구역 면적에서 함께 뺍니다.</p></div></details><details><summary>과소토지 기준 면적은 얼마이고 무엇을 기준으로 판정하나요?</summary><div class="a"><p>과소토지 여부는 <strong>권리면적</strong>을 기준으로 판단하고(시행령 제62조① 후단), 기준 면적은 「건축법 시행령」 제80조의 <strong>주거지역 60㎡ · 상업지역 150㎡ · 공업지역 150㎡ · 녹지지역 200㎡ · 그 밖의 지역 60㎡</strong>입니다. 기존 건축물이 없는 경우 등에는 규약·정관·시행규정으로 따로 정할 수 있고(제62조②), 업무지침 4-1-6은 기존 건축물이 없는 주거지역의 범위를 150㎡ 이상 500㎡ 이하로 정합니다. 기본 권리면적 165㎡는 녹지지역 기준 200㎡에만 해당합니다.</p></div></details><details><summary>청산금은 언제까지 내야 하나요? 연체하면 어떻게 되나요?</summary><div class="a"><p>시행자는 환지처분이 공고된 후에 확정된 청산금을 징수하거나 교부합니다(법 제46조①). 업무지침 4-9-1은 청산금의 징수·교부를 <strong>환지처분일부터 1년 이내</strong>에 완료하도록 정합니다. 내지 않으면 행정청인 시행자는 국세·지방세 체납처분의 예로 징수하고, 행정청이 아닌 시행자는 특별자치도지사·시장·군수·구청장에게 징수를 위탁할 수 있습니다(제46조③). 연체료는 조합 정관·시행규정에 따릅니다.</p></div></details><details><summary>분할징수하면 이자는 얼마인가요?</summary><div class="a"><p>청산금은 대통령령으로 정하는 바에 따라 이자를 붙여 분할징수하거나 분할교부할 수 있습니다(법 제46조②). 시행령 제68조는 이자율을 <strong>규약·정관 또는 시행규정</strong>에서 정하도록 하고, 업무지침 4-9-2는 일반시중은행 대출금리 이하로 정합니다. 이자율 적용기준일은 일시 납부는 납부고지일, 분할납부는 분할납부금의 납부일 현재입니다(4-9-3). 이 계산기는 분할징수 이자를 반영하지 않습니다.</p></div></details><details><summary>징수위탁 수수료 100분의 4는 누가 내나요?</summary><div class="a"><p>법 제46조제3항은 행정청이 아닌 시행자가 지자체에 청산금 징수를 위탁할 수 있고 이 경우 제16조제5항을 준용합니다. 제16조제5항은 조합이 지자체가 징수한 금액의 <strong>100분의 4</strong>에 해당하는 금액을 그 지자체에 지급하도록 정합니다. 즉 <strong>시행자(조합) 부담</strong>이고 납부자가 더 내는 금액이 아닙니다. 기본 예시(징수 70,000,000원)의 참고값은 2,800,000원입니다.</p></div></details><details><summary>청산금을 받을 권리·징수할 권리에 시효가 있나요?</summary><div class="a"><p>있습니다. 법 제47조: 청산금을 받을 권리나 징수할 권리를 <strong>5년간 행사하지 아니하면 시효로 소멸</strong>합니다. 청산금을 받을 자가 주소 불분명 등의 이유로 받을 수 없거나 받기를 거부하면 그 청산금을 공탁할 수 있습니다(법 제46조④).</p></div></details><details><summary>평가 기준 시점은 언제인가요? 시행규칙과 업무지침이 다른데요.</summary><div class="a"><p>시행규칙 제27조의2①은 평가액을 <strong>최초 환지계획인가 시</strong>를 기준으로 정하고 변경할 수 없게 하며, 업무지침 4-1-4(5)는 정리 전 가격을 실시계획인가 시점, 정리 후 가격을 환지처분 시점 기준으로 정하되 평가 시기는 환지계획 수립 전에 하도록 합니다. 환지처분 시 청산금 결정을 위한 추가 감정평가는 적정하지 않다는 해석이 있고(국토교통부 도시경제과-394, 2018. 2. 7.), 청산단가는 환지처분 시점을 기준으로 재평가한 환지단가라는 해석이 있습니다(도시경제과-64, 2016. 5. 24.). 인가권자 기준을 확인하세요.</p></div></details><details><summary>청산단가를 환지 후 단가와 다르게 넣을 수 있나요?</summary><div class="a"><p>네. ① 탭의 「청산단가」를 비우면 환지 후 평가단가를 권리면적과 청산금에 함께 씁니다. 환지처분 시점에 재평가된 청산단가를 알고 있으면 그 값을 넣으세요. 예: 기본 조건에서 청산단가 2,500,000원/㎡를 넣으면 권리면적은 165㎡ 그대로이고 청산금만 35㎡ × 2,500,000원/㎡ = <strong>87,500,000원</strong>이 됩니다.</p></div></details><details><summary>실제 감보율과 평균 토지부담률은 같은가요?</summary><div class="a"><p>아닙니다. 평가식에서 계산기의 <strong>실제 감보율</strong>은 (종전 면적 − 환지면적) ÷ 종전 면적 × 100으로, 면적이 실제로 얼마나 줄었는지를 보여 줍니다(기본 예시 39.39%, 단순 참고). <strong>면적식 평균 토지부담률</strong>은 시행규칙 제29조③의 공식으로 산정하는 비율(기본 예시 35%)입니다. 평가식에는 면적식의 감보율 공식이 적용되지 않습니다.</p></div></details><details><summary>감가보상금이란 무엇인가요?</summary><div class="a"><p>법 제45조: 행정청인 시행자는 도시개발사업의 시행으로 사업 시행 후의 토지 가액의 총액이 사업 시행 전의 토지 가액의 총액보다 줄어든 경우 그 차액에 해당하는 <strong>감가보상금</strong>을 대통령령으로 정하는 기준에 따라 종전의 토지 소유자나 임차권자등에게 지급하여야 합니다. 이 계산기는 감가보상금을 다루지 않습니다.</p></div></details><details><summary>계산 결과와 실제 환지계획의 금액이 다르면 어떻게 하나요?</summary><div class="a"><p>실제 청산금·권리면적·비례율·평균부담률은 <strong>환지계획 인가</strong>와 <strong>환지처분 공고</strong> 내용이 우선합니다. 시행자(조합·지자체)의 환지계획서·청산금 명세와 인가권자의 인가 내용을 확인하고, 용도지역·평가단가·환지면적·청산단가·비례율 입력값을 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="grassland-replacement-fee.html">대체초지조성비 계산기</a></li><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li><li><a href="ecosystem-conservation-fee.html">생태계보전부담금 계산기</a></li><li><a href="river-occupancy-fee.html">하천점용료 계산기</a></li><li><a href="public-waters-fee.html">공유수면 점용·사용료 계산기</a></li><li><a href="acquisition-tax.html">주택 취득세 계산기</a></li><li><a href="real-estate-fee.html">부동산 중개보수 계산기</a></li><li><a href="capital-gains-tax.html">양도소득세</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1013826423" rel="nofollow noopener" target="_blank">국가법령정보센터 — 도시개발법 (시행 2026. 7. 1., 법률 제21447호, 2026. 3. 5., 타법개정)</a> — 제28조 환지 계획의 작성, 제30조 동의 등에 따른 환지의 제외, 제31조 토지면적을 고려한 환지, 제32조 입체 환지, 제34조 체비지 등, 제41조 청산금, 제42조 환지처분의 효과(⑥ 확정), 제44조 체비지의 처분 등, 제45조 감가보상금, 제46조 청산금의 징수·교부 등, 제47조 청산금의 소멸시효(5년)</li><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029607583" rel="nofollow noopener" target="_blank">국가법령정보센터 — 도시개발법 제16조(조합원의 경비 부담 등) (시행 2026. 7. 1., 법률 제21447호)</a> — 제16조⑤ 특별자치도지사·시장·군수·구청장이 위탁받아 징수하면 조합은 징수한 금액의 100분의 4를 지자체에 지급 — 제46조③에서 준용</li><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%8F%84%EC%8B%9C%EA%B0%9C%EB%B0%9C%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9" rel="nofollow noopener" target="_blank">국가법령정보센터 — 도시개발법 시행령 (시행 2026. 7. 1., 대통령령 제36424호, 2026. 6. 23., 타법개정)</a> — 제59조 공인평가기관(감정평가법인등), 제62조 과소 토지의 기준(건축법 시행령 제80조 면적, 권리면적 기준, ② 별도 기준 5호), 제68조 청산금의 징수 및 교부(규약·정관·시행규정 이자율)</li><li><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=900268077" rel="nofollow noopener" target="_blank">국가법령정보센터 — 도시개발법 시행령 제62조(과소 토지의 기준) 조문정보</a> — 제62조① 과소 토지 여부의 판단은 권리면적을 기준 · ② 기존 건축물이 없는 경우 등 별도 기준 5호 · ③ 세부 사항은 국토교통부장관 고시</li><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%8F%84%EC%8B%9C%EA%B0%9C%EB%B0%9C%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99" rel="nofollow noopener" target="_blank">국가법령정보센터 — 도시개발법 시행규칙 (시행 2026. 11. 23., 국토교통부령 제1641호, 2026. 11. 23., 일부개정)</a> — 제26조 환지 계획에 포함되어야 하는 내용(④ 평균부담률·비례율 계산식, ⑤ 권리가액), 제27조 환지 계획의 기준(③ 평가식 원칙·면적식, ⑤·⑦·⑧·⑪), 제27조의2 평가액·평균부담률 50% 한도, 제29조 면적식 환지 기준(② 50%·60%·2/3 동의, ③ 공식)</li><li><a href="https://govbrief.kr/scan/007096/26/" rel="nofollow noopener" target="_blank">govbrief — 도시개발법 시행규칙 제26조 (환지 계획에 포함되어야 하는 내용) 현행 원문</a> — 제26조④1호 평균부담률 = [총사업비/(권리가액의 합계 + 체비지 평가액의 합계)] × 100 · ④2호 비례율 계산식 · ⑤ 권리가액 = 비례율 × 환지 전 토지·건축물의 평가액</li><li><a href="https://lawtrack.kr/law/007096/002702" rel="nofollow noopener" target="_blank">LAWtrack — 도시개발법 시행규칙 제27조의2 (환지설계 시 토지 등의 평가액) 현행 원문</a> — ① 평가액은 최초 환지계획인가 시 기준·변경 불가 · ② 평균부담률 50% 초과 불가, 토지 소유자 총수 3분의 2 이상 동의(조합은 총회 의결권 총수 3분의 2) 시 초과 가능</li><li><a href="https://govbrief.kr/scan/007096/29/" rel="nofollow noopener" target="_blank">govbrief — 도시개발법 시행규칙 제29조 (면적식 환지 기준 등) 현행 원문</a> — ② 평균 토지부담률 50% 초과 불가 · 지정권자가 인정하는 경우 60%까지 · 소유자 총수 3분의 2 이상 동의 시 60% 초과 가능 · ③ [(보류지 면적 − 제27조⑤ 각 호 토지 면적)/(환지계획구역 면적 − 같은 호 토지 면적)] × 100 · ④ 변경 금지 · ⑤ 종전 위치 지정 · ⑥ 25m 이상 간선도로 · ⑦ 규약·정관·시행규정</li><li><a href="https://govbrief.kr/laws/2100000285642/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 도시개발업무지침 (시행 2026. 10. 1., 국토교통부훈령 제1992호) 공식 전문</a> — 4-1-4 환지단가·권리면적·청산금 공식과 청산단가(환지처분 시점 재평가), (5) 정리 전·후 가격 기준, 4-1-5 환지 제외 토지도 권리면적, 4-1-6 기존 건축물 없는 주거지역 150~500㎡, 4-9-1 환지처분일부터 1년 이내 징수·교부, 4-9-2 이자율 일반시중은행 대출금리 이하, 4-9-3 이자율 적용기준일</li><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029377355" rel="nofollow noopener" target="_blank">국가법령정보센터 — 건축법 시행령 제80조(건축물이 있는 대지의 분할제한) (시행 2026. 11. 12., 대통령령 제36817호)</a> — 주거지역 60㎡ · 상업지역 150㎡ · 공업지역 150㎡ · 녹지지역 200㎡ · 제1호부터 제4호까지에 해당하지 아니하는 지역 60㎡ — 도시개발법 시행령 제62조①이 인용</li><li><a href="https://www.law.go.kr/LSW/cgmExpcInfoP.do?cgmExpcDatSeq=10394&mode=2&ofiClsCd=350102" rel="nofollow noopener" target="_blank">국가법령정보센터 — 중앙부처 1차 해석: 재평가한 환지 단가의 의미 (국토교통부 도시경제과-64, 2016. 5. 24.)</a> — 청산단가는 환지처분 시점을 기준으로 재평가한 환지단가 — 환지처분 이후 감정평가 결정 토지 금액의 ㎡당 가격 × 과·부족 면적</li><li><a href="https://www.law.go.kr/LSW/cgmExpcInfoP.do?cgmExpcDatSeq=6968&mode=2&ofiClsCd=350102" rel="nofollow noopener" target="_blank">국가법령정보센터 — 중앙부처 1차 해석: 청산금 관련 감정평가 및 결정 기준 (국토교통부 도시경제과-394, 2018. 2. 7.)</a> — 환지계획 수립 전 감정평가와 토지평가협의회 심의로 정한 가격이 기준이며, 환지처분 시 청산금 결정을 위한 추가 감정평가는 적정하지 않음</li><li><a href="https://www.law.go.kr/LSW/cgmExpcInfoP.do?cgmExpcDatSeq=7022&mode=2&ofiClsCd=350102" rel="nofollow noopener" target="_blank">국가법령정보센터 — 중앙부처 1차 해석: 미분할 혼용방식의 평균부담률 등 산정시 사업비 기준 (국토교통부 도시재생과-1982, 2014. 8. 21.)</a> — 미분할 혼용방식은 전체 사업구역의 총사업비로 평균부담률·비례율을 산정하는 것이 적정</li><li><a href="https://www.law.go.kr/LSW/cgmExpcInfoP.do?cgmExpcDatSeq=6918&mode=2&ofiClsCd=350102" rel="nofollow noopener" target="_blank">국가법령정보센터 — 중앙부처 1차 해석: 과소토지 기준 및 대지사용권에 대한 환지 (국토교통부 도시재생과-320, 2016. 1. 28.)</a> — 과소토지 기준 면적은 건축법 시행령 제80조 범위에서 시행자가 정관 등에 정하고, 과소토지 여부는 권리면적을 기준으로 판단</li><li><a href="https://www.scourt.go.kr/sjudge/1493691658751_112058.pdf" rel="nofollow noopener" target="_blank">대법원 — 2017. 4. 28. 선고 2013다1211 환지청산금 (파기이송)</a> — 도시개발사업조합의 청산금 부과처분에 따른 청산금 청구는 행정소송법상 당사자소송의 대상이고, 지자체가 징수위탁에 응하지 않는 등 특별한 사정이 있으면 조합이 직접 당사자소송 청구 가능</li><li><a href="https://urbanplaynote.com/posts/dv-replot" rel="nofollow noopener" target="_blank">도시개발법령 해설 — 환지계획과 입체환지 (2026-10-08)</a> — 법 2026.7.1.(법률 제21447호)·영 2026.7.1.·규칙 2026.11.23.·업무지침 2026.10.1. 기준 권리면적·청산금·부담률 정리 — 교차 확인용</li></ul><p class="updated">기준 확인일 2026-12-25. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-25
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/replot-settlement.js?v=20261225a"></script>
+<script>
+(function () {
+  var F = 'f-rs';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function decv(n, digits) {
+    n = Number(n) || 0;
+    var p = Math.pow(10, digits);
+    var r = Math.round(n * p) / p;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r));
+    var neg = r < 0;
+    var s = Math.abs(r).toFixed(digits).replace(/0+$/, '').replace(/\.$/, '');
+    var pp = s.split('.');
+    return (neg ? '-' : '') + App.comma(parseInt(pp[0], 10)) + (pp[1] ? '.' + pp[1] : '');
+  }
+  function numv(n) { return decv(n, 4); }
+  function numv2(n) { return decv(n, 2); }
+  function pctv(x) { return numv2(x) + '%'; }
+  function ratioText(x) { var q = Math.round((Number(x) || 0) * 100) / 100; return String(q); }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleGroups() {
+    var m = App.val(F, 'mode') || 'assessment';
+    el('grp-assess').style.display = (m === 'assessment') ? '' : 'none';
+    el('grp-project').style.display = (m === 'project') ? '' : 'none';
+    el('grp-area').style.display = (m === 'area') ? '' : 'none';
+    var pm = App.val(F, 'priceMode') || 'unit';
+    el('grp-prevprice').style.display = (pm === 'unit') ? '' : 'none';
+    el('grp-prevtotal').style.display = (pm === 'total') ? '' : 'none';
+    var u1 = App.val(F, 'prevAreaUnit') || 'sqm';
+    el('prev-unit-label').textContent = (u1 === 'pyeong') ? '평' : '㎡';
+    var u2 = App.val(F, 'newAreaUnit') || 'sqm';
+    el('new-unit-label').textContent = (u2 === 'pyeong') ? '평' : '㎡';
+  }
+  function read() {
+    var m = App.val(F, 'mode') || 'assessment';
+    return {
+      mode: m,
+      prevArea: App.nval(F, 'prevArea'), prevAreaUnit: App.val(F, 'prevAreaUnit') || 'sqm',
+      priceMode: App.val(F, 'priceMode') || 'unit',
+      prevPrice: App.nval(F, 'prevPrice'), prevTotal: App.nval(F, 'prevTotal'),
+      ratio: App.nval(F, 'ratio'),
+      newArea: App.nval(F, 'newArea'), newAreaUnit: App.val(F, 'newAreaUnit') || 'sqm',
+      newPrice: App.nval(F, 'newPrice'), settlePrice: App.nval(F, 'settlePrice'),
+      zone: (m === 'area') ? (App.val(F, 'zone3') || 'residential') : (App.val(F, 'zone') || 'residential'),
+      postValue: App.nval(F, 'postValue'), totalCost: App.nval(F, 'totalCost'), preValue: App.nval(F, 'preValue'),
+      reserveValue: App.nval(F, 'reserveValue'), myPre: App.nval(F, 'myPre'),
+      zoneArea: App.nval(F, 'zoneArea'), retainedArea: App.nval(F, 'retainedArea'),
+      excludedArea: App.nval(F, 'excludedArea'), myPrevArea: App.nval(F, 'myPrevArea')
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + esc(c.badge) + '</strong></td></tr>';
+    });
+    return table(r.tableNotes.checksCaption, ['기준', '내용', '판정'], rows);
+  }
+  function sensHtml(r) {
+    if (r.mode === 'project') {
+      var crows = r.costTable.map(function (x) {
+        return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + won(x.cost) + (x.selected ? ' (기준)' : '') + ' (' + Math.round(x.factor * 100) + '%)</td>' +
+          '<td>' + pctv(x.ratio) + '</td><td>' + won(x.rightTotal) + '</td><td>' + pctv(x.burden) + '</td><td>' + esc(x.burdenLabel) + '</td></tr>';
+      });
+      return table('총사업비 변동 민감도 — 총사업비가 바뀌면 비례율·평균부담률이 이렇게 바뀝니다', ['총사업비', '비례율', '권리가액 합계', '평균부담률', '판정'], crows);
+    }
+    if (r.mode === 'area') {
+      var grows = r.gradeTable.map(function (x) {
+        return '<tr' + (x.selected ? ' class="hi"' : '') + '><td><strong>' + esc(x.label) + '</strong>' + (x.selected ? ' (현재)' : '') + '</td><td>' + esc(x.desc) + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+      });
+      return table('평균 토지부담률 구간별 판정 — 시행규칙 제29조② · 현재 ' + pctv(r.rate), ['구간', '내용', '현재 적용'], grows);
+    }
+    var rows = r.ratioTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + pctv(x.ratio) + (x.selected ? ' (적용)' : '') + '</td><td>' + won(x.rightValue) + '</td>' +
+        '<td>' + numv(x.rightArea) + '㎡</td><td>' + numv(x.deltaArea) + '㎡</td><td>' + won(x.settleAmount) + '</td><td>' + esc(x.kindLabel) + '</td></tr>';
+    });
+    return table('비례율 민감도 — 비례율을 바꾸면 권리가액·권리면적·청산금이 이렇게 바뀝니다 (다른 입력은 그대로)', ['비례율', '권리가액', '권리면적', '청산면적', '청산금 (＋ 징수 / − 교부)', '판정'], rows);
+  }
+  function secondHtml(r) {
+    if (r.mode === 'project') {
+      var crows = r.criteriaTable.map(function (x) {
+        return '<tr' + (x.selected ? ' class="hi"' : '') + '><td><strong>' + esc(x.label) + '</strong></td><td>' + esc(x.text) + '</td><td>' + (x.selected ? '현재' : '—') + '</td></tr>';
+      });
+      return table('평가식 평균부담률 판정 기준 — 시행규칙 제27조의2② (현재 부담률 ' + pctv(r.burden) + ')', ['구간', '내용', '현재 적용'], crows);
+    }
+    if (r.mode === 'area') {
+      var arows = r.myAreaTable.map(function (x) {
+        return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + App.comma(x.area) + '㎡</td><td>' + numv(x.newArea) + '㎡</td><td>' + numv(x.loss) + '㎡</td><td>' + (x.shortfall ? '과소토지 해당' : '해당 없음') + '</td></tr>';
+      });
+      return table('내 토지면적별 예상 환지면적 — 평균 토지부담률 ' + pctv(r.rate) + ' 기준 (' + r.zoneLabel + ' 과소토지 기준 ' + r.zoneMin + '㎡)', ['내 종전 토지면적', '예상 환지면적', '감보면적', '과소토지'], arows);
+    }
+    var rows = r.priceTable.map(function (x) {
+      return '<tr' + (x.base ? ' class="hi"' : '') + '><td>' + App.comma(x.unit) + '원/㎡' + (x.base ? ' (기준)' : '') + ' (' + Math.round(x.factor * 100) + '%)</td>' +
+        '<td>' + numv(x.rightArea) + '㎡</td><td>' + numv(x.deltaArea) + '㎡</td><td>' + won(x.settleAmount) + '</td><td>' + esc(x.kindLabel) + '</td></tr>';
+    });
+    return table('환지 후 단가 민감도 — 환지 후 단가(평면환지단가·청산단가)가 함께 움직인다고 가정', ['환지 후 단가', '권리면적', '청산면적', '청산금 (＋ 징수 / − 교부)', '판정'], rows);
+  }
+  function zoneHtml(r) {
+    if (r.mode === 'project') return '';
+    var rows = r.zoneTable.map(function (z) {
+      return '<tr' + (z.selected ? ' class="hi"' : '') + '><td>' + esc(z.label) + (z.selected ? ' (적용)' : '') + '</td><td>' + z.min + '㎡</td><td>' + esc(z.relation) + '</td><td>' + esc(z.note) + '</td></tr>';
+    });
+    return table('용도지역별 과소토지 기준 — 「건축법 시행령」 제80조 (도시개발법 시행령 제62조①이 인용) · 판정은 ' +
+      (r.mode === 'area' ? '예상 환지면적(권리면적 상당)' : '권리면적') + ' 기준', ['용도지역', '과소토지 기준 면적', '내 판정', '근거'], rows);
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '환지 청산금';
+    el('res-main').textContent = '0';
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-sens').innerHTML = '';
+    el('tbl-second').innerHTML = '';
+    el('tbl-zone').innerHTML = '';
+    el('h-zone').style.display = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '환지 청산금·비례율 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcReplotSettlement.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    var verdict = el('verdict');
+    var rows = [];
+    el('h-zone').style.display = '';
+
+    if (r.mode === 'assessment') {
+      el('h-sens').textContent = '비례율 민감도';
+      el('h-second').textContent = '환지 후 단가 민감도';
+      el('h-zone').textContent = '용도지역별 과소토지 기준';
+      rows.push({ k: '종전 토지', v: numv(r.prevAreaSqm) + '㎡ (' + numv(r.prevAreaPyeong) + '평) · ' + App.comma(r.prevUnit) + '원/㎡ → 평가액 ' + won(r.prevValue) });
+      rows.push({ k: '비례율', v: pctv(r.ratio) + ' — 권리가액 = 비례율 × 환지 전 평가액 (시행규칙 제26조⑤)' });
+      rows.push({ k: '권리가액', v: won(r.prevValue) + ' × ' + pctv(r.ratio) + ' = ' + won(r.rightValue) });
+      rows.push({ k: '권리면적', v: won(r.rightValue) + ' ÷ ' + App.comma(r.newPrice) + '원/㎡ = ' + numv(r.rightArea) + '㎡' });
+      rows.push({ k: '환지예정지 면적', v: numv(r.newAreaSqm) + '㎡ (' + numv(r.newAreaPyeong) + '평)' });
+      rows.push({ k: '청산면적 (환지 − 권리)', v: numv(r.deltaArea) + '㎡' });
+      rows.push({ k: '청산단가', v: App.comma(r.settleUnit) + '원/㎡' + (r.settleCustom ? ' (직접 입력)' : ' (환지 후 단가와 동일)') });
+      if (r.kind === 'charge') {
+        rows.push({ k: '징수 청산금 (내가 낼 금액)', v: won(r.absAmount), cls: 'sum plus' });
+      } else if (r.kind === 'grant') {
+        rows.push({ k: '교부 청산금 (내가 받을 금액)', v: won(r.absAmount), cls: 'sum plus' });
+      } else {
+        rows.push({ k: '청산금', v: '0원 — 환지면적 = 권리면적', cls: 'sum' });
+      }
+      rows.push({ k: '실제 감보율', v: pctv(r.gainRatio) + ' — (' + numv(r.prevAreaSqm) + ' − ' + numv(r.newAreaSqm) + ') ÷ ' + numv(r.prevAreaSqm) + ' × 100' });
+      rows.push({ k: '과소토지 (권리면적 기준)', v: r.shortfall ? '해당 — 권리면적 ' + numv(r.rightArea) + '㎡ < ' + r.zoneLabel + ' 기준 ' + r.zoneMin + '㎡ (' + numv(r.shortfallGap) + '㎡ 부족)' : '해당 없음 — 권리면적 ' + numv(r.rightArea) + '㎡ ≥ ' + r.zoneLabel + ' 기준 ' + r.zoneMin + '㎡' });
+      if (r.kind === 'charge') {
+        rows.push({ k: '징수위탁 수수료 참고 (100분의 4)', v: won(r.consignFee) + ' — 비행정청 시행자가 지자체에 징수 위탁 시 시행자가 지급 (납부자 부담 아님)' });
+      }
+      rows.push({ k: '확정 · 시효', v: '환지처분 공고일 다음 날 확정 · 징수·교부 환지처분일부터 1년 이내 · 소멸시효 5년' });
+
+      if (r.kind === 'charge') {
+        verdict.textContent = '징수 청산금 — 내가 낼 금액';
+        el('res-label').textContent = '징수 청산금 (내가 낼 금액)';
+      } else if (r.kind === 'grant') {
+        verdict.textContent = '교부 청산금 — 내가 받을 금액';
+        el('res-label').textContent = '교부 청산금 (내가 받을 금액)';
+      } else {
+        verdict.textContent = '청산금 없음 — 환지면적 = 권리면적';
+        el('res-label').textContent = '청산금';
+      }
+      verdict.className = 'verdict ok';
+      el('res-main').textContent = App.comma(r.absAmount);
+      el('res-unit').textContent = '원';
+      el('res-caption').textContent = '환지 ' + numv(r.newAreaSqm) + '㎡ − 권리면적 ' + numv(r.rightArea) + '㎡ = 청산면적 ' + numv(r.deltaArea) + '㎡ × ' + App.comma(r.settleUnit) + '원/㎡ · 비례율 ' + pctv(r.ratio) + ' · 감보율 ' + pctv(r.gainRatio) + ' · ' + r.zoneLabel + ' 과소토지 ' + (r.shortfall ? '해당' : '해당 없음');
+      window.__lastResult = '환지 청산금(평가식) — ' + numv(r.prevAreaSqm) + '㎡ × ' + App.comma(r.prevUnit) + '원/㎡ · 비례율 ' + pctv(r.ratio) + ' → 권리가액 ' + won(r.rightValue) + ' · 권리면적 ' + numv(r.rightArea) + '㎡ · 환지 ' + numv(r.newAreaSqm) + '㎡ → ' +
+        (r.kind === 'grant' ? '교부 ' : (r.kind === 'charge' ? '징수 ' : '')) + won(r.absAmount) + (r.kind === 'none' ? ' (청산금 없음)' : '') + ' · 바로계산';
+    } else if (r.mode === 'project') {
+      el('h-sens').textContent = '총사업비 변동 민감도';
+      el('h-second').textContent = '평가식 평균부담률 판정 기준';
+      el('h-zone').style.display = 'none';
+      rows.push({ k: '조성 토지·건축물 평가액 합계 (공공시설·무상공급 제외)', v: App.won(r.postValue) });
+      rows.push({ k: '총사업비', v: App.won(r.totalCost) });
+      rows.push({ k: '차감액 (조성 후 평가액 − 총사업비)', v: App.won(r.diff) });
+      rows.push({ k: '환지 전 토지·건축물 평가액 합계 (제외 대상 제외)', v: App.won(r.preValue) });
+      rows.push({ k: '비례율 산정식', v: '(' + App.comma(r.postValue) + ' − ' + App.comma(r.totalCost) + ') ÷ ' + App.comma(r.preValue) + ' × 100 = ' + pctv(r.ratio) });
+      rows.push({ k: '권리가액 합계', v: App.won(r.rightTotal) + ' (= 비례율 × 환지 전 평가액 합계)' });
+      rows.push({ k: '체비지 평가액 합계', v: App.won(r.reserveValue) });
+      rows.push({ k: '평균부담률 산정식', v: App.comma(r.totalCost) + ' ÷ (' + App.comma(r.rightTotal) + ' + ' + App.comma(r.reserveValue) + ') × 100 = ' + pctv(r.burden) });
+      rows.push({ k: '평균부담률', v: pctv(r.burden) + ' — ' + r.burdenLabel, cls: 'sum' });
+      if (r.myPre > 0) {
+        rows.push({ k: '내 종전 토지 평가액', v: App.won(r.myPre) });
+        rows.push({ k: '내 권리가액 (비례율 연동)', v: App.won(r.myRight) + ' — 평가액 × ' + pctv(r.ratio), cls: 'sum plus' });
+      }
+      rows.push({ k: '평균부담률 한도', v: r.burdenOk ? '50% 이하 — 정상 (평가식 평균부담률은 50% 초과 불가)' : '50% 초과 — 토지 소유자 총수 2/3 이상 동의 필요 (조합은 총회 의결권 총수 2/3) · 시행규칙 제27조의2②' });
+      rows.push({ k: '확정 · 시효', v: '환지처분 공고일 다음 날 확정 · 징수·교부 환지처분일부터 1년 이내 · 소멸시효 5년' });
+
+      if (!r.burdenOk) {
+        verdict.textContent = '평균부담률 50% 초과 — 소유자 총수 2/3 이상 동의 필요';
+        verdict.className = 'verdict no';
+      } else if (r.ratio <= 0) {
+        verdict.textContent = '비례율 0% 이하 — 입력 확인';
+        verdict.className = 'verdict no';
+      } else {
+        verdict.textContent = '평가식 비례율·평균부담률 산정 결과';
+        verdict.className = 'verdict ok';
+      }
+      el('res-label').textContent = '비례율 (%)';
+      el('res-main').textContent = ratioText(r.ratio);
+      el('res-unit').textContent = '%';
+      el('res-caption').textContent = '평균부담률 ' + pctv(r.burden) + ' — ' + r.burdenLabel + ' · 권리가액 합계 ' + App.won(r.rightTotal) + ' · 체비지 평가액 ' + App.won(r.reserveValue) + (r.myPre > 0 ? ' · 내 권리가액 ' + App.won(r.myRight) : '');
+      window.__lastResult = '환지 비례율·평균부담률(평가식) — 조성 후 ' + App.won(r.postValue) + ' · 총사업비 ' + App.won(r.totalCost) + ' · 환지 전 ' + App.won(r.preValue) + ' → 비례율 ' + pctv(r.ratio) + ' · 평균부담률 ' + pctv(r.burden) + ' (' + r.burdenLabel + ')' + (r.myPre > 0 ? ' · 내 권리가액 ' + App.won(r.myRight) : '') + ' · 바로계산';
+    } else {
+      el('h-sens').textContent = '평균 토지부담률 구간별 판정';
+      el('h-second').textContent = '내 토지면적별 예상 환지면적';
+      el('h-zone').textContent = '용도지역별 과소토지 기준';
+      rows.push({ k: '환지계획구역 면적', v: App.comma(r.zoneArea) + '㎡' });
+      rows.push({ k: '보류지 면적', v: App.comma(r.retainedArea) + '㎡' });
+      rows.push({ k: '제27조 제5항 각 호 토지 면적 (제외)', v: App.comma(r.excludedArea) + '㎡' });
+      rows.push({ k: '산정식', v: '(' + App.comma(r.retainedArea) + ' − ' + App.comma(r.excludedArea) + ') ÷ (' + App.comma(r.zoneArea) + ' − ' + App.comma(r.excludedArea) + ') × 100 = ' + pctv(r.rate) });
+      rows.push({ k: '평균 토지부담률 (감보율)', v: pctv(r.rate) + ' — ' + r.gradeLabel, cls: 'sum' });
+      if (r.myPrevArea > 0) {
+        rows.push({ k: '내 종전 토지면적', v: App.comma(r.myPrevArea) + '㎡' });
+        rows.push({ k: '예상 환지면적', v: numv(r.myNewArea) + '㎡ (감보 ' + numv(r.myLoss) + '㎡, 감보율 ' + pctv(r.rate) + ')', cls: 'sum plus' });
+        rows.push({ k: '과소토지 (예상 환지면적 기준)', v: r.shortfall ? '해당 — ' + numv(r.myNewArea) + '㎡ < ' + r.zoneLabel + ' 기준 ' + r.zoneMin + '㎡ (' + numv(r.shortfallGap) + '㎡ 부족)' : '해당 없음 — ' + numv(r.myNewArea) + '㎡ ≥ ' + r.zoneLabel + ' 기준 ' + r.zoneMin + '㎡' });
+      }
+      rows.push({ k: '환지 위치', v: '면적식은 환지 전 토지의 위치에 지정 (시행규칙 제29조⑤ — 소유자 동의·보류지·토지이용계획에 따른 경우 예외)' });
+      rows.push({ k: '확정 · 시효', v: '환지처분 공고일 다음 날 확정 · 징수·교부 환지처분일부터 1년 이내 · 소멸시효 5년' });
+
+      if (r.status === 'ok') {
+        verdict.textContent = '면적식 평균 토지부담률 — 50% 이하 정상';
+        verdict.className = 'verdict ok';
+      } else if (r.status === 'auth') {
+        verdict.textContent = '평균 토지부담률 50% 초과 — 지정권자 인정 필요 (60% 이하)';
+        verdict.className = 'verdict no';
+      } else {
+        verdict.textContent = '평균 토지부담률 60% 초과 — 소유자 총수 2/3 이상 동의 필요';
+        verdict.className = 'verdict no';
+      }
+      el('res-label').textContent = '평균 토지부담률 (감보율, %)';
+      el('res-main').textContent = ratioText(r.rate);
+      el('res-unit').textContent = '%';
+      el('res-caption').textContent = r.gradeLabel + ' · (보류지 ' + App.comma(r.retainedArea) + ' − 제외 ' + App.comma(r.excludedArea) + ') ÷ (구역 ' + App.comma(r.zoneArea) + ' − 제외 ' + App.comma(r.excludedArea) + ') × 100' + (r.myPrevArea > 0 ? ' · 내 예상 환지면적 ' + numv(r.myNewArea) + '㎡' : '');
+      window.__lastResult = '면적식 평균 토지부담률 — 구역 ' + App.comma(r.zoneArea) + '㎡ · 보류지 ' + App.comma(r.retainedArea) + '㎡ · 제외 ' + App.comma(r.excludedArea) + '㎡ → ' + pctv(r.rate) + ' (' + r.gradeLabel + ')' + (r.myPrevArea > 0 ? ' · 내 예상 환지면적 ' + numv(r.myNewArea) + '㎡' : '') + ' · 바로계산';
+    }
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-sens').innerHTML = sensHtml(r);
+    el('tbl-second').innerHTML = secondHtml(r);
+    el('tbl-zone').innerHTML = zoneHtml(r);
+
+    var warnHtml = '';
+    if (r.warnings && r.warnings.length) {
+      warnHtml += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    warnHtml += '<div class="note">이 결과는 「도시개발법」(시행 2026. 7. 1., 법률 제21447호) 제28조~제34조·제41조~제47조, ' +
+      '「도시개발법 시행령」(시행 2026. 7. 1., 대통령령 제36424호) 제59조·제62조·제68조, ' +
+      '「도시개발법 시행규칙」(시행 2026. 11. 23., 국토교통부령 제1641호) 제26조·제27조·제27조의2·제29조, ' +
+      '「도시개발업무지침」(시행 2026. 10. 1., 국토교통부훈령 제1992호) 4-1-4·4-9, 「건축법 시행령」 제80조로 산정한 참고값입니다. ' +
+      '실제 청산금·권리면적·비례율·평균부담률은 환지계획 인가와 환지처분 공고 내용이 우선합니다.</div>';
+    el('reason-box').innerHTML = warnHtml;
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '환지 청산금·비례율 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
