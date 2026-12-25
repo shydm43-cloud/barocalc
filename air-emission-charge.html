@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대기 기본배출부과금 계산기 2026 — 1kg당 부과금액·지역별·농도별 부과계수·가산금 (대기환경보전법 시행령 제28조·별표 4·7·8)</title>
+<meta name="description" content="대기환경보전법 시행령 제28조·제29조·제32조와 별표 4·6·7·8·9, 2026년 산정지수(질소산화물 1.1825·먼지·황산화물 2.0604, 기후에너지환경부고시 제2025-58호)으로 대기 기본배출부과금을 계산합니다. 황산화물 500원·먼지 770원·질소산화물 2,130원/kg, 지역별 부과계수(Ⅰ 1.5·Ⅱ 0.5·Ⅲ 1.0), 농도별 부과계수 8구간(0~0.95)·측정 결과 없는 시설(황함유량 0.2/0.4/1.0·그 외 0.15), 확정배출량 산출 도우미(일일유량·일일평균배출량·조업일수), 면제·감면(LNG·LPG 먼지·황산화물 면제·질소산화물 유지, 저황 연료, 최적방지시설, 4·5종 사업장), 10원 미만 절사, 3천원 미만 면제, 가산금 3%·중가산금(1일 0.022%), 초과배출부과금 참고. 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/air-emission-charge.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="대기 기본배출부과금 계산기 2026 — 1kg당 부과금액·지역별·농도별 부과계수·가산금 (대기환경보전법 시행령 제28조·별표 4·7·8)">
+<meta property="og:description" content="대기환경보전법 시행령 제28조·제29조·제32조와 별표 4·6·7·8·9, 2026년 산정지수(질소산화물 1.1825·먼지·황산화물 2.0604, 기후에너지환경부고시 제2025-58호)으로 대기 기본배출부과금을 계산합니다. 황산화물 500원·먼지 770원·질소산화물 2,130원/kg, 지역별 부과계수(Ⅰ 1.5·Ⅱ 0.5·Ⅲ 1.0), 농도별 부과계수 8구간(0~0.95)·측정 결과 없는 시설(황함유량 0.2/0.4/1.0·그 외 0.15), 확정배출량 산출 도우미(일일유량·일일평균배출량·조업일수), 면제·감면(LNG·LPG 먼지·황산화물 면제·질소산화물 유지, 저황 연료, 최적방지시설, 4·5종 사업장), 10원 미만 절사, 3천원 미만 면제, 가산금 3%·중가산금(1일 0.022%), 초과배출부과금 참고. 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/air-emission-charge.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="대기 기본배출부과금 계산기 2026 — 1kg당 부과금액·지역별·농도별 부과계수·가산금 (대기환경보전법 시행령 제28조·별표 4·7·8)">
+<meta name="twitter:description" content="대기환경보전법 시행령 제28조·제29조·제32조와 별표 4·6·7·8·9, 2026년 산정지수(질소산화물 1.1825·먼지·황산화물 2.0604, 기후에너지환경부고시 제2025-58호)으로 대기 기본배출부과금을 계산합니다. 황산화물 500원·먼지 770원·질소산화물 2,130원/kg, 지역별 부과계수(Ⅰ 1.5·Ⅱ 0.5·Ⅲ 1.0), 농도별 부과계수 8구간(0~0.95)·측정 결과 없는 시설(황함유량 0.2/0.4/1.0·그 외 0.15), 확정배출량 산출 도우미(일일유량·일일평균배출량·조업일수), 면제·감면(LNG·LPG 먼지·황산화물 면제·질소산화물 유지, 저황 연료, 최적방지시설, 4·5종 사업장), 10원 미만 절사, 3천원 미만 면제, 가산금 3%·중가산금(1일 0.022%), 초과배출부과금 참고. 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 공유수면 점용·사용료(인공구조물·취수·토석·준설토 배출), 생태계보전부담금(용도지역·생태·자연도 계수·감면·반환), 대체초지조성비(초지전용·경운초지 단가·감면·분할납부·보증서 예치), 환지 청산금·비례율(권리면적·평균부담률·과소토지·감보율), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/air-emission-charge.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/air-emission-charge.html", "name": "대기 기본배출부과금 계산기 2026 — 1kg당 부과금액·지역별·농도별 부과계수·가산금 (대기환경보전법 시행령 제28조·별표 4·7·8)", "description": "대기환경보전법 시행령 제28조·제29조·제32조와 별표 4·6·7·8·9, 2026년 산정지수(질소산화물 1.1825·먼지·황산화물 2.0604, 기후에너지환경부고시 제2025-58호)으로 대기 기본배출부과금을 계산합니다. 황산화물 500원·먼지 770원·질소산화물 2,130원/kg, 지역별 부과계수(Ⅰ 1.5·Ⅱ 0.5·Ⅲ 1.0), 농도별 부과계수 8구간(0~0.95)·측정 결과 없는 시설(황함유량 0.2/0.4/1.0·그 외 0.15), 확정배출량 산출 도우미(일일유량·일일평균배출량·조업일수), 면제·감면(LNG·LPG 먼지·황산화물 면제·질소산화물 유지, 저황 연료, 최적방지시설, 4·5종 사업장), 10원 미만 절사, 3천원 미만 면제, 가산금 3%·중가산금(1일 0.022%), 초과배출부과금 참고. 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "대기 기본배출부과금은 언제 부과되나요?", "acceptedAnswer": {"@type": "Answer", "text": "「대기환경보전법」 제35조제2항제1호: 대기오염물질을 배출하는 사업자가 배출허용기준 이하로 배출하는 대기오염물질의 배출량 및 배출농도 등에 따라 기본부과금을 부과합니다. 부과 대상은 황산화물·먼지·질소산화물입니다(시행령 제23조①). 배출허용기준을 초과하면 기본부과금 대신 초과부과금이 별도로 부과됩니다(법 제35조②2호)."}}, {"@type": "Question", "name": "계산 공식이 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제28조①: 기준이내배출량(kg) × 오염물질 1kg당 부과금액 × 연도별 부과금산정지수 × 지역별 부과계수 × 농도별 부과계수. 예: 먼지 1,000kg(배출허용기준 대비 85% → 계수 0.8) · 2026년(2.0604) · Ⅲ지역(1.0) → 1,000 × 770 × 2.0604 × 1.0 × 0.8 = 1,269,206.4원 → 10원 미만 절사 1,269,200원입니다. 질소산화물 500kg(55% → 계수 0.35)을 더하면 1,182.5×500… 대신 500 × 2,130 × 1.1825 × 0.35 = 440,776.875원이 더해져 합계 1,709,980원입니다."}}, {"@type": "Question", "name": "오염물질마다 산정지수가 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 대기 기본배출부과금 산정지수는 질소산화물과 먼지·황산화물이 다릅니다(기후에너지환경부고시 제2025-58호 ③). 2026년은 질소산화물 1.1825, 먼지·황산화물 2.0604이고, 2025년은 1.1645·2.0290, 2024년은 1.1409·1.9879입니다. 그래서 여러 오염물질을 함께 내는 사업장은 오염물질별로 따로 계산해 더해야 합니다(이 계산기가 그렇게 계산합니다)."}}, {"@type": "Question", "name": "1kg당 부과금액은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 4(제28조②·제24조② 준용): 황산화물 500원/kg, 먼지 770원/kg, 질소산화물 2,130원/kg입니다. 질소산화물은 2020년 1월 1일부터 기본부과금 대상에 추가되었고 2020년 1,490원·2021년 1,810원 특례를 거쳐 2022년부터 2,130원이 적용됩니다."}}, {"@type": "Question", "name": "지역별 부과계수는 어떻게 구분하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 7: Ⅰ지역 1.5, Ⅱ지역 0.5, Ⅲ지역 1.0입니다. Ⅰ지역은 주거지역·상업지역·취락지구·택지개발지구, Ⅱ지역은 공업지역·개발진흥지구(관광·휴양 제외)·수산자원보호구역·국가·일반·도시첨단산업단지·전원개발사업구역, Ⅲ지역은 녹지·관리·농림·자연환경보전지역과 관광·휴양개발진흥지구입니다(별표 4 비고 2~4). 기본 예시(Ⅲ지역 1.0)가 1,709,980원, Ⅰ지역이면 2,564,970원, Ⅱ지역이면 854,990원입니다."}}, {"@type": "Question", "name": "농도별 부과계수는 어떻게 정해지나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 8 제2호: 측정 결과가 있는 시설은 배출허용기준의 백분율 = 배출농도 ÷ 배출허용기준농도 × 100으로 8구간을 적용합니다. 30% 미만 0 · 30~40% 0.15 · 40~50% 0.25 · 50~60% 0.35 · 60~70% 0.5 · 70~80% 0.65 · 80~90% 0.8 · 90~100% 0.95입니다. 예: 먼지 배출허용기준 30㎎/S㎥에 25㎎/S㎥이면 83.33% → 계수 0.8 → 먼지 1,000kg이면 1,269,200원입니다. 30% 미만이면 계수가 0이어서 기본부과금이 0원입니다."}}, {"@type": "Question", "name": "자가측정을 하지 않으면(측정 결과가 없으면) 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 8 제1호: 측정 결과가 없는 시설은 연료를 연소하여 황산화물을 배출하는 시설은 황함유량 0.5% 이하 0.2 · 0.5% 초과 1.0% 이하 0.4 · 1.0% 초과 1.0을, 그 밖의 황산화물·먼지·질소산화물은 0.15를 적용합니다. 다만 법 제23조제4항에 따라 제출하는 서류로 배출농도를 추정할 수 있으면 측정 결과가 있는 시설의 8구간 계수를 적용할 수 있습니다(제1호 나목 단서). 황산화물 1,000kg이면 황함유량 0.5% 이하일 때 206,040원, 그 밖의 시설이면 154,530원입니다."}}, {"@type": "Question", "name": "확정배출량은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제29조②·별표 9 제2호: 확정배출량 = 일일평균배출량 × 부과기간의 조업일수, 일일평균배출량 = 일일배출량 합계 ÷ 자가측정횟수입니다. 일일유량 = 측정유량(㎥/h) × 일일조업시간(측정 전 최근 조업 30일 평균)이고, 먼지는 농도(㎎/S㎥) × 일일유량 × 10⁻⁶, 황산화물은 × 64 ÷ 22.4, 질소산화물은 × 46 ÷ 22.4를 곱합니다(별표 5). 예: 먼지 25㎎/S㎥ · 100,000S㎥/일 · 180일 → 2.5kg/일 × 180일 = 450kg → 83.33%(0.8) → 571,140원입니다."}}, {"@type": "Question", "name": "황산화물·질소산화물 농도는 어떤 단위로 넣나요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 5 비고 3: 먼지의 배출농도 단위는 표준상태(0℃, 1기압)의 ㎎/S㎥, 그 밖의 오염물질(황산화물·질소산화물)은 ppm입니다. ppm을 ㎎/S㎥로 바꾸려면 황산화물은 64÷22.4(약 2.857), 질소산화물은 46÷22.4(약 2.054)를 곱합니다. 확정배출량 도우미 탭에서도 오염물질을 바꾸면 단위가 자동으로 바뀝니다."}}, {"@type": "Question", "name": "LNG·LPG를 쓰면 배출부과금이 0원인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 시행령 제32조②: 액화천연가스(LNG)나 액화석유가스(LPG)를 연료로 사용하는 배출시설의 먼지와 황산화물 기본부과금만 부과하지 않습니다. 질소산화물 기본부과금은 계속 부과되며(기본 예시에서 440,770원), 배출허용기준을 초과하면 초과부과금은 면제되지 않습니다."}}, {"@type": "Question", "name": "저황 연료나 최적방지시설을 쓰면 어떤 면제를 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제32조①: 발전시설은 황함유량 0.3% 이하 액체·고체연료, 발전시설 외는 황함유량 0.5% 이하 액체연료 또는 0.45% 미만 고체연료, 부생가스는 황함유량 0.05% 이하이고 배출허용기준을 준수할 수 있는 시설이면 황산화물 기본부과금이 면제됩니다. 법 제35조의2①2호·시행령 제32조③의 최적방지시설을 설치하면 기본부과금 전체가 면제됩니다. 면제·경감 대상 명세서(시행규칙 별지 제15호서식)를 증명서류와 함께 제출해야 합니다(시행규칙 제47조)."}}, {"@type": "Question", "name": "4종·5종 사업장은 정말 면제되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 시행령 제32조⑤1호·시행규칙 제47조③1호: 측정기기 부착사업장 중 중소기업의 배출시설 및 별표 1의3의 4종(연간 2~10톤)·5종(2톤 미만) 사업장 배출시설로서 배출허용기준을 준수하는 시설은 기본부과금이 면제됩니다. 배출허용기준을 초과하면 면제되지 않습니다."}}, {"@type": "Question", "name": "자발적 협약이나 다른 법률 처리비용 감면은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행규칙 제47조③2호: 자발적 협약을 체결한 사업장은 기본부과금에 협약 이행에 따른 대기오염물질별 감축률을 곱한 금액을 경감합니다. 법 제35조의2②2호: 다른 법률에 따라 대기오염물질 처리비용을 부담하는 사업자는 그 부담한 처리비용의 금액 이내로 감면합니다. 이 계산기는 입력한 감면율을 일괄 적용하며, 기본 예시에서 감축률 30%면 1,196,980원입니다."}}, {"@type": "Question", "name": "10원 미만 절사와 3천원 미만 징수 면제는 어떻게 적용되나요?", "acceptedAnswer": {"@type": "Answer", "text": "배출부과금 사무처리규정 제8조①은 10원 미만 단수는 계산하지 않고, ②는 고지할 부과금·가산금·체납처분비의 합계액이 3천원 미만이면 전액 계산하지 않습니다. 대기환경보전법 제35조의2③도 배출부과금으로 징수할 금액이 3천원 미만이면 징수하지 않도록 정합니다(2025. 11. 11. 신설). 예: 먼지 1kg이면 1,269.206원 → 절사 1,260원 &lt; 3,000원 → 0원(면제), 3kg이면 3,800원입니다."}}, {"@type": "Question", "name": "납부기한을 넘기면 가산금은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "배출부과금 사무처리규정 제12조①은 납부기한 경과 시 체납된 부과금의 100분의 3, 제13조①은 납기경과 후 1일당 10만분의 22(0.022%)의 중가산금을 정합니다. 체납 부과금이 100만원 미만이면 중가산금을 징수하지 않고(②), 중가산금 기간은 60개월을 넘지 못합니다. 법 제35조⑥은 지방세징수법 제30조·제31조(가산금 3%, 중가산금 1개월 0.75%, 30만원 미만 제외)를 준용합니다. 기본 예시 1,709,980원이 30일 늦으면 가산금 51,290원 + 중가산금 11,280원 = 1,772,550원입니다."}}, {"@type": "Question", "name": "확정배출량 명세서 제출과 납부통지는 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "부과기간 완료일부터 30일 이내 확정배출량 명세서(시행규칙 별지 제14호서식)를 제출하고(시행령 제29조①), 관할은 자료제출기간 종료일부터 60일 이내 납부통지를 하며(제33조①), 납부기간은 납부통지서 발급일부터 30일입니다(②). 납부통지서를 받은 날부터 60일 이내 조정을 신청할 수 있고 30일 이내 처리 결과를 통지합니다(제35조)."}}, {"@type": "Question", "name": "배출허용기준을 초과하면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "기본부과금이 아니라 초과배출부과금이 부과됩니다(법 제35조②2호). 오염물질 1kg당 부과금액 × 기준초과배출량 × 배출허용기준 초과율별 부과계수(20% 미만 1.2 ~ 400% 이상 5.4) × 지역별 부과계수(Ⅰ 2 · Ⅱ 1 · Ⅲ 1.5) × 연도별 부과금산정지수(2026년 6.8876) × 위반횟수별 부과계수(1.05배 누진)로 산정합니다(시행령 제24조·제26조·별표 4). 개선계획서를 제출하고 개선하는 경우에는 초과율별·위반횟수별 부과계수를 곱하지 않습니다. 이 계산기는 기본부과금만 산정합니다."}}, {"@type": "Question", "name": "측정기기(TMS)를 부착한 사업장은 어떻게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "굴뚝 자동측정기기의 측정 결과에 따라 확정배출량을 산정하는 경우에는 별표 9의 자가측정 기준을 따르지 않습니다(시행령 제29조② 단서). 개선계획서를 제출한 사업자의 개선기간 중 확정배출량은 개선기간 전에 굴뚝 자동측정기기가 정상 가동된 3개월 동안의 30분 평균치를 산술평균한 값을 적용합니다(제29조③). 이 계산기는 입력한 평균농도·유량·조업일수 기준의 참고값입니다."}}, {"@type": "Question", "name": "계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 기본부과금은 관할 시·도지사(또는 유역환경청·지방환경청)가 부과하며, 납부통지서와 확정배출량 명세서가 우선합니다. 지역 구분·배출농도·배출허용기준·확정배출량·면제·감면 입력값을 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "대기 기본배출부과금 계산기", "url": "https://shydm43-cloud.github.io/barocalc/air-emission-charge.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-26", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "대기 기본배출부과금 계산기", "item": "https://shydm43-cloud.github.io/barocalc/air-emission-charge.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html">하천점용료</a><a href="public-waters-fee.html">공유수면료</a><a href="ecosystem-conservation-fee.html">생태보전부담금</a><a href="grassland-replacement-fee.html">대체초지조성비</a><a href="replot-settlement.html">환지청산금</a><a href="water-emission-charge.html">수질부과금</a><a href="air-emission-charge.html" aria-current="page">대기부과금</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">대기 기본배출부과금 계산기</span></div>
+    <span class="kicker">대기환경보전법 제35조·제35조의2 · 시행령 제28조~제33조 · 별표 4·6·7·8·9 (시행 2026. 12. 22., 대통령령 제36958호) · 기후에너지환경부고시 제2025-58호 (2026년 질소산화물 1.1825 · 먼지·황산화물 2.0604)</span>
+    <h1>대기 기본배출부과금 계산기</h1>
+    <p class="lead">대기오염물질을 배출허용기준 이하로 내보내도 배출량과 농도에 따라 부과되는 대기 기본배출부과금을 「대기환경보전법 시행령」 제28조·제29조·제32조와 별표 4·6·7·8·9의 공식으로 계산합니다. 오염물질별 기준이내 배출량(kg)과 배출허용기준 대비 백분율, 지역 구분, 연도별 산정지수(2026년 질소산화물 1.1825 · 먼지·황산화물 2.0604)를 넣으면 부과금과 오염물질별 분해, 지역별·농도 구간별·연도별 비교표를 바로 보여 주고, 확정배출량 산출 도우미·면제·감면·10원 미만 절사·3천원 미만 면제·납기 후 가산금까지 함께 계산합니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">① 기본배출부과금 직접 계산, ② 확정배출량 산출 도우미 중 하나를 고르면 아래 입력칸이 바뀝니다.
+  연도·지역·면제·감면·가산금은 두 방식에 공통으로 적용됩니다. 입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-ae" autocomplete="off">
+    <div class="field full">
+      <label>계산 방식</label>
+      <div class="seg">
+        <input type="radio" id="ae-mode-direct" name="mode" value="direct" checked><label for="ae-mode-direct">① 기본배출부과금 직접 계산</label>
+        <input type="radio" id="ae-mode-helper" name="mode" value="helper"><label for="ae-mode-helper">② 확정배출량 산출 도우미</label>
+      </div>
+    </div>
+
+    <div id="grp-direct">
+      <h3>1. 기준 이내 배출량 (kg) — 배출허용기준 이하로 배출한 오염물질의 양</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="soxKg">황산화물(SOx) <span class="sub">500원/kg · 산정지수 2.0604 · ppm</span></label>
+          <div class="input-wrap"><input id="soxKg" name="soxKg" type="number" inputmode="decimal" min="0" step="any" value="0"><span class="unit">kg</span></div>
+        </div>
+        <div class="field">
+          <label for="dustKg">먼지 <span class="sub">770원/kg · 산정지수 2.0604 · ㎎/S㎥</span></label>
+          <div class="input-wrap"><input id="dustKg" name="dustKg" type="number" inputmode="decimal" min="0" step="any" value="1000"><span class="unit">kg</span></div>
+        </div>
+        <div class="field">
+          <label for="noxKg">질소산화물(NOx) <span class="sub">2,130원/kg · 산정지수 1.1825 · ppm</span></label>
+          <div class="input-wrap"><input id="noxKg" name="noxKg" type="number" inputmode="decimal" min="0" step="any" value="500"><span class="unit">kg</span></div>
+        </div>
+      </div>
+      <h3>2. 자가측정 결과 — 농도별 부과계수 (별표 8)</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="measureMode">측정 결과</label>
+          <select id="measureMode" name="measureMode">
+            <option value="measured" selected>자가측정 결과 있음 — 배출허용기준 대비 백분율(%) 직접 입력</option>
+            <option value="conc">자가측정 결과 있음 — 배출농도 ÷ 배출허용기준농도로 산출</option>
+            <option value="none">자가측정 결과 없음 — 별표 8 제1호(황함유량 0.2/0.4/1.0 · 그 외 0.15)</option>
+          </select>
+        </div>
+        <div class="field" id="grp-soxpct">
+          <label for="soxPct">황산화물 — 배출허용기준 대비 백분율</label>
+          <div class="input-wrap"><input id="soxPct" name="soxPct" type="number" inputmode="decimal" min="0" step="0.1" value="80"><span class="unit">%</span></div>
+        </div>
+        <div class="field" id="grp-dustpct">
+          <label for="dustPct">먼지 — 배출허용기준 대비 백분율</label>
+          <div class="input-wrap"><input id="dustPct" name="dustPct" type="number" inputmode="decimal" min="0" step="0.1" value="85"><span class="unit">%</span></div>
+        </div>
+        <div class="field" id="grp-noxpct">
+          <label for="noxPct">질소산화물 — 배출허용기준 대비 백분율</label>
+          <div class="input-wrap"><input id="noxPct" name="noxPct" type="number" inputmode="decimal" min="0" step="0.1" value="55"><span class="unit">%</span></div>
+        </div>
+        <div class="field" id="grp-soxconc" style="display:none">
+          <label for="soxConc">황산화물 배출농도 <span class="sub">ppm</span></label>
+          <div class="input-wrap"><input id="soxConc" name="soxConc" type="number" inputmode="decimal" min="0" step="any" value="80"><span class="unit">ppm</span></div>
+        </div>
+        <div class="field" id="grp-soxallow" style="display:none">
+          <label for="soxAllow">황산화물 배출허용기준농도 <span class="sub">ppm</span></label>
+          <div class="input-wrap"><input id="soxAllow" name="soxAllow" type="number" inputmode="decimal" min="0" step="any" value="100"><span class="unit">ppm</span></div>
+        </div>
+        <div class="field" id="grp-dustconc" style="display:none">
+          <label for="dustConc">먼지 배출농도 <span class="sub">㎎/S㎥</span></label>
+          <div class="input-wrap"><input id="dustConc" name="dustConc" type="number" inputmode="decimal" min="0" step="any" value="25"><span class="unit">㎎/S㎥</span></div>
+        </div>
+        <div class="field" id="grp-dustallow" style="display:none">
+          <label for="dustAllow">먼지 배출허용기준농도 <span class="sub">㎎/S㎥</span></label>
+          <div class="input-wrap"><input id="dustAllow" name="dustAllow" type="number" inputmode="decimal" min="0" step="any" value="30"><span class="unit">㎎/S㎥</span></div>
+        </div>
+        <div class="field" id="grp-noxconc" style="display:none">
+          <label for="noxConc">질소산화물 배출농도 <span class="sub">ppm</span></label>
+          <div class="input-wrap"><input id="noxConc" name="noxConc" type="number" inputmode="decimal" min="0" step="any" value="55"><span class="unit">ppm</span></div>
+        </div>
+        <div class="field" id="grp-noxallow" style="display:none">
+          <label for="noxAllow">질소산화물 배출허용기준농도 <span class="sub">ppm</span></label>
+          <div class="input-wrap"><input id="noxAllow" name="noxAllow" type="number" inputmode="decimal" min="0" step="any" value="100"><span class="unit">ppm</span></div>
+        </div>
+        <div class="field full" id="grp-soxsulfur" style="display:none">
+          <label for="soxSulfur">측정 결과 없음 — 황산화물 농도별 부과계수 <span class="sub">별표 8 제1호 · 먼지·질소산화물은 0.15 고정</span></label>
+          <select id="soxSulfur" name="soxSulfur">
+            <option value="le05" selected>연료 연소 황산화물 — 황함유량 0.5% 이하 → 0.2</option>
+            <option value="le10">연료 연소 황산화물 — 황함유량 0.5% 초과 1.0% 이하 → 0.4</option>
+            <option value="gt10">연료 연소 황산화물 — 황함유량 1.0% 초과 → 1.0</option>
+            <option value="other">연료 연소 외 황산화물·먼지·질소산화물 → 0.15</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div id="grp-helper" style="display:none">
+      <h3>1. 오염물질·유량·농도·조업일수 — 확정배출량 (별표 9 제2호 · 별표 5)</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="hPollutant">오염물질</label>
+          <select id="hPollutant" name="hPollutant">
+            <option value="dust" selected>먼지 — 770원/kg · 농도 ㎎/S㎥</option>
+            <option value="sox">황산화물(SOx) — 500원/kg · 농도 ppm</option>
+            <option value="nox">질소산화물(NOx) — 2,130원/kg · 농도 ppm</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="hFlowMode">유량 입력 방법</label>
+          <select id="hFlowMode" name="hFlowMode">
+            <option value="daily" selected>일일유량(S㎥/일) 직접 입력</option>
+            <option value="hourly">측정유량(㎥/h) × 일일조업시간(h)</option>
+          </select>
+        </div>
+        <div class="field" id="grp-hdaily">
+          <label for="hDailyFlow">일일유량 <span class="sub">S㎥/일</span></label>
+          <div class="input-wrap"><input id="hDailyFlow" name="hDailyFlow" type="number" inputmode="decimal" min="0" step="any" value="100000"><span class="unit">S㎥/일</span></div>
+        </div>
+        <div class="field" id="grp-hhourly" style="display:none">
+          <label for="hHourFlow">측정유량 <span class="sub">㎥/h</span></label>
+          <div class="input-wrap"><input id="hHourFlow" name="hHourFlow" type="number" inputmode="decimal" min="0" step="any" value="4000"><span class="unit">㎥/h</span></div>
+        </div>
+        <div class="field" id="grp-hhours" style="display:none">
+          <label for="hHours">일일조업시간 <span class="sub">측정 전 최근 조업 30일 평균</span></label>
+          <div class="input-wrap"><input id="hHours" name="hHours" type="number" inputmode="decimal" min="0" step="any" value="24"><span class="unit">h</span></div>
+        </div>
+        <div class="field">
+          <label for="hConc">자가측정 배출농도 <span class="sub" id="hConcHint">먼지 ㎎/S㎥ · 황산화물·질소산화물 ppm</span></label>
+          <div class="input-wrap"><input id="hConc" name="hConc" type="number" inputmode="decimal" min="0" step="any" value="25"><span class="unit" id="hConcUnit">㎎/S㎥</span></div>
+        </div>
+        <div class="field">
+          <label for="hAllow">배출허용기준농도 <span class="sub">법 제16조① 배출허용기준</span></label>
+          <div class="input-wrap"><input id="hAllow" name="hAllow" type="number" inputmode="decimal" min="0" step="any" value="30"><span class="unit" id="hAllowUnit">㎎/S㎥</span></div>
+        </div>
+        <div class="field">
+          <label for="hDays">실제 조업일수 <span class="sub">부과기간 중</span></label>
+          <div class="input-wrap"><input id="hDays" name="hDays" type="number" inputmode="numeric" min="0" step="1" value="180"><span class="unit">일</span></div>
+        </div>
+      </div>
+    </div>
+
+    <h3>공통 — 연도·지역·면제·감면·가산금</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="yearIdx">연도별 부과금산정지수 <span class="sub">오염물질군별</span></label>
+        <select id="yearIdx" name="yearIdx">
+          <option value="2026" selected>2026년 — 질소산화물 1.1825 · 먼지·황산화물 2.0604 (고시 제2025-58호)</option>
+          <option value="2025">2025년 — 1.1645 · 2.0290 (고시 제2024-280호)</option>
+          <option value="2024">2024년 — 1.1409 · 1.9879 (고시 제2024-4호)</option>
+          <option value="custom">직접 입력 (먼지·황산화물 / 질소산화물)</option>
+        </select>
+      </div>
+      <div class="field" id="grp-customgen" style="display:none">
+        <label for="customIndexGeneral">먼지·황산화물 산정지수 직접 입력</label>
+        <div class="input-wrap"><input id="customIndexGeneral" name="customIndexGeneral" type="number" inputmode="decimal" min="0" step="0.0001" value="2.0604"></div>
+      </div>
+      <div class="field" id="grp-customnox" style="display:none">
+        <label for="customIndexNox">질소산화물 산정지수 직접 입력</label>
+        <div class="input-wrap"><input id="customIndexNox" name="customIndexNox" type="number" inputmode="decimal" min="0" step="0.0001" value="1.1825"></div>
+      </div>
+      <div class="field">
+        <label for="region">지역 구분 <span class="sub">별표 7</span></label>
+        <select id="region" name="region">
+          <option value="I">Ⅰ지역 — 주거·상업·취락지구·택지개발지구 · 1.5</option>
+          <option value="II">Ⅱ지역 — 공업·산단·개발진흥지구 등 · 0.5</option>
+          <option value="III" selected>Ⅲ지역 — 녹지·관리·농림·자연환경보전 · 1.0</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="relief">면제·감면 <span class="sub">법 제35조의2 · 시행령 제32조</span></label>
+        <select id="relief" name="relief">
+          <option value="none" selected>해당 없음</option>
+          <optgroup label="면제">
+            <option value="lng_lpg">LNG·LPG 연료 — 먼지·황산화물 면제(질소산화물 유지)</option>
+            <option value="low_sulfur">저황 연료 — 황산화물 면제</option>
+            <option value="best_tech">최적방지시설 설치 — 기본부과금 전체 면제</option>
+            <option value="military">군사시설 — 기본부과금 전체 면제</option>
+            <option value="small">4·5종 사업장·측정기기 부착 중소기업(기준 준수) — 전체 면제</option>
+          </optgroup>
+          <optgroup label="감면">
+            <option value="vac">자발적 협약 — 감축률만큼 경감</option>
+            <option value="other_law">다른 법률 처리비용 부담 — 감면</option>
+          </optgroup>
+        </select>
+      </div>
+      <div class="field" id="grp-reliefRate" style="display:none">
+        <label for="reliefRate">감면율 <span class="sub">자발적 협약 감축률 또는 처리비용 감면율</span></label>
+        <div class="input-wrap"><input id="reliefRate" name="reliefRate" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="0"><span class="unit">%</span></div>
+      </div>
+      <div class="field">
+        <label for="overdueDays">납부기한 경과 일수 <span class="sub">0이면 납기 내 — 가산금 없음</span></label>
+        <div class="input-wrap"><input id="overdueDays" name="overdueDays" type="number" inputmode="numeric" min="0" max="1825" step="1" value="0"><span class="unit">일</span></div>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">기본배출부과금 (납기 내)</span>
+      <span class="value" id="res-main">0</span><small id="res-unit">원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px" id="h-checks">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px" id="h-poll">오염물질별 계산 분해</h3>
+    <div class="table-scroll" id="tbl-poll"></div>
+    <h3 style="margin:18px 0 6px" id="h-region">지역별 부과계수 비교</h3>
+    <div class="table-scroll" id="tbl-region"></div>
+    <h3 style="margin:18px 0 6px" id="h-sens">농도별 부과계수 구간별 민감도</h3>
+    <div class="table-scroll" id="tbl-sens"></div>
+    <h3 style="margin:18px 0 6px" id="h-year">연도별 산정지수 비교</h3>
+    <div class="table-scroll" id="tbl-year"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>대기 기본배출부과금이란 — 배출허용기준 이하로 배출해도 배출량과 농도에 따라 부과</h2>
+  <p><strong>「대기환경보전법」 제35조제2항제1호</strong>는 대기오염물질을 배출하는 사업자가 <strong>배출허용기준 이하</strong>로 배출하는
+  대기오염물질의 <strong>배출량 및 배출농도</strong> 등에 따라 <strong>기본부과금</strong>을 부과합니다.
+  부과 대상은 <strong>황산화물·먼지·질소산화물</strong> 세 가지입니다(시행령 제23조①).
+  배출허용기준을 초과하면 기본부과금 대신 <strong>초과부과금</strong>이 별도로 부과됩니다(법 제35조②2호).</p>
+  <div class="note">
+    <strong>기본부과금 = 기준이내배출량(kg) × 오염물질 1kg당 부과금액 × 연도별 부과금산정지수 × 지역별 부과계수 × 농도별 부과계수</strong> (시행령 제28조①)<br>
+    · 1kg당 부과금액: 황산화물 <strong>500원</strong> · 먼지 <strong>770원</strong> · 질소산화물 <strong>2,130원</strong> (별표 4, 제28조②·제24조② 준용)<br>
+    · 연도별 부과금산정지수(2026년): <strong>질소산화물 1.1825</strong> · <strong>먼지·황산화물 2.0604</strong> (기후에너지환경부고시 제2025-58호 ③) — <strong>오염물질군마다 지수가 다릅니다</strong><br>
+    · 지역별 부과계수: Ⅰ지역 <strong>1.5</strong> · Ⅱ지역 <strong>0.5</strong> · Ⅲ지역 <strong>1.0</strong> (별표 7)<br>
+    · 농도별 부과계수: 측정 결과가 있는 시설은 배출허용기준 대비 백분율 8구간(30% 미만 0 ~ 90~100% 0.95), 측정 결과가 없는 시설은 황산화물 연료 연소 황함유량 0.2/0.4/1.0·그 밖의 시설 0.15 (별표 8)<br>
+    · 예: 먼지 1,000kg(배출허용기준 대비 85%, 계수 0.8) + 질소산화물 500kg(55%, 계수 0.35) · 2026년 · Ⅲ지역 →
+    먼지 1,000 × 770 × 2.0604 × 1.0 × 0.8 = 1,269,206.4원 + 질소산화물 500 × 2,130 × 1.1825 × 1.0 × 0.35 = 440,776.875원 = 1,709,983.28원 → 10원 미만 절사 <strong>1,709,980원</strong>
+  </div>
+  <ul>
+    <li><strong>부과권자</strong> — 기후에너지환경부장관 또는 시·도지사가 부과·징수합니다(법 제35조①). 실제 부과액은 관할 시·도지사(또는 유역환경청·지방환경청)의 납부통지서가 우선합니다.</li>
+    <li><strong>원문 시행 정보</strong> — 「대기환경보전법」 [시행 2026. 12. 10.] [법률 제21778호] · 「대기환경보전법 시행령」 [시행 2026. 12. 22.] [대통령령 제36958호] · 「대기환경보전법 시행규칙」 [시행 2026. 9. 18.] [기후에너지환경부령 제56호] · 「배출부과금 사무처리규정」 [시행 2025. 11. 11.] [기후에너지환경부훈령 제4호]</li>
+    <li><strong>공동방지시설</strong> — 대기오염물질을 배출하는 사업자에 제29조에 따른 공동 방지시설을 설치·운영하는 자를 포함합니다(법 제35조①1호).</li>
+    <li><strong>4·5종 사업장</strong> — 배출허용기준을 준수하는 4종·5종 사업장(및 측정기기 부착사업장 중 중소기업)의 배출시설은 기본부과금이 면제됩니다(시행령 제32조⑤1호, 시행규칙 제47조③1호).</li>
+  </ul>
+  <div class="table-scroll"><table><caption>기본부과금과 초과부과금 — 대기환경보전법 제35조 · 시행령 제23조·제24조·제28조 (2026-12-26 원문 대조)</caption><thead><tr><th>구분</th><th>부과 대상</th><th>산정식</th><th>이 계산기</th></tr></thead><tbody><tr><td>기본부과금</td><td>대기오염물질을 배출하는 사업자가 <strong>배출허용기준 이하</strong>로 배출하는 대기오염물질의 배출량 및 배출농도 등에 따라 부과 — 법 제35조②1호. 대상은 <strong>황산화물·먼지·질소산화물</strong>(시행령 제23조①)</td><td>기준이내배출량 × 오염물질 1kg당 부과금액 × 연도별 부과금산정지수 × 지역별 부과계수 × 농도별 부과계수</td><td>이 계산기</td></tr><tr><td>초과부과금</td><td>오염물질이 <strong>배출허용기준을 초과</strong>하여 배출되는 경우 — 법 제35조②2호. 대상 9종(황산화물·암모니아·황화수소·이황화탄소·먼지·불소화물·염화수소·질소산화물·시안화수소, 시행령 제23조②)</td><td>1kg당 부과금액 × 기준초과배출량 × (개선계획서 제출·개선 사업자 외에는 배출허용기준 초과율별 부과계수 × 위반횟수별 부과계수) × 지역별 부과계수 × 연도별 부과금산정지수</td><td>참고 표(제7장)</td></tr><tr><td>부과하지 않는 경우</td><td>법 제35조의2① — 영 제32조의 연료(저황 연료·LNG·LPG), 최적방지시설, 군사시설을 사용·설치한 사업자에게는 기본부과금을 부과하지 않음. 4·5종 사업장·측정기기 부착 중소기업(배출허용기준 준수)은 영 제32조⑤·시행규칙 제47조③에 따라 면제</td><td>0원</td><td>면제 처리</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>공통 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-26 원문 대조)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>기본 — 먼지 1,000kg(85%) + 질소산화물 500kg(55%) · 2026년 · Ⅲ지역</td><td>시행령 제28조① · 별표 4·7·8</td><td>먼지 1,000 × 770 × 2.0604 × 1.0 × 0.8 = 1,269,206.4 / 질소산화물 500 × 2,130 × 1.1825 × 1.0 × 0.35 = 440,776.88 → 합계 1,709,983.28 → 10원 미만 절사</td><td class="num"><strong>1,709,980원</strong></td></tr><tr><td>먼지 1,000kg(85%)만 — 먼지·황산화물 산정지수 2.0604</td><td>별표 4·8</td><td>1,000 × 770 × 2.0604 × 1.0 × 0.8 = 1,269,206.4 → 절사</td><td class="num">1,269,200원</td></tr><tr><td>질소산화물 500kg(55%)만 — 산정지수 1.1825</td><td>고시 제2025-58호 ③</td><td>500 × 2,130 × 1.1825 × 1.0 × 0.35 = 440,776.875 → 절사</td><td class="num">440,770원</td></tr><tr><td>황산화물 1,000kg(80%)만</td><td>별표 4</td><td>1,000 × 500 × 2.0604 × 1.0 × 0.8 = 824,160</td><td class="num">824,160원</td></tr><tr><td>세 오염물질 합산 — 황산화물 1,000kg(80%) + 먼지 1,000kg(85%) + 질소산화물 500kg(55%)</td><td>고시 제2025-58호 ③ — 오염물질군별 산정지수</td><td>824,160 + 1,269,206.4 + 440,776.875 = 2,534,143.275 → 절사</td><td class="num">2,534,140원</td></tr><tr><td>농도로 산출 — 먼지 20·30㎎/S㎥(66.67% → 0.5) + 질소산화물 55·100ppm(55% → 0.35)</td><td>별표 8 비고 2</td><td>먼지 1,000 × 770 × 2.0604 × 0.5 = 793,254 + 질소산화물 440,776.875 = 1,234,030.875 → 절사</td><td class="num">1,234,030원</td></tr><tr><td>농도로 산출 — 먼지 33·30㎎/S㎥(110% → 100% 초과)</td><td>법 제35조②2호</td><td>초과배출부과금 대상 + 참고로 0.95 적용 → 먼지 1,507,182.6 + 질소산화물 440,776.875 = 1,947,959.475 → 절사</td><td class="num">1,947,950원</td></tr><tr><td>Ⅰ지역(주거·상업) 1.5</td><td>별표 7</td><td>1,709,983.28 × 1.5 = 2,564,974.91 → 절사</td><td class="num">2,564,970원</td></tr><tr><td>Ⅱ지역(공업·산단) 0.5</td><td>별표 7</td><td>1,709,983.28 × 0.5 = 854,991.64 → 절사</td><td class="num">854,990원</td></tr><tr><td>2025년 산정지수(먼지·황산화물 2.0290 / 질소산화물 1.1645)</td><td>환경부고시 제2024-280호</td><td>1,683,931.38 → 절사</td><td class="num">1,683,930원</td></tr><tr><td>2024년 산정지수(먼지·황산화물 1.9879 / 질소산화물 1.1409)</td><td>환경부고시 제2024-4호</td><td>1,649,816.88 → 절사</td><td class="num">1,649,810원</td></tr><tr><td>산정지수 직접 입력(먼지·황산화물 3 / 질소산화물 2)</td><td>시행령 제28조③</td><td>먼지 1,848,000 + 질소산화물 745,500 = 2,593,500</td><td class="num">2,593,500원</td></tr><tr><td>배출허용기준 대비 30% 미만(29.9%)</td><td>별표 8 제2호</td><td>농도별 부과계수 0 → 0원</td><td class="num">0원</td></tr><tr><td>배출허용기준 대비 30%(0.15)</td><td>별표 8 제2호</td><td>1,000 × 770 × 2.0604 × 0.15 = 237,916.2 → 절사</td><td class="num">237,970원</td></tr><tr><td>배출허용기준 대비 90%(0.95)</td><td>별표 8 제2호</td><td>1,000 × 770 × 2.0604 × 0.95 = 1,507,182.6 → 절사</td><td class="num">1,507,180원</td></tr><tr><td>배출허용기준 대비 101% — 초과배출부과금 대상</td><td>법 제35조②2호</td><td>참고로 최고 구간 0.95 적용 + 경고</td><td class="num">1,507,180원</td></tr><tr><td>배출허용기준 대비 100% — 경계(0.95)</td><td>별표 8 제2호</td><td>1,000 × 770 × 2.0604 × 0.95 = 1,507,182.6 → 절사</td><td class="num">1,507,180원</td></tr><tr><td>측정 결과 없음 — 먼지·질소산화물 0.15</td><td>별표 8 제1호 나목</td><td>먼지 237,916.2 + 질소산화물 188,904.375 = 426,820.575 → 절사</td><td class="num">426,880원</td></tr><tr><td>측정 결과 없음 — 황산화물 연료 연소 황함유량 0.5% 이하(0.2)</td><td>별표 8 제1호 가목</td><td>1,000 × 500 × 2.0604 × 0.2 = 206,040</td><td class="num">206,040원</td></tr><tr><td>측정 결과 없음 — 황함유량 1.0% 이하(0.4)</td><td>별표 8 제1호 가목</td><td>1,000 × 500 × 2.0604 × 0.4 = 412,080</td><td class="num">412,080원</td></tr><tr><td>측정 결과 없음 — 황함유량 1.0% 초과(1.0)</td><td>별표 8 제1호 가목</td><td>1,000 × 500 × 2.0604 × 1.0 = 1,030,200</td><td class="num">1,030,200원</td></tr><tr><td>측정 결과 없음 — 그 밖의 시설(0.15)</td><td>별표 8 제1호 나목</td><td>1,000 × 500 × 2.0604 × 0.15 = 154,530</td><td class="num">154,530원</td></tr><tr><td>면제 — LNG·LPG 연료(먼지·황산화물 면제 · 질소산화물 유지)</td><td>시행령 제32조②</td><td>먼지 0원 + 질소산화물 440,776.875 → 절사</td><td class="num">440,770원</td></tr><tr><td>면제 — 저황 연료(황산화물만 면제)</td><td>시행령 제32조①</td><td>황산화물 0원 + 먼지·질소산화물 1,709,983.28 → 절사</td><td class="num">1,709,980원</td></tr><tr><td>면제 — 최적방지시설 설치(전체)</td><td>법 제35조의2①2호 · 영 제32조③</td><td>기본부과금 전체 면제</td><td class="num">0원</td></tr><tr><td>감면 — 자발적 협약 감축률 30%</td><td>시행규칙 제47조③2호</td><td>1,709,983.28 × 70% = 1,196,988.29 → 절사</td><td class="num">1,196,980원</td></tr><tr><td>감면 — 다른 법률 처리비용 부담 20%</td><td>법 제35조의2②2호</td><td>1,709,983.28 × 80% = 1,367,986.62 → 절사</td><td class="num">1,367,980원</td></tr><tr><td>면제 — 4·5종 사업장·측정기기 부착 중소기업(기준 준수)</td><td>시행령 제32조⑤1호 · 시행규칙 제47조③1호</td><td>기본부과금 전체 면제</td><td class="num">0원</td></tr><tr><td>면제 — 군사시설</td><td>법 제35조의2①3호 · 시행령 제32조④</td><td>기본부과금 전체 면제</td><td class="num">0원</td></tr><tr><td>납부기한 30일 경과 — 가산금 3% + 중가산금</td><td>사무처리규정 제12조·제13조</td><td>가산금 51,290 + 중가산금 1,709,980 × 0.022% × 30 = 11,280 → 합계 1,772,550</td><td class="num">1,772,550원</td></tr><tr><td>3천원 미만 — 먼지 1kg</td><td>법 제35조의2③ · 사무처리규정 제8조②</td><td>1,269.21 → 절사 1,260 &lt; 3,000 → 전액 면제</td><td class="num">0원</td></tr><tr><td>3천원 이상 — 먼지 3kg</td><td>사무처리규정 제8조①</td><td>3 × 770 × 2.0604 × 0.8 = 3,807.62 → 절사 3,800</td><td class="num">3,800원</td></tr><tr><td>확정배출량 도우미 — 먼지 25mg/S㎥ · 배출허용 30 · 100,000S㎥/일 · 180일</td><td>별표 9 제2호 · 별표 5</td><td>25 × 100,000 × 10⁻⁶ = 2.5kg/일 × 180일 = 450kg · 83.33%(0.8) → 571,142.88 → 절사</td><td class="num"><strong>571,140원</strong></td></tr><tr><td>도우미 — 황산화물 80ppm · 배출허용 100ppm</td><td>별표 5(×10⁻⁶×64÷22.4)</td><td>80 × 100,000 × 10⁻⁶ × 64 ÷ 22.4 = 22.857kg/일 × 180일 = 4,114.29kg · 80%(0.8) → 절사</td><td class="num">3,390,820원</td></tr><tr><td>도우미 — 질소산화물 55ppm · 배출허용 100ppm</td><td>별표 5(×10⁻⁶×46÷22.4)</td><td>55 × 100,000 × 10⁻⁶ × 46 ÷ 22.4 = 11.295kg/일 × 180일 = 2,033.04kg · 55%(0.35) → 절사</td><td class="num">1,792,230원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>네 가지 계수 — 1kg당 부과금액·산정지수·지역별·농도별</h2>
+  <p>기본부과금은 기준이내배출량에 네 가지 값을 곱해 만듭니다. 그중 <strong>연도별 부과금산정지수</strong>는
+  질소산화물과 먼지·황산화물이 서로 다르므로, 여러 오염물질을 함께 내는 사업장은 <strong>오염물질별로 따로 계산해 더합니다</strong>.</p>
+
+  <h3>① 오염물질 1kg당 부과금액 — 시행령 별표 4 (제28조②·제24조② 준용)</h3>
+  <div class="table-scroll"><table><caption>시행령 별표 4 — 기본부과금 부과 대상은 황산화물·먼지·질소산화물(시행령 제23조①), 나머지는 초과부과금에만 적용</caption><thead><tr><th>오염물질</th><th class="num">1kg당 부과금액</th><th>기본부과금 대상 여부</th><th>근거</th></tr></thead><tbody><tr><td>황산화물</td><td class="num">500원/kg</td><td>기본부과금 · 초과부과금 공통</td><td>시행령 별표 4 · 제28조②·제24조② 준용</td></tr><tr><td>먼지</td><td class="num">770원/kg</td><td>기본부과금 · 초과부과금 공통</td><td>시행령 별표 4 · 제28조②·제24조② 준용</td></tr><tr><td>질소산화물</td><td class="num">2,130원/kg</td><td>기본부과금 · 초과부과금 공통 (2020. 1. 1. 시행, 2020년 1,490원·2021년 1,810원 특례)</td><td>시행령 별표 4 · 부칙</td></tr><tr><td>암모니아 · 황화수소 · 이황화탄소</td><td class="num">1,400 · 6,000 · 1,600원/kg</td><td>초과부과금만 (기본부과금 대상 아님)</td><td>시행령 제23조② · 별표 4</td></tr><tr><td>불소화물 · 염화수소 · 시안화수소</td><td class="num">2,300 · 7,400 · 7,300원/kg</td><td>특정대기유해물질 — 초과부과금만</td><td>시행령 제23조② · 별표 4</td></tr></tbody></table></div>
+
+  <h3>② 지역별 부과계수 — 시행령 별표 7</h3>
+  <div class="table-scroll"><table><caption>시행령 별표 7 기본부과금의 지역별 부과계수 — Ⅰ지역 1.5 · Ⅱ지역 0.5 · Ⅲ지역 1.0 (지역 구분은 별표 4 비고 2~4)</caption><thead><tr><th>지역 구분</th><th class="num">부과계수</th><th>근거</th><th class="num">기본 예시 금액</th><th>현재</th></tr></thead><tbody><tr><td>Ⅰ지역 — 주거지역·상업지역·취락지구·택지개발지구</td><td class="num">1.5</td><td>별표 7 · 별표 4 비고 2</td><td class="num">2,564,970원</td><td>—</td></tr><tr><td>Ⅱ지역 — 공업지역·개발진흥지구(관광·휴양 제외)·수산자원보호구역·산업단지·전원개발사업구역</td><td class="num">0.5</td><td>별표 7 · 별표 4 비고 3</td><td class="num">854,990원</td><td>—</td></tr><tr><td>Ⅲ지역 — 녹지지역·관리지역·농림지역·자연환경보전지역·관광·휴양개발진흥지구</td><td class="num">1.0</td><td>별표 7 · 별표 4 비고 4</td><td class="num">1,709,980원</td><td>적용</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>Ⅰ지역</strong> — 「국토의 계획 및 이용에 관한 법률」 제36조의 <strong>주거지역·상업지역</strong>, 제37조의 <strong>취락지구</strong>, 제42조의 <strong>택지개발지구</strong> (부과계수 1.5).</li>
+    <li><strong>Ⅱ지역</strong> — <strong>공업지역</strong>, 개발진흥지구(관광·휴양개발진흥지구 제외), 수산자원보호구역, 국가산업단지·일반산업단지·도시첨단산업단지, 전원개발사업구역 및 예정구역 (부과계수 0.5).</li>
+    <li><strong>Ⅲ지역</strong> — <strong>녹지지역·관리지역·농림지역·자연환경보전지역</strong>, 관광·휴양개발진흥지구 (부과계수 1.0).</li>
+    <li><strong>지역 판정</strong> — 토지이용계획(용도지역·지구)으로 정해지므로 사업장 소재지의 토지이용계획을 확인하고, 최종 적용 구분은 관할 시·도에 확인하세요.</li>
+  </ul>
+
+  <h3>③ 농도별 부과계수 — 시행령 별표 8 (측정 결과가 있는 시설, 8구간)</h3>
+  <div class="note">
+    <strong>배출허용기준의 백분율(%) = 배출농도 ÷ 배출허용기준농도 × 100</strong> (별표 8 비고 2)<br>
+    · 배출농도는 제29조에 따른 일일평균배출량의 산정근거가 되는 배출농도입니다(비고 3)<br>
+    · 질소산화물은 2022년 1월 1일 이후 구간을 적용하며, 그 밖의 기본부과금 부과대상 오염물질(황산화물·먼지)도 같은 8구간입니다(제2호 가목·나목)<br>
+    · 백분율이 <strong>30% 미만이면 계수가 0</strong>이 되어 기본부과금이 0원이고, <strong>100%를 넘으면 배출허용기준 초과</strong> — 초과부과금 대상입니다
+  </div>
+  <div class="table-scroll"><table><caption>시행령 별표 8 제2호 — 측정 결과가 있는 시설의 농도별 부과계수 8구간 · 기본 예시(먼지 1,000kg + 질소산화물 500kg · 2026년 · Ⅲ지역)에 같은 구간을 적용한 참고값</caption><thead><tr><th>배출허용기준 대비 백분율</th><th class="num">농도별 부과계수</th><th class="num">기본 예시 금액</th><th>현재</th></tr></thead><tbody><tr><td>30% 미만</td><td class="num">0</td><td class="num">0원</td><td>—</td></tr><tr><td>30% 이상 40% 미만</td><td class="num">0.15</td><td class="num">426,880원</td><td>—</td></tr><tr><td>40% 이상 50% 미만</td><td class="num">0.25</td><td class="num">711,460원</td><td>—</td></tr><tr><td>50% 이상 60% 미만</td><td class="num">0.35</td><td class="num">996,050원</td><td>—</td></tr><tr><td>60% 이상 70% 미만</td><td class="num">0.5</td><td class="num">1,422,930원</td><td>—</td></tr><tr><td>70% 이상 80% 미만</td><td class="num">0.65</td><td class="num">1,849,810원</td><td>—</td></tr><tr><td>80% 이상 90% 미만 (적용)</td><td class="num">0.8</td><td class="num">2,276,690원</td><td>적용</td></tr><tr><td>90% 이상 100% 미만</td><td class="num">0.95</td><td class="num">2,703,570원</td><td>—</td></tr></tbody></table></div>
+  <h4>측정 결과가 없는 시설 — 시행령 별표 8 제1호</h4>
+  <div class="table-scroll"><table><caption>시행령 별표 8 제1호 — 법 제39조 자가측정 결과가 없는 시설: 연료 연소 황산화물은 황함유량 구간, 그 밖의 황산화물·먼지·질소산화물은 0.15. 법 제23조제4항 서류로 농도를 추정할 수 있으면 제2호 계수를 적용할 수 있음(나목 단서)</caption><thead><tr><th>구분 (측정 결과 없는 시설)</th><th class="num">농도별 부과계수</th></tr></thead><tbody><tr><td>연료 연소 황산화물 — 황함유량 0.5% 이하 → 0.2</td><td class="num">0.2</td></tr><tr><td>연료 연소 황산화물 — 황함유량 0.5% 초과 1.0% 이하 → 0.4</td><td class="num">0.4</td></tr><tr><td>연료 연소 황산화물 — 황함유량 1.0% 초과 → 1.0</td><td class="num">1</td></tr><tr><td>연료 연소 외 황산화물·먼지·질소산화물 → 0.15</td><td class="num">0.15</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>황산화물 연료 연소 시설</strong> — 연료의 황함유량 0.5% 이하 0.2 · 0.5% 초과 1.0% 이하 0.4 · 1.0% 초과 1.0 (별표 8 제1호 가목). 황산화물 배출량을 줄이기 위한 방지시설을 설치했거나 생산공정상 줄어든다고 인정되는 경우는 제2호 계수를 적용합니다.</li>
+    <li><strong>그 밖의 시설</strong> — 황산화물(연료 연소 외)·먼지·질소산화물은 0.15 (제1호 나목). 법 제23조제4항에 따라 제출한 서류로 배출농도를 추정할 수 있으면 측정 결과가 있는 시설의 8구간 계수를 적용할 수 있습니다.</li>
+    <li><strong>측정 결과 없는 시설의 확정배출량</strong> — 배출계수 × 연료사용량·원료투입량·제품생산량으로 산정합니다(별표 9 제1호, 시행규칙 제46조·별표 10 배출계수, 국립환경과학원 고시).</li>
+  </ul>
+
+  <h3>④ 연도별 부과금산정지수 — 시행령 제28조③ · 매년 고시 (오염물질군별)</h3>
+  <div class="table-scroll"><table><caption>연도별 부과금산정지수 — 산정지수 = 전년도 지수 × 전년도 가격변동계수 (시행령 제28조③) · 기본 예시 기준</caption><thead><tr><th>연도</th><th class="num">먼지·황산화물</th><th class="num">질소산화물</th><th>가격변동지수 (전년도)</th><th>고시</th><th class="num">기본 예시 금액</th></tr></thead><tbody><tr><td>2026년 (적용)</td><td class="num">2.0604</td><td class="num">1.1825</td><td>1.0155 (2025년도)</td><td>기후에너지환경부고시 제2025-58호(2025. 12. 12., 시행 2026. 1. 1.)</td><td class="num">1,709,980원</td></tr><tr><td>2025년</td><td class="num">2.0290</td><td class="num">1.1645</td><td>1.0207 (2024년도)</td><td>환경부고시 제2024-280호(2024. 12. 27., 시행 2025. 1. 1.)</td><td class="num">1,683,930원</td></tr><tr><td>2024년</td><td class="num">1.9879</td><td class="num">1.1409</td><td>1.0319 (2023년도)</td><td>환경부고시 제2024-4호(2024. 1. 3.)</td><td class="num">1,649,810원</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>2026년</strong> — 질소산화물 1.1825, 먼지·황산화물 2.0604 (기후에너지환경부고시 제2025-58호, 2025. 12. 12., 시행 2026. 1. 1.). 같은 고시에서 2025년도 대기배출부과금 가격변동지수는 1.0155, 대기 초과배출부과금 산정지수는 6.8876입니다.</li>
+    <li><strong>2025년</strong> — 질소산화물 1.1645, 먼지·황산화물 2.0290 (환경부고시 제2024-280호). <strong>2024년</strong> — 질소산화물 1.1409, 먼지·황산화물 1.9879 (환경부고시 제2024-4호).</li>
+    <li><strong>적용례</strong> — 고시는 시행 이후 오염물질을 배출하는 경우부터 적용합니다. 부과기간(반기)이 걸쳐 있으면 부과기준일이 속한 연도의 산정지수를 확인하세요.</li>
+    <li><strong>직접 입력</strong> — 다른 연도·가격변동계수를 적용해야 하면 먼지·황산화물 지수와 질소산화물 지수를 각각 직접 입력할 수 있습니다(예: 3과 2 → 2,593,500원).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>확정배출량 산출 — 일일평균배출량 × 실제 조업일수</h2>
+  <p>기본부과금의 기준이내배출량은 부과기간 동안 실제 배출한 <strong>확정배출량</strong>입니다(시행령 제29조①).
+  자가측정 결과가 있으면 <strong>확정배출량 = 일일평균배출량 × 부과기간의 조업일수</strong>로 산정하고(별표 9 제2호가목),
+  일일평균배출량은 <strong>일일배출량 합계 ÷ 자가측정횟수</strong>입니다(제2호가목1)。</p>
+  <div class="note">
+    <strong>일일유량(S㎥/일) = 측정유량(㎥/h) × 일일조업시간(h)</strong> — 일일조업시간은 측정 전 최근 조업한 30일 동안의 평균 (별표 5 제2호)<br>
+    <strong>먼지 일일배출량(kg/일) = 측정농도(㎎/S㎥) × 일일유량(S㎥/일) × 10⁻⁶</strong> (별표 5 · 별지 제14호서식 작성요령)<br>
+    <strong>황산화물 일일배출량(kg/일) = 측정농도(ppm) × 일일유량(S㎥/일) × 10⁻⁶ × 64 ÷ 22.4</strong><br>
+    <strong>질소산화물 일일배출량(kg/일) = 측정농도(ppm) × 일일유량(S㎥/일) × 10⁻⁶ × 46 ÷ 22.4</strong> (표준상태 0℃·1기압, 22.4 L/몰)<br>
+    · 예: 먼지 25㎎/S㎥ · 배출허용기준 30㎎/S㎥ · 일일유량 100,000S㎥/일 · 조업 180일 →
+    일일 2.5kg/일 × 180일 = <strong>450kg</strong> · 백분율 (25 ÷ 30) × 100 = 83.33%(계수 0.8) →
+    450 × 770 × 2.0604 × 1.0 × 0.8 = 571,142.88원 → 절사 <strong>571,140원</strong>
+  </div>
+  <ul>
+    <li><strong>검사 결과 반영</strong> — 부과기간에 검사를 받고 그 결과가 배출허용기준 이내이면 (일일평균배출량 + 통보받은 오염물질 배출량 합계) ÷ (1 + 검사횟수)로 일일평균배출량을 조정합니다(별표 9 제2호가목2)). 검사 결과가 1회 이상 기준을 초과하면 추가배출량을 더합니다(같은 호 나목).</li>
+    <li><strong>황산화물·질소산화물 단위</strong> — 먼지의 배출농도 단위는 표준상태의 ㎎/S㎥, 그 밖의 오염물질은 ppm입니다(별표 5 비고 3). ppm을 ㎎/S㎥로 바꿀 때 황산화물은 ×64÷22.4, 질소산화물은 ×46÷22.4를 곱합니다.</li>
+    <li><strong>측정 결과 없는 시설</strong> — 배출계수 × 연료사용량·원료투입량·제품생산량으로 확정배출량을 산정합니다(별표 9 제1호). 이 페이지의 도우미 탭은 자가측정 농도 기준입니다.</li>
+    <li><strong>제출</strong> — 부과기간 완료일부터 30일 이내 <strong>확정배출량 명세서</strong>(시행규칙 별지 제14호서식)를 제출합니다. 굴뚝 자동측정기 측정 결과에 따라 산정하는 경우에는 별표 9에 따르지 않습니다(시행령 제29조② 단서).</li>
+  </ul>
+  <div class="table-scroll"><table><caption>확정배출량 도우미 계산 예시 — 기본값 먼지 25mg/S㎥ · 배출허용 30mg/S㎥ · 100,000S㎥/일 · 180일 · Ⅲ지역 · 2026년</caption><thead><tr><th>단계</th><th>계산</th><th class="num">값</th><th>근거</th></tr></thead><tbody><tr><td>일일유량</td><td>측정유량 4,000㎥/h × 일일조업시간 24h</td><td class="num">96,000S㎥/일</td><td>별표 5 제2호</td></tr><tr><td>일일평균배출량(먼지)</td><td>25㎎/S㎥ × 100,000S㎥/일 × 10⁻⁶</td><td class="num">2.5kg/일</td><td>별표 9 제2호가목 · 별표 5</td></tr><tr><td>확정배출량</td><td>2.5kg/일 × 180일</td><td class="num">450kg</td><td>별표 9 제2호가목</td></tr><tr><td>배출허용기준 대비 백분율</td><td>(25 ÷ 30) × 100</td><td class="num">83.33% → 계수 0.8</td><td>별표 8 비고 2 · 제2호</td></tr><tr><td>기본부과금</td><td>450 × 770 × 2.0604 × 1.0 × 0.8 = 571,142.88 → 절사</td><td class="num">571,140원</td><td>시행령 제28조①</td></tr><tr><td>측정유량×조업시간 방식(96,000S㎥/일)</td><td>25 × 96,000 × 10⁻⁶ = 2.4kg/일 × 180일 = 432kg · 83.33%(0.8)</td><td class="num">548,290원</td><td>별표 5 제2호</td></tr><tr><td>황산화물 80ppm · 배출허용 100ppm</td><td>80 × 100,000 × 10⁻⁶ × 64 ÷ 22.4 = 22.857kg/일 × 180일 = 4,114.29kg · 80%(0.8)</td><td class="num">3,390,820원</td><td>별표 5 · 별표 4(500원/kg)</td></tr><tr><td>질소산화물 55ppm · 배출허용 100ppm</td><td>55 × 100,000 × 10⁻⁶ × 46 ÷ 22.4 = 11.295kg/일 × 180일 = 2,033.04kg · 55%(0.35)</td><td class="num">1,792,230원</td><td>별표 5 · 별표 4(2,130원/kg)</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>부과기간·납부 절차 — 반기별 부과, 확정배출량은 기간 완료일부터 30일 이내</h2>
+  <p>기본부과금은 <strong>반기별</strong>로 부과합니다(시행령 제27조). 상반기는 1월 1일부터 6월 30일까지(부과기준일 6월 30일),
+  하반기는 7월 1일부터 12월 31일까지(부과기준일 12월 31일)입니다(별표 6). 부과기간 중에 배출시설 설치허가를 받거나 신고한 사업자의
+  부과기간은 최초 가동일부터 그 부과기간 종료일까지입니다(별표 6 비고).</p>
+  <div class="table-scroll"><table><caption>부과기간·자료제출·납부통지·조정·징수유예 절차 — 시행령 제27조·제29조~제33조·제35조·제36조 · 별표 6·9 · 시행규칙 제45조</caption><thead><tr><th>절차</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>부과기간·부과기준일</td><td>반기별 부과 — 상반기: 부과기준일 매년 6월 30일, 부과기간 1월 1일~6월 30일 / 하반기: 부과기준일 매년 12월 31일, 부과기간 7월 1일~12월 31일. 부과기간 중 배출시설 설치허가·신고 사업자는 최초 가동일부터 부과기간 종료일까지</td><td>시행령 제27조 · 별표 6</td></tr><tr><td>확정배출량 자료 제출</td><td>부과기간 완료일부터 30일 이내 — 확정배출량 명세서(별지 제14호서식)에 황함유분석표 사본, 연료사용량·생산일지 사본, 조업일지 사본, 배출구별 자가측정 기록 사본 첨부(전산 기록·보존 시 일부 생략 가능)</td><td>시행령 제29조① · 시행규칙 제45조</td></tr><tr><td>확정배출량 산정</td><td>측정 결과 있는 경우: 일일평균배출량 × 부과기간 조업일수. 일일평균배출량 = 일일배출량 합계 ÷ 자가측정횟수(검사 결과 배출허용기준 이내면 (일일평균배출량 + 검사결과 배출량 합계) ÷ (1 + 검사횟수)). 측정 결과 없는 경우: 배출계수 × 연료사용량·원료투입량·제품생산량</td><td>시행령 제29조② · 별표 9</td></tr><tr><td>일일유량</td><td>일일유량 = 측정유량(㎥/h) × 일일조업시간(측정 전 최근 조업 30일 평균 조업시간). 먼지 농도 단위는 ㎎/S㎥, 그 밖의 오염물질은 ppm</td><td>별표 5 제2호·비고 3</td></tr><tr><td>기준이내배출량 조정</td><td>자료 미제출 시 배출허용기준농도·최대시설용량·24시간 조업을 전제로 추정, 제출 내용이 실제와 다르면 자료심사·현지조사 근거로 조정, 거짓으로 판명되면 추정 배출량의 100분의 120</td><td>시행령 제30조</td></tr><tr><td>납부통지</td><td>기본부과금은 해당 부과기간의 확정배출량 자료제출기간 종료일부터 60일 이내 납부통지. 납부기간은 납부통지서를 발급한 날부터 30일. 배출시설이 폐쇄·소유권 이전되면 즉시 납부통지 가능</td><td>시행령 제33조①·②</td></tr><tr><td>조정·조정신청</td><td>기본부과금 조정 사유(고의·과실로 확정배출량을 잘못 산정해 제출한 경우 등)가 있으면 차액 부과·환급. 납부통지서를 받은 날부터 60일 이내 조정 신청 → 30일 이내 처리 결과 통지</td><td>시행령 제34조·제35조</td></tr><tr><td>징수유예·분할납부</td><td>기본부과금 징수유예는 유예한 날의 다음 날부터 다음 부과기간 개시일 전일까지, 4회 이내 분할납부. 연장 시 3년 이내, 18회 이내</td><td>법 제35조의4 · 시행령 제36조</td></tr><tr><td>측정기기 부착사업장</td><td>굴뚝 자동측정기기 측정 결과에 따라 확정배출량을 산정하는 경우 별표 9에 따르지 않음. 개선계획서 제출 사업자의 개선기간 중 확정배출량은 정상 가동 3개월 30분 평균치의 산술평균</td><td>시행령 제29조② 단서·③</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>납부기간</strong> — 납부통지서를 발급한 날부터 30일입니다(시행령 제33조②). 납부 장소·금액은 납부통지서에 표시된 내용을 확인하세요.</li>
+    <li><strong>납부통지 내용</strong> — 부과대상 오염물질량, 부과금액, 납부기간 및 납부장소 등을 적은 서면으로 알립니다(시행령 제33조②). 고지서의 계수·금액을 이 계산기와 대조할 수 있습니다.</li>
+    <li><strong>부과기간 중 새로운 시설</strong> — 부과기간 중 설치허가·신고를 한 사업자는 최초 가동일부터 그 부과기간 종료일까지를 부과기간으로 합니다(별표 6 비고).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>면제·감면 — LNG·LPG 연료는 먼지·황산화물 면제(질소산화물은 유지), 저황 연료·최적방지시설은 면제</h2>
+  <p>법 제35조의2①은 대통령령으로 정하는 연료를 사용하거나 최적의 방지시설을 설치한 사업자 등에게 기본부과금을 부과하지 않도록 정하고,
+  ②는 배출시설·다른 법률 처리비용 부담 사업자에게 감면할 수 있게 합니다. 시행령 제32조가 대상을 구체화하고 시행규칙 제47조가 절차를 정합니다.</p>
+  <div class="table-scroll"><table><caption>대기환경보전법 제35조의2 · 시행령 제32조 · 시행규칙 제47조 면제·감면 — 기본 예시(1,709,983.28원) 기준 · 10원 미만 절사 후 금액</caption><thead><tr><th>면제·감면 대상</th><th>범위</th><th>근거</th><th class="num">기본 예시 금액</th><th>비고</th></tr></thead><tbody><tr><td>LNG·LPG 연료</td><td>먼지·황산화물 면제<br>(질소산화물은 부과)</td><td>법 제35조의2①1호 · 시행령 제32조②</td><td class="num">440,770원</td><td>질소산화물 440,776.875원은 그대로 부과</td></tr><tr><td>저황 연료 — 황함유량 0.3% 이하(발전) / 0.5% 이하 액체·0.45% 미만 고체(발전 외) / 부생가스 0.05% 이하</td><td>황산화물 면제</td><td>시행령 제32조①</td><td class="num">1,709,980원</td><td>배출허용기준을 준수할 수 있는 시설</td></tr><tr><td>최적방지시설 설치</td><td>기본부과금 전체 면제</td><td>법 제35조의2①2호 · 시행령 제32조③</td><td class="num">0원</td><td>기후에너지환경부장관이 고시하는 시설</td></tr><tr><td>군사시설</td><td>기본부과금 전체 면제</td><td>법 제35조의2①3호 · 시행령 제32조④</td><td class="num">0원</td><td>국방부장관과 협의하여 정하는 군사시설</td></tr><tr><td>4·5종 사업장 · 측정기기 부착사업장 중 중소기업(배출허용기준 준수)</td><td>기본부과금 전체 면제</td><td>법 제35조의2②1호 · 시행령 제32조⑤1호 · 시행규칙 제47조③1호</td><td class="num">0원</td><td>별표 1의3 4종(2~10톤)·5종(2톤 미만)</td></tr><tr><td>자발적 협약 체결 사업장</td><td>협약 이행 감축률만큼 경감</td><td>법 제35조의2②1호 · 시행령 제32조⑤2호 · 시행규칙 제47조③2호</td><td class="num">1,196,980원</td><td>예: 감축률 30% → 30% 경감</td></tr><tr><td>다른 법률에 따라 대기오염물질 처리비용 부담</td><td>처리비용 부담액 이내 감면</td><td>법 제35조의2②2호</td><td class="num">1,367,980원</td><td>예: 감면율 20% 입력</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>면제·감면 절차 — 시행규칙 제47조 · 별지 제15호서식</caption><thead><tr><th>절차</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>부과면제 연료 사용명세서</td><td>별지 제15호서식 배출부과금 부과면제대상 연료 사용명세서 + 연료구매계약서 사본, 연료사용대상 시설·시설용량 설명서, 해당 부과기간 연료사용량 확인 서류</td><td>시행규칙 제47조①</td></tr><tr><td>최적방지시설 설치명세서</td><td>별지 제15호서식 배출부과금 부과면제대상 최적방지시설 설치명세서 + 최적방지시설임을 증명하는 자료</td><td>시행규칙 제47조②</td></tr><tr><td>경감 대상 사업장 명세서</td><td>별지 제15호서식 배출부과금 경감 대상 사업장 명세서 + 자발적 협약서 사본, 협약 이행계획서, 부과기간 대기오염물질 감축실적서</td><td>시행규칙 제47조④</td></tr><tr><td>확인·통보</td><td>유역환경청장·지방환경청장·수도권대기환경청장 또는 시·도지사가 확인 후 배출부과금 감면 여부 및 감면기간을 알려 줌</td><td>시행규칙 제47조⑤</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>LNG·LPG 연료</strong> — 액화천연가스나 액화석유가스를 연료로 사용하는 배출시설의 <strong>먼지와 황산화물</strong>에 대한 기본부과금만 부과하지 않습니다. <strong>질소산화물 기본부과금은 계속 부과</strong>됩니다(시행령 제32조②). 배출허용기준을 초과하면 초과부과금은 면제되지 않습니다.</li>
+    <li><strong>저황 연료</strong> — 발전시설은 황함유량 0.3% 이하 액체·고체연료, 발전시설 외(설비용량 100MW 미만 열병합발전시설 포함)는 황함유량 0.5% 이하 액체연료 또는 0.45% 미만 고체연료, 공정에서 발생하는 부생가스는 황함유량 0.05% 이하여야 하고, 배출허용기준을 준수할 수 있는 시설이 대상입니다(시행령 제32조①). 섞어서 연소하면 해당 연료사용량에 해당하는 황산화물만 면제됩니다(같은 항 단서).</li>
+    <li><strong>최적방지시설</strong> — 배출허용기준을 준수할 수 있고 설계된 대기오염물질 제거 효율을 유지할 수 있는 방지시설로서 기후에너지환경부장관이 관계 중앙행정기관의 장과 협의하여 고시하는 시설입니다(시행령 제32조③).</li>
+    <li><strong>4·5종 사업장·측정기기 부착 중소기업</strong> — 측정기기 부착사업장 중 중소기업의 배출시설 및 별표 1의3의 4종(연간 2~10톤)·5종(2톤 미만) 사업장 배출시설로서 배출허용기준을 준수하는 시설은 기본부과금이 면제됩니다(시행령 제32조⑤1호, 시행규칙 제47조③1호).</li>
+    <li><strong>자발적 협약</strong> — 협약을 체결한 사업장은 협약 이행에 따른 대기오염물질별 감축률을 곱한 금액을 경감합니다(시행규칙 제47조③2호). 이 계산기는 입력한 감면율을 모든 오염물질에 일괄 적용합니다.</li>
+    <li><strong>다른 법률에 따른 처리비용</strong> — 감면은 그 부담한 처리비용의 금액 이내로 한정됩니다(법 제35조의2②2호 단서).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>10원 미만 절사·3천원 미만 면제·납기 후 가산금</h2>
+  <p>배출부과금은 환경개선특별회계 세입(법 제35조⑦)이며, 배출부과금 사무처리규정은 <strong>10원 미만 단수 미계산</strong>(제8조①)과
+  <strong>합계액 3천원 미만 징수 면제</strong>(제8조②)를 정합니다. 법 제35조의2③도 3천원 미만이면 징수하지 않도록 정하고 있습니다(2025. 11. 11. 신설).
+  납부기한을 넘기면 <strong>가산금 3%</strong>와 <strong>중가산금(1일 10만분의 22)</strong>이 붙습니다.</p>
+  <div class="table-scroll"><table><caption>절사·소액 면제·가산금 — 배출부과금 사무처리규정 제8조·제12조~제14조 · 대기환경보전법 제35조⑤⑥·제35조의2③ · 지방세징수법 제30조·제31조</caption><thead><tr><th>항목</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>10원 미만 절사</td><td>부과금 또는 가산금을 부과할 때 10원 미만 단수는 계산하지 않음</td><td>배출부과금 사무처리규정 제8조①</td></tr><tr><td>3천원 미만 징수 면제</td><td>배출부과금으로 징수할 금액이 3천원 미만이면 징수하지 않음. 고지할 부과금·가산금·체납처분비 합계액이 3천원 미만이면 전액 계산하지 않음</td><td>법 제35조의2③(2025. 11. 11. 신설) · 사무처리규정 제8조②</td></tr><tr><td>가산금 3%</td><td>납부기한까지 납부하지 않으면 납부기한이 경과한 날부터 체납된 부과금의 100분의 3. 국가·지방자치단체에는 징수하지 않음</td><td>사무처리규정 제12조①·② · 법 제35조⑤⑥ · 지방세징수법 제30조</td></tr><tr><td>중가산금 1일 10만분의 22</td><td>납기경과 후 1일당 체납된 부과금(가산금 제외)의 10만분의 22. 기간은 60개월 초과 불가</td><td>사무처리규정 제13조①</td></tr><tr><td>중가산금 미징수</td><td>체납된 부과금이 100만원 미만이면 중가산금을 징수하지 않음</td><td>사무처리규정 제13조②</td></tr><tr><td>지방세징수법 준용(참고)</td><td>법 제35조⑥은 가산금에 지방세징수법 제30조(가산금 100분의 3)와 제31조(중가산금 1개월마다 1만분의 75, 60개월 한도, 고지서별 세액 30만원 미만 제외)를 준용</td><td>법 제35조⑥ · 지방세징수법 제30조·제31조</td></tr><tr><td>국가·지방자치단체</td><td>가산금과 중가산금을 징수하지 않음</td><td>사무처리규정 제12조②·제13조③ · 지방세징수법 제30조 단서</td></tr><tr><td>독촉·체납처분</td><td>납부기한 경과 후 15일 내 독촉장 발부(납부기한 발부일부터 10일 이내). 납부하지 않으면 국세 체납처분의 예 또는 지방행정제재·부과금의 징수 등에 관한 법률에 따라 징수</td><td>사무처리규정 제14조 · 법 제35조⑨</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>가산금 계산 예</strong> — 기본 예시 1,709,980원을 납부기한 다음 날부터 30일 뒤에 납부하면 가산금 3% = 51,290원, 중가산금 = 1,709,980 × 0.022% × 30 = 11,280원, 합계 <strong>1,772,550원</strong>입니다. 1일 경과면 가산금 51,290원 + 중가산금 370원 = 1,761,640원입니다.</li>
+    <li><strong>100만원 미만 중가산금 없음</strong> — 체납 부과금이 100만원 미만이면 중가산금을 징수하지 않습니다(제13조②). 예: 질소산화물 500kg만(440,770원)이 20일 늦으면 가산금 13,220원만 붙어 453,990원입니다.</li>
+    <li><strong>60개월 상한</strong> — 중가산금을 가산하여 징수하는 기간은 60개월을 초과하지 못합니다(제13조①). 이 계산기는 1,825일을 상한으로 둡니다.</li>
+    <li><strong>3천원 미만의 예</strong> — 먼지 1kg이면 1,269.206원 → 10원 절사 1,260원으로 3,000원 미만이어서 전액 면제(0원)됩니다. 먼지 3kg이면 3,800원으로 징수됩니다.</li>
+    <li><strong>지방세징수법과의 관계</strong> — 법 제35조⑥은 가산금에 지방세징수법 제30조·제31조를 준용합니다(가산금 3%, 중가산금 1개월마다 1만분의 75, 고지서별 세액 30만원 미만 제외, 60개월 한도). 배출부과금 사무처리규정(기후에너지환경부훈령 제4호)은 물환경보전법 제41조와 대기환경보전법 제35조의 배출부과금에 함께 적용되어, 가산금 3%·중가산금 1일 10만분의 22(100만원 미만 미징수, 60개월)를 정하고 있습니다. 이 계산기는 사무처리규정의 방식을 따르며, 실제 가산금은 관할 고지서를 확인하세요.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>초과배출부과금 참고 — 배출허용기준 초과율별 부과계수와 지역별 부과계수</h2>
+  <p>대기오염물질이 배출허용기준을 초과하여 배출되면 기본부과금이 아니라 <strong>초과배출부과금</strong>이 부과됩니다(법 제35조②2호).
+  초과부과금은 <strong>오염물질 1kg당 부과금액 × 기준초과배출량 × 배출허용기준 초과율별 부과계수 × 지역별 부과계수 × 연도별 부과금산정지수 × 위반횟수별 부과계수</strong>로
+  산정합니다(시행령 제24조①2호). 다만 개선계획서를 제출하고 개선하는 경우에는 초과율별·위반횟수별 부과계수를 곱하지 않습니다(같은 항 1호).
+  법 제35조④는 초과부과금을 본문 산정기준 금액의 10배 범위에서 위반횟수에 따라 가중하도록 정합니다.</p>
+  <div class="table-scroll"><table><caption>시행령 별표 4 배출허용기준 초과율별 부과계수 — 20% 미만 1.2 ~ 400% 이상 5.4 (초과배출부과금 참고)</caption><thead><tr><th>배출허용기준 초과율</th><th class="num">부과계수</th></tr></thead><tbody><tr><td>20% 미만</td><td class="num">1.2</td></tr><tr><td>20% 이상 40% 미만</td><td class="num">1.56</td></tr><tr><td>40% 이상 80% 미만</td><td class="num">1.92</td></tr><tr><td>80% 이상 100% 미만</td><td class="num">2.28</td></tr><tr><td>100% 이상 200% 미만</td><td class="num">3.0</td></tr><tr><td>200% 이상 300% 미만</td><td class="num">4.2</td></tr><tr><td>300% 이상 400% 미만</td><td class="num">4.8</td></tr><tr><td>400% 이상</td><td class="num">5.4</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>시행령 별표 4 초과배출부과금의 지역별 부과계수 — 기본부과금(별표 7: 1.5·0.5·1.0)과 다릅니다</caption><thead><tr><th>지역</th><th class="num">부과계수</th><th>지역</th><th class="num">부과계수</th><th>지역</th><th class="num">부과계수</th></tr></thead><tbody><tr><td>Ⅰ지역 (주거·상업·취락지구·택지개발지구)</td><td class="num">2</td><td>Ⅱ지역 (공업·산단·개발진흥지구 등)</td><td class="num">1</td><td>Ⅲ지역 (녹지·관리·농림·자연환경보전)</td><td class="num">1.5</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>초과율</strong> — 배출허용기준 초과율(%) = (배출농도 − 배출허용기준농도) ÷ 배출허용기준농도 × 100 (별표 4 비고 1).</li>
+    <li><strong>위반횟수별 부과계수</strong> — 위반이 없으면 1.0, 처음 위반 1.05, 2차 이상 위반은 직전 부과계수에 1.05를 곱합니다(시행령 제26조②). 위반횟수는 사업장 배출구별로 위반행위 이전 최근 2년을 기준으로 산정합니다(법 제35조④).</li>
+    <li><strong>초과배출부과금 산정지수</strong> — 2026년 6.8876 (기후에너지환경부고시 제2025-58호 ④), 2025년 6.7825, 2024년 6.6451입니다.</li>
+    <li><strong>초과율이 100%를 넘는 경우</strong> — 이 계산기는 기본부과금만 다루므로 참고로 최고 구간 계수 0.95를 적용해 보여 주고, 초과배출부과금 대상임을 경고합니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>이 계산기가 쓰는 공식과 한계</h2>
+  <ul>
+    <li><strong>직접 계산</strong> — 오염물질별 기준이내배출량(kg)에 1kg당 부과금액·해당 오염물질군의 산정지수·지역별 부과계수·농도별 부과계수를 곱해 더한 뒤, 면제·감면을 적용하고 10원 미만을 절사하고 3천원 미만이면 면제합니다.</li>
+    <li><strong>농도별 부과계수</strong> — 측정 결과가 있으면 배출허용기준 대비 백분율(%)을 직접 입력하거나 배출농도·배출허용기준농도로 산출합니다(별표 8 제2호 8구간). 측정 결과가 없으면 황산화물 연료 연소는 황함유량 구간(0.2/0.4/1.0), 그 밖의 시설은 0.15를 적용합니다(별표 8 제1호).</li>
+    <li><strong>확정배출량 도우미</strong> — 측정유량×일일조업시간(또는 일일유량 직접 입력)과 자가측정 배출농도·배출허용기준농도·조업일수로 일일평균배출량과 확정배출량을 산출한 뒤 같은 방식으로 기본부과금을 계산합니다. 먼지는 ㎎/S㎥, 황산화물·질소산화물은 ppm 단위입니다.</li>
+    <li><strong>반영하지 않는 것</strong> — 측정일자별 자가측정값 평균(자가측정 횟수별 합산), 검사결과 합산·추가배출량, 굴뚝 자동측정기(TMS) 자동측정자료, 측정 결과 없는 시설의 배출계수 산정, 공동방지시설 사업장별 배분, 다른 법률 처리비용의 실제 부담액 한도, 지방세징수법 제31조의 월 단위 중가산금은 반영하지 않습니다.</li>
+  </ul>
+  <div class="note warn"><strong>이 계산기는 참고값입니다.</strong> 실제 기본부과금은 관할 시·도지사(또는 유역환경청·지방환경청)가 부과·징수하며, 납부통지서와 확정배출량 명세서(시행규칙 별지 제14호서식)가 우선합니다. 사업장의 지역 구분·배출농도·배출허용기준·확정배출량·면제·감면 입력값을 다시 확인하세요.</div>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>대기 기본배출부과금은 언제 부과되나요?</summary><div class="a"><p>「대기환경보전법」 제35조제2항제1호: 대기오염물질을 배출하는 사업자가 <strong>배출허용기준 이하</strong>로 배출하는 대기오염물질의 <strong>배출량 및 배출농도 등</strong>에 따라 <strong>기본부과금</strong>을 부과합니다. 부과 대상은 <strong>황산화물·먼지·질소산화물</strong>입니다(시행령 제23조①). 배출허용기준을 초과하면 기본부과금 대신 <strong>초과부과금</strong>이 별도로 부과됩니다(법 제35조②2호).</p></div></details><details><summary>계산 공식이 어떻게 되나요?</summary><div class="a"><p>시행령 제28조①: <strong>기준이내배출량(kg) × 오염물질 1kg당 부과금액 × 연도별 부과금산정지수 × 지역별 부과계수 × 농도별 부과계수</strong>. 예: 먼지 1,000kg(배출허용기준 대비 85% → 계수 0.8) · 2026년(2.0604) · Ⅲ지역(1.0) → 1,000 × 770 × 2.0604 × 1.0 × 0.8 = 1,269,206.4원 → 10원 미만 절사 <strong>1,269,200원</strong>입니다. 질소산화물 500kg(55% → 계수 0.35)을 더하면 1,182.5×500… 대신 500 × 2,130 × 1.1825 × 0.35 = 440,776.875원이 더해져 합계 <strong>1,709,980원</strong>입니다.</p></div></details><details><summary>오염물질마다 산정지수가 다른가요?</summary><div class="a"><p>네. 대기 기본배출부과금 산정지수는 <strong>질소산화물</strong>과 <strong>먼지·황산화물</strong>이 다릅니다(기후에너지환경부고시 제2025-58호 ③). 2026년은 질소산화물 <strong>1.1825</strong>, 먼지·황산화물 <strong>2.0604</strong>이고, 2025년은 1.1645·2.0290, 2024년은 1.1409·1.9879입니다. 그래서 여러 오염물질을 함께 내는 사업장은 오염물질별로 따로 계산해 더해야 합니다(이 계산기가 그렇게 계산합니다).</p></div></details><details><summary>1kg당 부과금액은 얼마인가요?</summary><div class="a"><p>시행령 별표 4(제28조②·제24조② 준용): <strong>황산화물 500원/kg</strong>, <strong>먼지 770원/kg</strong>, <strong>질소산화물 2,130원/kg</strong>입니다. 질소산화물은 2020년 1월 1일부터 기본부과금 대상에 추가되었고 2020년 1,490원·2021년 1,810원 특례를 거쳐 2022년부터 2,130원이 적용됩니다.</p></div></details><details><summary>지역별 부과계수는 어떻게 구분하나요?</summary><div class="a"><p>시행령 별표 7: <strong>Ⅰ지역 1.5</strong>, <strong>Ⅱ지역 0.5</strong>, <strong>Ⅲ지역 1.0</strong>입니다. Ⅰ지역은 주거지역·상업지역·취락지구·택지개발지구, Ⅱ지역은 공업지역·개발진흥지구(관광·휴양 제외)·수산자원보호구역·국가·일반·도시첨단산업단지·전원개발사업구역, Ⅲ지역은 녹지·관리·농림·자연환경보전지역과 관광·휴양개발진흥지구입니다(별표 4 비고 2~4). 기본 예시(Ⅲ지역 1.0)가 1,709,980원, Ⅰ지역이면 2,564,970원, Ⅱ지역이면 854,990원입니다.</p></div></details><details><summary>농도별 부과계수는 어떻게 정해지나요?</summary><div class="a"><p>시행령 별표 8 제2호: 측정 결과가 있는 시설은 <strong>배출허용기준의 백분율 = 배출농도 ÷ 배출허용기준농도 × 100</strong>으로 8구간을 적용합니다. 30% 미만 0 · 30~40% 0.15 · 40~50% 0.25 · 50~60% 0.35 · 60~70% 0.5 · 70~80% 0.65 · 80~90% 0.8 · 90~100% 0.95입니다. 예: 먼지 배출허용기준 30㎎/S㎥에 25㎎/S㎥이면 83.33% → 계수 0.8 → 먼지 1,000kg이면 1,269,200원입니다. 30% 미만이면 계수가 0이어서 기본부과금이 0원입니다.</p></div></details><details><summary>자가측정을 하지 않으면(측정 결과가 없으면) 어떻게 되나요?</summary><div class="a"><p>시행령 별표 8 제1호: 측정 결과가 없는 시설은 <strong>연료를 연소하여 황산화물을 배출하는 시설</strong>은 황함유량 0.5% 이하 0.2 · 0.5% 초과 1.0% 이하 0.4 · 1.0% 초과 1.0을, <strong>그 밖의 황산화물·먼지·질소산화물</strong>은 <strong>0.15</strong>를 적용합니다. 다만 법 제23조제4항에 따라 제출하는 서류로 배출농도를 추정할 수 있으면 측정 결과가 있는 시설의 8구간 계수를 적용할 수 있습니다(제1호 나목 단서). 황산화물 1,000kg이면 황함유량 0.5% 이하일 때 206,040원, 그 밖의 시설이면 154,530원입니다.</p></div></details><details><summary>확정배출량은 어떻게 계산하나요?</summary><div class="a"><p>시행령 제29조②·별표 9 제2호: 확정배출량 = <strong>일일평균배출량 × 부과기간의 조업일수</strong>, 일일평균배출량 = <strong>일일배출량 합계 ÷ 자가측정횟수</strong>입니다. 일일유량 = 측정유량(㎥/h) × 일일조업시간(측정 전 최근 조업 30일 평균)이고, 먼지는 농도(㎎/S㎥) × 일일유량 × 10⁻⁶, 황산화물은 × 64 ÷ 22.4, 질소산화물은 × 46 ÷ 22.4를 곱합니다(별표 5). 예: 먼지 25㎎/S㎥ · 100,000S㎥/일 · 180일 → 2.5kg/일 × 180일 = 450kg → 83.33%(0.8) → <strong>571,140원</strong>입니다.</p></div></details><details><summary>황산화물·질소산화물 농도는 어떤 단위로 넣나요?</summary><div class="a"><p>별표 5 비고 3: <strong>먼지</strong>의 배출농도 단위는 표준상태(0℃, 1기압)의 <strong>㎎/S㎥</strong>, <strong>그 밖의 오염물질(황산화물·질소산화물)</strong>은 <strong>ppm</strong>입니다. ppm을 ㎎/S㎥로 바꾸려면 황산화물은 64÷22.4(약 2.857), 질소산화물은 46÷22.4(약 2.054)를 곱합니다. 확정배출량 도우미 탭에서도 오염물질을 바꾸면 단위가 자동으로 바뀝니다.</p></div></details><details><summary>LNG·LPG를 쓰면 배출부과금이 0원인가요?</summary><div class="a"><p>아니요. 시행령 제32조②: 액화천연가스(LNG)나 액화석유가스(LPG)를 연료로 사용하는 배출시설의 <strong>먼지와 황산화물</strong> 기본부과금만 부과하지 않습니다. <strong>질소산화물 기본부과금은 계속 부과</strong>되며(기본 예시에서 440,770원), 배출허용기준을 초과하면 초과부과금은 면제되지 않습니다.</p></div></details><details><summary>저황 연료나 최적방지시설을 쓰면 어떤 면제를 받나요?</summary><div class="a"><p>시행령 제32조①: 발전시설은 황함유량 0.3% 이하 액체·고체연료, 발전시설 외는 황함유량 0.5% 이하 액체연료 또는 0.45% 미만 고체연료, 부생가스는 황함유량 0.05% 이하이고 배출허용기준을 준수할 수 있는 시설이면 <strong>황산화물 기본부과금이 면제</strong>됩니다. 법 제35조의2①2호·시행령 제32조③의 <strong>최적방지시설</strong>을 설치하면 <strong>기본부과금 전체가 면제</strong>됩니다. 면제·경감 대상 명세서(시행규칙 별지 제15호서식)를 증명서류와 함께 제출해야 합니다(시행규칙 제47조).</p></div></details><details><summary>4종·5종 사업장은 정말 면제되나요?</summary><div class="a"><p>네. 시행령 제32조⑤1호·시행규칙 제47조③1호: 측정기기 부착사업장 중 중소기업의 배출시설 및 별표 1의3의 <strong>4종(연간 2~10톤)·5종(2톤 미만)</strong> 사업장 배출시설로서 <strong>배출허용기준을 준수하는 시설</strong>은 기본부과금이 면제됩니다. 배출허용기준을 초과하면 면제되지 않습니다.</p></div></details><details><summary>자발적 협약이나 다른 법률 처리비용 감면은 얼마인가요?</summary><div class="a"><p>시행규칙 제47조③2호: 자발적 협약을 체결한 사업장은 기본부과금에 <strong>협약 이행에 따른 대기오염물질별 감축률</strong>을 곱한 금액을 경감합니다. 법 제35조의2②2호: 다른 법률에 따라 대기오염물질 처리비용을 부담하는 사업자는 <strong>그 부담한 처리비용의 금액 이내</strong>로 감면합니다. 이 계산기는 입력한 감면율을 일괄 적용하며, 기본 예시에서 감축률 30%면 1,196,980원입니다.</p></div></details><details><summary>10원 미만 절사와 3천원 미만 징수 면제는 어떻게 적용되나요?</summary><div class="a"><p>배출부과금 사무처리규정 제8조①은 <strong>10원 미만 단수는 계산하지 않고</strong>, ②는 고지할 부과금·가산금·체납처분비의 합계액이 <strong>3천원 미만이면 전액 계산하지 않습니다</strong>. 대기환경보전법 제35조의2③도 배출부과금으로 징수할 금액이 3천원 미만이면 징수하지 않도록 정합니다(2025. 11. 11. 신설). 예: 먼지 1kg이면 1,269.206원 → 절사 1,260원 &lt; 3,000원 → 0원(면제), 3kg이면 3,800원입니다.</p></div></details><details><summary>납부기한을 넘기면 가산금은 얼마인가요?</summary><div class="a"><p>배출부과금 사무처리규정 제12조①은 납부기한 경과 시 체납된 부과금의 <strong>100분의 3</strong>, 제13조①은 납기경과 후 1일당 <strong>10만분의 22</strong>(0.022%)의 중가산금을 정합니다. 체납 부과금이 100만원 미만이면 중가산금을 징수하지 않고(②), 중가산금 기간은 60개월을 넘지 못합니다. 법 제35조⑥은 지방세징수법 제30조·제31조(가산금 3%, 중가산금 1개월 0.75%, 30만원 미만 제외)를 준용합니다. 기본 예시 1,709,980원이 30일 늦으면 가산금 51,290원 + 중가산금 11,280원 = <strong>1,772,550원</strong>입니다.</p></div></details><details><summary>확정배출량 명세서 제출과 납부통지는 언제인가요?</summary><div class="a"><p>부과기간 완료일부터 <strong>30일 이내</strong> 확정배출량 명세서(시행규칙 별지 제14호서식)를 제출하고(시행령 제29조①), 관할은 자료제출기간 종료일부터 <strong>60일 이내</strong> 납부통지를 하며(제33조①), 납부기간은 납부통지서 발급일부터 <strong>30일</strong>입니다(②). 납부통지서를 받은 날부터 60일 이내 조정을 신청할 수 있고 30일 이내 처리 결과를 통지합니다(제35조).</p></div></details><details><summary>배출허용기준을 초과하면 어떻게 되나요?</summary><div class="a"><p>기본부과금이 아니라 <strong>초과배출부과금</strong>이 부과됩니다(법 제35조②2호). 오염물질 1kg당 부과금액 × 기준초과배출량 × 배출허용기준 초과율별 부과계수(20% 미만 1.2 ~ 400% 이상 5.4) × 지역별 부과계수(Ⅰ 2 · Ⅱ 1 · Ⅲ 1.5) × 연도별 부과금산정지수(2026년 6.8876) × 위반횟수별 부과계수(1.05배 누진)로 산정합니다(시행령 제24조·제26조·별표 4). 개선계획서를 제출하고 개선하는 경우에는 초과율별·위반횟수별 부과계수를 곱하지 않습니다. 이 계산기는 기본부과금만 산정합니다.</p></div></details><details><summary>측정기기(TMS)를 부착한 사업장은 어떻게 다른가요?</summary><div class="a"><p>굴뚝 자동측정기기의 측정 결과에 따라 확정배출량을 산정하는 경우에는 별표 9의 자가측정 기준을 따르지 않습니다(시행령 제29조② 단서). 개선계획서를 제출한 사업자의 개선기간 중 확정배출량은 개선기간 전에 굴뚝 자동측정기기가 정상 가동된 3개월 동안의 30분 평균치를 산술평균한 값을 적용합니다(제29조③). 이 계산기는 입력한 평균농도·유량·조업일수 기준의 참고값입니다.</p></div></details><details><summary>계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?</summary><div class="a"><p>실제 기본부과금은 관할 시·도지사(또는 유역환경청·지방환경청)가 부과하며, <strong>납부통지서</strong>와 확정배출량 명세서가 우선합니다. 지역 구분·배출농도·배출허용기준·확정배출량·면제·감면 입력값을 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="water-emission-charge.html">수질 기본배출부과금 계산기</a></li><li><a href="ecosystem-conservation-fee.html">생태계보전부담금 계산기</a></li><li><a href="grassland-replacement-fee.html">대체초지조성비 계산기</a></li><li><a href="replot-settlement.html">환지 청산금 계산기</a></li><li><a href="river-occupancy-fee.html">하천점용료 계산기</a></li><li><a href="public-waters-fee.html">공유수면 점용·사용료 계산기</a></li><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li><li><a href="acquisition-tax.html">주택 취득세 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030446737" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 제35조(배출부과금의 부과·징수) (시행 2026. 12. 10., 법률 제21778호)</a> — 제35조① 부과권자(기후에너지환경부장관·시·도지사), ② 기본부과금(1호)·초과부과금(2호), ③ 고려사항(자가측정 여부), ④ 산정기준 위임·10배 가중, ⑤ 가산금, ⑥ 지방세징수법 제30조·제31조 준용, ⑦ 환경개선특별회계, ⑧ 징수비용, ⑨ 체납처분</li><li><a href="https://govbrief.kr/scan/001773/35%EC%9D%982/" rel="nofollow noopener" target="_blank">govbrief — 대기환경보전법 제35조의2(배출부과금의 감면 등) 현행 원문</a> — ① 기본부과금 부과 제외(1호 연료, 2호 최적방지시설, 3호 군사시설), ② 감면(1호 배출시설, 2호 다른 법률 처리비용 — 부담액 이내), ③ 3천원 미만 징수하지 않음(2025. 11. 11. 신설)</li><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%8C%80%EA%B8%B0%ED%99%98%EA%B2%BD%EB%B3%B4%EC%A0%84%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 시행령 (시행 2026. 12. 22., 대통령령 제36958호, 2026. 12. 22., 일부개정)</a> — 제23조 부과대상(기본: 황산화물·먼지·질소산화물), 제24조 초과부과금 산정, 제26조 산정지수·위반횟수별 부과계수, 제27조·별표 6 반기별 부과, 제28조 기본부과금 산정식, 제29조 확정배출량·자료 제출(30일), 제30조 기준이내배출량 조정(120%), 제32조 부과면제·감면, 제33조 납부통지(60일·30일), 제34조~제36조 조정·조정신청·징수유예</li><li><a href="https://govbrief.kr/scan/003302/28/" rel="nofollow noopener" target="_blank">govbrief — 대기환경보전법 시행령 제28조(기본부과금 산정의 방법과 기준) 현행 원문</a> — ① 기준이내배출량 × 1kg당 부과금액 × 연도별 부과금산정지수 × 지역별 부과계수 × 농도별 부과계수, ② 별표 4·7·8 준용, ③ 산정지수 = 전년도 지수 × 가격변동계수</li><li><a href="https://govbrief.kr/scan/003302/29/" rel="nofollow noopener" target="_blank">govbrief — 대기환경보전법 시행령 제29조(기본부과금의 오염물질배출량 산정 등) 현행 원문</a> — ① 확정배출량 자료 부과기간 완료일부터 30일 이내, ② 별표 9 산정(굴뚝 자동측정기 결과 제외), ③ 개선기간 중 확정배출량, ④ 증명 서류</li><li><a href="https://govbrief.kr/scan/003302/32/" rel="nofollow noopener" target="_blank">govbrief — 대기환경보전법 시행령 제32조(부과금의 부과면제 등) 현행 원문</a> — ① 저황 연료(발전 0.3% 이하·발전 외 액체 0.5% 이하·고체 0.45% 미만·부생가스 0.05% 이하) 황산화물 면제, ② LNG·LPG 먼지·황산화물 면제, ③ 최적방지시설, ④ 군사시설, ⑤ 4·5종·중소기업 면제·자발적 협약 감축률 경감</li><li><a href="https://govbrief.kr/scan/003302/33/" rel="nofollow noopener" target="_blank">govbrief — 대기환경보전법 시행령 제33조(부과금의 납부통지)·제34조·제36조 현행 원문</a> — 제33조① 기본부과금은 확정배출량 자료제출기간 종료일부터 60일 이내 납부통지, ② 납부기간은 통지서 발급일부터 30일 · 제36조 기본부과금 징수유예 다음 부과기간 개시일 전일까지·4회 이내</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=171316831" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 시행령 [별표 4] 초과부과금 산정기준 (개정 2018. 12. 31.)</a> — 오염물질 1kg당 부과금액 — 황산화물 500·먼지 770·질소산화물 2,130·암모니아 1,400·황화수소 6,000·이황화탄소 1,600, 배출허용기준 초과율별 부과계수 1.2~5.4, 지역별 부과계수 Ⅰ2·Ⅱ1·Ⅲ1.5, 비고 1~4 초과율·지역 구분</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=142672223&gubun=" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 시행령 [별표 7] 기본부과금의 지역별 부과계수</a> — Ⅰ지역 1.5 · Ⅱ지역 0.5 · Ⅲ지역 1.0, 비고는 별표 4 비고 2~4 준용</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=168244491" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 시행령 [별표 8] 기본부과금의 농도별 부과계수 (개정 2020. 3. 31.)</a> — 1. 측정 결과 없는 시설: 황산화물 연료 연소 황함유량 0.5% 이하 0.2·1.0% 이하 0.4·1.0% 초과 1.0, 그 밖의 시설 0.15(법 제23조제4항 서류로 농도 추정 시 제2호 적용 가능). 2. 측정 결과 있는 시설: 질소산화물(2022. 1. 1. 이후)과 그 밖의 물질 모두 8구간 0·0.15·0.25·0.35·0.5·0.65·0.8·0.95, 비고 백분율 = 배출농도 ÷ 배출허용기준농도 × 100</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=171316871" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 시행령 [별표 9] 확정배출량 산정방법 (개정 2025. 10. 1.)</a> — 1. 측정 결과 없는 경우 배출계수 × 연료사용량·원료투입량·제품생산량. 2. 측정 결과 있는 경우 일일평균배출량 = 일일배출량 합계 ÷ 자가측정횟수(검사 반영 시 (일일평균 + 검사 배출량) ÷ (1 + 검사횟수)), 확정배출량 = 일일평균배출량 × 조업일수, 검사 초과 시 추가배출량</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=168244467" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 시행령 [별표 5] 일일 기준초과배출량 및 일일유량의 산정방법</a> — 일일유량 = 측정유량 × 일일조업시간(측정 전 최근 조업 30일 평균), 먼지 ㎎/S㎥·그 밖의 오염물질 ppm, 황산화물 ×10⁻⁶×64÷22.4·질소산화물 ×10⁻⁶×46÷22.4·먼지 ×10⁻⁶</li><li><a href="https://govbrief.kr/scan/003302/27/" rel="nofollow noopener" target="_blank">govbrief — 대기환경보전법 시행령 제27조(부과기준일·부과기간) 및 별표 6 현행 원문</a> — 기본부과금 매 반기별 부과 — 상반기 6월 30일·1.1.~6.30., 하반기 12월 31일·7.1.~12.31., 비고 최초 가동일부터</li><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260918&lsiSeq=289253" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 시행규칙 (시행 2026. 9. 18., 기후에너지환경부령 제56호)</a> — 제45조 기본부과금 산정을 위한 자료 제출(별지 제14호서식 확정배출량 명세서·첨부서류), 제46조 대기오염물질 배출계수(별표 10), 제47조 배출부과금 부과면제절차 등(별지 제15호서식·③ 면제·감축률 경감)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110202&flSeq=161729521&gubun=" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 시행규칙 [별지 제14호서식] 확정배출량 명세서 (개정 2025. 10. 1.)</a> — 작성요령 14~19 — 일일유량 = 측정유량 × 최근 조업 30일 평균 일일조업시간, 일일배출량 = 측정농도 × 일일유량 × 10⁻⁶ × 64÷22.4(황산화물) · × 10⁻⁶(먼지) · × 10⁻⁶ × 46÷22.4(질소산화물), 일일평균배출량 = 합계 ÷ 자가측정횟수, 확정배출량 = 일일평균배출량 × 조업일수</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=171141003" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 시행규칙 [별지 제15호서식] 배출부과금 면제·경감 대상 명세서 (개정 2020. 4. 3.)</a> — 연료 사용·최적방지시설 설치·사업장 명세서, 첨부서류(연료구매계약서 사본, 시설·시설용량 설명서, 연료사용량 서류, 자발적 협약서·이행계획서·감축실적서), 처리기간 10일</li><li><a href="https://k-onegov.kr/doc/470b464d-1f9d-408e-8a7f-0f72e925e456" rel="nofollow noopener" target="_blank">OneGov — 2025년도 가격변동지수 및 2026년도 부과금(과징금) 산정지수 (기후에너지환경부고시 제2025-58호, 2025. 12. 12., 시행 2026. 1. 1.)</a> — ① 2025년도 대기배출부과금 가격변동지수 1.0155 ③ 2026년도 대기 기본배출부과금 부과금산정지수 — 질소산화물 1.1825, 먼지·황산화물 2.0604 ④ 대기 초과배출부과금 산정지수 6.8876</li><li><a href="https://dongbu.jeonnam.go.kr/D0303/boardView.do?menuId=east1070000000&seq=1930382" rel="nofollow noopener" target="_blank">전남광주통합특별시 동부지역본부 — 2026년 하반기(2026년 상반기분) 대기배출부과금 확정배출량 산정자료 서식 안내</a> — 오염물질 1kg당 부과금액(황산화물 500·먼지 770·질소산화물 2,130원/kg), 2026년 대기 기본 산정지수 질소산화물 1.1825·먼지·황산화물 2.0604(고시 제2025-58호) — 교차 확인</li><li><a href="https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/2024%EB%85%84%EB%8F%84%20%EA%B0%80%EA%B2%A9%EB%B3%80%EB%8F%99%EC%A7%80%EC%88%98%20%EB%B0%8F%202025%EB%85%84%EB%8F%84%20%EB%B6%80%EA%B3%BC%EA%B8%88(%EA%B3%BC%EC%A7%95%EA%B8%88)%EC%82%B0%EC%A0%95%EC%A7%80%EC%88%98/(2024-280,20241227)" rel="nofollow noopener" target="_blank">국가법령정보센터 — 2024년도 가격변동지수 및 2025년도 부과금(과징금)산정지수 (환경부고시 제2024-280호, 2024. 12. 27., 시행 2025. 1. 1.)</a> — 2024년도 가격변동지수 1.0207, 2025년도 대기 기본배출부과금 산정지수 — 질소산화물 1.1645, 먼지·황산화물 2.0290(전남 동부 안내로 교차 확인)</li><li><a href="https://www.ulex.co.kr/%EB%B2%95%EB%A5%A0/2100000234566-26053-2023%EB%85%84" rel="nofollow noopener" target="_blank">U-LEX 법률우주 — 2023년도 가격변동지수 및 2024년도 부과금(과징금)산정지수 (환경부고시 제2024-4호, 2024. 1. 3.)</a> — ③ 2024년도 대기 기본배출부과금 산정지수 — 질소산화물 1.1409, 먼지·황산화물 1.9879 · 2023년도 가격변동지수 1.0319</li><li><a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268194" rel="nofollow noopener" target="_blank">국가법령정보센터 — 배출부과금 사무처리규정 (시행 2025. 11. 11., 기후에너지환경부훈령 제4호)</a> — 제1조 목적(물환경보전법 제41조·대기환경보전법 제35조 배출부과금), 제8조① 10원 미만 미계산·② 3천원 미만 전액 미계산, 제12조 가산금 3%·국가·지자체 면제, 제13조 중가산금 1일 10만분의 22·100만원 미만 미징수·60개월 상한, 제14조 독촉</li><li><a href="https://govbrief.kr/scan/2100000268194/8/" rel="nofollow noopener" target="_blank">govbrief — 배출부과금 사무처리규정 제8조(부과금액의 단수계산 및 최저한) 현행 원문</a> — ① 부과금 또는 가산금을 부과할 때 10원 미만의 단수는 계산하지 아니한다 ② 고지할 부과금·가산금·체납처분비 합계액이 3천원 미만이면 전액 계산하지 아니한다</li><li><a href="https://www.law.go.kr/lsInfoP.do?efYd=20250101&lsiSeq=268021" rel="nofollow noopener" target="_blank">국가법령정보센터 — 지방세징수법 제30조(가산금)·제31조(중가산금)</a> — 대기환경보전법 제35조⑥이 준용 — 제30조 체납 지방세의 100분의 3(국가·지방자치단체 제외), 제31조 1개월마다 1만분의 75(60개월 한도, 납세고지서별 세액 30만원 미만 제외)</li><li><a href="https://www.gwangju.go.kr/envi/contentsView.do?pageId=envi170" rel="nofollow noopener" target="_blank">광주광역시 환경 — 대기배출부과금제도 안내</a> — 기본부과금 산정방법(배출허용기준 이하 배출량 × 1kg당 부과금액 × 연도별 산정지수 × 지역별 부과계수 × 농도별 부과계수), 1kg당 부과금액, 지역별 부과계수, 농도별 부과계수 — 교차 확인</li></ul><p class="updated">기준 확인일 2026-12-26. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-25
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/air-emission-charge.js?v=20261226a"></script>
+<script>
+(function () {
+  var F = 'f-ae';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function decv(n, digits) {
+    n = Number(n) || 0;
+    var p = Math.pow(10, digits);
+    var r = Math.round(n * p) / p;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r));
+    var neg = r < 0;
+    var s = Math.abs(r).toFixed(digits).replace(/0+$/, '').replace(/\.$/, '');
+    var pp = s.split('.');
+    return (neg ? '-' : '') + App.comma(parseInt(pp[0], 10)) + (pp[1] ? '.' + pp[1] : '');
+  }
+  function fmtWon(x) { return decv(Number(x) || 0, 2) + '원'; }
+  function numv(n) { return decv(n, 4); }
+  function numv2(n) { return decv(n, 2); }
+  function pctv(x) { return numv2(x) + '%'; }
+  function coefv(x) { return String(Math.round((Number(x) || 0) * 1000) / 1000); }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleGroups() {
+    var m = App.val(F, 'mode') || 'direct';
+    el('grp-direct').style.display = (m === 'direct') ? '' : 'none';
+    el('grp-helper').style.display = (m === 'helper') ? '' : 'none';
+    var mm = App.val(F, 'measureMode') || 'measured';
+    var isPct = (mm === 'measured');
+    var isConc = (mm === 'conc');
+    var isNone = (mm === 'none');
+    ['soxpct', 'dustpct', 'noxpct'].forEach(function (k) { el('grp-' + k).style.display = isPct ? '' : 'none'; });
+    ['soxconc', 'soxallow', 'dustconc', 'dustallow', 'noxconc', 'noxallow'].forEach(function (k) { el('grp-' + k).style.display = isConc ? '' : 'none'; });
+    el('grp-soxsulfur').style.display = isNone ? '' : 'none';
+    var yk = App.val(F, 'yearIdx') || '2026';
+    el('grp-customgen').style.display = (yk === 'custom') ? '' : 'none';
+    el('grp-customnox').style.display = (yk === 'custom') ? '' : 'none';
+    var rl = App.val(F, 'relief') || 'none';
+    el('grp-reliefRate').style.display = (rl === 'vac' || rl === 'other_law') ? '' : 'none';
+    var fm = App.val(F, 'hFlowMode') || 'daily';
+    el('grp-hdaily').style.display = (fm === 'daily') ? '' : 'none';
+    el('grp-hhourly').style.display = (fm === 'hourly') ? '' : 'none';
+    el('grp-hhours').style.display = (fm === 'hourly') ? '' : 'none';
+    var hp = App.val(F, 'hPollutant') || 'dust';
+    var hu = (hp === 'dust') ? '㎎/S㎥' : 'ppm';
+    if (el('hConcUnit')) el('hConcUnit').textContent = hu;
+    if (el('hAllowUnit')) el('hAllowUnit').textContent = hu;
+  }
+  function read() {
+    var m = App.val(F, 'mode') || 'direct';
+    return {
+      mode: m,
+      soxKg: App.nval(F, 'soxKg'), dustKg: App.nval(F, 'dustKg'), noxKg: App.nval(F, 'noxKg'),
+      measureMode: App.val(F, 'measureMode') || 'measured',
+      soxPct: App.nval(F, 'soxPct'), dustPct: App.nval(F, 'dustPct'), noxPct: App.nval(F, 'noxPct'),
+      soxConc: App.nval(F, 'soxConc'), soxAllow: App.nval(F, 'soxAllow'),
+      dustConc: App.nval(F, 'dustConc'), dustAllow: App.nval(F, 'dustAllow'),
+      noxConc: App.nval(F, 'noxConc'), noxAllow: App.nval(F, 'noxAllow'),
+      soxSulfur: App.val(F, 'soxSulfur') || 'le05',
+      yearIdx: App.val(F, 'yearIdx') || '2026',
+      customIndexGeneral: App.nval(F, 'customIndexGeneral'), customIndexNox: App.nval(F, 'customIndexNox'),
+      region: App.val(F, 'region') || 'III', relief: App.val(F, 'relief') || 'none', reliefRate: App.nval(F, 'reliefRate'),
+      overdueDays: App.nval(F, 'overdueDays'),
+      hPollutant: App.val(F, 'hPollutant') || 'dust', hFlowMode: App.val(F, 'hFlowMode') || 'daily',
+      hDailyFlow: App.nval(F, 'hDailyFlow'), hHourFlow: App.nval(F, 'hHourFlow'), hHours: App.nval(F, 'hHours'),
+      hConc: App.nval(F, 'hConc'), hAllow: App.nval(F, 'hAllow'), hDays: App.nval(F, 'hDays')
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + esc(c.badge) + '</strong></td></tr>';
+    });
+    return table(r.tableNotes.checksCaption, ['기준', '내용', '판정'], rows);
+  }
+  function pollHtml(r) {
+    var rows = r.pollutants.map(function (x) {
+      var coef = x.exempt ? '면제' : coefv(x.concCoef);
+      var pctTxt = x.pctRaw === null ? '측정 없음' : (pctv(x.pct) + ' → ' + (x.bracketLabel || ''));
+      return '<tr><td>' + esc(x.short) + '</td><td>' + numv(x.kg) + 'kg</td><td>' + App.comma(x.unit) + '원/kg</td>' +
+        '<td>' + x.index + '</td><td>' + coefv(r.regionCoef) + '</td><td>' + coef + '</td><td>' + esc(pctTxt) + '</td>' +
+        '<td>' + fmtWon(x.gross) + '</td><td>' + fmtWon(x.amount) + '</td></tr>';
+    });
+    rows.push('<tr class="hi"><td>합계</td><td>' + numv(r.totalKg) + 'kg</td><td>—</td><td>—</td><td>' + coefv(r.regionCoef) + '</td><td>—</td><td>—</td><td>' + fmtWon(r.baseRaw) + '</td><td><strong>' + fmtWon(r.totalRaw) + '</strong></td></tr>');
+    return table(r.tableNotes.pollCaption, ['오염물질', '기준이내 배출량', '1kg당 부과금액', '산정지수', '지역별', '농도별', '백분율 → 구간', '산정 전 금액', '반영 금액'], rows);
+  }
+  function regionHtml(r) {
+    var rows = r.regionTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + x.coef.toFixed(1) + '</td><td>' + esc(x.note) + '</td><td>' + won(x.charge) + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.regionCaption, ['지역 구분', '부과계수', '근거', '기본배출부과금', '현재'], rows);
+  }
+  function sensHtml(r) {
+    var rows = r.sensTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + coefv(x.coef) + '</td><td>' + won(x.charge) + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.sensCaption, ['배출허용기준 대비 백분율 구간', '농도별 부과계수', '기본배출부과금', '현재'], rows);
+  }
+  function yearHtml(r) {
+    var rows = r.yearTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + x.year + '년' + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + x.general.toFixed(4) + '</td><td>' + x.nox.toFixed(4) + '</td><td>' + esc(x.notice) + '</td><td>' + won(x.charge) + '</td>' +
+        '<td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.yearCaption, ['연도', '먼지·황산화물 지수', '질소산화물 지수', '고시', '기본배출부과금', '현재'], rows);
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '기본배출부과금 (납기 내)';
+    el('res-main').textContent = '0';
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-poll').innerHTML = '';
+    el('tbl-region').innerHTML = '';
+    el('tbl-sens').innerHTML = '';
+    el('tbl-year').innerHTML = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '대기 기본배출부과금 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcAirEmissionCharge.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    var verdict = el('verdict');
+    var rows = [];
+
+    if (r.mode === 'helper' && r.helper) {
+      rows.push({ k: '일일유량', v: (r.helper.flowMode === 'hourly' ? numv(r.helper.hourFlow) + '㎥/h × ' + numv(r.helper.hours) + 'h = ' : '직접 입력 ') + numv(r.helper.dailyFlow) + ' S㎥/일' });
+      rows.push({ k: '일일평균배출량', v: numv(r.helper.conc) + r.helper.concUnit + ' × ' + numv(r.helper.dailyFlow) + 'S㎥/일 × 10⁻⁶' + (r.helper.mol ? ' × ' + r.helper.mol + ' ÷ 22.4' : '') + ' = ' + numv(r.helper.dailyEmission) + 'kg/일' });
+      rows.push({ k: '확정배출량', v: numv(r.helper.days) + '일 × ' + numv(r.helper.dailyEmission) + 'kg/일 = ' + numv(r.totalKg) + 'kg', cls: 'sum' });
+      rows.push({ k: '오염물질 · 1kg당 부과금액', v: r.helper.pollutantLabel + ' · ' + App.comma(r.helper.pollutantUnit) + '원/kg' });
+      rows.push({ k: '배출허용기준 대비 백분율', v: pctv(r.pollutants[0].pctRaw) + ' — ' + r.pollutants[0].bracketLabel + ' → ' + coefv(r.pollutants[0].concCoef) });
+    } else {
+      r.pollutants.forEach(function (x) {
+        rows.push({ k: x.label + ' 기준 이내 배출량', v: numv(x.kg) + 'kg × ' + App.comma(x.unit) + '원/kg = ' + App.comma(Math.round(x.kg * x.unit)) + '원' });
+      });
+      rows.push({ k: '기준 이내 배출량 합계', v: numv(r.totalKg) + 'kg' });
+      if (r.measureMode === 'none') {
+        r.pollutants.forEach(function (x) {
+          rows.push({ k: x.short + ' 농도별 부과계수 (측정 없음)', v: coefv(x.concCoef) + ' — ' + x.noneLabel });
+        });
+      } else {
+        r.pollutants.forEach(function (x) {
+          rows.push({ k: x.short + ' 배출허용기준 대비 백분율', v: pctv(x.pctRaw) + ' — ' + (x.bracketLabel || '') + ' → ' + coefv(x.concCoef) + (x.pctRaw > 100 ? ' (초과배출부과금 대상)' : '') });
+        });
+      }
+    }
+    rows.push({ k: '연도별 부과금산정지수', v: (r.year ? r.year + '년 ' : '') + '먼지·황산화물 ' + r.indexGeneral + ' · 질소산화물 ' + r.indexNox + ' — ' + r.indexNotice });
+    rows.push({ k: '지역별 부과계수', v: r.regionShort + ' → ' + coefv(r.regionCoef) });
+    if (r.reliefType !== 'none') {
+      rows.push({ k: '면제·감면 — ' + r.reliefLabel, v: r.reliefType === 'exempt' ? '면제 — ' + fmtWon(r.reliefAmount) + ' 제외 → ' + fmtWon(r.totalRaw) : Math.round(r.reliefRate * 100) + '% 감면 — ' + fmtWon(r.reliefAmount) + ' 경감 → ' + fmtWon(r.totalRaw) });
+    } else {
+      rows.push({ k: '면제·감면 (대기환경보전법 제35조의2)', v: '해당 없음' });
+    }
+    if (!r.zeroCoef && r.totalRaw > 0) {
+      var grossNonexempt = 0; r.pollutants.forEach(function (x) { if (!x.exempt) grossNonexempt += x.gross; });
+      rows.push({ k: '산식', v: r.pollutants.filter(function (x) { return !x.exempt; }).map(function (x) { return x.short + ' ' + numv(x.kg) + 'kg × ' + App.comma(x.unit) + '원/kg × ' + x.index + ' × ' + coefv(r.regionCoef) + ' × ' + coefv(x.concCoef); }).join(' + ') + ' = ' + fmtWon(grossNonexempt) });
+    }
+    rows.push({ k: '10원 미만 절사', v: r.totalRaw > 0 ? fmtWon(r.totalRaw) + ' → ' + App.comma(r.chargeBeforeSmallExempt) + '원' : '0원' });
+    if (r.smallExempt) {
+      rows.push({ k: '3천원 미만 징수 면제', v: '해당 — ' + App.comma(r.chargeBeforeSmallExempt) + '원 < 3,000원 → 전액 면제 (법 제35조의2③ · 사무처리규정 제8조②)' });
+    }
+    rows.push({ k: '기본배출부과금 (납기 내)', v: won(r.charge), cls: 'sum plus' });
+    if (r.overdueDays > 0) {
+      rows.push({ k: '가산금 (3%) — 경과 ' + r.overdueDays + '일', v: won(r.surcharge) });
+      rows.push({ k: '중가산금 (1일 10만분의 22)', v: r.middleApplied ? won(r.middle) : '미징수 — 체납 부과금 100만원 미만 (제13조②)' });
+      rows.push({ k: '납기 후 합계', v: won(r.dueTotal), cls: 'sum' });
+    } else {
+      rows.push({ k: '가산금·중가산금', v: '납기 내 납부 — 해당 없음 (납부기한 경과 일수 0일)' });
+    }
+    rows.push({ k: '부과기간', v: '반기별 — 상반기 1. 1.~6. 30.(기준일 6. 30.) · 하반기 7. 1.~12. 31.(기준일 12. 31.) · 확정배출량 자료 제출 30일 · 납부통지 60일 · 납부기간 30일' });
+
+    if (r.overAllow) {
+      verdict.textContent = '배출허용기준 초과 — 초과배출부과금 대상 (참고 금액)';
+      verdict.className = 'verdict no';
+    } else if (r.allExempt) {
+      verdict.textContent = '기본배출부과금 면제 — 0원';
+      verdict.className = 'verdict ok';
+    } else if (r.zeroCoef) {
+      verdict.textContent = '농도별 부과계수 0 — 기본배출부과금 0원';
+      verdict.className = 'verdict ok';
+    } else if (r.smallExempt) {
+      verdict.textContent = '3천원 미만 — 징수 면제';
+      verdict.className = 'verdict ok';
+    } else {
+      verdict.textContent = r.overdueDays > 0 ? '기본배출부과금 — 납기 후 합계 ' + won(r.dueTotal) : '기본배출부과금 — 납기 내';
+      verdict.className = 'verdict ok';
+    }
+    el('res-label').textContent = '기본배출부과금 (납기 내)';
+    el('res-main').textContent = App.comma(r.charge);
+    el('res-unit').textContent = '원';
+
+    var cap = '';
+    if (r.mode === 'helper' && r.helper) {
+      cap = '확정배출량 ' + numv(r.totalKg) + 'kg (' + r.helper.pollutantLabel + ' ' + numv(r.helper.conc) + r.helper.concUnit + ' · ' + numv(r.helper.dailyFlow) + 'S㎥/일 · ' + numv(r.helper.days) + '일) · 백분율 ' + pctv(r.pollutants[0].pctRaw) + ' → 계수 ' + coefv(r.pollutants[0].concCoef) + ' · ';
+    } else {
+      cap = numv(r.totalKg) + 'kg · ' + (r.measureMode === 'none' ? '측정 없음(별표 8 제1호)' : r.pollutants.map(function (x) { return x.short + ' ' + pctv(x.pctRaw); }).join(' · ')) + ' · ';
+    }
+    cap += '지수 ' + r.indexGeneral + '/' + r.indexNox + ' · ' + r.regionShort + ' ' + coefv(r.regionCoef) +
+      (r.reliefType !== 'none' ? ' · ' + (r.reliefType === 'exempt' ? '면제' : '감면 ' + Math.round(r.reliefRate * 100) + '%') : '') + ' → ' + won(r.charge) +
+      (r.overdueDays > 0 ? ' · 납기 후 합계 ' + won(r.dueTotal) : '');
+    el('res-caption').textContent = cap;
+
+    var lr = '대기 기본배출부과금 — ';
+    if (r.mode === 'helper' && r.helper) {
+      lr += '확정배출량 ' + numv(r.totalKg) + 'kg (' + r.helper.pollutantLabel + ') · ';
+    } else {
+      lr += r.pollutants.map(function (x) { return x.short + ' ' + numv(x.kg) + 'kg'; }).join(' + ') + ' · ';
+    }
+    lr += (r.measureMode === 'none' ? '측정 결과 없음' : r.pollutants.map(function (x) { return x.short + ' ' + pctv(x.pctRaw) + '(' + coefv(x.concCoef) + ')'; }).join(' · ')) +
+      ' · 산정지수 먼지·황산화물 ' + r.indexGeneral + ' / 질소산화물 ' + r.indexNox + ' · ' + r.regionShort + '(' + coefv(r.regionCoef) + ')' +
+      (r.reliefType !== 'none' ? ' · ' + (r.reliefType === 'exempt' ? '면제' : '감면 ' + Math.round(r.reliefRate * 100) + '%') + '(' + r.reliefLabel + ')' : '') +
+      ' → 기본배출부과금 ' + won(r.charge) +
+      (r.overdueDays > 0 ? ' · 가산금 ' + won(r.surcharge) + ' + 중가산금 ' + won(r.middle) + ' = ' + won(r.dueTotal) : '') + ' · 바로계산';
+    window.__lastResult = lr;
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-poll').innerHTML = pollHtml(r);
+    el('tbl-region').innerHTML = regionHtml(r);
+    el('tbl-sens').innerHTML = sensHtml(r);
+    el('tbl-year').innerHTML = yearHtml(r);
+
+    var warnHtml = '';
+    if (r.warnings && r.warnings.length) {
+      warnHtml += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    warnHtml += '<div class="note">이 결과는 「대기환경보전법」(시행 2026. 12. 10., 법률 제21778호) 제35조·제35조의2, ' +
+      '「대기환경보전법 시행령」(시행 2026. 12. 22., 대통령령 제36958호) 제23조·제28조~제33조·별표 4·6·7·8·9, ' +
+      '「대기환경보전법 시행규칙」(시행 2026. 9. 18., 기후에너지환경부령 제56호) 제45조~제47조, ' +
+      '기후에너지환경부고시 제2025-58호(2026년 질소산화물 1.1825 · 먼지·황산화물 2.0604), 환경부고시 제2024-280호·제2024-4호, ' +
+      '「배출부과금 사무처리규정」(시행 2025. 11. 11., 기후에너지환경부훈령 제4호) 제8조·제12조~제14조로 산정한 참고값입니다. ' +
+      '실제 부과액은 관할 시·도지사(또는 유역환경청·지방환경청)의 납부통지서가 우선합니다.</div>';
+    el('reason-box').innerHTML = warnHtml;
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '대기 기본배출부과금 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
