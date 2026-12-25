@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수질 기본배출부과금 계산기 2026 — 기준 이내 배출량·부과계수·가산금 (물환경보전법 시행령 제41조·별표 9~14)</title>
+<meta name="description" content="물환경보전법 시행령 제41조·제44조·제52조와 별표 9~14, 2026년 산정지수 6.8876(기후에너지환경부고시 제2025-58호)으로 수질 기본배출부과금을 계산합니다. 기준 이내 배출량(kg)·유기물질 BOD 250원·TOC 450원·부유물질 250원, 사업장별 부과계수(1종 1.8~4종 1.1·5종 면제), 지역별 부과계수(청정·가 1.5·나·특례 1.0), 방류수수질기준초과율별 부과계수 10구간(1.0~2.8), 확정배출량 산출 도우미(일일평균 배출량−방류기준×유량 × 조업일수), 감면(5종·공공처리시설 유입 면제·기간 20~50%·재이용률 20~90%), 10원 미만 절사, 3천원 미만 면제, 가산금 3%·중가산금(1일 0.022%), 초과배출부과금 정액부과금 참고. 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/water-emission-charge.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="수질 기본배출부과금 계산기 2026 — 기준 이내 배출량·부과계수·가산금 (물환경보전법 시행령 제41조·별표 9~14)">
+<meta property="og:description" content="물환경보전법 시행령 제41조·제44조·제52조와 별표 9~14, 2026년 산정지수 6.8876(기후에너지환경부고시 제2025-58호)으로 수질 기본배출부과금을 계산합니다. 기준 이내 배출량(kg)·유기물질 BOD 250원·TOC 450원·부유물질 250원, 사업장별 부과계수(1종 1.8~4종 1.1·5종 면제), 지역별 부과계수(청정·가 1.5·나·특례 1.0), 방류수수질기준초과율별 부과계수 10구간(1.0~2.8), 확정배출량 산출 도우미(일일평균 배출량−방류기준×유량 × 조업일수), 감면(5종·공공처리시설 유입 면제·기간 20~50%·재이용률 20~90%), 10원 미만 절사, 3천원 미만 면제, 가산금 3%·중가산금(1일 0.022%), 초과배출부과금 정액부과금 참고. 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/water-emission-charge.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="수질 기본배출부과금 계산기 2026 — 기준 이내 배출량·부과계수·가산금 (물환경보전법 시행령 제41조·별표 9~14)">
+<meta name="twitter:description" content="물환경보전법 시행령 제41조·제44조·제52조와 별표 9~14, 2026년 산정지수 6.8876(기후에너지환경부고시 제2025-58호)으로 수질 기본배출부과금을 계산합니다. 기준 이내 배출량(kg)·유기물질 BOD 250원·TOC 450원·부유물질 250원, 사업장별 부과계수(1종 1.8~4종 1.1·5종 면제), 지역별 부과계수(청정·가 1.5·나·특례 1.0), 방류수수질기준초과율별 부과계수 10구간(1.0~2.8), 확정배출량 산출 도우미(일일평균 배출량−방류기준×유량 × 조업일수), 감면(5종·공공처리시설 유입 면제·기간 20~50%·재이용률 20~90%), 10원 미만 절사, 3천원 미만 면제, 가산금 3%·중가산금(1일 0.022%), 초과배출부과금 정액부과금 참고. 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 공유수면 점용·사용료(인공구조물·취수·토석·준설토 배출), 생태계보전부담금(용도지역·생태·자연도 계수·감면·반환), 대체초지조성비(초지전용·경운초지 단가·감면·분할납부·보증서 예치), 환지 청산금·비례율(권리면적·평균부담률·과소토지·감보율), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/water-emission-charge.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/water-emission-charge.html", "name": "수질 기본배출부과금 계산기 2026 — 기준 이내 배출량·부과계수·가산금 (물환경보전법 시행령 제41조·별표 9~14)", "description": "물환경보전법 시행령 제41조·제44조·제52조와 별표 9~14, 2026년 산정지수 6.8876(기후에너지환경부고시 제2025-58호)으로 수질 기본배출부과금을 계산합니다. 기준 이내 배출량(kg)·유기물질 BOD 250원·TOC 450원·부유물질 250원, 사업장별 부과계수(1종 1.8~4종 1.1·5종 면제), 지역별 부과계수(청정·가 1.5·나·특례 1.0), 방류수수질기준초과율별 부과계수 10구간(1.0~2.8), 확정배출량 산출 도우미(일일평균 배출량−방류기준×유량 × 조업일수), 감면(5종·공공처리시설 유입 면제·기간 20~50%·재이용률 20~90%), 10원 미만 절사, 3천원 미만 면제, 가산금 3%·중가산금(1일 0.022%), 초과배출부과금 정액부과금 참고. 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-25"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "수질 기본배출부과금은 언제 부과되나요?", "acceptedAnswer": {"@type": "Answer", "text": "「물환경보전법」 제41조제1항제1호: 배출시설에서 배출되는 폐수 중 수질오염물질이 배출허용기준 이하로 배출되나 방류수 수질기준을 초과하는 경우(가목), 공공폐수처리시설·공공하수처리시설에서 방류수 수질기준을 초과하는 경우(나목)에 부과합니다. 방류수 수질기준 이하로 배출하면 부과하지 않습니다(법 제41조③). 부과 대상 수질오염물질은 유기물질과 부유물질입니다(시행령 제42조)."}}, {"@type": "Question", "name": "계산 공식이 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제41조①: 기준 이내 배출량(kg) × 수질오염물질 1kg당 부과금액 × 연도별 부과금산정지수 × 사업장별 부과계수 × 지역별 부과계수 × 방류수수질기준초과율별 부과계수. 예: 유기물질(BOD/COD) 1,000kg · 2026년(6.8876) · 3종(1.2) · 나 지역(1.0) · 초과율 25%(1.4) → 1,000 × 250 × 6.8876 × 1.2 × 1.0 × 1.4 = 2,892,792원 → 10원 미만 절사 2,892,790원입니다."}}, {"@type": "Question", "name": "기준 이내 배출량과 확정배출량은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "확정배출량 = 일일평균 기준 이내 배출량 × 부과기간 중 실제 조업일수(시행령 제44조②1호). 일일평균 기준 이내 배출량 = 일일평균배출량 − 방류수수질기준농도 × 일일평균유량(②2호가목). 예: 500㎥/일 · 30mg/L · 방류수수질기준 10mg/L · 180일 → 일일 15 − 5 = 10kg/일 × 180일 = 1,800kg → 초과율 66.67%(2.2) → 8,182,460원입니다. ② 탭(확정배출량 산출 도우미)에서 바로 계산할 수 있습니다."}}, {"@type": "Question", "name": "유기물질은 BOD인가요, TOC인가요? 단가가 다르네요.", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 14 제1호: 배출농도를 생물화학적 산소요구량(BOD) 또는 화학적 산소요구량(COD)으로 측정한 경우 250원/kg, 총유기탄소량(TOC)으로 측정한 경우 450원/kg입니다. 실제 부과 기준이 되는 측정방식 하나를 입력하세요. 별표 14 비고 1은 유기물질 초과부과금을 두 산정 금액 중 높은 금액으로 정하고 있어, 이 계산기도 둘 다 입력하면 큰 금액만 반영합니다. TOC 1,000kg이면 5,207,020원입니다."}}, {"@type": "Question", "name": "총질소·총인도 기본배출부과금 대상인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 기본배출부과금의 부과 대상 수질오염물질은 유기물질과 부유물질뿐입니다(시행령 제42조). 총질소(500원/kg)·총인(500원/kg)·특정유해물질은 배출허용기준을 초과할 때 부과하는 초과배출부과금 대상입니다(시행령 제46조·별표 14)."}}, {"@type": "Question", "name": "방류수수질기준 초과율은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 11 비고 1: (배출농도 − 방류수수질기준) ÷ (배출허용기준 − 방류수수질기준) × 100. 분모의 값이 방류수수질기준보다 작을 경우와 공공폐수처리시설인 경우에는 방류수수질기준을 분모로 합니다(비고 2). 예: 배출 20 · 방류 10 · 배출허용 40mg/L → (20 − 10) ÷ (40 − 10) × 100 = 33.33% → 30~40% 구간 1.6 → 3,306,040원. 배출허용 15mg/L이면 15 − 10 = 5 &lt; 방류 10 → 분모 10 → 초과율 100% → 5,785,580원입니다."}}, {"@type": "Question", "name": "사업장 규모(1~5종)와 부과계수는 어떻게 적용하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 13: 1일 폐수배출량 2,000㎥ 이상이 1종, 700~2,000이 2종, 200~700이 3종, 50~200이 4종, 그 밖이 5종입니다. 별표 9 부과계수는 1종이 다시 2,000~4,000(1.4) · 4,000~6,000(1.5) · 6,000~8,000(1.6) · 8,000~10,000(1.7) · 10,000 이상(1.8)으로 나뉘고, 2종 1.3 · 3종 1.2 · 4종 1.1입니다. 5종 사업장은 기본배출부과금이 면제됩니다(시행령 제52조①1호). 기본 예시(1종 1.8)는 4,339,180원입니다."}}, {"@type": "Question", "name": "지역별 부과계수는 어떻게 구분하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 10: 청정지역 및 가 지역 1.5, 나 지역 및 특례지역 1.0입니다. 구분은 시행규칙 별표 13 1.가에 따르며, 자연공원 공원구역과 상수원보호구역은 청정지역으로 봅니다. 특례지역은 공공폐수처리구역과 시장·군수가 지정하는 농공단지입니다. 기본 예시(나 지역 1.0)가 2,892,790원, 청정·가 지역(1.5)이면 4,339,180원입니다."}}, {"@type": "Question", "name": "2026년 산정지수는 몇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년도 수질 기본·초과 배출부과금 부과금산정지수는 6.8876입니다(기후에너지환경부고시 제2025-58호, 2025. 12. 12., 시행 2026. 1. 1.). 2025년은 6.7825(환경부고시 제2024-280호), 2024년은 6.6451(환경부고시 제2024-4호)입니다. 산정지수는 전년도 산정지수에 전년도 가격변동지수를 곱해 산출합니다(시행령 제49조①)."}}, {"@type": "Question", "name": "감면은 어떤 것이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제52조: ① 면제 — 제5종 사업장, 공공폐수처리시설에 폐수를 유입하는 사업자, 공공하수처리시설에 폐수를 유입하는 사업자. ② 방류수수질기준 미초과 기간별 감면 — 부과기간 시작일 전 6개월 이상 미초과 사업자에게 6개월~1년 20% · 1~2년 30% · 2~3년 40% · 3년 이상 50%. ③ 폐수 재이용률별 감면 — 10~30% 20% · 30~60% 50% · 60~90% 80% · 90% 이상 90%. 감면 자료는 부과기간이 끝나는 달의 다음 달 말일까지 제출합니다(③). 기본 예시에서 3년 이상 감면이면 1,446,390원, 재이용률 90% 이상이면 289,270원입니다."}}, {"@type": "Question", "name": "5종 사업장이나 공공하수처리시설에 폐수를 넣으면 0원인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 시행령 제52조①1호~3호·②1호에 따라 기본배출부과금이 면제됩니다. 별표 13 제5종사업장(1일 폐수배출량 50㎥ 미만)이거나 공공폐수처리시설·공공하수처리시설에 폐수를 유입하는 사업자가 해당합니다. 다만 다른 법률에 따라 처리비용을 부담한 사업자에 대한 감면은 그 부담액 이내로 한정됩니다(법 제41조③)."}}, {"@type": "Question", "name": "10원 미만 절사와 3천원 미만 징수 면제는 어떻게 적용되나요?", "acceptedAnswer": {"@type": "Answer", "text": "배출부과금 사무처리규정 제8조①은 부과금·가산금을 부과할 때 10원 미만 단수는 계산하지 않고(국고금 관리법 제47조①), ②는 고지할 부과금·가산금·체납처분비의 합계액이 3천원 미만이면 전액 계산하지 않습니다. 예: BOD 1kg이면 2,892.792원 → 절사 2,890원 &lt; 3,000원 → 0원(면제), 1.1kg이면 3,180원입니다."}}, {"@type": "Question", "name": "납부기한을 넘기면 가산금은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "배출부과금 사무처리규정 제12조①은 납부기한 경과 시 체납된 부과금의 100분의 3, 제13조①은 납기경과 후 1일당 10만분의 22(0.022%)의 중가산금을 정합니다. 체납 부과금이 100만원 미만이면 중가산금을 징수하지 않고(②), 중가산금 기간은 60개월을 넘지 못합니다. 국가·지방자치단체에는 가산금과 중가산금을 징수하지 않습니다(제12조②·제13조③). 기본 예시 2,892,790원이 30일 늦으면 가산금 86,780원 + 중가산금 19,090원 = 2,998,660원입니다."}}, {"@type": "Question", "name": "확정배출량 명세서 제출과 납부통지는 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "부과기간 완료일부터 30일 이내 확정배출량명세서(시행규칙 별지 제24호서식)를 제출하고(시행령 제44조①), 관할은 자료제출기간 종료일부터 60일 이내 납부통지를 하며(제53조①1호), 납부기간은 납부통지서 발급일부터 30일입니다(②). 납부통지서를 받은 날부터 60일 이내 조정을 신청할 수 있고 30일 이내 처리 결과를 통지합니다(제55조)."}}, {"@type": "Question", "name": "배출허용기준을 초과하면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "기본배출부과금이 아니라 초과배출부과금이 부과됩니다(법 제41조①2호). 기준초과배출량 × 1kg당 부과금액 × 산정지수 × 지역별 부과계수 × 배출허용기준초과율별 부과계수 × 위반횟수별 부과계수 + 정액부과금(1종 400만·2종 300만·3종 200만·4종 100만·5종 50만원, 폐수무방류배출시설 500만원)입니다(시행령 제45조). 이 계산기는 기본배출부과금만 산정합니다."}}, {"@type": "Question", "name": "측정기기(TMS)를 부착한 사업장은 어떻게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제38조의2에 따라 측정기기를 부착하고 관제센터에 자동측정자료를 전송하는 사업장은 24시간 평균치로 배출량과 배출농도를 산정합니다(시행령 제41조⑤). 자동측정자료가 정상적으로 전송되지 않은 경우 조치명령·개선명령 기간 등에 따라 최근 3개월 24시간 평균치의 산술평균으로 산정합니다. 이 계산기는 입력한 평균농도·유량·조업일수 기준의 참고값입니다."}}, {"@type": "Question", "name": "계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 기본배출부과금은 관할 시·도지사(또는 유역환경청)가 부과하며, 납부통지서와 배출부과금 산정명세서(시행규칙 별지 제25호서식)가 우선합니다. 사업장 규모·지역 구분·배출농도·방류수수질기준·배출허용기준·확정배출량·감면 입력값을 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "수질 기본배출부과금 계산기", "url": "https://shydm43-cloud.github.io/barocalc/water-emission-charge.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-25", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "수질 기본배출부과금 계산기", "item": "https://shydm43-cloud.github.io/barocalc/water-emission-charge.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html">하천점용료</a><a href="public-waters-fee.html">공유수면료</a><a href="ecosystem-conservation-fee.html">생태보전부담금</a><a href="grassland-replacement-fee.html">대체초지조성비</a><a href="replot-settlement.html">환지청산금</a><a href="water-emission-charge.html" aria-current="page">수질부과금</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">수질 기본배출부과금 계산기</span></div>
+    <span class="kicker">물환경보전법 제41조 · 시행령 제41조~제44조·제52조·제53조 · 별표 9~14 (시행 2026. 3. 24., 대통령령 제36220호) · 기후에너지환경부고시 제2025-58호 (2026년 산정지수 6.8876)</span>
+    <h1>수질 기본배출부과금 계산기</h1>
+    <p class="lead">폐수를 배출허용기준 이하로 내보내더라도 방류수 수질기준을 넘으면 부과되는 기본배출부과금을 「물환경보전법 시행령」 제41조·제44조·제52조와 별표 9~14의 공식으로 계산합니다. 오염물질별 기준 이내 배출량(kg)과 초과율, 사업장 규모·지역·연도별 산정지수(2026년 6.8876)를 넣으면 부과금과 계수 분해, 사업장 규모별·초과율 구간별·연도별 비교표를 바로 보여 주고, 확정배출량 산출 도우미·감면·10원 미만 절사·3천원 미만 면제·납기 후 가산금까지 함께 계산합니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">① 기본배출부과금 직접 계산, ② 확정배출량 산출 도우미 중 하나를 고르면 아래 입력칸이 바뀝니다.
+  연도·사업장 규모·지역·감면·가산금은 두 방식에 공통으로 적용됩니다. 입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-we" autocomplete="off">
+    <div class="field full">
+      <label>계산 방식</label>
+      <div class="seg">
+        <input type="radio" id="we-mode-direct" name="mode" value="direct" checked><label for="we-mode-direct">① 기본배출부과금 직접 계산</label>
+        <input type="radio" id="we-mode-helper" name="mode" value="helper"><label for="we-mode-helper">② 확정배출량 산출 도우미</label>
+      </div>
+    </div>
+
+    <div id="grp-direct">
+      <h3>1. 기준 이내 배출량 (kg)</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="bodKg">유기물질 — BOD/COD 측정 <span class="sub">250원/kg · 별표 14</span></label>
+          <div class="input-wrap"><input id="bodKg" name="bodKg" type="number" inputmode="decimal" min="0" step="any" value="1000"><span class="unit">kg</span></div>
+        </div>
+        <div class="field">
+          <label for="tocKg">유기물질 — TOC 측정 <span class="sub">450원/kg · 둘 다 넣으면 큰 금액만</span></label>
+          <div class="input-wrap"><input id="tocKg" name="tocKg" type="number" inputmode="decimal" min="0" step="any" value="0"><span class="unit">kg</span></div>
+        </div>
+        <div class="field">
+          <label for="ssKg">부유물질(SS) <span class="sub">250원/kg · 유기물질과 합산</span></label>
+          <div class="input-wrap"><input id="ssKg" name="ssKg" type="number" inputmode="decimal" min="0" step="any" value="0"><span class="unit">kg</span></div>
+        </div>
+      </div>
+      <h3>2. 방류수수질기준 초과율</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="rateMode">입력 방법</label>
+          <select id="rateMode" name="rateMode">
+            <option value="pct" selected>초과율 직접 입력 (%)</option>
+            <option value="conc">농도로 산출 (배출농도·기준)</option>
+          </select>
+        </div>
+        <div class="field" id="grp-ratepct">
+          <label for="ratePct">방류수수질기준 초과율 <span class="sub">(배출농도 − 방류수수질기준) ÷ (배출허용기준 − 방류수수질기준) × 100</span></label>
+          <div class="input-wrap"><input id="ratePct" name="ratePct" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="25"><span class="unit">%</span></div>
+        </div>
+        <div class="field" id="grp-conc" style="display:none">
+          <label for="concOut">배출농도</label>
+          <div class="input-wrap"><input id="concOut" name="concOut" type="number" inputmode="decimal" min="0" step="any" value="20"><span class="unit">mg/L</span></div>
+        </div>
+        <div class="field" id="grp-dis" style="display:none">
+          <label for="disStd">방류수수질기준</label>
+          <div class="input-wrap"><input id="disStd" name="disStd" type="number" inputmode="decimal" min="0" step="any" value="10"><span class="unit">mg/L</span></div>
+        </div>
+        <div class="field" id="grp-allow" style="display:none">
+          <label for="allowStd">배출허용기준</label>
+          <div class="input-wrap"><input id="allowStd" name="allowStd" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="unit">mg/L</span></div>
+        </div>
+        <div class="field" id="grp-public" style="display:none">
+          <label for="publicPlant">공공폐수처리시설인가요? <span class="sub">예이면 분모 = 방류수수질기준</span></label>
+          <select id="publicPlant" name="publicPlant">
+            <option value="no" selected>아니요 — 배출시설 사업장</option>
+            <option value="yes">예 — 공공폐수처리시설</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div id="grp-helper" style="display:none">
+      <h3>1. 유량·농도·조업일수 — 확정배출량 (시행령 제44조②)</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="hFlow">일일평균폐수유량 <span class="sub">일일평균유량 — ㎥/일</span></label>
+          <div class="input-wrap"><input id="hFlow" name="hFlow" type="number" inputmode="decimal" min="0" step="any" value="500"><span class="unit">㎥/일</span></div>
+        </div>
+        <div class="field">
+          <label for="hConc">배출농도</label>
+          <div class="input-wrap"><input id="hConc" name="hConc" type="number" inputmode="decimal" min="0" step="any" value="30"><span class="unit">mg/L</span></div>
+        </div>
+        <div class="field">
+          <label for="hDis">방류수수질기준</label>
+          <div class="input-wrap"><input id="hDis" name="hDis" type="number" inputmode="decimal" min="0" step="any" value="10"><span class="unit">mg/L</span></div>
+        </div>
+        <div class="field">
+          <label for="hAllow">배출허용기준</label>
+          <div class="input-wrap"><input id="hAllow" name="hAllow" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="unit">mg/L</span></div>
+        </div>
+        <div class="field">
+          <label for="hDays">실제 조업일수 <span class="sub">부과기간 중</span></label>
+          <div class="input-wrap"><input id="hDays" name="hDays" type="number" inputmode="numeric" min="0" step="1" value="180"><span class="unit">일</span></div>
+        </div>
+        <div class="field">
+          <label for="hPollutant">오염물질</label>
+          <select id="hPollutant" name="hPollutant">
+            <option value="bod" selected>유기물질 — BOD/COD 측정 (250원/kg)</option>
+            <option value="toc">유기물질 — TOC 측정 (450원/kg)</option>
+            <option value="ss">부유물질(SS) (250원/kg)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="hPublic">공공폐수처리시설인가요?</label>
+          <select id="hPublic" name="hPublic">
+            <option value="no" selected>아니요 — 배출시설 사업장</option>
+            <option value="yes">예 — 공공폐수처리시설</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <h3>공통 — 연도·사업장 규모·지역·감면·가산금</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="yearIdx">연도별 부과금산정지수</label>
+        <select id="yearIdx" name="yearIdx">
+          <option value="2026" selected>2026년 — 6.8876 (고시 제2025-58호)</option>
+          <option value="2025">2025년 — 6.7825 (고시 제2024-280호)</option>
+          <option value="2024">2024년 — 6.6451 (고시 제2024-4호)</option>
+          <option value="custom">직접 입력</option>
+        </select>
+      </div>
+      <div class="field" id="grp-customidx" style="display:none">
+        <label for="customIndex">산정지수 직접 입력</label>
+        <div class="input-wrap"><input id="customIndex" name="customIndex" type="number" inputmode="decimal" min="0" step="0.0001" value="6.8876"></div>
+      </div>
+      <div class="field">
+        <label for="scale">사업장 규모 <span class="sub">별표 9·13</span></label>
+        <select id="scale" name="scale">
+          <option value="type1_10000">1종 — 10,000㎥/일 이상 · 1.8</option>
+          <option value="type1_8000">1종 — 8,000~10,000㎥/일 미만 · 1.7</option>
+          <option value="type1_6000">1종 — 6,000~8,000㎥/일 미만 · 1.6</option>
+          <option value="type1_4000">1종 — 4,000~6,000㎥/일 미만 · 1.5</option>
+          <option value="type1_2000">1종 — 2,000~4,000㎥/일 미만 · 1.4</option>
+          <option value="type2">2종 — 700~2,000㎥/일 미만 · 1.3</option>
+          <option value="type3" selected>3종 — 200~700㎥/일 미만 · 1.2</option>
+          <option value="type4">4종 — 50~200㎥/일 미만 · 1.1</option>
+          <option value="type5">5종 — 50㎥/일 미만 · 면제</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="region">지역 구분 <span class="sub">별표 10</span></label>
+        <select id="region" name="region">
+          <option value="clean">청정지역·가 지역 — 1.5</option>
+          <option value="na" selected>나 지역·특례지역 — 1.0</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="relief">감면 <span class="sub">시행령 제52조</span></label>
+        <select id="relief" name="relief">
+          <option value="none" selected>해당 없음</option>
+          <optgroup label="면제">
+            <option value="exempt_type5">제5종 사업장 — 면제</option>
+            <option value="exempt_public">공공폐수처리시설·공공하수처리시설에 폐수 유입 — 면제</option>
+          </optgroup>
+          <optgroup label="방류수수질기준 미초과 기간">
+            <option value="period_6m">6개월 이상 1년 내 — 20% 감면</option>
+            <option value="period_1y">1년 이상 2년 내 — 30% 감면</option>
+            <option value="period_2y">2년 이상 3년 내 — 40% 감면</option>
+            <option value="period_3y">3년 이상 — 50% 감면</option>
+          </optgroup>
+          <optgroup label="폐수 재이용률">
+            <option value="reuse_10">10% 이상 30% 미만 — 20% 감면</option>
+            <option value="reuse_30">30% 이상 60% 미만 — 50% 감면</option>
+            <option value="reuse_60">60% 이상 90% 미만 — 80% 감면</option>
+            <option value="reuse_90">90% 이상 — 90% 감면</option>
+          </optgroup>
+        </select>
+      </div>
+      <div class="field">
+        <label for="overdueDays">납부기한 경과 일수 <span class="sub">0이면 납기 내 — 가산금 없음</span></label>
+        <div class="input-wrap"><input id="overdueDays" name="overdueDays" type="number" inputmode="numeric" min="0" max="1825" step="1" value="0"><span class="unit">일</span></div>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">기본배출부과금 (납기 내)</span>
+      <span class="value" id="res-main">0</span><small id="res-unit">원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px" id="h-checks">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px" id="h-scale">사업장 규모별 비교</h3>
+    <div class="table-scroll" id="tbl-scale"></div>
+    <h3 style="margin:18px 0 6px" id="h-sens">방류수수질기준 초과율 구간별 민감도</h3>
+    <div class="table-scroll" id="tbl-sens"></div>
+    <h3 style="margin:18px 0 6px" id="h-year">연도별 산정지수 비교</h3>
+    <div class="table-scroll" id="tbl-year"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>수질 기본배출부과금이란 — 배출허용기준 이하라도 방류수수질기준을 넘으면 부과</h2>
+  <p><strong>「물환경보전법」 제41조제1항제1호</strong>는 수질오염물질이 <strong>배출허용기준 이하</strong>로 배출되나
+  <strong>방류수 수질기준을 초과</strong>하는 경우(가목 — 배출시설), 공공폐수처리시설·공공하수처리시설에서
+  방류수 수질기준을 초과하는 경우(나목)에 <strong>기본배출부과금</strong>을 부과합니다.
+  반대로 방류수 수질기준 이하로 배출하는 사업자에게는 부과하지 않습니다(법 제41조③).
+  부과 대상 수질오염물질은 <strong>유기물질과 부유물질</strong> 두 가지입니다(시행령 제42조).</p>
+  <div class="note">
+    <strong>기본배출부과금 = 기준 이내 배출량(kg) × 수질오염물질 1kg당 부과금액 × 연도별 부과금산정지수 × 사업장별 부과계수 × 지역별 부과계수 × 방류수수질기준초과율별 부과계수</strong> (시행령 제41조①)<br>
+    · 기준 이내 배출량 = 배출허용기준의 범위에서 방류수 수질기준을 초과한 배출량(가목) — 확정배출량 = 일일평균 기준 이내 배출량 × 실제 조업일수(제44조②)<br>
+    · 1kg당 부과금액: 유기물질 BOD/COD <strong>250원</strong> · TOC <strong>450원</strong> · 부유물질(SS) <strong>250원</strong> (별표 14, 제41조③·제45조⑤ 준용)<br>
+    · 연도별 부과금산정지수: 2026년 <strong>6.8876</strong> (기후에너지환경부고시 제2025-58호) · 사업장별 부과계수 별표 9 · 지역별 부과계수 별표 10 · 초과율별 부과계수 별표 11<br>
+    · 예: 유기물질(BOD/COD) 기준 이내 배출량 1,000kg · 2026년 · 3종 사업장 · 나 지역 · 초과율 25%(계수 1.4) →
+    1,000 × 250 × 6.8876 × 1.2 × 1.0 × 1.4 = 2,892,792원 → 10원 미만 절사 <strong>2,892,790원</strong>
+  </div>
+  <ul>
+    <li><strong>부과권자</strong> — 기후에너지환경부장관이 부과·징수하되, 법 제74조에 따라 시·도지사에게 위임할 수 있습니다(법 제41조①·⑦). 실제 부과액은 관할 시·도지사(또는 유역환경청)의 납부통지서가 우선합니다.</li>
+    <li><strong>원문 시행 정보</strong> — 「물환경보전법」 [시행 2026. 2. 19.] [법률 제21368호] · 「물환경보전법 시행령」 [시행 2026. 3. 24.] [대통령령 제36220호] · 「물환경보전법 시행규칙」 [시행 2026. 6. 22.] [기후에너지환경부령 제42호] · 「배출부과금 사무처리규정」 [시행 2025. 11. 11.] [기후에너지환경부훈령 제4호]</li>
+    <li><strong>공동방지시설</strong> — 공동방지시설의 기본배출부과금은 사업장별로 산정한 금액을 더한 금액으로 합니다(시행령 제41조④).</li>
+    <li><strong>측정기기부착사업장(TMS)</strong> — 자동측정자료가 정상적으로 측정·전송된 경우 24시간 평균치로 배출량과 배출농도를 산정합니다(시행령 제41조⑤).</li>
+  </ul>
+  <div class="table-scroll"><table><caption>기본배출부과금과 초과배출부과금 — 물환경보전법 제41조① · 시행령 제41조·제45조 (2026-12-25 원문 대조)</caption><thead><tr><th>구분</th><th>부과 대상</th><th>산정식</th><th>이 계산기</th></tr></thead><tbody><tr><td>기본배출부과금</td><td>배출허용기준 <strong>이하</strong>로 배출하나 방류수 수질기준을 <strong>초과</strong>하는 경우(배출시설) — 법 제41조①1호가목<br>공공폐수처리시설·공공하수처리시설에서 방류수 수질기준을 초과하는 경우 — 같은 호 나목</td><td>기준 이내 배출량 × 1kg당 부과금액 × 산정지수 × 사업장별 부과계수 × 지역별 부과계수 × 방류수수질기준초과율별 부과계수</td><td>이 계산기</td></tr><tr><td>초과배출부과금</td><td>수질오염물질이 배출허용기준을 <strong>초과</strong>하여 배출되는 경우(같은 항 2호가목), 폐수무방류배출시설에서 공공수역에 배출되는 경우(2호나목)</td><td>기준초과배출량 × 1kg당 부과금액 × 산정지수 × 지역별 부과계수 × 배출허용기준초과율별 부과계수 × 위반횟수별 부과계수 + 사업장 규모별 정액부과금</td><td>참고 표(제7장)</td></tr><tr><td>부과하지 않는 경우</td><td>방류수 수질기준 <strong>이하</strong>로 배출하는 사업자(폐수무방류배출시설 제외) — 법 제41조③</td><td>0원</td><td>0원 처리</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>공통 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-25 원문 대조)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>기본 — 유기물질 BOD/COD 1,000kg · 초과율 25% · 2026년 · 3종 · 나 지역</td><td>시행령 제41조① · 별표 9~11·14</td><td>1,000 × 250 × 6.8876 × 1.2 × 1.0 × 1.4 = 2,892,792 → 10원 미만 절사</td><td class="num"><strong>2,892,790원</strong></td></tr><tr><td>청정지역·가 지역(1.5)</td><td>별표 10</td><td>지역별 부과계수 1.0 → 1.5</td><td class="num">4,339,180원</td></tr><tr><td>1종 10,000㎥/일 이상(1.8)</td><td>별표 9</td><td>사업장별 부과계수 1.2 → 1.8</td><td class="num">4,339,180원</td></tr><tr><td>4종 50~200㎥/일(1.1)</td><td>별표 9</td><td>사업장별 부과계수 1.2 → 1.1</td><td class="num">2,651,720원</td></tr><tr><td>초과율 10% 미만(1.0) — 5% 입력</td><td>별표 11</td><td>1,721,900 × 1.2 × 1.0 = 2,066,280</td><td class="num">2,066,280원</td></tr><tr><td>초과율 90% 이상 100%까지(2.8) — 90% 입력</td><td>별표 11</td><td>1,721,900 × 1.2 × 2.8 = 5,785,584 → 절사</td><td class="num">5,785,580원</td></tr><tr><td>TOC 1,000kg — 450원/kg</td><td>별표 14</td><td>1,000 × 450 × 6.8876 × 1.2 × 1.4 = 5,207,025.6 → 절사</td><td class="num">5,207,020원</td></tr><tr><td>BOD 1,000kg + 부유물질 500kg</td><td>시행령 제41조①</td><td>(250,000 + 125,000) × 6.8876 × 1.2 × 1.4 = 4,339,188 → 절사</td><td class="num">4,339,180원</td></tr><tr><td>감면 — 방류수수질기준 미초과 3년 이상(50%)</td><td>시행령 제52조②2호라목</td><td>2,892,792 × 50% = 1,446,396 → 절사</td><td class="num">1,446,390원</td></tr><tr><td>감면 — 폐수 재이용률 90% 이상(90%)</td><td>시행령 제52조②3호라목</td><td>2,892,792 × 10% = 289,279.2 → 절사</td><td class="num">289,270원</td></tr><tr><td>면제 — 공공폐수처리시설에 폐수 유입</td><td>시행령 제52조①2호·②1호</td><td>기본배출부과금 면제</td><td class="num">0원</td></tr><tr><td>5종 사업장 — 면제</td><td>시행령 제52조①1호</td><td>별표 13 제5종 — 50㎥/일 미만</td><td class="num">0원</td></tr><tr><td>납부기한 30일 경과 — 가산금 3% + 중가산금</td><td>사무처리규정 제12조·제13조</td><td>가산금 86,780 + 중가산금 2,892,790 × 0.022% × 30 = 19,090 → 합계 2,998,660</td><td class="num">2,998,660원</td></tr><tr><td>3천원 미만 — BOD 1kg</td><td>사무처리규정 제8조②</td><td>2,892.792 → 절사 2,890 &lt; 3,000 → 전액 면제</td><td class="num">0원</td></tr><tr><td>확정배출량 도우미 — 500㎥/일 · 30mg/L · 방류 10 · 180일</td><td>시행령 제44조②</td><td>(15 − 5) × 180 = 1,800kg · 초과율 66.67%(2.2) → 8,182,468.8 → 절사</td><td class="num"><strong>8,182,460원</strong></td></tr><tr><td>도우미 — 공공폐수처리시설(분모 보정) 20·10·40mg/L</td><td>별표 11 비고 2</td><td>일일 5kg/일 × 180일 = 900kg · 초과율 100%(2.8) → 5,207,025.6 → 절사</td><td class="num">5,207,020원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>다섯 가지 계수 — 사업장·지역·초과율·단가·산정지수</h2>
+  <p>기본배출부과금은 배출량에 다섯 가지 값을 곱해 만듭니다. 각 값은 시행령 별표와 매년 고시에서 나오므로,
+  내 사업장의 규모·지역·초과율·측정방식만 확인하면 고지서가 어떻게 나왔는지 직접 검산할 수 있습니다.</p>
+  <h3>① 사업장별 부과계수 — 시행령 별표 9 (규모별 구분 별표 13)</h3>
+  <div class="table-scroll"><table><caption>시행령 별표 9 사업장별 부과계수 · 별표 13 사업장의 규모별 구분 — 1종 2,000㎥/일 이상(5구간 1.4~1.8), 2종 700~2,000, 3종 200~700, 4종 50~200, 5종 그 밖</caption><thead><tr><th>사업장 규모</th><th>1일 폐수배출량</th><th>부과계수</th><th>근거</th></tr></thead><tbody><tr><td>1종</td><td>10,000㎥/일 이상</td><td>1.8</td><td>별표 9 제1종사업장 10,000㎥/일 이상</td></tr><tr><td>1종</td><td>8,000㎥/일 이상 10,000㎥/일 미만</td><td>1.7</td><td>별표 9 제1종사업장 8,000~10,000㎥/일</td></tr><tr><td>1종</td><td>6,000㎥/일 이상 8,000㎥/일 미만</td><td>1.6</td><td>별표 9 제1종사업장 6,000~8,000㎥/일</td></tr><tr><td>1종</td><td>4,000㎥/일 이상 6,000㎥/일 미만</td><td>1.5</td><td>별표 9 제1종사업장 4,000~6,000㎥/일</td></tr><tr><td>1종</td><td>2,000㎥/일 이상 4,000㎥/일 미만</td><td>1.4</td><td>별표 9 제1종사업장 2,000~4,000㎥/일</td></tr><tr><td>2종</td><td>700㎥/일 이상 2,000㎥/일 미만</td><td>1.3</td><td>별표 9 제2종사업장 · 별표 13</td></tr><tr><td>3종</td><td>200㎥/일 이상 700㎥/일 미만</td><td>1.2</td><td>별표 9 제3종사업장 · 별표 13</td></tr><tr><td>4종</td><td>50㎥/일 이상 200㎥/일 미만</td><td>1.1</td><td>별표 9 제4종사업장 · 별표 13</td></tr><tr><td>5종</td><td>50㎥/일 미만</td><td>면제</td><td>별표 13 제5종사업장 — 기본배출부과금 면제(시행령 제52조①1호·②1호)</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>규모 판정</strong> — 1년 중 <strong>가장 많이 배출한 날</strong>을 기준으로 정합니다(별표 13 비고 1). 폐수배출량 = 용수사용량 − (생활용수량 + 간접냉각수량 + 보일러용수량 + 제품함유수량 + 공정 중 증발량 + 그 밖의 방류되지 않는 물) + 공정 중 발생량(비고 2).</li>
+    <li><strong>1종의 5구간</strong> — 별표 9는 제1종사업장(2,000㎥/일 이상)을 2,000~4,000(1.4) · 4,000~6,000(1.5) · 6,000~8,000(1.6) · 8,000~10,000(1.7) · 10,000 이상(1.8)으로 나눕니다.</li>
+    <li><strong>공공하수·공공폐수처리시설</strong> — 부과계수는 폐수배출량에 따라 적용합니다(별표 9 비고 2).</li>
+    <li><strong>5종 사업장</strong> — 50㎥/일 미만인 경우 기본배출부과금이 <strong>면제</strong>됩니다(시행령 제52조①1호·②1호).</li>
+  </ul>
+  <div class="table-scroll"><table><caption>사업장 규모별 비교 — 기본 예시(유기물질 1,000kg · 초과율 25% · 2026년 · 나 지역) 기준</caption><thead><tr><th>사업장 규모</th><th>부과계수</th><th class="num">기본배출부과금</th><th>비고</th></tr></thead><tbody><tr><td>1종 — 10,000㎥/일 이상</td><td>1.8</td><td class="num">4,339,180원</td><td>같은 조건</td></tr><tr><td>1종 — 8,000㎥/일 이상 10,000㎥/일 미만</td><td>1.7</td><td class="num">4,098,120원</td><td>같은 조건</td></tr><tr><td>1종 — 6,000㎥/일 이상 8,000㎥/일 미만</td><td>1.6</td><td class="num">3,857,050원</td><td>같은 조건</td></tr><tr><td>1종 — 4,000㎥/일 이상 6,000㎥/일 미만</td><td>1.5</td><td class="num">3,615,990원</td><td>같은 조건</td></tr><tr><td>1종 — 2,000㎥/일 이상 4,000㎥/일 미만</td><td>1.4</td><td class="num">3,374,920원</td><td>같은 조건</td></tr><tr><td>2종 — 700㎥/일 이상 2,000㎥/일 미만</td><td>1.3</td><td class="num">3,133,850원</td><td>같은 조건</td></tr><tr><td>3종 — 200㎥/일 이상 700㎥/일 미만</td><td>1.2</td><td class="num">2,892,790원</td><td>1,000kg · 25% · 2026 · 나 지역 기준</td></tr><tr><td>4종 — 50㎥/일 이상 200㎥/일 미만</td><td>1.1</td><td class="num">2,651,720원</td><td>같은 조건</td></tr><tr><td>5종 — 50㎥/일 미만</td><td>면제</td><td class="num">0원</td><td>같은 조건</td></tr></tbody></table></div>
+
+  <h3>② 지역별 부과계수 — 시행령 별표 10</h3>
+  <div class="table-scroll"><table><caption>시행령 별표 10 지역별 부과계수 — 구분은 시행규칙 별표 13 1.가</caption><thead><tr><th>지역 구분</th><th>부과계수</th><th>근거</th><th>해당 금액 (기본 예시)</th></tr></thead><tbody><tr><td>청정지역·가 지역</td><td>1.5</td><td>별표 10</td><td>4,339,180원</td></tr><tr><td>나 지역·특례지역</td><td>1.0</td><td>별표 10</td><td>2,892,790원</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>지역 구분</strong> — 청정지역(환경기준 매우 좋음 Ⅰa 등급 수역)·가 지역(좋음 Ⅰb·약간 좋음 Ⅱ)·나 지역(보통 Ⅲ·약간 나쁨 Ⅳ·나쁨 Ⅴ)·특례지역(공공폐수처리구역, 농공단지)으로 나눕니다(시행규칙 별표 13 1.가).</li>
+    <li><strong>청정으로 보는 곳</strong> — 자연공원 공원구역과 상수원보호구역은 청정지역으로 봅니다(시행규칙 별표 13 1.나).</li>
+    <li><strong>공공하수처리시설에 연결한 사업장</strong> — 배출허용기준을 적용할 때 나지역 기준을 적용합니다(시행규칙 별표 13 1.다). 초과율을 농도로 산출할 때 이 기준을 넣으세요. 지역별 부과계수의 적용 구분은 관할 시·도에 확인하세요.</li>
+  </ul>
+
+  <h3>③ 방류수수질기준초과율별 부과계수 — 시행령 별표 11 (10구간)</h3>
+  <div class="note">
+    <strong>방류수수질기준초과율 = (배출농도 − 방류수수질기준) ÷ (배출허용기준 − 방류수수질기준) × 100</strong> (별표 11 비고 1)<br>
+    · 분모의 값이 방류수수질기준보다 작을 경우와 <strong>공공폐수처리시설</strong>인 경우에는 <strong>방류수수질기준</strong>을 분모로 합니다(비고 2)<br>
+    · 초과율 90% 이상은 100%까지 2.8이며, 초과율이 100%를 넘으면 배출허용기준 초과 — 초과배출부과금 대상입니다
+  </div>
+  <div class="table-scroll"><table><caption>시행령 별표 11 방류수수질기준초과율별 부과계수 — 기본 예시(1,000kg · 2026년 · 3종 · 나 지역) 기준 10구간</caption><thead><tr><th>초과율 구간</th><th>부과계수</th><th class="num">기본배출부과금</th><th>현재</th></tr></thead><tbody><tr><td>10% 미만</td><td>1.0</td><td class="num">2,066,280원</td><td>—</td></tr><tr><td>10% 이상 20% 미만</td><td>1.2</td><td class="num">2,479,530원</td><td>—</td></tr><tr><td>20% 이상 30% 미만</td><td>1.4</td><td class="num">2,892,790원</td><td>적용</td></tr><tr><td>30% 이상 40% 미만</td><td>1.6</td><td class="num">3,306,040원</td><td>—</td></tr><tr><td>40% 이상 50% 미만</td><td>1.8</td><td class="num">3,719,300원</td><td>—</td></tr><tr><td>50% 이상 60% 미만</td><td>2.0</td><td class="num">4,132,560원</td><td>—</td></tr><tr><td>60% 이상 70% 미만</td><td>2.2</td><td class="num">4,545,810원</td><td>—</td></tr><tr><td>70% 이상 80% 미만</td><td>2.4</td><td class="num">4,959,070원</td><td>—</td></tr><tr><td>80% 이상 90% 미만</td><td>2.6</td><td class="num">5,372,320원</td><td>—</td></tr><tr><td>90% 이상 100%까지</td><td>2.8</td><td class="num">5,785,580원</td><td>—</td></tr></tbody></table></div>
+
+  <h3>④ 수질오염물질 1kg당 부과금액 — 시행령 별표 14</h3>
+  <div class="table-scroll"><table><caption>시행령 별표 14 수질오염물질 1kg당 부과금액 — 기본배출부과금은 제41조③·제45조⑤ 준용으로 부과 대상은 유기물질·부유물질(제42조)</caption><thead><tr><th>수질오염물질</th><th>측정 방법</th><th class="num">1kg당 부과금액</th><th>근거</th></tr></thead><tbody><tr><td>유기물질</td><td>생물화학적 산소요구량(BOD) 또는 화학적 산소요구량(COD)으로 측정</td><td class="num">250원/kg</td><td>별표 14 제1호</td></tr><tr><td>유기물질</td><td>총유기탄소량(TOC)으로 측정</td><td class="num">450원/kg</td><td>별표 14 제1호</td></tr><tr><td>부유물질(SS)</td><td>부유물질량</td><td class="num">250원/kg</td><td>별표 14 제1호</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>유기물질 측정방식</strong> — BOD/COD(250원/kg)와 TOC(450원/kg) 중 실제 부과 기준이 되는 측정방식 하나를 입력합니다. 별표 14 비고 1은 <strong>유기물질 초과부과금</strong>을 두 산정 금액 중 높은 금액으로 정하고 있어, 이 계산기도 둘 다 입력하면 큰 금액만 반영합니다.</li>
+    <li><strong>총질소·총인 등</strong> — 기본배출부과금 부과 대상은 유기물질과 부유물질뿐입니다(시행령 제42조). 총질소(500원/kg)·총인(500원/kg)과 특정유해물질은 <strong>초과배출부과금</strong>에서 부과됩니다(제46조·별표 14).</li>
+  </ul>
+
+  <h3>⑤ 연도별 부과금산정지수 — 시행령 제49조① · 매년 고시</h3>
+  <div class="table-scroll"><table><caption>연도별 부과금산정지수 — 산정지수 = 전년도 산정지수 × 전년도 가격변동지수 (시행령 제49조①) · 기본 예시 기준</caption><thead><tr><th>연도</th><th>산정지수</th><th>가격변동지수 (전년도)</th><th>고시</th><th class="num">기본배출부과금</th></tr></thead><tbody><tr><td>2026년 (적용)</td><td>6.8876</td><td>1.0155 (2025년도)</td><td>기후에너지환경부고시 제2025-58호(2025. 12. 12., 시행 2026. 1. 1.)</td><td class="num">2,892,790원</td></tr><tr><td>2025년</td><td>6.7825</td><td>1.0207 (2024년도)</td><td>환경부고시 제2024-280호(2024. 12. 27., 시행 2025. 1. 1.)</td><td class="num">2,848,650원</td></tr><tr><td>2024년</td><td>6.6451</td><td>1.0319 (2023년도)</td><td>환경부고시 제2024-4호</td><td class="num">2,790,940원</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>2026년</strong> — 6.8876 (기후에너지환경부고시 제2025-58호, 2025. 12. 12., 시행 2026. 1. 1.). 같은 고시에서 2025년도 수질배출부과금 가격변동지수는 1.0155입니다.</li>
+    <li><strong>적용례</strong> — 고시는 시행 이후 오염물질을 배출하는 경우부터 적용합니다. 부과기간(반기)이 걸쳐 있으면 부과기준일이 속한 연도의 산정지수를 확인하세요.</li>
+    <li><strong>직접 입력</strong> — 다른 연도·가격변동지수를 적용해야 하면 산정지수를 직접 입력할 수 있습니다(예: 7 → 2,940,000원).</li>
+  </ul>
+  <div class="table-scroll"><table><caption>지역·연도·단가·초과율 사례 — 계산 엔진(JS) 실행값 (2026-12-25 원문 대조)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>지역 — 청정지역·가 지역 (1.5)</td><td>지역별 부과계수 별표 10</td><td>2,892,792 × 1.5 → 10원 절사</td><td class="num">4,339,180원</td></tr><tr><td>지역 — 나 지역·특례지역 (1.0)</td><td>지역별 부과계수 별표 10</td><td>기본 예시</td><td class="num">2,892,790원</td></tr><tr><td>2026년 산정지수 6.8876</td><td>기후에너지환경부고시 제2025-58호</td><td>기본 예시</td><td class="num">2,892,790원</td></tr><tr><td>2025년 산정지수 6.7825</td><td>환경부고시 제2024-280호</td><td>250,000 × 6.7825 × 1.2 × 1.4 → 절사</td><td class="num">2,848,650원</td></tr><tr><td>2024년 산정지수 6.6451</td><td>환경부고시 제2024-4호</td><td>250,000 × 6.6451 × 1.2 × 1.4 → 절사</td><td class="num">2,790,940원</td></tr><tr><td>산정지수 직접 입력 7</td><td>시행령 제49조①</td><td>250,000 × 7 × 1.2 × 1.4 → 절사</td><td class="num">2,940,000원</td></tr><tr><td>유기물질 TOC 측정 — 450원/kg</td><td>별표 14 — 총유기탄소량 450원</td><td>1,000kg × 450 × 6.8876 × 1.2 × 1.4 → 절사</td><td class="num">5,207,020원</td></tr><tr><td>BOD 1,000kg + TOC 1,000kg</td><td>별표 14 비고 1 준용 — 높은 금액</td><td>TOC 450원/kg 쪽 5,207,025.6 → 절사 (작은 BOD 금액은 반영 안 함)</td><td class="num">5,207,020원</td></tr><tr><td>BOD 1,000kg + 부유물질 500kg 합산</td><td>시행령 제41조① · 별표 14</td><td>(250,000 + 125,000) × 6.8876 × 1.2 × 1.4 → 절사</td><td class="num">4,339,180원</td></tr><tr><td>초과율 33.33% — 농도로 산출 (20·10·40mg/L)</td><td>별표 11 비고 1</td><td>(20 − 10) ÷ (40 − 10) × 100 = 33.3333% → 30~40% 구간 1.6</td><td class="num">3,306,040원</td></tr><tr><td>분모 보정 — 배출허용 15·방류 10mg/L, 배출 20mg/L</td><td>별표 11 비고 2</td><td>배출허용 − 방류 = 5 &lt; 방류 10 → 분모 10 → 초과율 100% → 2.8</td><td class="num">5,785,580원</td></tr><tr><td>방류수수질기준 이하 — 배출 10·방류 10mg/L</td><td>법 제41조③</td><td>초과율 0% → 부과하지 않음</td><td class="num">0원</td></tr><tr><td>배출허용기준 초과 — 배출 50·배출허용 40mg/L</td><td>법 제41조①2호</td><td>초과율 133.33% → 초과배출부과금 대상 (참고로 2.8 적용)</td><td class="num">5,785,580원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>확정배출량 산출 — 일일평균 기준 이내 배출량 × 실제 조업일수</h2>
+  <p>기본배출부과금의 기준 이내 배출량은 부과기간 동안 실제 배출한 <strong>확정배출량</strong>입니다(시행령 제44조①1호).
+  확정배출량은 <strong>일일평균 기준 이내 배출량 × 부과기간 중 실제 조업일수</strong>로 산정합니다(제44조②1호).
+  일일평균 기준 이내 배출량은 일일평균배출량에서 <strong>방류수수질기준농도 × 일일평균유량</strong>을 뺀 나머지 양입니다(②2호가목).</p>
+  <div class="note">
+    <strong>일일오염물질배출량(kg/일) = 배출농도(mg/L) × 일일유량(㎥/일) ÷ 1,000</strong> (시행령 제44조②2호다목)<br>
+    <strong>일일평균 기준 이내 배출량(kg/일) = 일일평균배출량 − 방류수수질기준농도 × 일일평균유량 ÷ 1,000</strong> (②2호가목)<br>
+    <strong>확정배출량(kg) = 일일평균 기준 이내 배출량 × 실제 조업일수</strong> (②1호)<br>
+    · 예: 500㎥/일 · 30mg/L · 방류수수질기준 10mg/L · 배출허용기준 40mg/L · 조업 180일 →
+    일일 15kg/일 − 5kg/일 = 10kg/일 × 180일 = <strong>1,800kg</strong> · 초과율 (30 − 10) ÷ (40 − 10) × 100 = 66.67%(계수 2.2) →
+    1,800 × 250 × 6.8876 × 1.2 × 1.0 × 2.2 = 8,182,468.8원 → 절사 <strong>8,182,460원</strong>
+  </div>
+  <ul>
+    <li><strong>공공폐수처리시설</strong> — 초과율 분모가 방류수수질기준이 됩니다(별표 11 비고 2). 같은 조건에서 공공폐수처리시설(20·10·40mg/L)이면 초과율 100%(계수 2.8), 일일 5kg/일 × 180일 = 900kg → <strong>5,207,020원</strong>입니다.</li>
+    <li><strong>측정횟수·검사 반영</strong> — 일일평균배출량은 배출구별 일일오염물질배출량을 합산해 측정횟수로 나누고, 부과기간에 법 제68조 검사결과를 통보받으면 검사결과를 합산해 검사횟수에 1을 더한 값으로 나눕니다(시행령 제44조②2호나목).</li>
+    <li><strong>조정</strong> — 확정배출량 자료를 내지 않았거나 검사배출량보다 100분의 20 이상 적으면 검사배출량의 100분의 120을 기준이내배출량으로 산정합니다(시행령 제50조).</li>
+    <li><strong>제출</strong> — 부과기간 완료일부터 30일 이내 <strong>확정배출량명세서</strong>(시행규칙 별지 제24호서식)를 제출합니다. TMS 사업장은 시·도지사등이 전산으로 확인할 수 있으면 제출을 생략할 수 있습니다(시행규칙 제54조① 단서).</li>
+  </ul>
+  <div class="table-scroll"><table><caption>확정배출량 도우미 계산 예시 — 기본값 500㎥/일 · 30mg/L · 방류 10 · 배출허용 40mg/L · 180일 · 3종 · 나 지역 · 2026년</caption><thead><tr><th>단계</th><th>계산</th><th class="num">값</th><th>근거</th></tr></thead><tbody><tr><td>일일평균배출량</td><td>30mg/L × 500㎥/일 ÷ 1,000</td><td class="num">15kg/일</td><td>시행령 제44조②2호다목</td></tr><tr><td>방류수수질기준 해당량</td><td>10mg/L × 500㎥/일 ÷ 1,000</td><td class="num">5kg/일</td><td>제44조②2호가목</td></tr><tr><td>일일평균 기준 이내 배출량</td><td>15 − 5</td><td class="num">10kg/일</td><td>제44조②2호가목</td></tr><tr><td>확정배출량</td><td>10kg/일 × 180일</td><td class="num">1,800kg</td><td>제44조②1호</td></tr><tr><td>방류수수질기준 초과율</td><td>(30 − 10) ÷ (40 − 10) × 100</td><td class="num">66.67% → 계수 2.2</td><td>별표 11</td></tr><tr><td>기본배출부과금</td><td>1,800 × 250 × 6.8876 × 1.2 × 1.0 × 2.2 = 8,182,468.8 → 절사</td><td class="num">8,182,460원</td><td>시행령 제41조①</td></tr><tr><td>TOC로 측정한 경우</td><td>1,800 × 450 × 6.8876 × 1.2 × 1.0 × 2.2 → 절사</td><td class="num">14,728,440원</td><td>별표 14 — 450원/kg</td></tr><tr><td>방류수수질기준 15mg/L인 경우</td><td>일일 7.5kg/일 × 180일 = 1,350kg · 초과율 60%(2.2)</td><td class="num">6,136,850원</td><td>별표 11</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>부과기간·납부 절차 — 반기별 부과, 확정배출량은 기간 완료일부터 30일 이내</h2>
+  <p>기본배출부과금은 <strong>반기별</strong>로 부과합니다(시행령 제43조). 상반기는 1월 1일부터 6월 30일까지(부과기준일 6월 30일),
+  하반기는 7월 1일부터 12월 31일까지(부과기준일 12월 31일)입니다(별표 12). 부과기간 중에 배출시설 설치허가를 받거나 신고한 사업자의
+  부과기간은 최초 가동일부터 그 부과기간 종료일까지입니다(별표 12 비고).</p>
+  <div class="table-scroll"><table><caption>부과기간·자료제출·납부통지·조정 절차 — 시행령 제43조·제44조·제50조·제53조·제55조·제56조 · 별표 12</caption><thead><tr><th>절차</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>부과기간·부과기준일</td><td>반기별 부과 — 상반기: 부과기준일 매년 6월 30일, 부과기간 1월 1일~6월 30일 / 하반기: 부과기준일 매년 12월 31일, 부과기간 7월 1일~12월 31일. 부과기간 중 설치허가·신고 사업자는 최초 가동일부터 그 부과기간 종료일까지</td><td>시행령 제43조 · 별표 12</td></tr><tr><td>확정배출량 자료 제출</td><td>부과기간 완료일부터 30일 이내 — 확정배출량명세서(별지 제24호서식)에 배출구별 유기물질·부유물질 측정기록, 조업일지, 검사배출량보다 20% 이상 적은 경우 증명서류, 공동방지시설은 사업장별 배출명세 첨부</td><td>시행령 제44조① · 시행규칙 제54조</td></tr><tr><td>확정배출량 산정</td><td>일일평균 기준 이내 배출량 × 실제 조업일수 — 일일평균 기준 이내 배출량 = 일일평균배출량 − (방류수수질기준농도 × 일일평균유량). 일일오염물질배출량 = 배출농도 × 일일유량</td><td>시행령 제44조②</td></tr><tr><td>납부통지</td><td>확정배출량 자료제출기간 종료일부터 60일 이내 납부통지. 납부기간은 납부통지서를 발급한 날부터 30일</td><td>시행령 제53조①1호·②</td></tr><tr><td>기준이내배출량 조정</td><td>자료를 제출하지 않거나 제출 내용이 검사배출량보다 100분의 20 이상 적으면 검사배출량의 100분의 120을 기준이내배출량으로 산정</td><td>시행령 제50조</td></tr><tr><td>조정 신청</td><td>납부통지서를 받은 날부터 60일 이내 조정 신청 → 30일 이내 처리 결과 통지. 조정 신청은 납부기한에 영향을 미치지 않음</td><td>시행령 제55조</td></tr><tr><td>징수유예·분할납부</td><td>천재지변·재해·중대한 위기·중소기업자로서 500만원 초과 등 사유 → 징수유예(2년 이내)·분할납부(12회 이내), 요건 충족 시 3년·18회 이내</td><td>시행령 제56조</td></tr><tr><td>TMS(측정기기부착사업장)</td><td>자동측정자료가 정상적으로 측정·전송된 경우 24시간 평균치로 배출량·배출농도 산정</td><td>시행령 제41조⑤</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>납부기간</strong> — 납부통지서를 발급한 날부터 30일입니다(시행령 제53조②). 납부 장소·금액은 납부통지서에 표시된 내용을 확인하세요.</li>
+    <li><strong>배출부과금 산정명세서</strong> — 납부통지에는 시행규칙 별지 제25호서식 배출부과금 산정명세서(수질)가 첨부됩니다(시행규칙 제58조①). 고지서의 계수·금액을 이 계산기와 대조할 수 있습니다.</li>
+    <li><strong>감면 자료</strong> — 부과기간이 끝나는 달의 다음 달 말일까지 감면 대상 증명자료를 제출합니다(시행령 제52조③). 예: 상반기분은 7월 31일까지.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>감면 — 5종·공공처리시설 유입은 면제, 기간·재이용률은 20~90% 감면</h2>
+  <p>법 제41조③은 대통령령으로 정하는 양 이하의 수질오염물질을 배출하는 사업자와 다른 법률에 따라 수질오염물질의 처리비용을 부담한 사업자에게
+  배출부과금을 감면할 수 있도록 정합니다. 시행령 제52조는 대상을 다섯 가지로 정하고, 감면 범위를
+  <strong>면제(5종·공공폐수처리시설 유입·공공하수처리시설 유입)</strong>, <strong>방류수수질기준 미초과 기간별 20~50%</strong>,
+  <strong>폐수 재이용률별 20~90%</strong>로 나눕니다. 감면 대상은 기본배출부과금입니다.</p>
+  <div class="table-scroll"><table><caption>시행령 제52조 배출부과금 감면 — 기본 예시(2,892,792원) 기준 · 10원 미만 절사 후 금액</caption><thead><tr><th>감면 대상</th><th>감면율</th><th>근거</th><th class="num">기본 예시 금액</th><th>비고</th></tr></thead><tbody><tr><td>제5종 사업장</td><td>면제</td><td>시행령 제52조①1호·②1호</td><td class="num">0원</td><td>별표 13 제5종 — 50㎥/일 미만</td></tr><tr><td>공공폐수처리시설·공공하수처리시설에 폐수 유입</td><td>면제</td><td>제52조①2호·3호·②1호</td><td class="num">0원</td><td>자료 제출 생략 가능(③ 단서)</td></tr><tr><td>방류수수질기준 미초과 6개월 이상 1년 내</td><td>20%</td><td>제52조①4호·②2호가목</td><td class="num">2,314,230원</td><td>부과기간 시작일 전 6개월 이상 미초과</td></tr><tr><td>1년 이상 2년 내</td><td>30%</td><td>제52조②2호나목</td><td class="num">2,024,950원</td><td></td></tr><tr><td>2년 이상 3년 내</td><td>40%</td><td>제52조②2호다목</td><td class="num">1,735,670원</td><td></td></tr><tr><td>3년 이상</td><td>50%</td><td>제52조②2호라목</td><td class="num">1,446,390원</td><td></td></tr><tr><td>폐수 재이용률 10% 이상 30% 미만</td><td>20%</td><td>제52조①5호·②3호가목</td><td class="num">2,314,230원</td><td>최종방류구 방류 전 재이용</td></tr><tr><td>30% 이상 60% 미만</td><td>50%</td><td>제52조②3호나목</td><td class="num">1,446,390원</td><td></td></tr><tr><td>60% 이상 90% 미만</td><td>80%</td><td>제52조②3호다목</td><td class="num">578,550원</td><td></td></tr><tr><td>90% 이상</td><td>90%</td><td>제52조②3호라목</td><td class="num">289,270원</td><td></td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>감면 절차·기한 — 시행령 제52조③ · 시행규칙 제57조</caption><thead><tr><th>절차</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>감면 신청·자료 제출</td><td>기후에너지환경부령으로 정하는 바에 따라 부과기간이 끝나는 달의 다음 달 말일까지 감면 대상임을 증명하는 자료 제출. 제1항1호~3호(면제)는 자료를 제출하지 않을 수 있음</td><td>시행령 제52조③</td></tr><tr><td>재이용률 감면 증명</td><td>폐수 발생·처리·재이용 공정도, 재이용되는 물의 양, 폐수 재이용률 등 재이용 사실을 증명하는 자료 첨부 → 시·도지사등이 사실 확인 후 감면 여부 통보</td><td>시행규칙 제57조①·②</td></tr><tr><td>다른 법률에 따른 처리비용 부담</td><td>배출부과금을 감면할 수 있고, 감면은 그 부담한 처리비용의 금액 이내로 한정</td><td>법 제41조③ 후단</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>기간 감면의 '미초과 기간'</strong> — 해당 부과기간의 시작일 전 6개월 이상 방류수수질기준을 초과하는 수질오염물질을 배출하지 않은 사업자가 대상입니다(시행령 제52조①4호).</li>
+    <li><strong>재이용률</strong> — 최종방류구에 방류하기 전에 배출시설에서 배출하는 폐수를 재이용하는 사업자에게 재이용률 구간별로 감면합니다(①5호·②3호).</li>
+    <li><strong>다른 법률에 따른 처리비용</strong> — 감면은 그 부담한 처리비용의 금액 이내로 한정됩니다(법 제41조③ 후단). 이 계산기는 입력한 감면율만 반영합니다.</li>
+    <li><strong>중복 적용</strong> — 5종 사업장이거나 공공처리시설에 폐수를 유입하는 경우에는 <strong>면제</strong>가 우선합니다. 이 계산기는 선택한 감면 하나를 적용합니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>10원 미만 절사·3천원 미만 면제·납기 후 가산금</h2>
+  <p>기본배출부과금은 환경개선특별회계 세입(법 제41조⑥)이므로 국고금 관리법 제47조①에 따라 10원 미만 끝수를 계산하지 않습니다.
+  배출부과금 사무처리규정은 이를 다시 정하면서 <strong>10원 미만 단수 미계산</strong>(제8조①)과
+  <strong>합계액 3천원 미만 징수 면제</strong>(제8조②)를 명시합니다. 납부기한을 넘기면 <strong>가산금 3%</strong>와
+  <strong>중가산금(1일 10만분의 22)</strong>이 붙습니다.</p>
+  <div class="table-scroll"><table><caption>절사·소액 면제·가산금 — 배출부과금 사무처리규정 제8조·제12조~제14조 · 국고금 관리법 제47조① · 법 제41조④·⑤</caption><thead><tr><th>항목</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>10원 미만 절사</td><td>부과금 또는 가산금을 부과할 때 10원 미만 단수는 계산하지 않음</td><td>배출부과금 사무처리규정 제8조① · 국고금 관리법 제47조①</td></tr><tr><td>3천원 미만 징수 면제</td><td>고지할 부과금·가산금·체납처분비의 합계액이 3천원 미만이면 전액 계산하지 않음</td><td>배출부과금 사무처리규정 제8조②</td></tr><tr><td>가산금 3%</td><td>납부기한까지 납부하지 않으면 납부기한이 경과한 날로부터 체납된 부과금의 100분의 3</td><td>사무처리규정 제12조① · 법 제41조④</td></tr><tr><td>중가산금 1일 10만분의 22</td><td>납기경과 후 1일당 체납된 부과금(가산금 제외)의 10만분의 22. 기간은 60개월 초과 불가</td><td>사무처리규정 제13조①</td></tr><tr><td>중가산금 미징수</td><td>체납된 부과금이 100만원 미만이면 중가산금을 징수하지 않음</td><td>사무처리규정 제13조②</td></tr><tr><td>국가·지방자치단체</td><td>가산금과 중가산금을 징수하지 않음</td><td>사무처리규정 제12조②·제13조③</td></tr><tr><td>독촉·체납처분</td><td>납부기한 경과 후 15일 내 독촉장 발부(납부기한 발부일부터 10일 이내). 납부하지 않으면 국세 체납처분의 예 또는 지방행정제재·부과금의 징수 등에 관한 법률에 따라 징수</td><td>사무처리규정 제14조 · 법 제41조⑧</td></tr><tr><td>국세기본법 준용</td><td>법 제41조⑤은 가산금에 국세기본법 제47조의4를 준용. 배출부과금 사무처리규정이 가산금 3%·중가산금 1일 10만분의 22를 구체적으로 정함</td><td>법 제41조⑤ · 국세기본법 제47조의4 · 시행령 제27조의4</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>가산금 계산 예</strong> — 기본 예시 2,892,790원을 납부기한 다음 날부터 30일 뒤에 납부하면 가산금 3% = 86,780원, 중가산금 = 2,892,790 × 0.022% × 30 = 19,090원, 합계 <strong>2,998,660원</strong>입니다. 1일 경과면 가산금 86,780원 + 중가산금 630원 = 2,980,200원입니다.</li>
+    <li><strong>100만원 미만 중가산금 없음</strong> — 체납 부과금이 100만원 미만이면 중가산금을 징수하지 않습니다(제13조②). 예: 300kg(867,830원)이 20일 늦으면 가산금 26,030원만 붙어 893,860원입니다. 346kg(1,000,900원)부터는 중가산금 4,400원이 더해집니다.</li>
+    <li><strong>60개월 상한</strong> — 중가산금을 가산하여 징수하는 기간은 60개월을 초과하지 못합니다(제13조①). 이 계산기는 1,825일을 상한으로 둡니다.</li>
+    <li><strong>3천원 미만의 예</strong> — BOD 1kg이면 2,892.792원 → 10원 절사 2,890원으로 3,000원 미만이어서 전액 면제(0원)됩니다. 1.1kg이면 3,180원으로 징수됩니다.</li>
+    <li><strong>국세기본법과의 관계</strong> — 법 제41조⑤은 가산금에 국세기본법 제47조의4(납부지연가산세)를 준용합니다. 배출부과금 사무처리규정이 가산금 3%·중가산금 1일 10만분의 22를 구체적으로 정하고 있어, 이 계산기는 사무처리규정의 방식을 따릅니다. 실제 가산금은 관할 고지서를 확인하세요.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>초과배출부과금 참고 — 정액부과금과 배출허용기준 초과율별 부과계수</h2>
+  <p>배출허용기준을 초과하여 배출하거나 폐수무방류배출시설에서 수질오염물질을 공공수역에 배출하면
+  기본배출부과금이 아니라 <strong>초과배출부과금</strong>이 부과됩니다(법 제41조①2호). 초과배출부과금은
+  <strong>기준초과배출량 × 1kg당 부과금액 × 연도별 부과금산정지수 × 지역별 부과계수 × 배출허용기준초과율별 부과계수
+  (폐수무방류배출시설은 유출·누출계수) × 배출허용기준 위반횟수별 부과계수 + 정액부과금</strong>으로 산정합니다(시행령 제45조①·③).</p>
+  <div class="table-scroll"><table><caption>초과배출부과금 정액부과금 — 시행령 제45조③ (1호: 배출허용기준 초과, 2호: 폐수무방류배출시설 500만원)</caption><thead><tr><th>사업장 규모</th><th class="num">정액부과금</th><th>근거</th></tr></thead><tbody><tr><td>1종사업장</td><td class="num">400만원</td></tr><tr><td>2종사업장</td><td class="num">300만원</td></tr><tr><td>3종사업장</td><td class="num">200만원</td></tr><tr><td>4종사업장</td><td class="num">100만원</td></tr><tr><td>5종사업장</td><td class="num">50만원</td></tr><tr><td>폐수무방류배출시설(공공수역 배출)</td><td class="num">500만원</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>시행령 별표 14 제2호 배출허용기준초과율별 부과계수 — 초과배출부과금 참고 (유기물질·부유물질·총질소·총인 등 공통)</caption><thead><tr><th>배출허용기준 초과율</th><th>부과계수</th></tr></thead><tbody><tr><td>20% 미만</td><td>3.0</td></tr><tr><td>20% 이상 40% 미만</td><td>4.0</td></tr><tr><td>40% 이상 80% 미만</td><td>4.5</td></tr><tr><td>80% 이상 100% 미만</td><td>5.0</td></tr><tr><td>100% 이상 200% 미만</td><td>5.5</td></tr><tr><td>200% 이상 300% 미만</td><td>6.0</td></tr><tr><td>300% 이상 400% 미만</td><td>6.5</td></tr><tr><td>400% 이상</td><td>7.0</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>정액부과금 면제</strong> — 배출허용기준을 경미하게 초과하여 개선명령을 받지 않은 측정기기부착사업자등에게 부과하거나, 시행령 제40조①2호에 따라 개선계획서를 제출하고 개선하는 사업자에게 부과하는 경우에는 초과율별 부과계수·위반횟수별 부과계수를 적용하지 않고 정액부과금을 더하지 않습니다(제45조① 단서).</li>
+    <li><strong>부과 대상 물질</strong> — 초과배출부과금 대상은 유기물질·부유물질·총질소·총인·크롬·카드뮴·수은·페놀류 등 19종입니다(시행령 제46조). 유기물질은 BOD·TOC별 산정 금액 중 높은 금액으로 합니다(별표 14 비고 1).</li>
+    <li><strong>위반횟수별 부과계수</strong> — 시행령 별표 16에서 정합니다(제49조②). 이 계산기는 초과배출부과금을 산정하지 않습니다.</li>
+    <li><strong>초과율이 100%를 넘는 경우</strong> — 이 계산기는 기본배출부과금만 다루므로 참고로 최고 구간 계수 2.8을 적용해 보여 주고, 초과배출부과금 대상임을 경고합니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>이 계산기가 쓰는 공식과 한계</h2>
+  <ul>
+    <li><strong>직접 계산</strong> — 오염물질별 기준 이내 배출량(kg)에 1kg당 부과금액을 곱해 합산한 뒤, 산정지수·사업장별 부과계수·지역별 부과계수·초과율별 부과계수를 곱합니다. 감면율을 적용한 뒤 10원 미만을 절사하고 3천원 미만이면 면제합니다.</li>
+    <li><strong>초과율</strong> — 직접 입력하거나, 배출농도·방류수수질기준·배출허용기준으로 산출합니다. 분모가 방류수수질기준보다 작거나 공공폐수처리시설이면 분모를 방류수수질기준으로 보정합니다(별표 11 비고 2).</li>
+    <li><strong>확정배출량 도우미</strong> — 일일평균폐수유량·배출농도·방류수수질기준·배출허용기준·실제 조업일수로 일일평균 기준 이내 배출량과 확정배출량을 산출한 뒤 같은 방식으로 기본배출부과금을 계산합니다.</li>
+    <li><strong>반영하지 않는 것</strong> — TMS 24시간 평균치의 시간별 계산, 검사결과 합산·검사배출량 120% 조정의 세부, 공동방지시설 사업장별 배분, 다른 법률 처리비용 감면, 징수유예·분할납부 이자, 국세기본법 제47조의4의 일별 0.022% 방식은 반영하지 않습니다.</li>
+  </ul>
+  <div class="note warn"><strong>이 계산기는 참고값입니다.</strong> 실제 기본배출부과금은 관할 시·도지사(또는 유역환경청)가 부과·징수하며, 납부통지서와 배출부과금 산정명세서(시행규칙 별지 제25호서식)가 우선합니다. 사업장 규모·지역 구분·배출농도·방류수수질기준·확정배출량 입력값을 다시 확인하세요.</div>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>수질 기본배출부과금은 언제 부과되나요?</summary><div class="a"><p>「물환경보전법」 제41조제1항제1호: 배출시설에서 배출되는 폐수 중 수질오염물질이 <strong>배출허용기준 이하</strong>로 배출되나 <strong>방류수 수질기준을 초과</strong>하는 경우(가목), 공공폐수처리시설·공공하수처리시설에서 방류수 수질기준을 초과하는 경우(나목)에 부과합니다. 방류수 수질기준 이하로 배출하면 부과하지 않습니다(법 제41조③). 부과 대상 수질오염물질은 <strong>유기물질과 부유물질</strong>입니다(시행령 제42조).</p></div></details><details><summary>계산 공식이 어떻게 되나요?</summary><div class="a"><p>시행령 제41조①: <strong>기준 이내 배출량(kg) × 수질오염물질 1kg당 부과금액 × 연도별 부과금산정지수 × 사업장별 부과계수 × 지역별 부과계수 × 방류수수질기준초과율별 부과계수</strong>. 예: 유기물질(BOD/COD) 1,000kg · 2026년(6.8876) · 3종(1.2) · 나 지역(1.0) · 초과율 25%(1.4) → 1,000 × 250 × 6.8876 × 1.2 × 1.0 × 1.4 = 2,892,792원 → 10원 미만 절사 <strong>2,892,790원</strong>입니다.</p></div></details><details><summary>기준 이내 배출량과 확정배출량은 어떻게 계산하나요?</summary><div class="a"><p>확정배출량 = <strong>일일평균 기준 이내 배출량 × 부과기간 중 실제 조업일수</strong>(시행령 제44조②1호). 일일평균 기준 이내 배출량 = 일일평균배출량 − 방류수수질기준농도 × 일일평균유량(②2호가목). 예: 500㎥/일 · 30mg/L · 방류수수질기준 10mg/L · 180일 → 일일 15 − 5 = 10kg/일 × 180일 = 1,800kg → 초과율 66.67%(2.2) → <strong>8,182,460원</strong>입니다. ② 탭(확정배출량 산출 도우미)에서 바로 계산할 수 있습니다.</p></div></details><details><summary>유기물질은 BOD인가요, TOC인가요? 단가가 다르네요.</summary><div class="a"><p>시행령 별표 14 제1호: 배출농도를 생물화학적 산소요구량(BOD) 또는 화학적 산소요구량(COD)으로 측정한 경우 <strong>250원/kg</strong>, 총유기탄소량(TOC)으로 측정한 경우 <strong>450원/kg</strong>입니다. 실제 부과 기준이 되는 측정방식 하나를 입력하세요. 별표 14 비고 1은 유기물질 초과부과금을 두 산정 금액 중 높은 금액으로 정하고 있어, 이 계산기도 둘 다 입력하면 큰 금액만 반영합니다. TOC 1,000kg이면 <strong>5,207,020원</strong>입니다.</p></div></details><details><summary>총질소·총인도 기본배출부과금 대상인가요?</summary><div class="a"><p>아니요. 기본배출부과금의 부과 대상 수질오염물질은 <strong>유기물질과 부유물질</strong>뿐입니다(시행령 제42조). 총질소(500원/kg)·총인(500원/kg)·특정유해물질은 배출허용기준을 초과할 때 부과하는 <strong>초과배출부과금</strong> 대상입니다(시행령 제46조·별표 14).</p></div></details><details><summary>방류수수질기준 초과율은 어떻게 계산하나요?</summary><div class="a"><p>시행령 별표 11 비고 1: <strong>(배출농도 − 방류수수질기준) ÷ (배출허용기준 − 방류수수질기준) × 100</strong>. 분모의 값이 방류수수질기준보다 작을 경우와 <strong>공공폐수처리시설</strong>인 경우에는 <strong>방류수수질기준</strong>을 분모로 합니다(비고 2). 예: 배출 20 · 방류 10 · 배출허용 40mg/L → (20 − 10) ÷ (40 − 10) × 100 = 33.33% → 30~40% 구간 1.6 → <strong>3,306,040원</strong>. 배출허용 15mg/L이면 15 − 10 = 5 &lt; 방류 10 → 분모 10 → 초과율 100% → <strong>5,785,580원</strong>입니다.</p></div></details><details><summary>사업장 규모(1~5종)와 부과계수는 어떻게 적용하나요?</summary><div class="a"><p>시행령 별표 13: 1일 폐수배출량 <strong>2,000㎥ 이상</strong>이 1종, 700~2,000이 2종, 200~700이 3종, 50~200이 4종, 그 밖이 5종입니다. 별표 9 부과계수는 1종이 다시 2,000~4,000(1.4) · 4,000~6,000(1.5) · 6,000~8,000(1.6) · 8,000~10,000(1.7) · 10,000 이상(1.8)으로 나뉘고, 2종 1.3 · 3종 1.2 · 4종 1.1입니다. 5종 사업장은 기본배출부과금이 <strong>면제</strong>됩니다(시행령 제52조①1호). 기본 예시(1종 1.8)는 4,339,180원입니다.</p></div></details><details><summary>지역별 부과계수는 어떻게 구분하나요?</summary><div class="a"><p>시행령 별표 10: <strong>청정지역 및 가 지역 1.5</strong>, <strong>나 지역 및 특례지역 1.0</strong>입니다. 구분은 시행규칙 별표 13 1.가에 따르며, 자연공원 공원구역과 상수원보호구역은 청정지역으로 봅니다. 특례지역은 공공폐수처리구역과 시장·군수가 지정하는 농공단지입니다. 기본 예시(나 지역 1.0)가 2,892,790원, 청정·가 지역(1.5)이면 4,339,180원입니다.</p></div></details><details><summary>2026년 산정지수는 몇인가요?</summary><div class="a"><p>2026년도 수질 기본·초과 배출부과금 부과금산정지수는 <strong>6.8876</strong>입니다(기후에너지환경부고시 제2025-58호, 2025. 12. 12., 시행 2026. 1. 1.). 2025년은 6.7825(환경부고시 제2024-280호), 2024년은 6.6451(환경부고시 제2024-4호)입니다. 산정지수는 전년도 산정지수에 전년도 가격변동지수를 곱해 산출합니다(시행령 제49조①).</p></div></details><details><summary>감면은 어떤 것이 있나요?</summary><div class="a"><p>시행령 제52조: ① <strong>면제</strong> — 제5종 사업장, 공공폐수처리시설에 폐수를 유입하는 사업자, 공공하수처리시설에 폐수를 유입하는 사업자. ② <strong>방류수수질기준 미초과 기간별 감면</strong> — 부과기간 시작일 전 6개월 이상 미초과 사업자에게 6개월~1년 20% · 1~2년 30% · 2~3년 40% · 3년 이상 50%. ③ <strong>폐수 재이용률별 감면</strong> — 10~30% 20% · 30~60% 50% · 60~90% 80% · 90% 이상 90%. 감면 자료는 부과기간이 끝나는 달의 다음 달 말일까지 제출합니다(③). 기본 예시에서 3년 이상 감면이면 1,446,390원, 재이용률 90% 이상이면 289,270원입니다.</p></div></details><details><summary>5종 사업장이나 공공하수처리시설에 폐수를 넣으면 0원인가요?</summary><div class="a"><p>네. 시행령 제52조①1호~3호·②1호에 따라 <strong>기본배출부과금이 면제</strong>됩니다. 별표 13 제5종사업장(1일 폐수배출량 50㎥ 미만)이거나 공공폐수처리시설·공공하수처리시설에 폐수를 유입하는 사업자가 해당합니다. 다만 다른 법률에 따라 처리비용을 부담한 사업자에 대한 감면은 그 부담액 이내로 한정됩니다(법 제41조③).</p></div></details><details><summary>10원 미만 절사와 3천원 미만 징수 면제는 어떻게 적용되나요?</summary><div class="a"><p>배출부과금 사무처리규정 제8조①은 부과금·가산금을 부과할 때 <strong>10원 미만 단수는 계산하지 않고</strong>(국고금 관리법 제47조①), ②는 고지할 부과금·가산금·체납처분비의 합계액이 <strong>3천원 미만이면 전액 계산하지 않습니다</strong>. 예: BOD 1kg이면 2,892.792원 → 절사 2,890원 &lt; 3,000원 → 0원(면제), 1.1kg이면 3,180원입니다.</p></div></details><details><summary>납부기한을 넘기면 가산금은 얼마인가요?</summary><div class="a"><p>배출부과금 사무처리규정 제12조①은 납부기한 경과 시 체납된 부과금의 <strong>100분의 3</strong>, 제13조①은 납기경과 후 1일당 <strong>10만분의 22</strong>(0.022%)의 중가산금을 정합니다. 체납 부과금이 100만원 미만이면 중가산금을 징수하지 않고(②), 중가산금 기간은 60개월을 넘지 못합니다. 국가·지방자치단체에는 가산금과 중가산금을 징수하지 않습니다(제12조②·제13조③). 기본 예시 2,892,790원이 30일 늦으면 가산금 86,780원 + 중가산금 19,090원 = <strong>2,998,660원</strong>입니다.</p></div></details><details><summary>확정배출량 명세서 제출과 납부통지는 언제인가요?</summary><div class="a"><p>부과기간 완료일부터 <strong>30일 이내</strong> 확정배출량명세서(시행규칙 별지 제24호서식)를 제출하고(시행령 제44조①), 관할은 자료제출기간 종료일부터 <strong>60일 이내</strong> 납부통지를 하며(제53조①1호), 납부기간은 납부통지서 발급일부터 <strong>30일</strong>입니다(②). 납부통지서를 받은 날부터 60일 이내 조정을 신청할 수 있고 30일 이내 처리 결과를 통지합니다(제55조).</p></div></details><details><summary>배출허용기준을 초과하면 어떻게 되나요?</summary><div class="a"><p>기본배출부과금이 아니라 <strong>초과배출부과금</strong>이 부과됩니다(법 제41조①2호). 기준초과배출량 × 1kg당 부과금액 × 산정지수 × 지역별 부과계수 × 배출허용기준초과율별 부과계수 × 위반횟수별 부과계수 + 정액부과금(1종 400만·2종 300만·3종 200만·4종 100만·5종 50만원, 폐수무방류배출시설 500만원)입니다(시행령 제45조). 이 계산기는 기본배출부과금만 산정합니다.</p></div></details><details><summary>측정기기(TMS)를 부착한 사업장은 어떻게 다른가요?</summary><div class="a"><p>법 제38조의2에 따라 측정기기를 부착하고 관제센터에 자동측정자료를 전송하는 사업장은 <strong>24시간 평균치</strong>로 배출량과 배출농도를 산정합니다(시행령 제41조⑤). 자동측정자료가 정상적으로 전송되지 않은 경우 조치명령·개선명령 기간 등에 따라 최근 3개월 24시간 평균치의 산술평균으로 산정합니다. 이 계산기는 입력한 평균농도·유량·조업일수 기준의 참고값입니다.</p></div></details><details><summary>계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?</summary><div class="a"><p>실제 기본배출부과금은 관할 시·도지사(또는 유역환경청)가 부과하며, <strong>납부통지서와 배출부과금 산정명세서</strong>(시행규칙 별지 제25호서식)가 우선합니다. 사업장 규모·지역 구분·배출농도·방류수수질기준·배출허용기준·확정배출량·감면 입력값을 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="ecosystem-conservation-fee.html">생태계보전부담금 계산기</a></li><li><a href="grassland-replacement-fee.html">대체초지조성비 계산기</a></li><li><a href="replot-settlement.html">환지 청산금 계산기</a></li><li><a href="river-occupancy-fee.html">하천점용료 계산기</a></li><li><a href="public-waters-fee.html">공유수면 점용·사용료 계산기</a></li><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li><li><a href="acquisition-tax.html">주택 취득세 계산기</a></li><li><a href="real-estate-fee.html">부동산 중개보수 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032593001" rel="nofollow noopener" target="_blank">국가법령정보센터 — 물환경보전법 제41조(배출부과금) (시행 2026. 2. 19., 법률 제21368호)</a> — 제41조① 기본배출부과금(1호 가목·나목)·초과배출부과금(2호), ② 고려사항, ③ 방류수 수질기준 이하 부과 금지·감면, ④ 가산금, ⑤ 국세기본법 제47조의4 준용, ⑥ 환경개선특별회계 세입, ⑦ 징수비용, ⑧ 체납처분</li><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260324&lsiSeq=284747" rel="nofollow noopener" target="_blank">국가법령정보센터 — 물환경보전법 시행령 (시행 2026. 3. 24., 대통령령 제36220호, 2026. 3. 24., 타법개정)</a> — 제41조 기본배출부과금 산정식·기준 이내 배출량·계수·TMS, 제42조 부과 대상(유기물질·부유물질), 제43조 반기별 부과, 제44조 확정배출량·자료 제출, 제45조 초과배출부과금·정액부과금, 제49조 산정지수, 제50조 기준이내배출량 조정(120%), 제52조 감면, 제53조 납부통지(60일·30일), 제55조 조정신청(60일·30일), 제56조 징수유예·분할납부</li><li><a href="https://govbrief.kr/scan/004037/41/" rel="nofollow noopener" target="_blank">govbrief — 물환경보전법 시행령 제41조(기본배출부과금 산정의 기준 및 방법) 현행 원문</a> — 제41조① 계산식, ② 기준 이내 배출량, ③ 별표 9·10·11·14 준용, ④ 공동방지시설, ⑤ 측정기기부착사업장 24시간 평균치</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=162755589" rel="nofollow noopener" target="_blank">국가법령정보센터 — 물환경보전법 시행령 [별표 11] 방류수수질기준초과율별 부과계수 (개정 2025. 10. 1.)</a> — 10구간 1.0~2.8(0.2 간격) · 비고 1 초과율 공식 · 비고 2 분모 보정(방류수수질기준보다 작거나 공공폐수처리시설) · 비고 3 하수처리구역 별도 배출허용기준 배제</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=162755595" rel="nofollow noopener" target="_blank">국가법령정보센터 — 물환경보전법 시행령 [별표 12] 기본부과금의 부과기준일 및 부과기간</a> — 상반기 부과기준일 6월 30일·부과기간 1월 1일~6월 30일, 하반기 12월 31일·7월 1일~12월 31일, 비고 최초 가동일부터</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=162755601" rel="nofollow noopener" target="_blank">국가법령정보센터 — 물환경보전법 시행령 [별표 13] 사업장의 규모별 구분</a> — 1종 2,000㎥/일 이상 · 2종 700~2,000 · 3종 200~700 · 4종 50~200 · 5종 그 밖, 비고 1~3(가장 많이 배출한 날·폐수배출량 산식·최초 허가 시 예상 용수사용량)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=162755607" rel="nofollow noopener" target="_blank">국가법령정보센터 — 물환경보전법 시행령 [별표 14] 초과부과금의 산정기준 (개정 2019. 10. 15.)</a> — 1. 1kg당 부과금액 — 유기물질 BOD/COD 250원·TOC 450원, 부유물질 250원, 총질소·총인 500원 등 19종, 비고 1 유기물질은 높은 금액. 2. 배출허용기준초과율별 부과계수(3.0~7.0) 및 지역별 부과계수(청정·가 2·나 1.5·특례 1)</li><li><a href="https://govbrief.kr/scan/004037/52/" rel="nofollow noopener" target="_blank">govbrief — 물환경보전법 시행령 제52조(배출부과금의 감면 등) 현행 원문</a> — ① 감면 대상 5호(5종 사업장·공공폐수처리시설 유입·공공하수처리시설 유입·6개월 이상 미초과·폐수 재이용), ② 면제·기간별 20~50%·재이용률별 20~90%, ③ 부과기간 끝나는 달 다음 달 말일까지 자료 제출</li><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260622&lsiSeq=287423" rel="nofollow noopener" target="_blank">국가법령정보센터 — 물환경보전법 시행규칙 (시행 2026. 6. 22., 기후에너지환경부령 제42호)</a> — 제53조 부과대상 공공하수처리시설, 제54조 확정배출량명세서(별지 제24호서식) 제출·첨부서류, 제57조 기본부과금 감면절차, 제58조 배출부과금 산정명세서(별지 제25호서식)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=165919011" rel="nofollow noopener" target="_blank">국가법령정보센터 — 물환경보전법 시행규칙 [별표 13] 수질오염물질의 배출허용기준 (개정 2025. 10. 1.)</a> — 1.가 청정지역·가지역·나지역·특례지역 구분, 1.나 자연공원·상수원보호구역은 청정지역, 1.다 공공하수처리시설에 배수설비를 연결한 폐수배출시설은 나지역 기준 적용</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=165919485" rel="nofollow noopener" target="_blank">국가법령정보센터 — 물환경보전법 시행규칙 [별지 제25호서식] 배출부과금 산정명세서(수질)</a> — 기본부과금 산정명세 — 1kg당 부과금액(A)·기준이내 배출량(B)·방류수 수질기준 초과율별 계수(C)·지역별 부과계수(D)·연도별 부과금 산정지수(E)·사업장별 부과계수(F)·기본부과금 = (A)×(B)×(C)×(D)×(E)×(F)</li><li><a href="https://www.ulex.co.kr/%EB%B2%95%EB%A5%A0/2100000269480-26053-2025%EB%85%84" rel="nofollow noopener" target="_blank">U-LEX 법률우주 — 2025년도 가격변동지수 및 2026년도 부과금(과징금) 산정지수 (기후에너지환경부고시 제2025-58호, 2025. 12. 12., 시행 2026. 1. 1.)</a> — ① 2025년도 수질 배출부과금 가격변동지수 1.0155, ② 2026년도 수질 기본 및 초과 배출부과금 부과금산정지수 6.8876, 부칙 시행일 2026. 1. 1.</li><li><a href="https://govbrief.kr/laws/2100000269480/" rel="nofollow noopener" target="_blank">govbrief — 2025년도 가격변동지수 및 2026년도 부과금(과징금) 산정지수 공식 전문</a> — ① 2025년도 가격변동지수 1.0155, ② 2026년도 수질 기본·초과 배출부과금 산정지수 6.8876 — 교차 확인</li><li><a href="https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/2024%EB%85%84%EB%8F%84%20%EA%B0%80%EA%B2%A9%EB%B3%80%EB%8F%99%EC%A7%80%EC%88%98%20%EB%B0%8F%202025%EB%85%84%EB%8F%84%20%EB%B6%80%EA%B3%BC%EA%B8%88(%EA%B3%BC%EC%A7%95%EA%B8%88)%EC%82%B0%EC%A0%95%EC%A7%80%EC%88%98/(2024-280,20241227)" rel="nofollow noopener" target="_blank">국가법령정보센터 — 2024년도 가격변동지수 및 2025년도 부과금(과징금)산정지수 (환경부고시 제2024-280호, 2024. 12. 27., 시행 2025. 1. 1.)</a> — 2025년도 수질 기본 및 초과 배출부과금 부과금산정지수 6.7825, 2024년도 가격변동지수 1.0207</li><li><a href="https://dongbu.jeonnam.go.kr/D0303/boardView.do?boardId=D0303&displayHeader=&infoReturn=&menuId=east1070000000&pageIndex=4&searchText=&searchType=&seq=1930334" rel="nofollow noopener" target="_blank">전남 동부지역본부 — 2023년도 가격변동지수 및 2024년도 부과금(과징금)산정지수(환경부고시 제2024-4호) 안내</a> — 2023년도 가격변동지수 1.0319, 2024년도 수질 기본 및 초과 배출부과금 부과금산정지수 6.6451</li><li><a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268194" rel="nofollow noopener" target="_blank">국가법령정보센터 — 배출부과금 사무처리규정 (시행 2025. 11. 11., 기후에너지환경부훈령 제4호, 2025. 11. 5., 일부개정)</a> — 제8조① 10원 미만 단수 미계산, ② 고지할 부과금·가산금·체납처분비 합계 3천원 미만 전액 미계산, 제12조 가산금 3%·국가·지자체 면제, 제13조 중가산금 1일 10만분의 22·100만원 미만 미징수·60개월 상한, 제14조 독촉(15일 내·10일 이내)</li><li><a href="https://govbrief.kr/scan/2100000268194/8/" rel="nofollow noopener" target="_blank">govbrief — 배출부과금 사무처리규정 제8조(부과금액의 단수계산 및 최저한) 현행 원문</a> — ① 부과금 또는 가산금을 부과할 때에 10원 미만의 단수가 있을 때에는 그 단수는 계산하지 아니한다. ② 고지할 부과금, 가산금 또는 체납처분비의 합계액이 3천원 미만일 때에 그 전액을 계산하지 아니한다.</li><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031453581" rel="nofollow noopener" target="_blank">국가법령정보센터 — 국고금 관리법 제47조(국고금의 끝수 계산) (시행 2026. 1. 2., 법률 제21065호)</a> — ① 국고금의 수입 또는 지출에서 10원 미만의 끝수가 있을 때에는 그 끝수는 계산하지 아니하고, 전액이 10원 미만일 때에도 그 전액을 계산하지 아니한다.</li><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032166199" rel="nofollow noopener" target="_blank">국가법령정보센터 — 국세기본법 제47조의4(납부지연가산세)·시행령 제27조의4</a> — 물환경보전법 제41조⑤이 준용하는 조문 — 시행령 제27조의4① 1일 10만분의 22, ② 월 1만분의 67(2026. 2. 27. 신설), ③ 독촉비용. 배출부과금 사무처리규정 제12조·제13조의 가산금 3%·중가산금과 함께 확인</li><li><a href="http://www.yongin.go.kr/home/www/www12/www12_01/www12_01_02/www12_01_02_02.jsp" rel="nofollow noopener" target="_blank">용인시청 — 수질 기본배출부과금 안내</a> — 부과 대상(유기물질 BOD·TOC, 부유물질), 2026년 산정지수 6.8876(기후에너지환경부고시 제2025-58호), 1kg당 부과금액(BOD 250·TOC 450·SS 250원), 사업장별·지역별·초과율별 부과계수 표 — 교차 확인</li><li><a href="https://dongbu.jeonnam.go.kr/D0303/boardView.do?menuId=east1070000000&seq=1930382" rel="nofollow noopener" target="_blank">전남 동부지역본부 — 2026년 하반기(2026년 상반기분) 확정배출량 산정자료 안내</a> — 2025년도 가격변동지수 1.0155 및 2026년도 수질 기본·초과 배출부과금 부과금산정지수 6.8876(기후에너지환경부고시 제2025-58호) — 교차 확인</li></ul><p class="updated">기준 확인일 2026-12-25. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-25
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/water-emission-charge.js?v=20261225a"></script>
+<script>
+(function () {
+  var F = 'f-we';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function fmtWon(x) {
+    var v = Number(x) || 0;
+    var r = Math.round(v * 100) / 100;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r)) + '원';
+    return decv(r, 2) + '원';
+  }
+  function decv(n, digits) {
+    n = Number(n) || 0;
+    var p = Math.pow(10, digits);
+    var r = Math.round(n * p) / p;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r));
+    var neg = r < 0;
+    var s = Math.abs(r).toFixed(digits).replace(/0+$/, '').replace(/\.$/, '');
+    var pp = s.split('.');
+    return (neg ? '-' : '') + App.comma(parseInt(pp[0], 10)) + (pp[1] ? '.' + pp[1] : '');
+  }
+  function numv(n) { return decv(n, 4); }
+  function numv2(n) { return decv(n, 2); }
+  function pctv(x) { return numv2(x) + '%'; }
+  function coefv(x) { var v = Number(x) || 0; return Math.abs(v - Math.round(v)) < 1e-9 ? v.toFixed(1) : String(v); }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleGroups() {
+    var m = App.val(F, 'mode') || 'direct';
+    el('grp-direct').style.display = (m === 'direct') ? '' : 'none';
+    el('grp-helper').style.display = (m === 'helper') ? '' : 'none';
+    var rm = App.val(F, 'rateMode') || 'pct';
+    var isPct = (rm === 'pct');
+    el('grp-ratepct').style.display = isPct ? '' : 'none';
+    el('grp-conc').style.display = isPct ? 'none' : '';
+    el('grp-dis').style.display = isPct ? 'none' : '';
+    el('grp-allow').style.display = isPct ? 'none' : '';
+    el('grp-public').style.display = isPct ? 'none' : '';
+    var yk = App.val(F, 'yearIdx') || '2026';
+    el('grp-customidx').style.display = (yk === 'custom') ? '' : 'none';
+  }
+  function read() {
+    var m = App.val(F, 'mode') || 'direct';
+    return {
+      mode: m,
+      bodKg: App.nval(F, 'bodKg'), tocKg: App.nval(F, 'tocKg'), ssKg: App.nval(F, 'ssKg'),
+      rateMode: App.val(F, 'rateMode') || 'pct', ratePct: App.nval(F, 'ratePct'),
+      concOut: App.nval(F, 'concOut'), disStd: App.nval(F, 'disStd'), allowStd: App.nval(F, 'allowStd'),
+      publicPlant: App.val(F, 'publicPlant') || 'no',
+      yearIdx: App.val(F, 'yearIdx') || '2026', customIndex: App.nval(F, 'customIndex'),
+      scale: App.val(F, 'scale') || 'type3', region: App.val(F, 'region') || 'na',
+      relief: App.val(F, 'relief') || 'none', overdueDays: App.nval(F, 'overdueDays'),
+      hFlow: App.nval(F, 'hFlow'), hConc: App.nval(F, 'hConc'), hDis: App.nval(F, 'hDis'),
+      hAllow: App.nval(F, 'hAllow'), hDays: App.nval(F, 'hDays'),
+      hPollutant: App.val(F, 'hPollutant') || 'bod', hPublic: App.val(F, 'hPublic') || 'no'
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + esc(c.badge) + '</strong></td></tr>';
+    });
+    return table(r.tableNotes.checksCaption, ['기준', '내용', '판정'], rows);
+  }
+  function scaleHtml(r) {
+    var rows = r.scaleTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + esc(x.range) + '</td><td>' + (x.exempt ? '면제' : coefv(x.coef)) + '</td><td>' + won(x.charge) + '</td>' +
+        '<td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.scaleCaption, ['사업장 규모', '1일 폐수배출량', '부과계수', '기본배출부과금', '현재'], rows);
+  }
+  function sensHtml(r) {
+    var rows = r.bracketTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + coefv(x.coef) + '</td><td>' + won(x.charge) + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.bracketCaption + ' · 현재 초과율 ' + pctv(r.pctRaw), ['초과율 구간', '부과계수', '기본배출부과금', '현재'], rows);
+  }
+  function yearHtml(r) {
+    var rows = r.yearTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + x.year + '년' + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + x.index.toFixed(4) + '</td><td>' + esc(x.notice) + '</td><td>' + won(x.charge) + '</td>' +
+        '<td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.yearCaption, ['연도', '산정지수', '고시', '기본배출부과금', '현재'], rows);
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '기본배출부과금 (납기 내)';
+    el('res-main').textContent = '0';
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-scale').innerHTML = '';
+    el('tbl-sens').innerHTML = '';
+    el('tbl-year').innerHTML = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '수질 기본배출부과금 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcWaterEmissionCharge.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    var verdict = el('verdict');
+    var rows = [];
+
+    if (r.mode === 'helper' && r.helper) {
+      rows.push({ k: '일일평균폐수유량 × 배출농도', v: numv(r.helper.flow) + '㎥/일 × ' + numv(r.helper.conc) + 'mg/L → 일일평균배출량 ' + numv(r.helper.dailyDischarge) + 'kg/일' });
+      rows.push({ k: '방류수수질기준 해당량', v: numv(r.helper.dis) + 'mg/L × ' + numv(r.helper.flow) + '㎥/일 ÷ 1,000 = ' + numv(r.helper.dailyStd) + 'kg/일' });
+      rows.push({ k: '일일평균 기준 이내 배출량', v: numv(r.helper.dailyDischarge) + ' − ' + numv(r.helper.dailyStd) + ' = ' + numv(r.helper.dailyWithin) + 'kg/일' });
+      rows.push({ k: '실제 조업일수 × 일일평균 기준 이내 배출량', v: numv(r.helper.days) + '일 × ' + numv(r.helper.dailyWithin) + 'kg/일 = 확정배출량 ' + numv(r.totalKg) + 'kg', cls: 'sum' });
+      rows.push({ k: '오염물질 · 1kg당 부과금액', v: r.helper.pollutantLabel + ' · ' + App.comma(r.helper.pollutantUnit) + '원/kg' });
+      rows.push({ k: '방류수수질기준 초과율', v: pctv(r.pctRaw) + ' — 분모 ' + numv(r.denom) + 'mg/L' + (r.denomAdjusted ? ' (보정: ' + r.denomReason + ')' : '') });
+    } else {
+      r.pollutants.forEach(function (x) {
+        rows.push({ k: x.label + ' 기준 이내 배출량', v: numv(x.kg) + 'kg × ' + App.comma(x.unit) + '원/kg = ' + App.comma(Math.round(x.amount)) + '원' });
+      });
+      rows.push({ k: '기준 이내 배출량 합계', v: numv(r.totalKg) + 'kg' });
+      rows.push({ k: '방류수수질기준 초과율', v: pctv(r.pctRaw) + (r.noCharge ? ' — 방류수수질기준 이하 (부과 대상 아님)' : ' — ' + r.bracketLabel + ' → ' + coefv(r.rateCoef)) + (r.denomAdjusted ? ' · ' + r.denomReason : '') });
+    }
+    rows.push({ k: '연도별 부과금산정지수', v: (r.year ? r.year + '년 ' : '') + r.index + ' — ' + r.indexNotice });
+    rows.push({ k: '사업장별 부과계수', v: r.scaleLabel + ' → ' + (r.scaleExempt ? '면제' : coefv(r.scaleCoef)) });
+    rows.push({ k: '지역별 부과계수', v: r.regionLabel + ' → ' + coefv(r.regionCoef) });
+    if (!r.noCharge) {
+      var unitSet = [];
+      r.pollutants.forEach(function (x) { if (unitSet.indexOf(x.unit) < 0) unitSet.push(x.unit); });
+      var unitText = unitSet.map(function (u) { return App.comma(u) + '원/kg'; }).join('·');
+      rows.push({ k: '산식', v: numv(r.totalKg) + 'kg × ' + unitText + ' × ' + r.index + ' × ' + (r.scaleExempt ? '0' : coefv(r.scaleCoef)) + ' × ' + coefv(r.regionCoef) + ' × ' + coefv(r.rateCoef) + ' = ' + fmtWon(r.baseRaw) });
+    }
+    if (r.reliefRate > 0) {
+      rows.push({ k: '감면 — ' + r.reliefLabel, v: Math.round(r.reliefRate * 100) + '% — ' + fmtWon(r.reliefAmount) + ' 감면 → ' + fmtWon(r.afterReliefRaw) });
+    } else {
+      rows.push({ k: '감면 (시행령 제52조)', v: '해당 없음' });
+    }
+    rows.push({ k: '10원 미만 절사', v: r.afterReliefRaw > 0 ? fmtWon(r.afterReliefRaw) + ' → ' + App.comma(r.chargeBeforeSmallExempt) + '원' : '0원' });
+    if (r.smallExempt) {
+      rows.push({ k: '3천원 미만 징수 면제', v: '해당 — ' + App.comma(r.chargeBeforeSmallExempt) + '원 < 3,000원 → 전액 면제 (사무처리규정 제8조②)' });
+    }
+    rows.push({ k: '기본배출부과금 (납기 내)', v: won(r.charge), cls: 'sum plus' });
+    if (r.overdueDays > 0) {
+      rows.push({ k: '가산금 (3%) — 경과 ' + r.overdueDays + '일', v: won(r.surcharge) });
+      rows.push({ k: '중가산금 (1일 10만분의 22)', v: r.middleApplied ? won(r.middle) : '미징수 — 체납 부과금 100만원 미만 (제13조②)' });
+      rows.push({ k: '납기 후 합계', v: won(r.dueTotal), cls: 'sum' });
+    } else {
+      rows.push({ k: '가산금·중가산금', v: '납기 내 납부 — 해당 없음 (납부기한 경과 일수 0일)' });
+    }
+    rows.push({ k: '부과기간', v: '반기별 — 상반기 1. 1.~6. 30.(기준일 6. 30.) · 하반기 7. 1.~12. 31.(기준일 12. 31.) · 확정배출량 자료 제출 30일 · 납부통지 60일 · 납부기간 30일' });
+
+    if (r.noCharge) {
+      verdict.textContent = '부과 대상 아님 — 방류수수질기준 이하';
+      verdict.className = 'verdict ok';
+    } else if (r.overAllow) {
+      verdict.textContent = '배출허용기준 초과 — 초과배출부과금 대상 (참고 금액)';
+      verdict.className = 'verdict no';
+    } else if (r.reliefRate >= 1 || r.scaleExempt) {
+      verdict.textContent = '기본배출부과금 면제 — 0원';
+      verdict.className = 'verdict ok';
+    } else if (r.smallExempt) {
+      verdict.textContent = '3천원 미만 — 징수 면제';
+      verdict.className = 'verdict ok';
+    } else {
+      verdict.textContent = r.overdueDays > 0 ? '기본배출부과금 — 납기 후 합계 ' + won(r.dueTotal) : '기본배출부과금 — 납기 내';
+      verdict.className = 'verdict ok';
+    }
+    el('res-label').textContent = '기본배출부과금 (납기 내)';
+    el('res-main').textContent = App.comma(r.charge);
+    el('res-unit').textContent = '원';
+
+    var cap = '';
+    if (r.mode === 'helper' && r.helper) {
+      cap = '확정배출량 ' + numv(r.totalKg) + 'kg (' + numv(r.helper.flow) + '㎥/일 × ' + numv(r.helper.conc) + 'mg/L · 방류 ' + numv(r.helper.dis) + ' · ' + numv(r.helper.days) + '일) · 초과율 ' + pctv(r.pctRaw) + ' → 계수 ' + coefv(r.rateCoef) + ' · ';
+    } else {
+      cap = numv(r.totalKg) + 'kg · 초과율 ' + pctv(r.pctRaw) + ' → 계수 ' + coefv(r.rateCoef) + ' · ';
+    }
+    cap += '지수 ' + r.index + ' · 사업장 ' + (r.scaleExempt ? '면제' : coefv(r.scaleCoef)) + ' · 지역 ' + coefv(r.regionCoef) +
+      (r.reliefRate > 0 ? ' · 감면 ' + Math.round(r.reliefRate * 100) + '%' : '') + ' → ' + won(r.charge) +
+      (r.overdueDays > 0 ? ' · 납기 후 합계 ' + won(r.dueTotal) : '');
+    el('res-caption').textContent = cap;
+
+    var lr = '수질 기본배출부과금 — ';
+    if (r.mode === 'helper' && r.helper) {
+      lr += '확정배출량 ' + numv(r.totalKg) + 'kg (' + r.helper.pollutantLabel + ') · ';
+    } else {
+      lr += r.pollutants.map(function (x) { return x.short + ' ' + numv(x.kg) + 'kg'; }).join(' + ') + ' · ';
+    }
+    lr += '초과율 ' + pctv(r.pctRaw) + '(' + coefv(r.rateCoef) + ') · 산정지수 ' + r.index + ' · ' + r.scaleLabel + '(' + (r.scaleExempt ? '면제' : coefv(r.scaleCoef)) + ') · ' + r.regionLabel + '(' + coefv(r.regionCoef) + ')' +
+      (r.reliefRate > 0 ? ' · 감면 ' + Math.round(r.reliefRate * 100) + '%(' + r.reliefLabel + ')' : '') + ' → 기본배출부과금 ' + won(r.charge) +
+      (r.overdueDays > 0 ? ' · 가산금 ' + won(r.surcharge) + ' + 중가산금 ' + won(r.middle) + ' = ' + won(r.dueTotal) : '') + ' · 바로계산';
+    window.__lastResult = lr;
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-scale').innerHTML = scaleHtml(r);
+    el('tbl-sens').innerHTML = sensHtml(r);
+    el('tbl-year').innerHTML = yearHtml(r);
+
+    var warnHtml = '';
+    if (r.warnings && r.warnings.length) {
+      warnHtml += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    warnHtml += '<div class="note">이 결과는 「물환경보전법」(시행 2026. 2. 19., 법률 제21368호) 제41조, ' +
+      '「물환경보전법 시행령」(시행 2026. 3. 24., 대통령령 제36220호) 제41조~제45조·제49조·제52조·제53조·별표 9~14, ' +
+      '「물환경보전법 시행규칙」(시행 2026. 6. 22., 기후에너지환경부령 제42호) 제53조·제54조·제57조·제58조, ' +
+      '기후에너지환경부고시 제2025-58호(2026년 산정지수 6.8876), 환경부고시 제2024-280호·제2024-4호, ' +
+      '「배출부과금 사무처리규정」(시행 2025. 11. 11., 기후에너지환경부훈령 제4호) 제8조·제12조~제14조로 산정한 참고값입니다. ' +
+      '실제 부과액은 관할 시·도지사(또는 유역환경청)의 납부통지서와 배출부과금 산정명세서가 우선합니다.</div>';
+    el('reason-box').innerHTML = warnHtml;
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '수질 기본배출부과금 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
