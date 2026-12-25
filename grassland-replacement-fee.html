@@ -420,7 +420,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="assets/app.js"></script>
 
-<script src="assets/calc/grassland-replacement-fee.js?v=20261225c"></script>
+<script src="assets/calc/grassland-replacement-fee.js?v=20261225d"></script>
 <script>
 (function () {
   var F = 'f-gr';
@@ -428,7 +428,7 @@
   function esc(s) { return App.esc(String(s)); }
   function won(n) { return App.won(Math.round(Number(n) || 0)); }
   function numv(n) { n = Number(n) || 0; var r = Math.round(n * 10000) / 10000; if (r === 0 && n !== 0) r = Math.round(n * 1e8) / 1e8; return Math.abs(r - Math.round(r)) < 1e-9 ? App.comma(r) : String(r); }
-  function pyeongv(n) { n = Number(n) || 0; return Math.abs(n - Math.round(n)) < 1e-9 ? App.comma(n) : App.comma(Math.round(n * 10) / 10) + '.' + String(Math.round(n * 10) % 10); }
+  function pyeongv(n) { n = Number(n) || 0; var r = Math.round(n * 10) / 10; if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r)); var pp = r.toFixed(1).split('.'); return App.comma(parseInt(pp[0], 10)) + '.' + pp[1]; }
   function pctv(x) { return Math.round((Number(x) || 0) * 100) + '%'; }
   function table(caption, head, rows) {
     return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
