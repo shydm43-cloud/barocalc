@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>폐기물처분부담금 계산기 2026 — 처분량·요율·산정지수 1.21·감면 9종·분할납부 (순환경제사회 전환 촉진법 시행령 별표 4·5)</title>
+<meta name="description" content="순환경제사회 전환 촉진법 제36조·시행령 별표 4·5와 2026년 산정지수 1.21(기후에너지환경부고시 제2026-14호)으로 폐기물처분부담금을 계산합니다. 생활폐기물·사업장 가연성·불연성·건설폐기물 매립·소각 요율, 감면 기준 9종(자가 매립 후 재활용·소각열에너지 회수·중소기업 매출액 구간·지정폐기물 등, 가장 높은 비율 1개만), 10원 미만 절사, 1만원 미만 징수 제외, 정기·수시 신고 기한, 분할납부 4회(5/20·7/20·9/20·11/20), 가산금 3%. 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/waste-disposal-charge.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="폐기물처분부담금 계산기 2026 — 처분량·요율·산정지수 1.21·감면 9종·분할납부 (순환경제사회 전환 촉진법 시행령 별표 4·5)">
+<meta property="og:description" content="순환경제사회 전환 촉진법 제36조·시행령 별표 4·5와 2026년 산정지수 1.21(기후에너지환경부고시 제2026-14호)으로 폐기물처분부담금을 계산합니다. 생활폐기물·사업장 가연성·불연성·건설폐기물 매립·소각 요율, 감면 기준 9종(자가 매립 후 재활용·소각열에너지 회수·중소기업 매출액 구간·지정폐기물 등, 가장 높은 비율 1개만), 10원 미만 절사, 1만원 미만 징수 제외, 정기·수시 신고 기한, 분할납부 4회(5/20·7/20·9/20·11/20), 가산금 3%. 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/waste-disposal-charge.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="폐기물처분부담금 계산기 2026 — 처분량·요율·산정지수 1.21·감면 9종·분할납부 (순환경제사회 전환 촉진법 시행령 별표 4·5)">
+<meta name="twitter:description" content="순환경제사회 전환 촉진법 제36조·시행령 별표 4·5와 2026년 산정지수 1.21(기후에너지환경부고시 제2026-14호)으로 폐기물처분부담금을 계산합니다. 생활폐기물·사업장 가연성·불연성·건설폐기물 매립·소각 요율, 감면 기준 9종(자가 매립 후 재활용·소각열에너지 회수·중소기업 매출액 구간·지정폐기물 등, 가장 높은 비율 1개만), 10원 미만 절사, 1만원 미만 징수 제외, 정기·수시 신고 기한, 분할납부 4회(5/20·7/20·9/20·11/20), 가산금 3%. 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 공유수면 점용·사용료(인공구조물·취수·토석·준설토 배출), 생태계보전부담금(용도지역·생태·자연도 계수·감면·반환), 대체초지조성비(초지전용·경운초지 단가·감면·분할납부·보증서 예치), 환지 청산금·비례율(권리면적·평균부담률·과소토지·감보율), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/waste-disposal-charge.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/waste-disposal-charge.html", "name": "폐기물처분부담금 계산기 2026 — 처분량·요율·산정지수 1.21·감면 9종·분할납부 (순환경제사회 전환 촉진법 시행령 별표 4·5)", "description": "순환경제사회 전환 촉진법 제36조·시행령 별표 4·5와 2026년 산정지수 1.21(기후에너지환경부고시 제2026-14호)으로 폐기물처분부담금을 계산합니다. 생활폐기물·사업장 가연성·불연성·건설폐기물 매립·소각 요율, 감면 기준 9종(자가 매립 후 재활용·소각열에너지 회수·중소기업 매출액 구간·지정폐기물 등, 가장 높은 비율 1개만), 10원 미만 절사, 1만원 미만 징수 제외, 정기·수시 신고 기한, 분할납부 4회(5/20·7/20·9/20·11/20), 가산금 3%. 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "폐기물처분부담금은 무엇이고 누가 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "「순환경제사회 전환 촉진법」 제36조: 폐기물을 순환이용할 수 있음에도 불구하고 소각 또는 매립의 방법으로 처분하는 경우 ① 「폐기물관리법」 제14조제1항의 특별자치시장·특별자치도지사·시장·군수·구청장, ② 같은 법 제18조제1항의 사업장폐기물배출자에게 부과·징수하는 부담금입니다. 실제 징수는 시·도지사(생활폐기물)와 한국환경공단 이사장(사업장폐기물)에게 위임·위탁되어 있습니다(시행령 제45조·제46조)."}}, {"@type": "Question", "name": "계산 공식이 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제36조제3항·시행령 제34조제1항: 처분량(kg) × 요율(원/kg, 별표 5) × 연도별 산정지수(고시) × (1 − 감면율, 별표 4). 예: 사업장 가연성 폐기물 매립 10,000kg · 2026년 → 10,000 × 25 × 1.21 = 302,500원입니다. 10원 미만 단수는 계산하지 않고(사무처리규정 제10조②), 산정한 부담금액이 1만원 미만이면 징수 결정하지 않습니다(제10조①)."}}, {"@type": "Question", "name": "폐기물 유형별·처리방법별 요율은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 5: 생활폐기물 매립 15원/kg · 소각 10원/kg, 사업장폐기물 가연성 매립 25원/kg · 소각 10원/kg, 사업장폐기물 불연성 매립 10원/kg · 소각은 가연성 소각 요율 10원/kg(비고 3), 건설폐기물 매립 30원/kg · 소각 10원/kg입니다. 10,000kg 기준으로 생활폐기물 매립 181,500원, 건설폐기물 매립 363,000원, 가연성 매립 302,500원입니다."}}, {"@type": "Question", "name": "불연성 폐기물과 가연성 폐기물은 어떻게 나누나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 5 비고 2: 무기성오니류, 소각재, 폐콘크리트류, 폐금속류, 폐유리류 등(비고 2가목)이 불연성이고 그 외 사업장폐기물이 가연성입니다. 배출단계부터 두 종류 이상이 혼합되어 분리가 어려운 폐기물은 폐기물분석전문기관의 분기별 시험분석 결과 가연성 물질 함유량이 중량 기준 5% 미만이면 불연성으로 보고, 불연성·가연성을 혼합해 처분하면 가연성으로 봅니다. 불연성폐기물을 소각하면 가연성 소각 요율(10원/kg)을 적용합니다(비고 3)."}}, {"@type": "Question", "name": "생활폐기물 요율을 적용받는 사업장폐기물이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "있습니다. 시행령 별표 5 비고 4·5: ① 지방자치단체의 장이 생활폐기물을 재활용하기 위해 분리·선별하는 과정에서 발생한 사업장폐기물을 생활폐기물의 처리기준·방법으로 소각·매립하는 경우, ② 사업장폐기물배출자가 배출시설 운영으로 배출되는 폐기물 외의 폐기물 또는 「폐기물관리법 시행령」 제2조 제7호·제9호 사업장에서 배출되는 가연성 폐기물을 생활폐기물의 처리기준·방법으로 처분하는 경우에는 생활폐기물 요율(매립 15원/kg · 소각 10원/kg)을 적용합니다. 10,000kg 매립이면 181,500원입니다."}}, {"@type": "Question", "name": "연도별 산정지수는 얼마이고 언제 적용되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제34조②: 산정지수 = 최초 적용연도(2018년) 1 · 다음 연도부터 전년도 산정지수 × 전년도 가격변동지수(기후에너지환경부장관 고시). 2026년 1.21(기후에너지환경부고시 제2026-14호, 2025년도 가격변동지수 1.0155), 2025년 1.192(제2025-8호), 2024년 1.168(제2024-24호), 2023년 1.132(제2023-7호), 2022년 1.059(제2022-11호)입니다. 고시의 적용례는 그 연도 1월 1일부터 처분한 폐기물부터이므로, 2026년에 처분한 폐기물은 1.21을 적용해 2027년 3월 31일까지 신고합니다."}}, {"@type": "Question", "name": "감면은 어떤 것이 있고 어떻게 적용하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 4의 9가지 기준입니다: ① 자가 매립 후 재활용(100% 또는 50%) ② 소각열에너지 회수(75% 이상 75% ~ 30~50% 30%) ③ 폐기물부담금 납부 후 처분 100% ④ 중소기업 연간 매출액 1,000억원 미만(10억 미만 100% ~ 400억~1,000억 50%) ⑤ 지정폐기물 100% ⑥ 섬에서 발생한 폐기물 100% ⑦ 재난으로 인해 발생한 폐기물 100% ⑧ 매립시설 정비 과정 굴착 폐기물 100% ⑨ 불법 투기·방치 폐기물 100%. 2개 이상 해당하면 폐기물 종류별로 감면 비율이 가장 높은 기준만 적용합니다(비고 3). 이 계산기는 체크한 항목 중 가장 높은 비율 하나만 자동으로 적용합니다."}}, {"@type": "Question", "name": "중소기업이면 얼마나 감면되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 4 제4호: 「중소기업기본법」 제2조 중소기업으로 연간 매출액이 1,000억원 미만이면 10억원 미만 100% · 10억~50억 90% · 50억~100억 80% · 100억~200억 70% · 200억~400억 60% · 400억~1,000억 50%입니다. 10,000kg 가연성 매립(302,500원) 기준으로 50억~100억 구간은 80% 감면 후 60,500원입니다. 다만 폐기물처리업 허가·폐기물처리 신고·건설폐기물 처리업 허가·폐자동차재활용업·폐가스류 처리업 등록 중소기업은 연간 소각·매립 합계 300톤 미만 또는 연간 반입량 대비 5% 미만인 경우에만 적용됩니다(비고 2)."}}, {"@type": "Question", "name": "소각열에너지 회수 감면은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 4 제2호: 소각열에너지 회수효율 = 회수에너지 총량 ÷ 투입에너지 총량(비고 1)이며, 75% 이상 75% · 70~75% 미만 70% · 65~70% 65% · 60~65% 60% · 50~60% 50% · 30~50% 30% 감면입니다. 302,500원 기준 75% 이상은 75,620원, 50~60%는 151,250원, 30~50%는 211,750원입니다."}}, {"@type": "Question", "name": "자가 매립 후 재활용 감면은 어떻게 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 4 제1호: 사업장폐기물배출자가 「폐기물관리법」 제29조제2항에 따라 기후에너지환경부장관의 승인을 받아 직접 설치·운영하는 폐기물매립시설에 다른 종류의 폐기물과 혼합하지 않고 별도로 매립한 후 2년이 지난 날이 속한 연도의 12월 31일까지 재활용하는 경우, 매립 연도 12월 31일까지 재활용하면 100%, 다음 연도 1월 1일부터 2년 이내 재활용하면 50%입니다. 이 대상자는 시행령 제34조제3항에 따라 매립 연도 다음 연도 50% · 매립일부터 2년 지난 날이 속한 연도 다음 연도 50%로 두 번에 나누어 부과되며, 재활용 실적은 3년간 매년 제출합니다."}}, {"@type": "Question", "name": "신고와 납부는 언제까지 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제35조: 매년 3월 31일까지 전년도 폐기물 종류별 소각·매립 처분량 자료를 제출(①) → 4월 30일까지 납부 통지(③) → 5월 20일까지 납부(⑤)입니다. 연도 중 폐기물 배출이 종료되면 수시신고(제36조)로 배출 종료일부터 30일 이내 자료 제출 → 받은 날부터 30일 이내 통지 → 통지 받은 날부터 20일 이내 납부합니다."}}, {"@type": "Question", "name": "분할납부는 언제, 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행규칙 제29조제5항: 법 제36조제3항에 따라 산정한 부담금이 100만원 이상이거나 납부의무자가 중소기업이면 최대 4회에 걸쳐 똑같이 나누어 낼 수 있습니다. 신고서를 제출할 때 별지 제30호서식 분할납부신청서를 함께 내야 하고, 납부기한은 1회분 5월 20일 · 2회분 7월 20일 · 3회분 9월 20일 · 4회분 11월 20일입니다. 예: 40,001kg 가연성 매립 1,210,030원 → 1회 302,530원 + 2~4회 각 302,500원(10원 단위 끝수는 1회분에 합산)."}}, {"@type": "Question", "name": "납부기한을 넘기면 가산금이 붙나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제36조제6항: 납부기한까지 내지 않으면 30일 이상의 기간을 정하여 독촉하고, 체납된 폐기물처분부담금의 100분의 3 가산금을 부과합니다. 독촉 기한까지 내지 않으면 국세 강제징수의 예에 따라 징수합니다(제7항). 기본 예시 302,500원이면 가산금은 9,070원 (10원 미만 절사)입니다. 천재지변·재해·경영상 심각한 위기 등이면 징수유예(6개월 이내, 분할 3회 이내, 1회 한정 6개월 연장)를 신청할 수 있습니다(시행령 제37조)."}}, {"@type": "Question", "name": "10원 미만 절사와 1만원 미만 징수 제외는 어떻게 적용되나요?", "acceptedAnswer": {"@type": "Answer", "text": "폐기물처분부담금 사무처리규정 제10조: ① 산정한 부담금액이 1만원 미만이면 징수 결정하지 않고, ② 부담금 또는 가산금을 부과할 때 10원 미만의 단수는 계산하지 않습니다. 예: 1kg이면 1 × 25 × 1.21 = 30.25원 → 30원(10원 미만 절사) &lt; 10,000원 → 징수 결정 제외입니다. 330kg은 9,980원(제외), 331kg은 10,010원으로 징수됩니다."}}, {"@type": "Question", "name": "신용카드로 납부할 수 있나요? 수수료는요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제38조: 금융결제원 또는 기후에너지환경부장관이 지정·고시하는 납부대행기관을 통해 신용카드·직불카드로 납부할 수 있고, 납부대행기관의 승인일을 납부일로 봅니다. 납부대행수수료는 납부금액의 1천분의 10을 초과하지 않는 범위에서 받을 수 있습니다(제38조제4항)."}}, {"@type": "Question", "name": "과오납하거나 감면금액을 돌려받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제39조: 과오납된 부담금이나 수시신고 후 제출한 감면자료에 따른 감면금액은 지체 없이 환급하고, 납입일 다음 날부터 환급결정일까지 「국세기본법 시행령」 제43조의3제2항 이자율에 따른 환급가산금을 가산합니다. 납부고지 등에 이의가 있으면 30일 이내 이의신청을 할 수 있고(사무처리규정 제17조), 부과할 수 있는 기간과 징수권 소멸시효는 각각 5년입니다(제23조)."}}, {"@type": "Question", "name": "이 제도는 언제까지 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제49조제1항: 제36조에 따른 폐기물처분부담금은 2028년 1월 1일까지 효력을 가집니다. 그 이후 존속 여부는 개정 법률을 확인해야 합니다."}}, {"@type": "Question", "name": "계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 부과액은 기후에너지환경부장관이 시·도지사 또는 한국환경공단에 위임·위탁해 부과·징수하며, 납부고지서와 제출한 폐기물 종류별 처분량 자료가 우선합니다. 폐기물 유형(불연성·가연성) 분류, 감면 요건, 매출액 구간, 산정지수 연도를 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "폐기물처분부담금 계산기", "url": "https://shydm43-cloud.github.io/barocalc/waste-disposal-charge.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-26", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "폐기물처분부담금 계산기", "item": "https://shydm43-cloud.github.io/barocalc/waste-disposal-charge.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html">하천점용료</a><a href="public-waters-fee.html">공유수면료</a><a href="ecosystem-conservation-fee.html">생태보전부담금</a><a href="grassland-replacement-fee.html">대체초지조성비</a><a href="replot-settlement.html">환지청산금</a><a href="water-emission-charge.html">수질부과금</a><a href="air-emission-charge.html">대기부과금</a><a href="waste-disposal-charge.html" aria-current="page">폐기물부담금</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">폐기물처분부담금 계산기</span></div>
+    <span class="kicker">순환경제사회 전환 촉진법 제36조 · 시행령 제33조~제39조 · 별표 4·5 (시행 2026. 3. 3., 대통령령 제36161호) · 기후에너지환경부고시 제2026-14호 (2026년 산정지수 1.21)</span>
+    <h1>폐기물처분부담금 계산기</h1>
+    <p class="lead">폐기물을 소각·매립으로 처분하면 처분량(kg)에 폐기물 유형·처리방법별 요율과 연도별 산정지수를 곱하고 감면을 빼서 부과하는 폐기물처분부담금을 「순환경제사회 전환 촉진법」 제36조와 시행령 별표 4·5의 공식으로 계산합니다. 2026년 산정지수 1.21(기후에너지환경부고시 제2026-14호)을 반영해 부담금과 감면 9종 비교, 유형·처리방법별 민감도, 연도별 비교, 분할납부 4회 일정(5월 20일·7월 20일·9월 20일·11월 20일), 정기·수시 신고 기한까지 함께 보여 줍니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+  #calc .relief-grid { display: grid; gap: 8px; }
+  #calc .relief-grid .relief-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  #calc .relief-grid .relief-row select { max-width: 100%; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">① 폐기물처분부담금 계산, ② 정기·수시 신고 및 감면 비교 중 하나를 고르면 아래 표가 바뀝니다.
+  유형·처리방법·처분량·산정지수·감면은 두 탭에 공통으로 적용됩니다. 입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-wc" autocomplete="off">
+    <div class="field full">
+      <label>계산 방식</label>
+      <div class="seg">
+        <input type="radio" id="wc-mode-calc" name="mode" value="calc" checked><label for="wc-mode-calc">① 폐기물처분부담금 계산</label>
+        <input type="radio" id="wc-mode-guide" name="mode" value="guide"><label for="wc-mode-guide">② 정기·수시 신고 및 감면 비교</label>
+      </div>
+    </div>
+
+    <h3>1. 폐기물 유형·처리방법·처분량 — 시행령 별표 5</h3>
+    <div class="fields">
+      <div class="field full">
+        <label for="wtype">폐기물 유형 <span class="sub">시행령 별표 5</span></label>
+        <select id="wtype" name="wtype">
+          <option value="daily">생활폐기물 — 매립 15원/kg · 소각 10원/kg</option>
+          <option value="biz_flam" selected>사업장폐기물 — 가연성 (매립 25원/kg · 소각 10원/kg)</option>
+          <option value="biz_incomb">사업장폐기물 — 불연성 (매립 10원/kg · 소각은 가연성 소각 요율 10원/kg — 비고 3)</option>
+          <option value="construction">건설폐기물 — 매립 30원/kg · 소각 10원/kg</option>
+          <option value="biz_life">사업장폐기물 — 생활폐기물 요율 적용 (비고 4·5: 매립 15원/kg · 소각 10원/kg)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="method">처리방법</label>
+        <select id="method" name="method">
+          <option value="landfill" selected>매립</option>
+          <option value="incinerate">소각</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="qty">처분량 <span class="sub">kg 또는 톤(1톤 = 1,000kg)</span></label>
+        <div class="input-wrap"><input id="qty" name="qty" type="number" inputmode="decimal" min="0" step="any" value="10000"><span class="unit" id="qtyUnitHint">kg</span></div>
+      </div>
+      <div class="field">
+        <label for="qtyUnit">처분량 단위</label>
+        <select id="qtyUnit" name="qtyUnit">
+          <option value="kg" selected>kg</option>
+          <option value="ton">톤 (1톤 = 1,000kg)</option>
+        </select>
+      </div>
+    </div>
+
+    <h3>2. 연도별 산정지수 — 시행령 제34조② · 고시</h3>
+    <div class="fields">
+      <div class="field full">
+        <label for="yearIdx">처분 연도 기준 산정지수 <span class="sub">그 연도 1월 1일부터 처분한 폐기물부터 적용</span></label>
+        <select id="yearIdx" name="yearIdx">
+          <option value="2026" selected>2026년 — 1.21 (기후에너지환경부고시 제2026-14호, 2026. 1. 15.)</option>
+          <option value="2025">2025년 — 1.192 (환경부고시 제2025-8호, 2025. 1. 17.)</option>
+          <option value="2024">2024년 — 1.168 (환경부고시 제2024-24호, 2024. 1. 26.)</option>
+          <option value="2023">2023년 — 1.132 (환경부고시 제2023-7호, 2023. 1. 11.)</option>
+          <option value="2022">2022년 — 1.059 (환경부고시 제2022-11호, 2022. 1. 11.)</option>
+          <option value="custom">직접 입력</option>
+        </select>
+      </div>
+      <div class="field" id="grp-custom" style="display:none">
+        <label for="customIndex">산정지수 직접 입력</label>
+        <div class="input-wrap"><input id="customIndex" name="customIndex" type="number" inputmode="decimal" min="0" step="0.0001" value="1.21"></div>
+      </div>
+    </div>
+
+    <h3>3. 감면 기준 9종 — 해당 항목을 모두 체크하세요 (가장 높은 비율 1개만 자동 적용 · 별표 4)</h3>
+    <div class="fields" id="grp-relief">
+      <div class="field full">
+        <label class="check" for="rSelf"><input type="checkbox" id="rSelf" name="rSelf">
+          <span>1. 자가 매립 후 재활용 — 직접 설치·운영 매립시설에 다른 종류와 혼합하지 않고 별도로 매립한 후 재활용 (별표 4 제1호)</span></label>
+      </div>
+      <div class="field" id="grp-selfopt">
+        <label for="selfOpt">1. 재활용 시점</label>
+        <select id="selfOpt" name="selfOpt">
+          <option value="100" selected>가. 매립한 연도의 12월 31일까지 재활용 — 100%</option>
+          <option value="50">나. 매립한 연도의 다음 연도 1월 1일부터 2년 이내 재활용 — 50%</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label class="check" for="rHeat"><input type="checkbox" id="rHeat" name="rHeat">
+          <span>2. 소각열에너지 회수 — 소각 과정에서 발생한 소각열에너지를 30% 이상 회수하여 이용 (별표 4 제2호)</span></label>
+      </div>
+      <div class="field" id="grp-heatopt">
+        <label for="heatOpt">2. 소각열에너지 회수율</label>
+        <select id="heatOpt" name="heatOpt">
+          <option value="h75" selected>75% 이상 회수 — 75%</option>
+          <option value="h70">70% 이상 75% 미만 — 70%</option>
+          <option value="h65">65% 이상 70% 미만 — 65%</option>
+          <option value="h60">60% 이상 65% 미만 — 60%</option>
+          <option value="h50">50% 이상 60% 미만 — 50%</option>
+          <option value="h30">30% 이상 50% 미만 — 30%</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label class="check" for="rWaste"><input type="checkbox" id="rWaste" name="rWaste">
+          <span>3. 폐기물부담금 납부 후 처분 — 「자원의 절약과 재활용촉진에 관한 법률」 제12조① 폐기물부담금을 납부한 제품·재료·용기 (100% · 별표 4 제3호)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="rSmb"><input type="checkbox" id="rSmb" name="rSmb">
+          <span>4. 중소기업 — 「중소기업기본법」 제2조 중소기업, 연간 매출액 1,000억원 미만 (별표 4 제4호)</span></label>
+      </div>
+      <div class="field" id="grp-smbopt">
+        <label for="smbOpt">4. 중소기업 연간 매출액 구간</label>
+        <select id="smbOpt" name="smbOpt">
+          <option value="s10" selected>10억원 미만 — 100%</option>
+          <option value="s50">10억원 이상 50억원 미만 — 90%</option>
+          <option value="s100">50억원 이상 100억원 미만 — 80%</option>
+          <option value="s200">100억원 이상 200억원 미만 — 70%</option>
+          <option value="s400">200억원 이상 400억원 미만 — 60%</option>
+          <option value="s1000">400억원 이상 1,000억원 미만 — 50%</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label class="check" for="rDesignated"><input type="checkbox" id="rDesignated" name="rDesignated">
+          <span>5. 지정폐기물 소각·매립 — 「폐기물관리법」 제2조제4호 지정폐기물 (100% · 별표 4 제5호)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="rIsland"><input type="checkbox" id="rIsland" name="rIsland">
+          <span>6. 섬에서 발생한 폐기물 — 육지와 연결되지 않은 섬 내에서 처분 (100% · 별표 4 제6호)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="rDisaster"><input type="checkbox" id="rDisaster" name="rDisaster">
+          <span>7. 재난으로 인해 발생한 폐기물 — 재난 및 안전관리 기본법 제3조제1호 (100% · 별표 4 제7호)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="rFacility"><input type="checkbox" id="rFacility" name="rFacility">
+          <span>8. 매립시설 정비 과정 굴착 폐기물 — 사용 종료·예정 매립시설 정비 과정 (100% · 별표 4 제8호)</span></label>
+      </div>
+      <div class="field full">
+        <label class="check" for="rIllegal"><input type="checkbox" id="rIllegal" name="rIllegal">
+          <span>9. 불법 투기·방치 폐기물 — 지자체장이 환경오염 방지·주민 안전을 위해 처분 (100% · 별표 4 제9호)</span></label>
+      </div>
+    </div>
+
+    <h3>4. 분할납부 요건 확인 — 시행규칙 제29조⑤</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="smallBiz">납부의무자가 중소기업인가요? <span class="sub">부담금 100만원 미만이어도 중소기업이면 분할납부 가능</span></label>
+        <select id="smallBiz" name="smallBiz">
+          <option value="no" selected>해당 없음 (일반 사업자)</option>
+          <option value="yes">중소기업 (중소기업기본법 제2조)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">폐기물처분부담금</span>
+      <span class="value" id="res-main">0</span><small id="res-unit">원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px" id="h-checks">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <div id="grp-tbl-relief">
+      <h3 style="margin:18px 0 6px">감면 기준 9종 비교</h3>
+      <div class="table-scroll" id="tbl-relief"></div>
+    </div>
+    <h3 style="margin:18px 0 6px" id="h-type">폐기물 유형·처리방법별 민감도</h3>
+    <div class="table-scroll" id="tbl-type"></div>
+    <h3 style="margin:18px 0 6px" id="h-year">연도별 산정지수 비교</h3>
+    <div class="table-scroll" id="tbl-year"></div>
+    <div id="grp-tbl-split">
+      <h3 style="margin:18px 0 6px">분할납부 일정 (최대 4회)</h3>
+      <div class="table-scroll" id="tbl-split"></div>
+    </div>
+    <div id="grp-tbl-notice" style="display:none">
+      <h3 style="margin:18px 0 6px">정기신고·수시신고 기한</h3>
+      <div class="table-scroll" id="tbl-notice"></div>
+    </div>
+    <div id="grp-tbl-smb" style="display:none">
+      <h3 style="margin:18px 0 6px">중소기업 매출액 구간별 감면율</h3>
+      <div class="table-scroll" id="tbl-smb"></div>
+    </div>
+    <div id="grp-tbl-heat" style="display:none">
+      <h3 style="margin:18px 0 6px">소각열에너지 회수율 구간별 감면율</h3>
+      <div class="table-scroll" id="tbl-heat"></div>
+    </div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>폐기물처분부담금이란 — 소각·매립으로 처분한 폐기물의 양에 요율·산정지수를 곱하고 감면을 빼는 부담금</h2>
+  <p><strong>「순환경제사회 전환 촉진법」 제36조</strong>는 기후에너지환경부장관이 폐기물을 순환이용할 수 있음에도 불구하고
+  <strong>소각 또는 매립</strong>의 방법으로 폐기물을 처분하는 경우, ① 특별자치시장·특별자치도지사·시장·군수·구청장(「폐기물관리법」 제14조①)과
+  ② 사업장폐기물배출자(「폐기물관리법」 제18조①)에게 <strong>폐기물처분부담금</strong>을 부과·징수할 수 있도록 정합니다.
+  이 계산기는 처분량(kg)·폐기물 유형·처리방법·연도별 산정지수·감면 기준(별표 4)을 넣어 부담금과 분할납부 일정을 계산합니다.</p>
+  <div class="note">
+    <strong>폐기물처분부담금 = 처분량(kg) × 요율(원/kg, 시행령 별표 5) × 연도별 산정지수(고시) × (1 − 감면율, 시행령 별표 4)</strong><br>
+    · 요율(별표 5): 생활폐기물 매립 15원·소각 10원 / 사업장 가연성 매립 25원·소각 10원 / 사업장 불연성 매립 10원·소각 10원(비고 3) / 건설 매립 30원·소각 10원<br>
+    · 연도별 산정지수(2026년): <strong>1.21</strong> (기후에너지환경부고시 제2026-14호, 2026. 1. 15.) — 2025년 1.192 · 2024년 1.168 · 2023년 1.132 · 2022년 1.059<br>
+    · 감면(별표 4): 9가지 기준 — 2개 이상 해당하면 폐기물 종류별로 <strong>가장 높은 감면 비율 1개만</strong> 적용(비고 3)<br>
+    · 10원 미만 단수는 계산하지 않고(사무처리규정 제10조②), 산정한 부담금액이 <strong>1만원 미만</strong>이면 징수 결정하지 않습니다(제10조①)<br>
+    · 예: 사업장 가연성 폐기물 매립 10,000kg · 2026년 → 10,000 × 25 × 1.21 = <strong>302,500원</strong>
+  </div>
+  <ul>
+    <li><strong>징수기관</strong> — 기후에너지환경부장관의 권한은 시·도지사(생활폐기물, 「폐기물관리법」 제4조①·제5조①의 시설에서 발생하는 폐기물 포함)와 한국환경공단 이사장(사업장폐기물)에게 위임·위탁됩니다(시행령 제45조①1호·제46조①3호 · 사무처리규정 제2조3호).</li>
+    <li><strong>원문 시행 정보</strong> — 「순환경제사회 전환 촉진법」 [시행 2026. 2. 19.] [법률 제21381호] · 「순환경제사회 전환 촉진법 시행령」 [시행 2026. 3. 3.] [대통령령 제36161호] · 「순환경제사회 전환 촉진법 시행규칙」 [시행 2025. 12. 30.] [기후에너지환경부령 제14호] · 「폐기물처분부담금 사무처리규정」 [시행 2025. 11. 5.] [기후에너지환경부예규 제4호].</li>
+    <li><strong>제도 유효기간</strong> — 법 제49조①에 따라 제36조에 따른 폐기물처분부담금은 <strong>2028년 1월 1일까지</strong> 효력을 가집니다.</li>
+    <li><strong>환경개선특별회계</strong> — 폐기물처분부담금과 가산금은 「환경정책기본법」에 따른 환경개선특별회계의 세입입니다(법 제36조⑧). 용도는 법 제37조·시행령 제41조에 정해져 있습니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>폐기물처분부담금 개요 — 순환경제사회 전환 촉진법 제36조 · 시행령 제33조~제39조·제45조·제46조 · 시행규칙 제29조 · 사무처리규정 (2026-12-26 원문 대조)</caption><thead><tr><th>구분</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>부과권자·징수기관</td><td>기후에너지환경부장관이 부과·징수하며(법 제36조①), 시·도지사(생활폐기물)와 한국환경공단 이사장(사업장폐기물)에게 위임·위탁 — 시행령 제45조①·제46조①3호 · 사무처리규정 제2조3호</td><td>법 제36조①</td></tr><tr><td>납부의무자</td><td>1. 「폐기물관리법」 제14조①의 특별자치시장·특별자치도지사·시장·군수·구청장(지방자치단체) 2. 「폐기물관리법」 제18조①의 사업장폐기물배출자</td><td>법 제36조①</td></tr><tr><td>과세 대상</td><td>폐기물을 순환이용할 수 있음에도 불구하고 <strong>소각 또는 매립</strong>의 방법으로 폐기물을 처분하는 경우</td><td>법 제36조①</td></tr><tr><td>산정식</td><td>처분량(kg) × 요율(원/kg, 별표 5) × 연도별 산정지수(별표 5·고시) × (1 − 감면율, 별표 4) → 10원 미만 절사 → 1만원 미만이면 징수 결정 제외</td><td>법 제36조③ · 시행령 제34조① · 예규 제10조</td></tr><tr><td>연도별 산정지수</td><td>최초 적용연도(2018년)를 1로 하고, 다음 연도부터는 전년도 산정지수 × 전년도 가격변동지수(기후에너지환경부장관 고시) — 2026년 1.21</td><td>시행령 제34조② · 고시 제2026-14호</td></tr><tr><td>감면</td><td>별표 4의 9가지 기준 — 2개 이상 해당하면 폐기물 종류별로 <strong>가장 높은 감면 비율 1개만</strong> 적용(비고 3)</td><td>시행령 제33조 · 별표 4</td></tr><tr><td>신고·납부</td><td>매년 3월 31일까지 전년도 처분량 자료 제출 → 4월 30일까지 납부 통지 → 5월 20일까지 납부. 배출 종료 시 수시신고(배출 종료일부터 30일 내 자료 → 30일 내 통지 → 통지 받은 날부터 20일 내 납부)</td><td>시행령 제35조·제36조</td></tr><tr><td>분할납부</td><td>부담금 100만원 이상 또는 중소기업이면 최대 4회 똑같이 나누어 5월 20일·7월 20일·9월 20일·11월 20일까지. 신고서 제출 시 분할납부신청서(별지 제30호서식)를 함께 제출</td><td>시행령 제35조④ · 시행규칙 제29조⑤~⑦</td></tr><tr><td>미납 시</td><td>납부기한까지 내지 않으면 30일 이상의 기간을 정하여 독촉하고 체납된 부담금의 <strong>100분의 3 가산금</strong>. 독촉 기한까지 내지 않으면 국세 강제징수의 예에 따라 징수</td><td>법 제36조⑥⑦</td></tr><tr><td>회계·유효기간</td><td>폐기물처분부담금과 가산금은 환경개선특별회계 세입(법 제36조⑧). 제36조에 따른 폐기물처분부담금은 <strong>2028년 1월 1일까지</strong> 효력을 가짐</td><td>법 제36조⑧ · 제49조①</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>폐기물 유형·처리방법별 요율 — 시행령 별표 5</h2>
+  <p>요율은 처분하는 폐기물의 <strong>유형</strong>(생활폐기물 / 사업장폐기물 가연성·불연성 / 건설폐기물)과 <strong>처리방법</strong>(매립 / 소각)에 따라
+  달라집니다. 사업장 불연성 폐기물은 매립 요율만 정해져 있고, 소각하는 경우에는 비고 3에 따라 가연성폐기물 소각 요율(10원/kg)을 적용합니다.</p>
+  <div class="table-scroll"><table><caption>시행령 별표 5 폐기물처분부담금의 산출기준(제34조제1항 관련) — 2026-12-26 원문 대조</caption><thead><tr><th>폐기물 유형</th><th class="num">매립</th><th class="num">소각</th><th>근거</th></tr></thead><tbody><tr><td>1. 생활폐기물</td><td class="num">15원/kg</td><td class="num">10원/kg</td><td>별표 5 제1호 · 「폐기물관리법」 제2조제2호</td></tr><tr><td>2. 사업장폐기물 — 가. 불연성</td><td class="num">10원/kg</td><td class="num">10원/kg</td><td>별표 5 제2호가목 — 소각은 ‘-’이므로 <strong>비고 3</strong>에 따라 가연성 소각 요율 10원/kg</td></tr><tr><td>2. 사업장폐기물 — 나. 가연성</td><td class="num">25원/kg</td><td class="num">10원/kg</td><td>별표 5 제2호나목</td></tr><tr><td>3. 건설폐기물</td><td class="num">30원/kg</td><td class="num">10원/kg</td><td>별표 5 제3호 · 「건설폐기물의 재활용촉진에 관한 법률」 제2조제1호</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>유형·처리방법별 계산 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다</caption><thead><tr><th>폐기물 유형</th><th>처리방법</th><th>계산 (10,000kg · 2026년)</th><th class="num">부담금</th><th>근거</th></tr></thead><tbody><tr><td>생활폐기물</td><td>매립 15원/kg</td><td>10,000 × 15 × 1.21 = 181,500</td><td class="num">181,500원</td><td>별표 5 제1호</td></tr><tr><td>생활폐기물</td><td>소각 10원/kg</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td><td>별표 5 제1호</td></tr><tr><td>사업장 가연성</td><td>매립 25원/kg</td><td>10,000 × 25 × 1.21 = 302,500</td><td class="num">302,500원</td><td>별표 5 제2호나목</td></tr><tr><td>사업장 가연성</td><td>소각 10원/kg</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td><td>별표 5 제2호나목</td></tr><tr><td>사업장 불연성</td><td>매립 10원/kg</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td><td>별표 5 제2호가목</td></tr><tr><td>사업장 불연성</td><td>소각 10원/kg (가연성 소각 요율)</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td><td>별표 5 비고 3</td></tr><tr><td>건설폐기물</td><td>매립 30원/kg</td><td>10,000 × 30 × 1.21 = 363,000</td><td class="num">363,000원</td><td>별표 5 제3호</td></tr><tr><td>건설폐기물</td><td>소각 10원/kg</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td><td>별표 5 제3호</td></tr><tr><td>사업장 (생활 요율 적용)</td><td>매립 15원/kg</td><td>10,000 × 15 × 1.21 = 181,500</td><td class="num">181,500원</td><td>별표 5 비고 4·5</td></tr><tr><td>사업장 (생활 요율 적용)</td><td>소각 10원/kg</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td><td>별표 5 비고 4·5</td></tr></tbody></table></div>
+  <h3>불연성·가연성 분류와 생활폐기물 요율 특례 — 별표 5 비고</h3>
+  <div class="table-scroll"><table><caption>시행령 별표 5 비고 1~5 — 유형 분류·혼합 폐기물·불연성 소각·생활폐기물 요율 특례</caption><thead><tr><th>구분</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>비고 1 — 유형 분류</td><td>생활폐기물 = 「폐기물관리법」 제2조제2호, 사업장폐기물 = 같은 조 제3호(건설폐기물 제외), 건설폐기물 = 「건설폐기물의 재활용촉진에 관한 법률」 제2조제1호</td><td>별표 5 비고 1</td></tr><tr><td>비고 2 — 불연성 폐기물</td><td>무기성오니류, 폐합성고분자화합물(열경화성수지 한정), 광재류, 분진류, 폐주물사·폐사, 폐내화물, 폐도자기조각, 소각재, 안정화·고형화·고화처리물, 금속성 폐촉매, 광물류로 제조된 폐흡착제·폐흡수제, 폐석고·폐석회, 연소잔재물, 폐석재류, 폐패각, 폐토사류, 폐콘크리트류, 폐아스팔트콘크리트, 폐벽돌, 폐블록, 폐기와, 폐금속류, 폐유리류, 폐타일, 폐전주, 폐소화기류, 폐전지류, 폐흑연가루. 그 외 사업장폐기물은 가연성</td><td>별표 5 비고 2가목·나목</td></tr><tr><td>비고 2 — 혼합·시험분석</td><td>배출단계부터 두 가지 종류 이상이 혼합되어 분리가 어려운 폐기물 중 「폐기물분석전문기관」의 분기별 시험분석 결과 가연성 물질 함유량이 중량 기준 5% 미만이면 불연성으로 봄. 불연성·가연성을 혼합하여 처분하면 가연성으로 봄</td><td>별표 5 비고 2나목·다목</td></tr><tr><td>비고 3 — 불연성 소각</td><td>불연성폐기물을 소각하는 경우에는 가연성폐기물을 소각하는 경우의 요율(10원/kg)을 적용</td><td>별표 5 비고 3</td></tr><tr><td>비고 4 — 지자체 분리·선별</td><td>지방자치단체의 장이 생활폐기물을 재활용하기 위하여 분리·선별 등을 하는 과정에서 발생한 사업장폐기물을 「폐기물관리법 시행령」 제7조② 생활폐기물의 처리기준 및 방법으로 소각·매립하면 생활폐기물 요율 적용</td><td>별표 5 비고 4</td></tr><tr><td>비고 5 — 사업장폐기물의 생활 요율</td><td>사업장폐기물배출자가 ① 배출시설 등 운영으로 배출되는 폐기물 외의 폐기물, ② 「폐기물관리법 시행령」 제2조 제7호·제9호 사업장에서 배출되는 가연성 폐기물을 생활폐기물의 처리기준 및 방법으로 소각·매립하면 생활폐기물 요율 적용</td><td>별표 5 비고 5</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>가연성 물질 5% 미만</strong> — 배출단계부터 두 가지 종류 이상이 혼합되어 분리가 어려운 폐기물 중 폐기물분석전문기관의 분기별 시험분석 결과 가연성 물질 함유량이 <strong>중량 기준 5% 미만</strong>이면 불연성으로 봅니다(비고 2나목).</li>
+    <li><strong>혼합 처분</strong> — 불연성폐기물과 가연성폐기물을 혼합하여 처분하는 경우에는 가연성폐기물로 봅니다(비고 2다목).</li>
+    <li><strong>불연성 소각</strong> — 불연성폐기물을 소각하는 경우에는 가연성폐기물을 소각하는 경우의 요율(10원/kg)을 적용합니다(비고 3).</li>
+    <li><strong>생활 요율 적용(비고 4·5)</strong> — 지자체 분리·선별 과정의 사업장폐기물, 배출시설 운영 외 폐기물, 폐기물관리법 시행령 제2조 제7호·제9호 사업장의 가연성 폐기물을 생활폐기물 처리기준·방법으로 처분하면 생활폐기물 요율(매립 15원·소각 10원/kg)을 적용합니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>연도별 산정지수 — 2026년 1.21 (처분한 연도 1월 1일부터 적용)</h2>
+  <p>시행령 제34조②는 폐기물처분부담금의 산정지수를 <strong>최초 적용연도(2018년)를 1</strong>로 하고, 그 다음 연도부터는
+  매년 <strong>전년도 산정지수 × 전년도 가격변동지수</strong>(생산자물가상승률·소비자물가상승률을 고려하여 기후에너지환경부장관이 고시)로 계산합니다.
+  2026년도 산정지수는 <strong>1.21</strong>입니다(기후에너지환경부고시 제2026-14호, 2026. 1. 15., 제정·시행).</p>
+  <div class="table-scroll"><table><caption>연도별 폐기물처분부담금 산정지수 — 시행령 제34조② · 고시 제2026-14호(2026)·제2025-8호(2025)·제2024-24호(2024)·제2023-7호(2023)·제2022-11호(2022)</caption><thead><tr><th>연도</th><th class="num">산정지수</th><th class="num">가격변동지수 (전년도)</th><th>고시</th><th class="num">10,000kg 가연성 매립</th></tr></thead><tbody><tr><td>2026년</td><td class="num">1.21</td><td class="num">2025년 1.0155</td><td>기후에너지환경부고시 제2026-14호(2026. 1. 15.)</td><td class="num">302,500원</td></tr><tr><td>2025년</td><td class="num">1.192</td><td class="num">2024년 1.0207</td><td>환경부고시 제2025-8호(2025. 1. 17.)</td><td class="num">298,000원</td></tr><tr><td>2024년</td><td class="num">1.168</td><td class="num">2023년 1.0316</td><td>환경부고시 제2024-24호(2024. 1. 26.)</td><td class="num">292,000원</td></tr><tr><td>2023년</td><td class="num">1.132</td><td class="num">2022년 1.0692</td><td>환경부고시 제2023-7호(2023. 1. 11.)</td><td class="num">283,000원</td></tr><tr><td>2022년</td><td class="num">1.059</td><td class="num">2021년 1.0338</td><td>환경부고시 제2022-11호(2022. 1. 11.)</td><td class="num">264,750원</td></tr><tr><td>직접 입력 (예: 1.3)</td><td class="num">1.3</td><td class="num">—</td><td>다른 연도·가격변동지수 적용 시</td><td class="num">325,000원</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>2026년</strong> — 2025년도 가격변동지수 1.0155, 2026년도 산정지수 <strong>1.21</strong> (기후에너지환경부고시 제2026-14호, 2026. 1. 15.). 적용례: 2026년 1월 1일부터 소각 또는 매립의 방법으로 처분한 폐기물부터 적용.</li>
+    <li><strong>2025년</strong> — 1.192 (환경부고시 제2025-8호, 2025. 1. 17., 2024년도 가격변동지수 1.0207). <strong>2024년</strong> — 1.168 (환경부고시 제2024-24호, 2024. 1. 26., 2023년도 가격변동지수 1.0316). <strong>2023년</strong> — 1.132 (제2023-7호). <strong>2022년</strong> — 1.059 (제2022-11호).</li>
+    <li><strong>산정지수는 ‘처분 연도’ 기준</strong> — 고시 적용례가 “그 연도 1월 1일부터 처분한 폐기물부터”이므로, 2026년에 처분한 폐기물은 2026년도 산정지수 1.21을 적용해 <strong>2027년 3월 31일까지</strong> 신고합니다.</li>
+    <li><strong>검산</strong> — 1.132 × 1.0316 = 1.1678 → 1.168 · 1.168 × 1.0207 = 1.1922 → 1.192 · 1.192 × 1.0155 = 1.2105 → 1.21 (고시는 소수 셋째 자리에서 반올림).</li>
+    <li><strong>직접 입력</strong> — 다른 연도·가격변동지수를 적용해야 하면 산정지수를 직접 입력할 수 있습니다(예: 1.3 → 325,000원).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>감면 기준 9종 — 별표 4, 가장 높은 비율 1개만 적용</h2>
+  <p>시행령 제33조와 별표 4는 폐기물처분부담금의 <strong>감면 기준 9가지</strong>를 정합니다. 납부의무자는 감면을 받으려면 처분량 자료를 제출할 때
+  감면 대상임을 증명하는 자료와 감면금액 산출에 필요한 자료를 함께 제출해야 합니다(시행령 제35조②, 시행규칙 제29조③).
+  <strong>2개 이상에 해당하면 폐기물의 종류별로 감면 비율이 가장 높은 기준만 적용</strong>합니다(별표 4 비고 3).</p>
+  <div class="table-scroll"><table><caption>시행령 별표 4 폐기물처분부담금의 감면기준(개정 2025. 10. 1.) — 9호 · 10,000kg 가연성 매립·2026년(302,500원) 기준 단독 적용 시</caption><thead><tr><th>번호</th><th>감면 대상</th><th>감면 비율</th><th>근거</th><th class="num">10,000kg 기준 부담금 (최고 비율)</th></tr></thead><tbody><tr><td>1</td><td>자가 매립 후 재활용</td><td>100% (가) / 50% (나)</td><td>별표 4 제1호</td><td class="num">0원</td></tr><tr><td>2</td><td>소각열에너지 회수</td><td>75% (75% 이상 회수) ~ 30%</td><td>별표 4 제2호</td><td class="num">75,620원</td></tr><tr><td>3</td><td>폐기물부담금 납부 후 처분</td><td>100%</td><td>별표 4 제3호</td><td class="num">0원</td></tr><tr><td>4</td><td>중소기업 (연간 매출액 1,000억원 미만)</td><td>100% (10억 미만) ~ 50%</td><td>별표 4 제4호</td><td class="num">0원</td></tr><tr><td>5</td><td>지정폐기물 소각·매립</td><td>100%</td><td>별표 4 제5호</td><td class="num">0원</td></tr><tr><td>6</td><td>섬에서 발생한 폐기물</td><td>100%</td><td>별표 4 제6호</td><td class="num">0원</td></tr><tr><td>7</td><td>재난으로 인해 발생한 폐기물</td><td>100%</td><td>별표 4 제7호</td><td class="num">0원</td></tr><tr><td>8</td><td>매립시설 정비 과정 굴착 폐기물</td><td>100%</td><td>별표 4 제8호</td><td class="num">0원</td></tr><tr><td>9</td><td>불법 투기·방치 폐기물</td><td>100%</td><td>별표 4 제9호</td><td class="num">0원</td></tr></tbody></table></div>
+  <h3>② 소각열에너지 회수율 구간별 감면율 — 별표 4 제2호</h3>
+  <div class="table-scroll"><table><caption>별표 4 제2호 — 소각열에너지 회수효율 = 회수에너지 총량 ÷ 투입에너지 총량(비고 1), 2기 이상 소각시설은 소각량 가중평균</caption><thead><tr><th>소각열에너지 회수율</th><th class="num">감면율</th><th class="num">10,000kg 기준 부담금</th><th>적용</th></tr></thead><tbody><tr><td>75% 이상</td><td class="num">75%</td><td class="num">75,620원</td><td>—</td></tr><tr><td>70% 이상 75% 미만</td><td class="num">70%</td><td class="num">90,750원</td><td>—</td></tr><tr><td>65% 이상 70% 미만</td><td class="num">65%</td><td class="num">105,870원</td><td>—</td></tr><tr><td>60% 이상 65% 미만</td><td class="num">60%</td><td class="num">121,000원</td><td>—</td></tr><tr><td>50% 이상 60% 미만</td><td class="num">50%</td><td class="num">151,250원</td><td>—</td></tr><tr><td>30% 이상 50% 미만</td><td class="num">30%</td><td class="num">211,750원</td><td>—</td></tr></tbody></table></div>
+  <h3>④ 중소기업 연간 매출액 구간별 감면율 — 별표 4 제4호</h3>
+  <div class="table-scroll"><table><caption>별표 4 제4호 — 중소기업기본법 제2조 중소기업 · 연간 매출액 구간별 감면율 100~50%</caption><thead><tr><th>연간 매출액 (중소기업, 1,000억원 미만)</th><th class="num">감면율</th><th class="num">10,000kg 기준 부담금</th><th>적용</th></tr></thead><tbody><tr><td>10억원 미만</td><td class="num">100%</td><td class="num">0원</td><td>—</td></tr><tr><td>10억원 이상 50억원 미만</td><td class="num">90%</td><td class="num">30,250원</td><td>—</td></tr><tr><td>50억원 이상 100억원 미만</td><td class="num">80%</td><td class="num">60,500원</td><td>—</td></tr><tr><td>100억원 이상 200억원 미만</td><td class="num">70%</td><td class="num">90,750원</td><td>—</td></tr><tr><td>200억원 이상 400억원 미만</td><td class="num">60%</td><td class="num">121,000원</td><td>—</td></tr><tr><td>400억원 이상 1,000억원 미만</td><td class="num">50%</td><td class="num">151,250원</td><td>—</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>① 자가 매립 후 재활용</strong> — 사업장폐기물배출자가 「폐기물관리법」 제29조②에 따라 기후에너지환경부장관의 승인을 받아 직접 설치·운영하는 폐기물매립시설에 다른 종류의 폐기물과 혼합하지 않고 별도로 매립한 후 2년이 지난 날이 속한 연도의 12월 31일까지 재활용하는 경우. 가. 매립한 연도의 12월 31일까지 재활용 100% / 나. 매립한 연도의 다음 연도 1월 1일부터 2년 이내 재활용 50%. 이 감면 대상자는 시행령 제34조③에 따라 <strong>매립 연도 다음 연도 50% · 매립일부터 2년 지난 날이 속한 연도 다음 연도 50%</strong>로 나누어 부과됩니다.</li>
+    <li><strong>③ 폐기물부담금 납부 후 처분</strong> — 「자원의 절약과 재활용촉진에 관한 법률」 제12조①에 따라 제품·재료·용기에 폐기물부담금을 납부한 자가 해당 제품·재료·용기를 소각 또는 매립하는 경우 100%.</li>
+    <li><strong>⑤~⑨ 100% 감면</strong> — 지정폐기물(폐기물관리법 제2조제4호) 소각·매립, 육지와 연결되지 않은 섬(섬 발전 촉진법 제2조)에서 발생해 해당 섬 내에서 처분하는 폐기물, 재난으로 인해 발생한 폐기물(재난 및 안전관리 기본법 제3조제1호), 매립시설 정비 과정에서 굴착한 폐기물, 불법 투기·방치 폐기물.</li>
+    <li><strong>비고 1</strong> — 소각열에너지 회수효율은 회수에너지 총량 ÷ 투입에너지 총량으로 산정하고, 세부 산정방법은 기후에너지환경부장관이 정하여 고시합니다. 2기 이상 소각시설은 소각량 가중평균, 일부 사업자는 시설별 산정 가능.</li>
+    <li><strong>비고 2 (중소기업 감면 제한)</strong> — 폐기물처리업 허가(폐기물관리법 제25조)·폐기물처리 신고(제46조)·건설폐기물 처리업 허가(건설폐기물법 제21조)·폐자동차재활용업 또는 폐가스류 처리업 등록(전기·전자제품 및 자동차의 자원순환에 관한 법률 제32조·제32조의2) 중소기업은 <strong>연간 소각·매립 합계 300톤 미만</strong> 또는 <strong>연간 반입량 대비 소각·매립 연간 합계량의 비율 5% 미만</strong>인 경우에만 제4호를 적용합니다.</li>
+    <li><strong>비고 3</strong> — 제1호부터 제9호까지 중 2개 이상 해당하면 폐기물의 종류별로 감면 비율이 가장 높은 기준만 적용합니다. 예: 자가 매립 후 재활용(나) 50% + 소각열에너지 75% → 가장 높은 75%만 → 75,620원.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>신고·납부 절차 — 정기신고 3월 31일 자료 제출 → 4월 30일 통지 → 5월 20일 납부, 배출 종료 시 수시신고</h2>
+  <p>납부의무자는 전년도의 폐기물 종류별 소각·매립 처분량 자료를 매년 <strong>3월 31일까지</strong> 제출하고(시행령 제35조①),
+  기후에너지환경부장관은 <strong>4월 30일까지</strong> 납부 통지를 하며(③), 납부의무자는 <strong>5월 20일까지</strong> 부담금을 냅니다(⑤).
+  폐기물 배출이 연도 중에 종료되면 <strong>수시신고</strong>(제36조)에 따라 배출 종료일부터 30일 내 자료 제출 → 30일 내 통지 → 통지 받은 날부터 20일 내 납부합니다.</p>
+  <div class="table-scroll"><table><caption>정기신고·수시신고 기한 — 시행령 제35조·제36조 · 시행규칙 제29조 · 사무처리규정 제4조·제7조</caption><thead><tr><th>구분·단계</th><th>기한</th><th>내용</th></tr></thead><tbody><tr><td>정기 — 자료 제출</td><td>매년 3월 31일까지</td><td>전년도의 폐기물 종류별 소각·매립 처분량 자료 제출 — 시행령 제35조① · 사무처리규정 제4조①. 감면 증명자료·산출자료, 분할납부신청서(별지 제30호서식)도 함께 제출(제35조② · 시행규칙 제29조⑥)</td></tr><tr><td>정기 — 납부 통지</td><td>매년 4월 30일까지</td><td>기후에너지환경부장관이 납부의무자에게 폐기물처분부담금의 납부 통지 — 시행령 제35조③</td></tr><tr><td>정기 — 납부</td><td>매년 5월 20일까지</td><td>분할납부자는 1회분 5월 20일 · 2회분 7월 20일 · 3회분 9월 20일 · 4회분 11월 20일까지 — 시행령 제35조⑤ · 시행규칙 제29조⑦</td></tr><tr><td>수시 — 대상</td><td>배출 종료 시</td><td>「폐기물관리법 시행령」 제2조 제8호·제9호 사업장에서 발생한 폐기물 배출자, 폐업 등으로 폐기물 배출이 종료된 납부의무자 — 시행령 제36조①</td></tr><tr><td>수시 — 자료 제출</td><td>배출 종료된 날부터 30일 이내</td><td>해당 연도의 폐기물 종류별 소각·매립 처분량 자료 제출. 별표 4 제5호~제9호 감면자는 감면 증명자료·산출자료를 함께 제출할 수 있음 — 시행령 제36조①</td></tr><tr><td>수시 — 납부 통지</td><td>자료를 받은 날부터 30일 이내</td><td>통지 후 납부의무자는 통지를 받은 날부터 20일 이내에 납부 — 시행령 제36조②③</td></tr><tr><td>수시 — 감면 반환</td><td>다음 연도 3월 31일까지</td><td>감면 대상 증명자료·산출자료를 다음 연도 3월 31일까지 제출하면 감면금액을 반환 — 시행령 제36조④⑤</td></tr></tbody></table></div>
+  <h3>분할납부 — 부담금 100만원 이상 또는 중소기업이면 최대 4회 균등</h3>
+  <div class="table-scroll"><table><caption>분할납부 요건·절차 — 시행령 제35조④ · 시행규칙 제29조⑤~⑦ · 시행령 제37조</caption><thead><tr><th>구분</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>분할납부 대상</td><td>① 법 제36조③에 따라 산정한 폐기물처분부담금이 <strong>100만원 이상</strong>인 경우 또는 ② 납부의무자가 「중소기업기본법」 제2조에 따른 <strong>중소기업</strong>인 경우</td><td>시행규칙 제29조⑤1호·2호</td></tr><tr><td>횟수·금액</td><td><strong>최대 4회에 걸쳐 똑같이 나누어</strong> 낼 수 있음 (④ 나누어 내게 할 수 있음)</td><td>시행령 제35조④ · 시행규칙 제29조⑤</td></tr><tr><td>신청</td><td>폐기물처분부담금 신고서를 제출할 때 <strong>별지 제30호서식 분할납부신청서</strong>를 함께 제출</td><td>시행규칙 제29조⑥</td></tr><tr><td>납부기한</td><td>제1회분 <strong>5월 20일</strong> · 제2회분 <strong>7월 20일</strong> · 제3회분 <strong>9월 20일</strong> · 제4회분 <strong>11월 20일</strong></td><td>시행규칙 제29조⑦</td></tr><tr><td>짜투리 처리</td><td>4로 나누어떨어지지 않는 10원 단위 끝수는 국고금 관리법 시행령 제109조의2①에 따라 1회분에 합산(예: 1,210,030원 → 1회 302,530원 + 3회 302,500원)</td><td>국고금 관리법 제47조①·시행령 제109조의2①</td></tr><tr><td>별도 제도</td><td>천재지변·재해, 경영상 심각한 위기 등이면 <strong>징수유예</strong>(납부기간 종료일 다음 날부터 6개월 이내, 분할 3회 이내, 1회 한정 6개월 연장, 담보 제공 요구 가능)</td><td>시행령 제37조</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>분할납부 4회 일정 예시 — 10원 단위 끝수는 1회분에 합산(국고금 관리법 시행령 제109조의2①)</caption><thead><tr><th>예시</th><th>제1회분 (5월 20일)</th><th>제2회분 (7월 20일)</th><th>제3회분 (9월 20일)</th><th>제4회분 (11월 20일)</th><th>요건</th></tr></thead><tbody><tr><td>40,001kg 사업장 가연성 매립 (1,210,030원)</td><td>1회 302,530원</td><td>2회 302,500원</td><td>3회 302,500원</td><td>4회 302,500원</td><td>부담금 100만원 이상</td></tr><tr><td>1,000kg 사업장 가연성 매립 · 중소기업 (30,250원)</td><td>1회 7,570원</td><td>2회 7,560원</td><td>3회 7,560원</td><td>4회 7,560원</td><td>중소기업 (100만원 미만)</td></tr></tbody></table></div>
+  <h3>절사·소액 제외·가산금·환급 — 사무처리규정</h3>
+  <div class="table-scroll"><table><caption>10원 미만 단수·1만원 미만 징수 결정 제외·가산금·환급·이의신청 — 폐기물처분부담금 사무처리규정 제10조·제6조·제17조~제23조 · 순환경제사회 전환 촉진법 제36조</caption><thead><tr><th>항목</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>10원 미만 단수</td><td>부담금 또는 가산금을 부과할 때 10원 미만의 단수는 계산하지 않음</td><td>사무처리규정 제10조② · 국고금 관리법 제47조①</td></tr><tr><td>1만원 미만</td><td>산정한 부담금액이 1만원 미만이면 징수 결정하지 아니함</td><td>사무처리규정 제10조①</td></tr><tr><td>가산금 3%</td><td>납부기한까지 내지 않으면 30일 이상의 기간을 정하여 납부를 독촉하고 체납된 폐기물처분부담금의 100분의 3 가산금 부과</td><td>법 제36조⑥ · 사무처리규정 제6조⑤</td></tr><tr><td>강제징수</td><td>독촉 기한까지 부담금·가산금을 내지 않으면 국세 강제징수의 예에 따라 징수</td><td>법 제36조⑦ · 사무처리규정 제21조~제29조</td></tr><tr><td>추가 부과</td><td>내야 할 부담금이 있거나 이미 낸 금액이 미달되면 확인한 날부터 15일 이내 추가 산정·부과. 납부기한은 통지일부터 20일</td><td>사무처리규정 제6조③④</td></tr><tr><td>신용카드 납부</td><td>금융결제원 또는 기후에너지환경부장관이 지정·고시하는 납부대행기관을 통해 신용카드·직불카드로 납부 가능. 납부대행수수료는 납부금액의 1천분의 10 초과 불가. 승인일을 납부일로 봄</td><td>시행령 제38조</td></tr><tr><td>환급</td><td>과오납된 부담금이나 감면금액은 지체 없이 환급. 납입일 다음 날부터 환급결정일까지 「국세기본법 시행령」 제43조의3② 이자율에 따른 환급가산금 가산</td><td>시행령 제39조 · 사무처리규정 제20조</td></tr><tr><td>이의신청</td><td>납부고지·반환된 감면금액 등에 이의가 있으면 30일 이내 이의신청(접수일부터 14일 이내 처리, 10일 범위 한 차례 연장)</td><td>사무처리규정 제17조 · 「행정기본법」 제36조</td></tr><tr><td>부과·징수 시효</td><td>부담금을 부과할 수 있는 기간과 징수권 소멸시효는 각각 5년. 과오납금에 관한 권리도 5년</td><td>사무처리규정 제23조</td></tr><tr><td>교부</td><td>시·도지사: 인구 1인당 소각·매립 처분량이 감소하면 징수액의 90%, 증가하면 50%(±10% 조정). 한국환경공단 등 전문기관: 10%</td><td>시행령 제40조 · 법 제36조⑨</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>가산금 계산 예</strong> — 기본 예시 302,500원을 납부기한까지 내지 않으면 30일 이상의 기간을 정한 독촉 후 체납된 부담금의 3% = <strong>9,070원</strong> (10원 미만 절사)가 가산됩니다(법 제36조⑥ · 사무처리규정 제6조⑤).</li>
+    <li><strong>추가 산정·부과</strong> — 납부의무자가 내야 할 부담금이 있거나 이미 납부한 금액이 낼 금액에 미달됨을 확인하면 그 사실을 확인한 날부터 15일 이내에 추가로 산정·부과하고, 납부기한은 납부 통지를 한 날부터 20일까지입니다(사무처리규정 제6조③④ · 시행령 제35조⑥).</li>
+    <li><strong>기한 내 미제출</strong> — 신고서를 기한 내 제출받지 못하면 납부의무자가 전자정보처리프로그램에 입력한 자료, 건설폐기물 간이인계서 등을 기초로 납부 통지할 수 있습니다(시행령 제35조③ 단서 · 사무처리규정 제8조).</li>
+    <li><strong>징수유예</strong> — 천재지변·재해, 경영상 심각한 위기 등이면 징수유예(유예기간 6개월 이내, 분할 3회 이내, 1회 한정 6개월 연장, 담보 요구 가능)를 신청할 수 있습니다(시행령 제37조).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>공통 예시 — 계산 엔진 실행 결과와 같은 금액</h2>
+  <div class="table-scroll"><table><caption>폐기물처분부담금 계산 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-26 원문 대조)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>기본 — 사업장 가연성 매립 10,000kg · 2026년</td><td>별표 5 제2호나목 · 고시 제2026-14호</td><td>10,000 × 25 × 1.21 = 302,500 → 10원 미만 절사</td><td class="num"><strong>302,500원</strong></td></tr><tr><td>10톤(ton 단위 입력) 사업장 가연성 매립</td><td>1톤 = 1,000kg</td><td>10톤 × 1,000 = 10,000kg → 302,500</td><td class="num">302,500원</td></tr><tr><td>생활폐기물 매립 10,000kg</td><td>별표 5 제1호</td><td>10,000 × 15 × 1.21 = 181,500</td><td class="num">181,500원</td></tr><tr><td>생활폐기물 소각 10,000kg</td><td>별표 5 제1호</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td></tr><tr><td>사업장 가연성 소각 10,000kg</td><td>별표 5 제2호나목</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td></tr><tr><td>사업장 불연성 매립 10,000kg</td><td>별표 5 제2호가목</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td></tr><tr><td>사업장 불연성 소각 10,000kg (가연성 소각 요율)</td><td>별표 5 비고 3</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td></tr><tr><td>건설폐기물 매립 10,000kg</td><td>별표 5 제3호</td><td>10,000 × 30 × 1.21 = 363,000</td><td class="num">363,000원</td></tr><tr><td>건설폐기물 소각 10,000kg</td><td>별표 5 제3호</td><td>10,000 × 10 × 1.21 = 121,000</td><td class="num">121,000원</td></tr><tr><td>사업장폐기물 — 생활폐기물 요율 적용(매립) 10,000kg</td><td>별표 5 비고 4·5</td><td>10,000 × 15 × 1.21 = 181,500</td><td class="num">181,500원</td></tr><tr><td>2025년 산정지수 1.192</td><td>환경부고시 제2025-8호</td><td>10,000 × 25 × 1.192 = 298,000</td><td class="num">298,000원</td></tr><tr><td>2024년 산정지수 1.168</td><td>환경부고시 제2024-24호</td><td>10,000 × 25 × 1.168 = 292,000</td><td class="num">292,000원</td></tr><tr><td>2023년 산정지수 1.132</td><td>환경부고시 제2023-7호</td><td>10,000 × 25 × 1.132 = 283,000</td><td class="num">283,000원</td></tr><tr><td>2022년 산정지수 1.059</td><td>환경부고시 제2022-11호</td><td>10,000 × 25 × 1.059 = 264,750</td><td class="num">264,750원</td></tr><tr><td>산정지수 직접 입력 1.3</td><td>시행령 제34조②</td><td>10,000 × 25 × 1.3 = 325,000</td><td class="num">325,000원</td></tr><tr><td>자가 매립 후 재활용 — 가. 매립 연도 12월 31일까지 (100%)</td><td>별표 4 제1호 가목</td><td>302,500 × (1 − 1.00) = 0</td><td class="num">0원</td></tr><tr><td>자가 매립 후 재활용 — 나. 다음 연도부터 2년 이내 (50%)</td><td>별표 4 제1호 나목</td><td>302,500 × (1 − 0.50) = 151,250</td><td class="num">151,250원</td></tr><tr><td>소각열에너지 회수 75% 이상 (75%)</td><td>별표 4 제2호 가목</td><td>302,500 × (1 − 0.75) = 75,625 → 절사 75,620</td><td class="num">75,620원</td></tr><tr><td>소각열에너지 회수 70~75% 미만 (70%)</td><td>별표 4 제2호 나목</td><td>302,500 × 0.30 = 90,750</td><td class="num">90,750원</td></tr><tr><td>소각열에너지 회수 65~70% 미만 (65%)</td><td>별표 4 제2호 다목</td><td>302,500 × 0.35 = 105,875 → 절사 105,870</td><td class="num">105,870원</td></tr><tr><td>소각열에너지 회수 60~65% 미만 (60%)</td><td>별표 4 제2호 라목</td><td>302,500 × 0.40 = 121,000</td><td class="num">121,000원</td></tr><tr><td>소각열에너지 회수 50~60% 미만 (50%)</td><td>별표 4 제2호 마목</td><td>302,500 × 0.50 = 151,250</td><td class="num">151,250원</td></tr><tr><td>소각열에너지 회수 30~50% 미만 (30%)</td><td>별표 4 제2호 바목</td><td>302,500 × 0.70 = 211,750</td><td class="num">211,750원</td></tr><tr><td>폐기물부담금 납부 후 처분 (100%)</td><td>별표 4 제3호</td><td>302,500 × (1 − 1.00) = 0</td><td class="num">0원</td></tr><tr><td>중소기업 — 연간 매출액 10억원 미만 (100%)</td><td>별표 4 제4호 가목</td><td>302,500 × (1 − 1.00) = 0</td><td class="num">0원</td></tr><tr><td>중소기업 — 10억원 이상 50억원 미만 (90%)</td><td>별표 4 제4호 나목</td><td>302,500 × 0.10 = 30,250</td><td class="num">30,250원</td></tr><tr><td>중소기업 — 50억원 이상 100억원 미만 (80%)</td><td>별표 4 제4호 다목</td><td>302,500 × 0.20 = 60,500</td><td class="num">60,500원</td></tr><tr><td>중소기업 — 100억원 이상 200억원 미만 (70%)</td><td>별표 4 제4호 라목</td><td>302,500 × 0.30 = 90,750</td><td class="num">90,750원</td></tr><tr><td>중소기업 — 200억원 이상 400억원 미만 (60%)</td><td>별표 4 제4호 마목</td><td>302,500 × 0.40 = 121,000</td><td class="num">121,000원</td></tr><tr><td>중소기업 — 400억원 이상 1,000억원 미만 (50%)</td><td>별표 4 제4호 바목</td><td>302,500 × 0.50 = 151,250</td><td class="num">151,250원</td></tr><tr><td>지정폐기물 소각·매립 (100%)</td><td>별표 4 제5호</td><td>302,500 × (1 − 1.00) = 0</td><td class="num">0원</td></tr><tr><td>섬에서 발생한 폐기물 (100%)</td><td>별표 4 제6호</td><td>302,500 × (1 − 1.00) = 0</td><td class="num">0원</td></tr><tr><td>재난으로 인해 발생한 폐기물 (100%)</td><td>별표 4 제7호</td><td>302,500 × (1 − 1.00) = 0</td><td class="num">0원</td></tr><tr><td>매립시설 정비 과정 굴착 폐기물 (100%)</td><td>별표 4 제8호</td><td>302,500 × (1 − 1.00) = 0</td><td class="num">0원</td></tr><tr><td>불법 투기·방치 폐기물 (100%)</td><td>별표 4 제9호</td><td>302,500 × (1 − 1.00) = 0</td><td class="num">0원</td></tr><tr><td>중복 감면 — 자가 매립 후 재활용(나) 50% + 소각열에너지 75%</td><td>별표 4 비고 3</td><td>가장 높은 75%만 적용 → 302,500 × 0.25 = 75,625 → 절사 75,620</td><td class="num">75,620원</td></tr><tr><td>중복 감면 — 중소기업 70% + 소각열에너지 75%</td><td>별표 4 비고 3</td><td>가장 높은 75%만 적용 → 75,620</td><td class="num">75,620원</td></tr><tr><td>중복 감면 — 중소기업 80% + 소각열에너지 75%</td><td>별표 4 비고 3</td><td>가장 높은 80%만 적용 → 302,500 × 0.20 = 60,500</td><td class="num">60,500원</td></tr><tr><td>1kg — 10원 미만 절사 후 1만원 미만</td><td>사무처리규정 제10조①②</td><td>1 × 25 × 1.21 = 30.25 → 30원 &lt; 10,000원 → 징수 결정 제외</td><td class="num">0원</td></tr><tr><td>330kg — 절사 9,980원 (1만원 미만) vs 331kg — 10,010원</td><td>사무처리규정 제10조①</td><td>330 × 30.25 = 9,982.5 → 9,980원 (징수 제외) / 331 × 30.25 = 10,012.75 → 10,010원</td><td class="num">0원 / 10,010원</td></tr><tr><td>40,001kg — 부담금 1,210,030원 · 분할납부 4회</td><td>시행규칙 제29조⑤⑦</td><td>1,210,030 ÷ 4 = 302,507.5 → 3회 302,500원 · 1회 302,530원</td><td class="num">1회 302,530원 + 3회 302,500원</td></tr><tr><td>1,000kg · 중소기업 — 30,250원 · 분할납부 4회</td><td>시행규칙 제29조⑤2호</td><td>30,250 ÷ 4 = 7,562.5 → 3회 7,560원 · 1회 7,570원</td><td class="num">1회 7,570원 + 3회 7,560원</td></tr><tr><td>분할납부 경계 — 33,058kg → 1,000,000원 (100만원 이상)</td><td>시행규칙 제29조⑤1호</td><td>33,058 × 30.25 = 1,000,004.5 → 절사 1,000,000원 → 분할납부 가능</td><td class="num">1,000,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>이 계산기가 쓰는 공식과 한계</h2>
+  <ul>
+    <li><strong>계산</strong> — 하나의 폐기물 항목(유형·처리방법·처분량)에 요율(별표 5)·산정지수(고시)를 곱하고, 감면 기준 9종 중 체크한 항목의 <strong>가장 높은 비율 1개</strong>만 적용한 뒤 10원 미만 단수를 버리고 1만원 미만이면 징수 결정 제외로 처리합니다.</li>
+    <li><strong>처분량 단위</strong> — kg 또는 톤(1톤 = 1,000kg)으로 입력할 수 있고, 결과에는 kg 환산량을 함께 표시합니다. 여러 폐기물을 따로 처분한 경우에는 유형·처리방법별로 각각 계산해 더해야 합니다(유형·처리방법별 민감도 표에서 조합별 금액을 비교할 수 있습니다).</li>
+    <li><strong>감면 중복</strong> — 해당하는 감면을 여러 개 체크하면 가장 높은 비율 1개만 적용하고, 함께 해당하는 항목은 결과 판정에 함께 표시합니다(별표 4 비고 3).</li>
+    <li><strong>분할납부</strong> — 부담금 100만원 이상 또는 중소기업이면 4회 균등 분할 일정을 보여 줍니다. 4로 나누어떨어지지 않는 10원 단위 끝수는 국고금 관리법 시행령 제109조의2①에 따라 1회분에 합산했습니다.</li>
+    <li><strong>반영하지 않는 것</strong> — 자가 매립 후 재활용의 2단계 부과(시행령 제34조③) 계산, 소각열에너지 회수효율 산정(회수에너지·투입에너지 실측), 중소기업 매출액·확인서 증명, 징수유예·담보, 환급가산금 이자 계산, 지방자치단체 조례에 따른 별도 감면, 여러 폐기물 항목의 합산.</li>
+  </ul>
+  <div class="note warn"><strong>이 계산기는 참고값입니다.</strong> 실제 폐기물처분부담금은 기후에너지환경부장관(시·도지사·한국환경공단에 위임·위탁)이 부과·징수하며, 납부고지서와 제출한 폐기물 종류별 처분량 자료가 우선합니다. 폐기물 유형 분류(불연성·가연성), 감면 요건, 매출액 구간은 증명자료로 확인하세요.</div>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>폐기물처분부담금은 무엇이고 누가 내나요?</summary><div class="a"><p>「순환경제사회 전환 촉진법」 제36조: 폐기물을 순환이용할 수 있음에도 불구하고 <strong>소각 또는 매립</strong>의 방법으로 처분하는 경우 ① 「폐기물관리법」 제14조제1항의 특별자치시장·특별자치도지사·시장·군수·구청장, ② 같은 법 제18조제1항의 <strong>사업장폐기물배출자</strong>에게 부과·징수하는 부담금입니다. 실제 징수는 시·도지사(생활폐기물)와 한국환경공단 이사장(사업장폐기물)에게 위임·위탁되어 있습니다(시행령 제45조·제46조).</p></div></details><details><summary>계산 공식이 어떻게 되나요?</summary><div class="a"><p>법 제36조제3항·시행령 제34조제1항: <strong>처분량(kg) × 요율(원/kg, 별표 5) × 연도별 산정지수(고시) × (1 − 감면율, 별표 4)</strong>. 예: 사업장 가연성 폐기물 매립 10,000kg · 2026년 → 10,000 × 25 × 1.21 = 302,500원입니다. 10원 미만 단수는 계산하지 않고(사무처리규정 제10조②), 산정한 부담금액이 <strong>1만원 미만</strong>이면 징수 결정하지 않습니다(제10조①).</p></div></details><details><summary>폐기물 유형별·처리방법별 요율은 얼마인가요?</summary><div class="a"><p>시행령 별표 5: <strong>생활폐기물</strong> 매립 15원/kg · 소각 10원/kg, <strong>사업장폐기물 가연성</strong> 매립 25원/kg · 소각 10원/kg, <strong>사업장폐기물 불연성</strong> 매립 10원/kg · 소각은 가연성 소각 요율 10원/kg(비고 3), <strong>건설폐기물</strong> 매립 30원/kg · 소각 10원/kg입니다. 10,000kg 기준으로 생활폐기물 매립 181,500원, 건설폐기물 매립 363,000원, 가연성 매립 302,500원입니다.</p></div></details><details><summary>불연성 폐기물과 가연성 폐기물은 어떻게 나누나요?</summary><div class="a"><p>시행령 별표 5 비고 2: 무기성오니류, 소각재, 폐콘크리트류, 폐금속류, 폐유리류 등(비고 2가목)이 <strong>불연성</strong>이고 그 외 사업장폐기물이 <strong>가연성</strong>입니다. 배출단계부터 두 종류 이상이 혼합되어 분리가 어려운 폐기물은 폐기물분석전문기관의 분기별 시험분석 결과 가연성 물질 함유량이 중량 기준 5% 미만이면 불연성으로 보고, 불연성·가연성을 혼합해 처분하면 가연성으로 봅니다. 불연성폐기물을 소각하면 가연성 소각 요율(10원/kg)을 적용합니다(비고 3).</p></div></details><details><summary>생활폐기물 요율을 적용받는 사업장폐기물이 있나요?</summary><div class="a"><p>있습니다. 시행령 별표 5 비고 4·5: ① 지방자치단체의 장이 생활폐기물을 재활용하기 위해 분리·선별하는 과정에서 발생한 사업장폐기물을 생활폐기물의 처리기준·방법으로 소각·매립하는 경우, ② 사업장폐기물배출자가 배출시설 운영으로 배출되는 폐기물 외의 폐기물 또는 「폐기물관리법 시행령」 제2조 제7호·제9호 사업장에서 배출되는 가연성 폐기물을 생활폐기물의 처리기준·방법으로 처분하는 경우에는 생활폐기물 요율(매립 15원/kg · 소각 10원/kg)을 적용합니다. 10,000kg 매립이면 181,500원입니다.</p></div></details><details><summary>연도별 산정지수는 얼마이고 언제 적용되나요?</summary><div class="a"><p>시행령 제34조②: 산정지수 = 최초 적용연도(2018년) 1 · 다음 연도부터 <strong>전년도 산정지수 × 전년도 가격변동지수</strong>(기후에너지환경부장관 고시). <strong>2026년 1.21</strong>(기후에너지환경부고시 제2026-14호, 2025년도 가격변동지수 1.0155), 2025년 1.192(제2025-8호), 2024년 1.168(제2024-24호), 2023년 1.132(제2023-7호), 2022년 1.059(제2022-11호)입니다. 고시의 적용례는 <strong>그 연도 1월 1일부터 처분한 폐기물부터</strong>이므로, 2026년에 처분한 폐기물은 1.21을 적용해 2027년 3월 31일까지 신고합니다.</p></div></details><details><summary>감면은 어떤 것이 있고 어떻게 적용하나요?</summary><div class="a"><p>시행령 별표 4의 <strong>9가지 기준</strong>입니다: ① 자가 매립 후 재활용(100% 또는 50%) ② 소각열에너지 회수(75% 이상 75% ~ 30~50% 30%) ③ 폐기물부담금 납부 후 처분 100% ④ 중소기업 연간 매출액 1,000억원 미만(10억 미만 100% ~ 400억~1,000억 50%) ⑤ 지정폐기물 100% ⑥ 섬에서 발생한 폐기물 100% ⑦ 재난으로 인해 발생한 폐기물 100% ⑧ 매립시설 정비 과정 굴착 폐기물 100% ⑨ 불법 투기·방치 폐기물 100%. 2개 이상 해당하면 <strong>폐기물 종류별로 감면 비율이 가장 높은 기준만</strong> 적용합니다(비고 3). 이 계산기는 체크한 항목 중 가장 높은 비율 하나만 자동으로 적용합니다.</p></div></details><details><summary>중소기업이면 얼마나 감면되나요?</summary><div class="a"><p>시행령 별표 4 제4호: 「중소기업기본법」 제2조 중소기업으로 연간 매출액이 1,000억원 미만이면 <strong>10억원 미만 100% · 10억~50억 90% · 50억~100억 80% · 100억~200억 70% · 200억~400억 60% · 400억~1,000억 50%</strong>입니다. 10,000kg 가연성 매립(302,500원) 기준으로 50억~100억 구간은 80% 감면 후 60,500원입니다. 다만 폐기물처리업 허가·폐기물처리 신고·건설폐기물 처리업 허가·폐자동차재활용업·폐가스류 처리업 등록 중소기업은 연간 소각·매립 합계 300톤 미만 또는 연간 반입량 대비 5% 미만인 경우에만 적용됩니다(비고 2).</p></div></details><details><summary>소각열에너지 회수 감면은 어떻게 계산하나요?</summary><div class="a"><p>시행령 별표 4 제2호: 소각열에너지 회수효율 = <strong>회수에너지 총량 ÷ 투입에너지 총량</strong>(비고 1)이며, 75% 이상 75% · 70~75% 미만 70% · 65~70% 65% · 60~65% 60% · 50~60% 50% · 30~50% 30% 감면입니다. 302,500원 기준 75% 이상은 75,620원, 50~60%는 151,250원, 30~50%는 211,750원입니다.</p></div></details><details><summary>자가 매립 후 재활용 감면은 어떻게 받나요?</summary><div class="a"><p>시행령 별표 4 제1호: 사업장폐기물배출자가 「폐기물관리법」 제29조제2항에 따라 기후에너지환경부장관의 승인을 받아 직접 설치·운영하는 폐기물매립시설에 다른 종류의 폐기물과 혼합하지 않고 별도로 매립한 후 2년이 지난 날이 속한 연도의 12월 31일까지 재활용하는 경우, 매립 연도 12월 31일까지 재활용하면 100%, 다음 연도 1월 1일부터 2년 이내 재활용하면 50%입니다. 이 대상자는 시행령 제34조제3항에 따라 <strong>매립 연도 다음 연도 50% · 매립일부터 2년 지난 날이 속한 연도 다음 연도 50%</strong>로 두 번에 나누어 부과되며, 재활용 실적은 3년간 매년 제출합니다.</p></div></details><details><summary>신고와 납부는 언제까지 하나요?</summary><div class="a"><p>시행령 제35조: 매년 <strong>3월 31일까지</strong> 전년도 폐기물 종류별 소각·매립 처분량 자료를 제출(①) → <strong>4월 30일까지</strong> 납부 통지(③) → <strong>5월 20일까지</strong> 납부(⑤)입니다. 연도 중 폐기물 배출이 종료되면 수시신고(제36조)로 <strong>배출 종료일부터 30일 이내</strong> 자료 제출 → 받은 날부터 30일 이내 통지 → 통지 받은 날부터 20일 이내 납부합니다.</p></div></details><details><summary>분할납부는 언제, 어떻게 하나요?</summary><div class="a"><p>시행규칙 제29조제5항: 법 제36조제3항에 따라 산정한 부담금이 <strong>100만원 이상</strong>이거나 납부의무자가 <strong>중소기업</strong>이면 <strong>최대 4회에 걸쳐 똑같이 나누어</strong> 낼 수 있습니다. 신고서를 제출할 때 별지 제30호서식 <strong>분할납부신청서</strong>를 함께 내야 하고, 납부기한은 1회분 5월 20일 · 2회분 7월 20일 · 3회분 9월 20일 · 4회분 11월 20일입니다. 예: 40,001kg 가연성 매립 1,210,030원 → 1회 302,530원 + 2~4회 각 302,500원(10원 단위 끝수는 1회분에 합산).</p></div></details><details><summary>납부기한을 넘기면 가산금이 붙나요?</summary><div class="a"><p>법 제36조제6항: 납부기한까지 내지 않으면 <strong>30일 이상의 기간을 정하여 독촉</strong>하고, 체납된 폐기물처분부담금의 <strong>100분의 3 가산금</strong>을 부과합니다. 독촉 기한까지 내지 않으면 국세 강제징수의 예에 따라 징수합니다(제7항). 기본 예시 302,500원이면 가산금은 9,070원 (10원 미만 절사)입니다. 천재지변·재해·경영상 심각한 위기 등이면 징수유예(6개월 이내, 분할 3회 이내, 1회 한정 6개월 연장)를 신청할 수 있습니다(시행령 제37조).</p></div></details><details><summary>10원 미만 절사와 1만원 미만 징수 제외는 어떻게 적용되나요?</summary><div class="a"><p>폐기물처분부담금 사무처리규정 제10조: ① 산정한 부담금액이 <strong>1만원 미만이면 징수 결정하지 않고</strong>, ② 부담금 또는 가산금을 부과할 때 <strong>10원 미만의 단수는 계산하지 않습니다</strong>. 예: 1kg이면 1 × 25 × 1.21 = 30.25원 → 30원(10원 미만 절사) &lt; 10,000원 → 징수 결정 제외입니다. 330kg은 9,980원(제외), 331kg은 10,010원으로 징수됩니다.</p></div></details><details><summary>신용카드로 납부할 수 있나요? 수수료는요?</summary><div class="a"><p>시행령 제38조: 금융결제원 또는 기후에너지환경부장관이 지정·고시하는 납부대행기관을 통해 신용카드·직불카드로 납부할 수 있고, 납부대행기관의 승인일을 납부일로 봅니다. 납부대행수수료는 납부금액의 <strong>1천분의 10을 초과하지 않는 범위</strong>에서 받을 수 있습니다(제38조제4항).</p></div></details><details><summary>과오납하거나 감면금액을 돌려받을 수 있나요?</summary><div class="a"><p>시행령 제39조: 과오납된 부담금이나 수시신고 후 제출한 감면자료에 따른 감면금액은 지체 없이 환급하고, 납입일 다음 날부터 환급결정일까지 「국세기본법 시행령」 제43조의3제2항 이자율에 따른 환급가산금을 가산합니다. 납부고지 등에 이의가 있으면 30일 이내 이의신청을 할 수 있고(사무처리규정 제17조), 부과할 수 있는 기간과 징수권 소멸시효는 각각 5년입니다(제23조).</p></div></details><details><summary>이 제도는 언제까지 있나요?</summary><div class="a"><p>법 제49조제1항: 제36조에 따른 폐기물처분부담금은 <strong>2028년 1월 1일까지</strong> 효력을 가집니다. 그 이후 존속 여부는 개정 법률을 확인해야 합니다.</p></div></details><details><summary>계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?</summary><div class="a"><p>실제 부과액은 기후에너지환경부장관이 시·도지사 또는 한국환경공단에 위임·위탁해 부과·징수하며, <strong>납부고지서</strong>와 제출한 폐기물 종류별 처분량 자료가 우선합니다. 폐기물 유형(불연성·가연성) 분류, 감면 요건, 매출액 구간, 산정지수 연도를 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="air-emission-charge.html">대기 기본배출부과금 계산기</a></li><li><a href="water-emission-charge.html">수질 기본배출부과금 계산기</a></li><li><a href="ecosystem-conservation-fee.html">생태계보전부담금 계산기</a></li><li><a href="grassland-replacement-fee.html">대체초지조성비 계산기</a></li><li><a href="replot-settlement.html">환지 청산금 계산기</a></li><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li><li><a href="river-occupancy-fee.html">하천점용료 계산기</a></li><li><a href="public-waters-fee.html">공유수면 점용·사용료 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032299509" rel="nofollow noopener" target="_blank">국가법령정보센터 — 순환경제사회 전환 촉진법 제36조(폐기물처분부담금) (시행 2026. 2. 19., 법률 제21381호)</a> — 제36조① 부과권자·대상(1호 지자체장, 2호 사업장폐기물배출자), ② 감면 사유, ③ 산정(처분량 × 산출기준 × 산정지수), ④ 위임, ⑤ 과세정보 요청, ⑥ 독촉·가산금 3%, ⑦ 국세 강제징수의 예, ⑧ 환경개선특별회계, ⑨ 교부, ⑩·⑪ 자료 요청</li><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283397" rel="nofollow noopener" target="_blank">국가법령정보센터 — 순환경제사회 전환 촉진법 (시행 2026. 2. 19., 법률 제21381호) 본문</a> — 제37조 폐기물처분부담금의 용도, 제49조① 제36조에 따른 폐기물처분부담금은 2028년 1월 1일까지 효력을 가짐</li><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260303&lsiSeq=283785" rel="nofollow noopener" target="_blank">국가법령정보센터 — 순환경제사회 전환 촉진법 시행령 (시행 2026. 3. 3., 대통령령 제36161호) 본문</a> — 제33조 감면기준, 제34조 산정·부과(② 산정지수, ③ 별표 4 제1호 2단계 부과), 제35조 납부 시기·절차(3월 31일 제출·4월 30일 통지·5월 20일 납부·분할납부), 제36조 수시신고 특례(30일·30일·20일), 제37조 징수유예·분할납부, 제38조 신용카드 납부, 제39조 환급, 제40조 교부, 제45조·제46조 위임·위탁</li><li><a href="https://www.law.go.kr/lsBylInfoPLinkR.do?bylSeq=17992665&lsiSeq=283785&viewerPopYn=Y" rel="nofollow noopener" target="_blank">국가법령정보센터 — 순환경제사회 전환 촉진법 시행령 [별표 4] 폐기물처분부담금의 감면기준 (개정 2025. 10. 1.)</a> — 제1호 자가 매립 후 재활용(100%/50%) · 제2호 소각열에너지 회수(75~30%) · 제3호 폐기물부담금 납부 후 처분 100% · 제4호 중소기업 매출액 구간(100~50%) · 제5호 지정폐기물 100% · 제6호 섬 100% · 제7호 재난 100% · 제8호 매립시설 정비 100% · 제9호 불법 투기·방치 100% · 비고 1~3(회수효율 산정, 중소기업 제한, 가장 높은 비율 1개만)</li><li><a href="https://www.law.go.kr/lsBylInfoPLinkR.do?bylSeq=17992667&lsiSeq=283785&viewerPopYn=Y" rel="nofollow noopener" target="_blank">국가법령정보센터 — 순환경제사회 전환 촉진법 시행령 [별표 5] 폐기물처분부담금의 산출기준</a> — 생활폐기물 매립 15원·소각 10원/kg, 사업장폐기물 불연성 매립 10원·소각 -, 가연성 매립 25원·소각 10원/kg, 건설폐기물 매립 30원·소각 10원/kg · 비고 1~5(유형 분류, 불연성·가연성, 혼합 5% 기준, 불연성 소각은 가연성 소각 요율, 생활폐기물 요율 특례)</li><li><a href="https://govbrief.kr/scan/013061/29/" rel="nofollow noopener" target="_blank">govbrief — 순환경제사회 전환 촉진법 시행규칙 제29조(폐기물처분부담금의 납부 절차 등) 현행 원문 (시행 2025. 12. 30., 기후에너지환경부령 제14호)</a> — ① 신고서(별지 제26호서식) + 첨부서류, ③ 감면신청서(별지 제27·28호서식), ④ 납부고지서(별지 제29호서식), ⑤ 분할납부 — 부담금 100만원 이상 또는 중소기업이면 최대 4회 똑같이 나누어, ⑥ 분할납부신청서(별지 제30호서식), ⑦ 납부기한 5.20·7.20·9.20·11.20</li><li><a href="https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000273082" rel="nofollow noopener" target="_blank">국가법령정보센터 — 2025년도 가격변동지수 및 2026년도 폐기물처분부담금 산정지수 (기후에너지환경부고시 제2026-14호, 2026. 1. 15.)</a> — 2025년도 가격변동지수 1.0155, 2026년도 폐기물처분부담금 산정지수 1.21. 적용례: 2026년 1월 1일부터 소각 또는 매립의 방법으로 처분한 폐기물부터 적용</li><li><a href="https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000253734" rel="nofollow noopener" target="_blank">국가법령정보센터 — 2024년도 가격변동지수 및 2025년도 폐기물처분부담금 산정지수 (환경부고시 제2025-8호, 2025. 1. 17.)</a> — 2024년도 가격변동지수 1.0207, 2025년도 폐기물처분부담금 산정지수 1.192. 적용례: 2025년 1월 1일부터 처분한 폐기물부터</li><li><a href="https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000235852" rel="nofollow noopener" target="_blank">국가법령정보센터 — 2023년도 가격변동지수 및 2024년도 폐기물처분부담금 산정지수 (환경부고시 제2024-24호, 2024. 1. 26.)</a> — 2023년도 가격변동지수 1.0316, 2024년도 폐기물처분부담금 산정지수 1.168. 적용례: 2024년 1월 1일부터 처분한 폐기물부터</li><li><a href="https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000218263" rel="nofollow noopener" target="_blank">국가법령정보센터 — 2022년도 가격변동지수 및 2023년도 폐기물처분부담금 산정지수 (환경부고시 제2023-7호, 2023. 1. 11.)</a> — 2022년도 가격변동지수 1.0692, 2023년도 산정지수 1.132</li><li><a href="https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000208143" rel="nofollow noopener" target="_blank">국가법령정보센터 — 2021년도 가격변동지수 및 2022년도 폐기물처분부담금 산정지수 (환경부고시 제2022-11호, 2022. 1. 11.)</a> — 2021년도 가격변동지수 1.0338, 2022년도 산정지수 1.059</li><li><a href="https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000267180" rel="nofollow noopener" target="_blank">국가법령정보센터 — 폐기물처분부담금 사무처리규정 (시행 2025. 11. 5., 기후에너지환경부예규 제4호)</a> — 제4조 신고서·감면신청서·분할납부신청서 3월 31일까지, 제6조 추가 산정·부과(15일·20일)·가산금 3%, 제10조 ① 1만원 미만 징수 결정 제외 ② 10원 미만 단수 미계산, 제17조 이의신청, 제20조 환급, 제23조 5년 시효, 제29조 체납액 분할납부</li><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031453575" rel="nofollow noopener" target="_blank">국가법령정보센터 — 국고금 관리법 제47조(국고금의 끝수 계산) (시행 2026. 1. 2., 법률 제21065호)</a> — ① 국고금의 수입·지출에서 10원 미만의 끝수는 계산하지 않음 — 시행령 제109조의2① 분할 징수 시 10원 미만 끝수는 최초 수입금에 합산</li><li><a href="https://www.keco.or.kr/web/lay1/S1T183C1054/contents.do" rel="nofollow noopener" target="_blank">한국환경공단 — 폐기물처분부담금제도 안내</a> — 폐기물처분부담금 = 처분량(kg) × 요율(원/kg) × 산정지수, 산정지수 최초 적용연도(2018) 1, 요율표·감면대상 안내</li><li><a href="https://wds.budamgum.or.kr/wdsMain/index.do" rel="nofollow noopener" target="_blank">한국환경공단 자원순환통합징수 — 폐기물처분부담금제도 (납부기한 안내)</a> — 납부의무자 신고(부담금 신고서·감면신청서·분할납부신청서) → 징수기관(한국환경공단) 검토·산정·납부고지 → 납부. 납부기한 매년 5월 20일, 분할납부 5월 20일·7월 20일·9월 20일·11월 20일</li><li><a href="https://www.kwaste.or.kr/law/05.php?page=5" rel="nofollow noopener" target="_blank">한국폐기물협회 — 국내자원순환정보 2025년 2월호 (2024년 가격변동지수 1.0207 · 2025년 산정지수 1.192 확인)</a> — 고시(’25.1.17.) — 2024년도 가격변동지수 1.0207, 2025년도 폐기물처분부담금 산정지수 1.192 교차 확인</li></ul><p class="updated">기준 확인일 2026-12-26. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-26
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/waste-disposal-charge.js?v=20261226a"></script>
+<script>
+(function () {
+  var F = 'f-wc';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function decv(n, digits) {
+    n = Number(n) || 0;
+    var p = Math.pow(10, digits);
+    var r = Math.round(n * p) / p;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r));
+    var neg = r < 0;
+    var s = Math.abs(r).toFixed(digits).replace(/0+$/, '').replace(/\.$/, '');
+    var pp = s.split('.');
+    return (neg ? '-' : '') + App.comma(parseInt(pp[0], 10)) + (pp[1] ? '.' + pp[1] : '');
+  }
+  function fmtWon(x) { return decv(Number(x) || 0, 2) + '원'; }
+  function numv(n) { return decv(n, 3); }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleGroups() {
+    var m = App.val(F, 'mode') || 'calc';
+    el('grp-tbl-relief').style.display = (m === 'calc') ? '' : 'none';
+    el('grp-tbl-split').style.display = (m === 'calc') ? '' : 'none';
+    el('grp-tbl-notice').style.display = (m === 'guide') ? '' : 'none';
+    el('grp-tbl-smb').style.display = (m === 'guide') ? '' : 'none';
+    el('grp-tbl-heat').style.display = (m === 'guide') ? '' : 'none';
+    var yk = App.val(F, 'yearIdx') || '2026';
+    el('grp-custom').style.display = (yk === 'custom') ? '' : 'none';
+    var qu = App.val(F, 'qtyUnit') || 'kg';
+    if (el('qtyUnitHint')) el('qtyUnitHint').textContent = (qu === 'ton') ? '톤' : 'kg';
+  }
+  function read() {
+    return {
+      mode: App.val(F, 'mode') || 'calc',
+      wtype: App.val(F, 'wtype') || 'biz_flam',
+      method: App.val(F, 'method') || 'landfill',
+      qty: App.nval(F, 'qty'),
+      qtyUnit: App.val(F, 'qtyUnit') || 'kg',
+      yearIdx: App.val(F, 'yearIdx') || '2026',
+      customIndex: App.nval(F, 'customIndex'),
+      rSelf: App.checked(F, 'rSelf'), selfOpt: App.val(F, 'selfOpt') || '100',
+      rHeat: App.checked(F, 'rHeat'), heatOpt: App.val(F, 'heatOpt') || 'h75',
+      rWaste: App.checked(F, 'rWaste'),
+      rSmb: App.checked(F, 'rSmb'), smbOpt: App.val(F, 'smbOpt') || 's10',
+      rDesignated: App.checked(F, 'rDesignated'),
+      rIsland: App.checked(F, 'rIsland'),
+      rDisaster: App.checked(F, 'rDisaster'),
+      rFacility: App.checked(F, 'rFacility'),
+      rIllegal: App.checked(F, 'rIllegal'),
+      smallBiz: App.val(F, 'smallBiz') || 'no'
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + esc(c.badge) + '</strong></td></tr>';
+    });
+    return table(r.tableNotes.checksCaption, ['기준', '내용', '판정'], rows);
+  }
+  function typeHtml(r) {
+    var rows = r.typeTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + App.comma(x.rate) + '원/kg</td><td>' + won(x.charge) + (x.smallExempt ? ' (1만원 미만 징수 제외)' : '') + '</td>' +
+        '<td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.typeCaption, ['폐기물 유형 · 처리방법', '요율', '부담금', '현재'], rows);
+  }
+  function yearHtml(r) {
+    var rows = r.yearTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + x.year + '년' + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + x.index + '</td><td>' + (x.priceIndexYear ? x.priceIndexYear + '년 ' + x.priceIndex : '—') + '</td><td>' + esc(x.notice) + '</td>' +
+        '<td>' + won(x.charge) + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.yearCaption, ['연도', '산정지수', '가격변동지수 (전년도)', '고시', '부담금', '현재'], rows);
+  }
+  function reliefHtml(r) {
+    var rows = r.reliefTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + x.no + '</td><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + esc(x.rateLabel) + '</td><td>' + esc(x.basis) + '</td><td>' + won(x.charge) + (x.smallExempt && x.topRate < 100 ? ' (1만원 미만 징수 제외)' : '') + '</td></tr>';
+    });
+    return table(r.tableNotes.reliefCaption, ['번호', '감면 대상', '감면 비율', '근거', '부담금 (단독 적용)'], rows);
+  }
+  function smbHtml(r) {
+    var rows = r.smbTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.range) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + x.rate + '%</td><td>' + won(x.charge) + '</td></tr>';
+    });
+    return table(r.tableNotes.smbCaption, ['연간 매출액 (1,000억원 미만)', '감면율', '부담금'], rows);
+  }
+  function heatHtml(r) {
+    var rows = r.heatTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.range) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + x.rate + '%</td><td>' + won(x.charge) + '</td></tr>';
+    });
+    return table(r.tableNotes.heatCaption, ['소각열에너지 회수율', '감면율', '부담금'], rows);
+  }
+  function splitHtml(r) {
+    if (!r.splitEligible) {
+      return table(r.tableNotes.splitCaption, ['구분', '내용'], ['<tr><td>분할납부</td><td>' + esc(r.splitReason) + '</td></tr>']);
+    }
+    var rows = r.splits.map(function (x) {
+      return '<tr' + (x.first ? ' class="hi"' : '') + '><td>' + x.round + '회분' + (x.first ? ' (1회분에 끝수 합산)' : '') + '</td><td>' + esc(x.date) + '</td>' +
+        '<td>' + won(x.amount) + '</td></tr>';
+    });
+    rows.push('<tr class="hi"><td>합계</td><td>—</td><td>' + won(r.charge) + '</td></tr>');
+    return table(r.tableNotes.splitCaption + ' — ' + r.splitReason, ['회차', '납부기한', '납부금액'], rows);
+  }
+  function noticeHtml(r) {
+    var rows = r.noticeTable.map(function (x) {
+      return '<tr><td>' + esc(x.kind) + ' — ' + esc(x.step) + '</td><td>' + esc(x.deadline) + '</td><td>' + esc(x.detail) + '</td></tr>';
+    });
+    return table('정기신고·수시신고 기한 — 시행령 제35조·제36조 · 시행규칙 제29조 · 사무처리규정 제4조·제7조', ['구분·단계', '기한', '내용'], rows);
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '폐기물처분부담금';
+    el('res-main').textContent = '0';
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-relief').innerHTML = '';
+    el('tbl-type').innerHTML = '';
+    el('tbl-year').innerHTML = '';
+    el('tbl-split').innerHTML = '';
+    el('tbl-notice').innerHTML = '';
+    el('tbl-smb').innerHTML = '';
+    el('tbl-heat').innerHTML = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '폐기물처분부담금 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcWasteDisposalCharge.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    var verdict = el('verdict');
+    var rows = [];
+
+    rows.push({ k: '폐기물 유형 · 처리방법', v: esc(r.wtypeLabel + ' · ' + r.methodLabel + ' → ') + App.comma(r.rate) + '원/kg' });
+    rows.push({ k: '처분량', v: (r.qtyUnit === 'ton' ? numv(r.qty) + '톤 × 1,000 = ' + numv(r.qtyKg) + 'kg' : numv(r.qty) + 'kg') });
+    rows.push({ k: '연도별 산정지수', v: esc((r.year ? r.year + '년 ' : '직접 입력 ') + r.index + ' — ' + r.indexNotice + (r.priceIndex ? ' (' + r.priceIndexYear + '년도 가격변동지수 ' + r.priceIndex + ')' : '')) });
+    rows.push({ k: '산정', v: numv(r.qtyKg) + 'kg × ' + App.comma(r.rate) + '원/kg × ' + r.index + ' = ' + fmtWon(r.grossRaw) });
+    if (r.reliefPick) {
+      rows.push({ k: '감면 — ' + r.reliefPick.label, v: r.reliefRate + '% (' + esc(r.reliefPick.basis) + ') · 감면액 ' + fmtWon(r.reliefAmount) + ' → ' + fmtWon(r.afterReliefRaw) + (r.reliefPicks.length > 1 ? ' · 함께 해당 ' + (r.reliefPicks.length - 1) + '개는 최고 비율만 적용(비고 3)' : '') });
+    } else {
+      rows.push({ k: '감면 (시행령 별표 4)', v: '해당 없음 — 9종 중 해당 항목을 체크하면 가장 높은 비율 1개만 적용' });
+    }
+    rows.push({ k: '10원 미만 절사', v: fmtWon(r.afterReliefRaw) + ' → ' + App.comma(r.cut) + '원 (사무처리규정 제10조②)' });
+    if (r.smallExempt) {
+      rows.push({ k: '1만원 미만 징수 결정 제외', v: '해당 — ' + App.comma(r.cut) + '원 &lt; 10,000원 → 징수 결정하지 않음 (사무처리규정 제10조①)' });
+    } else {
+      rows.push({ k: '1만원 미만 징수 결정 제외', v: App.comma(r.cut) + '원 ≥ 10,000원 → 해당 없음' });
+    }
+    rows.push({ k: '폐기물처분부담금', v: won(r.charge), cls: 'sum plus' });
+    rows.push({ k: '분할납부', v: r.splitEligible ? esc(r.splitReason) + ' → 4회 균등 (' + r.splits.map(function (x) { return x.round + '회 ' + x.date + ' ' + won(x.amount); }).join(' · ') + ')' : esc(r.splitReason) });
+    rows.push({ k: '미납 시 가산금 (3%)', v: r.charge > 0 ? App.comma(r.surcharge) + '원 — 체납 부담금 × 3%, 30일 이상 독촉 후 (법 제36조⑥)' : '해당 없음' });
+    rows.push({ k: '납부기한', v: '정기 — 3월 31일까지 자료 제출 → 4월 30일까지 납부 통지 → 5월 20일까지 납부 (시행령 제35조) · 수시 — 배출 종료일부터 30일 내 자료 → 30일 내 통지 → 통지 받은 날부터 20일 내 납부 (제36조)' });
+
+    if (r.smallExempt) {
+      verdict.textContent = '1만원 미만 — 징수 결정 제외';
+      verdict.className = 'verdict ok';
+    } else if (r.charge === 0 && r.reliefRate >= 100) {
+      verdict.textContent = '감면 100% — 폐기물처분부담금 0원';
+      verdict.className = 'verdict ok';
+    } else if (r.charge === 0) {
+      verdict.textContent = '폐기물처분부담금 0원';
+      verdict.className = 'verdict ok';
+    } else if (r.mode === 'guide') {
+      verdict.textContent = '정기신고 — 3월 31일 자료 제출 · 4월 30일 통지 · 5월 20일 납부';
+      verdict.className = 'verdict ok';
+    } else {
+      verdict.textContent = r.splitEligible ? '폐기물처분부담금 — 분할납부 가능 (최대 4회)' : '폐기물처분부담금 — 납부 대상';
+      verdict.className = 'verdict ok';
+    }
+    el('res-label').textContent = '폐기물처분부담금';
+    el('res-main').textContent = App.comma(r.charge);
+    el('res-unit').textContent = '원';
+
+    var cap = numv(r.qtyKg) + 'kg · ' + r.wtypeShort + ' · ' + r.methodLabel + ' ' + App.comma(r.rate) + '원/kg · 지수 ' + r.index +
+      (r.reliefPick ? ' · 감면 ' + r.reliefRate + '% (' + r.reliefPick.label + ')' : ' · 감면 없음') +
+      ' → ' + won(r.charge) + (r.smallExempt ? ' (1만원 미만 징수 제외)' : '') +
+      (r.splitEligible ? ' · 분할납부 4회 가능' : '');
+    el('res-caption').textContent = cap;
+
+    var lr = '폐기물처분부담금 — ' + numv(r.qtyKg) + 'kg ' + r.wtypeShort + ' ' + r.methodLabel + ' ' + App.comma(r.rate) + '원/kg × ' + r.index +
+      (r.reliefPick ? ' · 감면 ' + r.reliefRate + '% (' + r.reliefPick.label + ')' : '') +
+      ' → ' + won(r.charge) + (r.smallExempt ? ' (1만원 미만 징수 제외)' : '') +
+      (r.splitEligible ? ' · 분할납부 ' + r.splits.map(function (x) { return x.round + '회 ' + x.date + ' ' + won(x.amount); }).join(', ') : '') +
+      ' · 바로계산';
+    window.__lastResult = lr;
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-relief').innerHTML = reliefHtml(r);
+    el('tbl-type').innerHTML = typeHtml(r);
+    el('tbl-year').innerHTML = yearHtml(r);
+    el('tbl-split').innerHTML = splitHtml(r);
+    el('tbl-notice').innerHTML = noticeHtml(r);
+    el('tbl-smb').innerHTML = smbHtml(r);
+    el('tbl-heat').innerHTML = heatHtml(r);
+
+    var warnHtml = '';
+    if (r.warnings && r.warnings.length) {
+      warnHtml += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    warnHtml += '<div class="note">이 결과는 「순환경제사회 전환 촉진법」(시행 2026. 2. 19., 법률 제21381호) 제36조, ' +
+      '「순환경제사회 전환 촉진법 시행령」(시행 2026. 3. 3., 대통령령 제36161호) 제33조~제39조·별표 4·5, ' +
+      '「순환경제사회 전환 촉진법 시행규칙」(시행 2025. 12. 30., 기후에너지환경부령 제14호) 제29조, ' +
+      '기후에너지환경부고시 제2026-14호(2026년 산정지수 1.21)·환경부고시 제2025-8호·제2024-24호·제2023-7호·제2022-11호, ' +
+      '「폐기물처분부담금 사무처리규정」(시행 2025. 11. 5., 기후에너지환경부예규 제4호) 제10조로 산정한 참고값입니다. ' +
+      '실제 부과액은 시·도지사 또는 한국환경공단의 납부고지서가 우선합니다.</div>';
+    el('reason-box').innerHTML = warnHtml;
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '폐기물처분부담금 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
