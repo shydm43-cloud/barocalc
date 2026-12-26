@@ -382,7 +382,7 @@
     c.push({ label: '산정식', detail: fmtNum(out.volumeM3) + '㎥ × ' + fmt2(out.rate) + '원/㎥ = ' + fmt2(out.raw) + '원 (법 제30조의3③1호 — 물이용부담금 170원/㎥의 50% 이하)', badge: '산정' });
     c.push({ label: '10원 미만 절사', detail: out.cut10 ? fmt2(out.raw) + '원 → ' + comma(out.cut) + '원 (국고금 관리법 제47조①의 끝수 미계산 · 해운대구·양산시 안내 기준)' : '절사하지 않음 — 조례 확인', badge: out.cut10 ? '절사' : '미절사' });
     if (out.exempted) {
-      c.push({ label: '법정 감면 사유', detail: out.exemptLabel + ' (' + out.exemptBasis + ') → 부담금 0원. 다만 감면은 조례로 정하는 바에 따르므로(시행령 제40조의3⑤⑥) 해당 시·군·구 조례와 신청 절차 확인', badge: '감면' });
+      c.push({ label: '법정 감면 사유', detail: out.exemptLabel + ' → 부담금 0원. 다만 감면은 조례로 정하는 바에 따르므로(시행령 제40조의3⑤⑥) 해당 시·군·구 조례와 신청 절차 확인', badge: '감면' });
     } else {
       c.push({ label: '법정 감면 사유', detail: '해당 없음 — 법 제30조의3② · 시행령 제40조의3④의 11가지 사유 중 해당 항목을 고르면 감면 반영', badge: '해당 없음' });
     }
@@ -533,7 +533,7 @@
     if (out.unit === 'L') c.push({ label: '취수·수입량', detail: fmtNum(out.amount) + 'L ÷ 1,000 = ' + fmtNum(out.volumeM3) + '㎥ (1㎥ = 1,000L)', badge: fmtNum(out.volumeM3) + '㎥' });
     else c.push({ label: '취수·수입량', detail: fmtNum(out.amount) + '㎥ (' + out.kindVolume + ')', badge: fmtNum(out.amount) + '㎥' });
     if (out.excludeKey !== 'none') {
-      c.push({ label: '부과 제외', detail: out.excludeLabel + ' — 제외량 ' + (out.unit === 'L' ? fmtNum(out.excludeAmt) + 'L ÷ 1,000 = ' : '') + fmtNum(out.excludeM3) + '㎥ (' + out.excludeBasis + ') · 증명서류 매 분기 제출', badge: fmtNum(out.excludeM3) + '㎥' });
+      c.push({ label: '부과 제외', detail: out.excludeLabel + ' — 제외량 ' + (out.unit === 'L' ? fmtNum(out.excludeAmt) + 'L ÷ 1,000 = ' : '') + fmtNum(out.excludeM3) + '㎥ · 증명서류 매 분기 제출', badge: fmtNum(out.excludeM3) + '㎥' });
     } else {
       c.push({ label: '부과 제외', detail: '해당 없음 — 수출·외국군대 납품·이재민 구호·환경영향조사 취수를 고르면 제외량을 뺍니다 (시행령 제40조의3②)', badge: '해당 없음' });
     }
