@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광역교통시설부담금 계산기 2026 — 표준건축비·표준개발비 × 부과율 × 면적 − 공제액 · 감면 50%·75% · 가산금 3% 상한 (대도시권 광역교통 관리에 관한 특별법 제11조~제11조의7)</title>
+<meta name="description" content="대도시권 광역교통 관리에 관한 특별법 제11조~제11조의7·시행령 제16조의2로 광역교통시설부담금을 계산합니다. 주택건설·재개발·재건축·주상복합(제4~6호)은 공공건설임대주택 표준건축비(고시 제2023-64호, 16개 단가)·부과율(수도권 4%·비수도권 2%, 서울·인천·대구 조례)·건축연면적·공제액, 택지·도시개발·대지조성(제1~3호)은 표준개발비 334,100원/㎡·부과율(수도권 30%·비수도권 15%)·개발면적·용적률÷200으로 계산합니다. 감면(100% 면제 6호·50% 경감 8호·도시지역 75%), 납부기한·분할납부·가산금(1%+1일 0.022%, 3% 상한)·이의신청 안내. 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/metro-transit-charge.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="광역교통시설부담금 계산기 2026 — 표준건축비·표준개발비 × 부과율 × 면적 − 공제액 · 감면 50%·75% · 가산금 3% 상한 (대도시권 광역교통 관리에 관한 특별법 제11조~제11조의7)">
+<meta property="og:description" content="대도시권 광역교통 관리에 관한 특별법 제11조~제11조의7·시행령 제16조의2로 광역교통시설부담금을 계산합니다. 주택건설·재개발·재건축·주상복합(제4~6호)은 공공건설임대주택 표준건축비(고시 제2023-64호, 16개 단가)·부과율(수도권 4%·비수도권 2%, 서울·인천·대구 조례)·건축연면적·공제액, 택지·도시개발·대지조성(제1~3호)은 표준개발비 334,100원/㎡·부과율(수도권 30%·비수도권 15%)·개발면적·용적률÷200으로 계산합니다. 감면(100% 면제 6호·50% 경감 8호·도시지역 75%), 납부기한·분할납부·가산금(1%+1일 0.022%, 3% 상한)·이의신청 안내. 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/metro-transit-charge.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="광역교통시설부담금 계산기 2026 — 표준건축비·표준개발비 × 부과율 × 면적 − 공제액 · 감면 50%·75% · 가산금 3% 상한 (대도시권 광역교통 관리에 관한 특별법 제11조~제11조의7)">
+<meta name="twitter:description" content="대도시권 광역교통 관리에 관한 특별법 제11조~제11조의7·시행령 제16조의2로 광역교통시설부담금을 계산합니다. 주택건설·재개발·재건축·주상복합(제4~6호)은 공공건설임대주택 표준건축비(고시 제2023-64호, 16개 단가)·부과율(수도권 4%·비수도권 2%, 서울·인천·대구 조례)·건축연면적·공제액, 택지·도시개발·대지조성(제1~3호)은 표준개발비 334,100원/㎡·부과율(수도권 30%·비수도권 15%)·개발면적·용적률÷200으로 계산합니다. 감면(100% 면제 6호·50% 경감 8호·도시지역 75%), 납부기한·분할납부·가산금(1%+1일 0.022%, 3% 상한)·이의신청 안내. 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 공유수면 점용·사용료(인공구조물·취수·토석·준설토 배출), 생태계보전부담금(용도지역·생태·자연도 계수·감면·반환), 대체초지조성비(초지전용·경운초지 단가·감면·분할납부·보증서 예치), 환지 청산금·비례율(권리면적·평균부담률·과소토지·감보율), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/metro-transit-charge.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/metro-transit-charge.html", "name": "광역교통시설부담금 계산기 2026 — 표준건축비·표준개발비 × 부과율 × 면적 − 공제액 · 감면 50%·75% · 가산금 3% 상한 (대도시권 광역교통 관리에 관한 특별법 제11조~제11조의7)", "description": "대도시권 광역교통 관리에 관한 특별법 제11조~제11조의7·시행령 제16조의2로 광역교통시설부담금을 계산합니다. 주택건설·재개발·재건축·주상복합(제4~6호)은 공공건설임대주택 표준건축비(고시 제2023-64호, 16개 단가)·부과율(수도권 4%·비수도권 2%, 서울·인천·대구 조례)·건축연면적·공제액, 택지·도시개발·대지조성(제1~3호)은 표준개발비 334,100원/㎡·부과율(수도권 30%·비수도권 15%)·개발면적·용적률÷200으로 계산합니다. 감면(100% 면제 6호·50% 경감 8호·도시지역 75%), 납부기한·분할납부·가산금(1%+1일 0.022%, 3% 상한)·이의신청 안내. 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "광역교통시설부담금은 무엇이고 누가 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "「대도시권 광역교통 관리에 관한 특별법」 제11조: 광역교통시행계획이 수립·고시된 대도시권에서 택지개발, 도시개발, 대지조성, 주택건설, 재개발·재건축, 주상복합 건축 등 7개 사업을 시행하는 자가 부담금을 냅니다. 부과·징수는 사업이 시행되는 지역의 시·도지사가 사업 승인·인가 등을 받은 날부터 60일 이내에 합니다(법 제11조의4①). 사용승인 등을 받기 전에 사업시행자 지위를 승계하면 승계한 자가 냅니다(법 제11조①2항)."}}, {"@type": "Question", "name": "부담금 계산 공식은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "두 갈래입니다(법 제11조의3①). ① 택지·도시개발·대지조성(제1~3호): {1㎡당 표준개발비 × 부과율 × 개발면적 × (용적률 ÷ 200)} − 공제액. ② 주택건설·재개발·재건축(제4·5호): {1㎡당 표준건축비 × 부과율 × 건축연면적} − 공제액. 주상복합(제6호)은 같은 산식에 건축연면적을 주택인 시설의 건축연면적 합계로 봅니다. 감면은 공제 후 금액에 적용합니다."}}, {"@type": "Question", "name": "표준건축비는 얼마이고 어느 고시인가요?", "acceptedAnswer": {"@type": "Answer", "text": "「공공주택 특별법」 제50조의3 분양전환가격 산정 기준인 공공건설임대주택 표준건축비(국토교통부고시 제2023-64호, 2023. 2. 1. 전부개정)입니다. 층수(5층 이하·6~10층·11~20층·21층 이상)와 주거전용면적(40㎡ 이하·40~50㎡·50~60㎡·60㎡ 초과)별로 16개 단가이며 1,109,500~1,226,100원/㎡입니다. 예: 11~20층 · 전용 60㎡ 초과 1,118,800원/㎡. 2026-12-26 현재까지 개정이 없습니다. 과밀부담금의 표준건축비(2026년 2,392,000원/㎡)와는 다른 단가입니다."}}, {"@type": "Question", "name": "표준개발비는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "국토교통부고시 제2024-192호 「광역교통시설부담금 부과를 위한 표준개발비」가 1㎡당 334,100원으로 정하고 있습니다(2024. 7. 1. 시행, 추후 고시일까지). 적용례는 고시의 적용기간 이후 최초로 승인 또는 인가 등(변경승인·변경인가 제외)을 받는 사업부터입니다."}}, {"@type": "Question", "name": "부과율은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제16조의2⑧: 면적형(제1호)은 15%, 수도권 30%, 건축형(제2·3호)은 2%, 수도권 4%입니다. 시·도지사는 조례로 그 기본 부과율의 100분의 50 범위에서 조정할 수 있습니다(법 제11조의3③). 예를 들어 수도권 주택건설 기본 4% · 도시지역 50% · 80,000㎡면 1,790,080,000원입니다."}}, {"@type": "Question", "name": "시·도 조례 부과율은 어떻게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "확인된 사례: 서울은 면적형 15%, 주택 전용 85㎡ 이하 2%·85㎡ 초과 4%·주택 외 4%(조례 제3조, 시행 2023. 10. 4.), 인천은 면적형 15%, 주택 60㎡ 이하 2%·60~85㎡ 3%·85㎡ 초과 4%·주택 외 4%(조례 제14조, 시행 2024. 6. 10.), 대구는 면적형 7.5%, 주택 60㎡ 이하 1%·60~85㎡ 1.5%·85㎡ 초과 2%·주택 외 2%입니다. 다른 시·도는 조례를 직접 확인해 부과율을 고르거나 직접 입력하세요."}}, {"@type": "Question", "name": "부과대상 건축연면적에서 빼는 면적은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제16조의2⑥: 지하층(주거용 제외)과 건축물 안 주차장, 공용 청사·각급학교, 「주택법」 부대시설·복리시설, 주민공동시설, 재개발·재건축의 구역 내 종전 건축물 연면적, 소규모주택정비·리모델링의 종전 건축물, 국민주택규모 이하 임대주택, 도심 복합개발·도심 공공주택 복합사업·혁신지구재생사업의 종전 건축물입니다. 주상복합(제6호)은 ⑦에 따라 지하층·주차장·부대복리시설·주민공동시설·국민주택규모 이하 임대주택과 리모델링 종전 건축물만 뺍니다(2024. 12. 10. 개정)."}}, {"@type": "Question", "name": "개발면적에서 빼는 용지는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제16조의2①: ① 국가·지방자치단체에 무상으로 귀속되거나 기부채납하는 용지, ② 국민주택규모 이하 임대주택 건설을 위한 용지, ③ 이주대책에 따른 주택지 조성·주택 건설 용지, ④ 공용 청사용지와 각급학교 용지입니다. 공용 청사·학교용지를 시가나 감정평가액으로 공급해도 개발면적에서 뺍니다(법제처 07-0195)."}}, {"@type": "Question", "name": "용적률은 어떻게 산정하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제16조의2②: 사업지구 안에서 사업계획 승인을 받아 단독주택·공동주택을 건립하는 경우 각 주택이 건립되는 대지의 면적에 따라 가중평균하여 산정하고, 그 값이 「국토의 계획 및 이용에 관한 법률」 제78조①1호가목 주거지역 용적률 최대한도를 넘으면 그 최대한도를 적용합니다. 승인·인가일부터 60일 이내 산정할 수 없으면 시·도지사가 조례 최대한도를 적용해 먼저 부과하고 나중에 차액을 이자와 함께 정산합니다(③)."}}, {"@type": "Question", "name": "공제액으로 인정되는 것은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제16조의2④: ① 해당 사업과 관련한 도시철도·철도의 건설·개량 비용, ② 사업지 밖에서 설치하거나 부담한 도로(고속국도·자동차전용도로·일반국도·특별시도·광역시도·지방도, 광역도로에 해당하는 시·군·구도, 광역교통개선대책 도로, 시·도지사가 인정하는 도로), ③ 주차장·공영차고지·간선급행버스체계(BRT)·환승센터 구성시설의 설치·부담 비용입니다. 증명 서류를 제출해야 인정되며(⑤), 기존 도로의 재포장 공사 비용은 공제되지 않습니다(법제처 18-0557)."}}, {"@type": "Question", "name": "어떤 경우 부담금이 100% 면제되나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제11조의2①: ① 택지·도시개발·대지조성 사업으로 부담금 부과 대상이 결정된 지구·구역에서 시행되는 제1~4호·제6호·제7호 사업, ② 주거환경개선사업, ③ 4년 이상 임대하는 국민주택규모 이하 민간·공공임대주택 건설사업(주택건설·제6호 사업, 시행령 제16조), ④ 이주대책에 따른 주택지 조성·주택 건설, ⑤ 민간투자법 시설을 부대사업으로 시행하는 사업, ⑥ 행정중심복합도시 예정지역 주택 건설사업입니다."}}, {"@type": "Question", "name": "50% 경감과 75% 경감은 어떻게 갈리나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제11조의2②: 국가·지방자치단체 시행, 재개발, 재건축, 소규모주택정비 관리지역 내 소규모주택정비사업, 도심 복합개발사업, 도심 공공주택 복합사업, 혁신지구재생사업(제1~7호), 도시지역에서 시행되는 제11조① 각 호 사업(제8호)은 50% 경감입니다. 다만 제8호의 사업 중 제1~7호에 해당하는 사업은 75% 경감합니다(② 단서). 예: 재개발 + 도시지역 → 895,040,000원 · 재개발, 도시지역 아님 → 1,790,080,000원."}}, {"@type": "Question", "name": "부담금은 언제까지 내야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제11조의4②: 부과일부터 1년 이내에 내되, 그 안에 사용승인·사용검사·준공인가·준공검사(사용승인등)를 받는 경우에는 그 신청일 이전까지 냅니다. 납부의무자의 신청을 받아 시·도지사가 허용하면 사용승인등을 받는 날까지 분할납부할 수 있습니다(② 단서). 분할납부 신청은 납부고지일부터 30일 이내, 허용 여부 통지는 신청받은 날부터 30일 이내입니다(시행령 제17조④⑤)."}}, {"@type": "Question", "name": "납부기한을 넘기면 가산금이 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제11조의4⑤⑥: 부담금액의 100분의 1 가산금에 체납 부담금 × 1일 10만분의 22(시행령 제17조⑧) × 연체일수를 더하되, 가산금 총액은 체납 부담금의 100분의 3을 넘지 못합니다. 건축형 기본 예시 1,790,080,000원이 50일 늦으면 가산금 37,591,680원(합계 1,827,671,680원), 91일째부터는 3% 상한 53,702,400원입니다. 납부기한이 지나면 10일 이내 독촉장을 발급하고 독촉장 납부기한은 발급일부터 10일입니다(④)."}}, {"@type": "Question", "name": "부담금에 이의가 있으면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제11조의5: 부과받은 날부터 90일 이내 시·도지사에게 사유를 소명하는 자료를 첨부하여 이의를 신청할 수 있고, 시·도지사는 신청을 받은 날부터 15일 이내에 심의하여 서면으로 통보합니다. 그 밖에는 「행정기본법」 제36조에 따른 이의신청 절차를 따릅니다."}}, {"@type": "Question", "name": "걷은 부담금은 어디에 쓰이나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제11조의6: 징수된 부담금의 100분의 40은 지역균형발전특별회계 지역지원계정에, 100분의 60은 시·도에 설치된 지방광역교통시설 특별회계(법 제11조의7)에 귀속합니다. 용도는 광역교통시설의 건설·개량, 광역교통개선대책 교통시설, 시·도지사가 인정한 도로, 역 인근 주차장, 광역버스운송사업 지원 등입니다."}}, {"@type": "Question", "name": "주상복합(제6호) 건축연면적은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제11조의3①3호는 제6호 사업의 건축연면적을 주택인 시설의 건축연면적 합계로 정합니다. 시행령 제16조의2⑦은 지하층(주거용 제외)·건축물 안 주차장·부대시설·복리시설·주민공동시설·국민주택규모 이하 임대주택과 리모델링 종전 건축물을 뺍니다. 2024. 12. 10. 개정으로 신설됐고 시행 이후 건축허가(변경허가 제외)를 받은 사업부터 적용됩니다. 그 전에는 대법원 2022두68565(2023. 5. 18.)가 제6항을 적용하지 않았습니다."}}, {"@type": "Question", "name": "부과율이 바뀌거나 사업을 변경하면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "사업계획 변경으로 부담금이 변경되는 사유가 발생하면 시·도지사는 납부고지서를 지체 없이 재발급합니다(시행령 제17조②). 과소·과다 부과·징수된 사실을 발견하면 조사해 차액을 추징하거나 환급하고(법 제11조의4⑦), 환급에는 이자를 가산합니다(시행령 제17조⑨). 부담금은 사업의 승인·인가일 당시 법령으로 산정하므로, 그 시점의 부과율·단가·감면을 확인하세요."}}, {"@type": "Question", "name": "계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 부담금은 관할 시·도지사의 부과 고지서와 사업 승인·인가 자료가 우선합니다. 표준건축비의 층·면적별 구분, 건축연면적 제외 항목, 평균용적률 가중평균, 공제액 증명 서류, 조례 부과율과 감면, 분할납부 이자를 다시 확인해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "광역교통시설부담금 계산기", "url": "https://shydm43-cloud.github.io/barocalc/metro-transit-charge.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-26", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "광역교통시설부담금 계산기", "item": "https://shydm43-cloud.github.io/barocalc/metro-transit-charge.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html">하천점용료</a><a href="public-waters-fee.html">공유수면료</a><a href="ecosystem-conservation-fee.html">생태보전부담금</a><a href="grassland-replacement-fee.html">대체초지조성비</a><a href="replot-settlement.html">환지청산금</a><a href="water-emission-charge.html">수질부과금</a><a href="air-emission-charge.html">대기부과금</a><a href="waste-disposal-charge.html">폐기물부담금</a><a href="groundwater-charge.html">지하수부담금</a><a href="metro-transit-charge.html" aria-current="page">광역교통부담금</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">광역교통시설부담금 계산기</span></div>
+    <span class="kicker">대도시권 광역교통 관리에 관한 특별법 제11조~제11조의7 · 시행령 제16조의2·제17조 (시행 2026. 12. 3., 대통령령 제36878호) · 고시 제2023-64호 · 고시 제2024-192호</span>
+    <h1>광역교통시설부담금 계산기</h1>
+    <p class="lead">대도시권에서 택지개발·도시개발·주택건설·재개발·재건축·주상복합 사업을 하면 시·도지사가 부과하는 광역교통시설부담금을 「대도시권 광역교통 관리에 관한 특별법」 제11조의3과 시행령 제16조의2의 공식으로 계산합니다. 표준건축비(고시 제2023-64호, 16개 단가) 또는 표준개발비(334,100원/㎡) × 부과율(법정 기본 + 시·도 조례 조정 ±50%) × 면적 − 공제액, 그리고 100% 면제·50% 경감·도시지역 75% 경감과 가산금까지 한 화면에서 보여 줍니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">① 주택건설·재개발·재건축·주상복합(제4~6호) 또는 ② 택지·도시개발·대지조성(제1~3호)을 고르면 아래 입력칸과 결과가 바뀝니다.
+  입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-mt" autocomplete="off">
+    <div class="field full">
+      <label>계산 방식</label>
+      <div class="seg">
+        <input type="radio" id="mt-mode-build" name="mode" value="build" checked><label for="mt-mode-build">① 건축형 — 주택건설·재개발·재건축·주상복합 (제4~6호)</label>
+        <input type="radio" id="mt-mode-area" name="mode" value="area"><label for="mt-mode-area">② 면적형 — 택지·도시개발·대지조성 (제1~3호)</label>
+      </div>
+    </div>
+
+    <div id="grp-build">
+      <h3>1. 사업 유형 · 대도시권 지역 구분</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="bType">사업 유형 <span class="sub">법 제11조①</span></label>
+          <select id="bType" name="bType">
+            <option value="housing" selected>주택건설사업 (제4호 — 주택법 주택건설사업)</option>
+            <option value="redev">재개발사업 (제5호 — 20세대 이상 공동주택)</option>
+            <option value="rebuild">재건축사업 (제5호)</option>
+            <option value="mixed">주상복합 — 주택 외 시설 + 20세대 이상 주택 동일 건축물 (제6호)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="bRegion">지역 구분 <span class="sub">수도권이면 법정 부과율 2배</span></label>
+          <select id="bRegion" name="bRegion">
+            <option value="metro" selected>수도권 대도시권 (서울·인천·경기 — 기본 4%)</option>
+            <option value="local">비수도권 대도시권 (부산·울산·대구·광주·대전·전주권 — 기본 2%)</option>
+          </select>
+        </div>
+      </div>
+
+      <h3>2. 표준건축비 — 공공건설임대주택 표준건축비 (고시 제2023-64호)</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="bStdSel">층수 · 주거전용면적 구분 <span class="sub">공급면적(그 밖의 공용면적 제외) · 부가가치세 포함</span></label>
+          <select id="bStdSel" name="bStdSel">
+            <optgroup label="5층 이하">
+              <option value="5_50">5층 이하 · 전용 40㎡ 초과~50㎡ 이하 — 1,145,200원/㎡</option>
+              <option value="5_60">5층 이하 · 전용 50㎡ 초과~60㎡ 이하 — 1,109,500원/㎡</option>
+              <option value="5_over">5층 이하 · 전용 60㎡ 초과 — 1,120,800원/㎡</option>
+              <option value="5_40">5층 이하 · 전용 40㎡ 이하 — 1,126,700원/㎡</option>
+            </optgroup>
+            <optgroup label="6~10층">
+              <option value="10_40">6~10층 · 전용 40㎡ 이하 — 1,209,800원/㎡</option>
+              <option value="10_50">6~10층 · 전용 40㎡ 초과~50㎡ 이하 — 1,226,100원/㎡</option>
+              <option value="10_60">6~10층 · 전용 50㎡ 초과~60㎡ 이하 — 1,188,500원/㎡</option>
+              <option value="10_over">6~10층 · 전용 60㎡ 초과 — 1,192,300원/㎡</option>
+            </optgroup>
+            <optgroup label="11~20층">
+              <option value="20_40">11~20층 · 전용 40㎡ 이하 — 1,143,000원/㎡</option>
+              <option value="20_50">11~20층 · 전용 40㎡ 초과~50㎡ 이하 — 1,154,100원/㎡</option>
+              <option value="20_60">11~20층 · 전용 50㎡ 초과~60㎡ 이하 — 1,119,300원/㎡</option>
+              <option value="20_over" selected>11~20층 · 전용 60㎡ 초과 — 1,118,800원/㎡</option>
+            </optgroup>
+            <optgroup label="21층 이상">
+              <option value="21_40">21층 이상 · 전용 40㎡ 이하 — 1,162,600원/㎡</option>
+              <option value="21_50">21층 이상 · 전용 40㎡ 초과~50㎡ 이하 — 1,173,800원/㎡</option>
+              <option value="21_60">21층 이상 · 전용 50㎡ 초과~60㎡ 이하 — 1,139,200원/㎡</option>
+              <option value="21_over">21층 이상 · 전용 60㎡ 초과 — 1,138,400원/㎡</option>
+            </optgroup>
+            <option value="custom">직접 입력 (원/㎡ — 단지 평균단가 등)</option>
+          </select>
+        </div>
+        <div class="field" id="grp-bStdCustom" style="display:none">
+          <label for="bStdCustom">직접 입력 표준건축비</label>
+          <div class="input-wrap"><input id="bStdCustom" name="bStdCustom" type="number" inputmode="numeric" min="0" step="100" value="1118800"><span class="unit">원/㎡</span></div>
+        </div>
+      </div>
+
+      <h3>3. 부과율 — 법정 기본 또는 조례 조정(±50%) · 확인된 조례 사례</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="bRateSel">부과율 선택 <span class="sub">법 제11조의3③ · 시행령 제16조의2⑧2호</span></label>
+          <select id="bRateSel" name="bRateSel">
+            <option value="base" selected>법정 기본 — 수도권 4% · 비수도권 2% (시행령 제16조의2⑧2호)</option>
+            <option value="minus50">조례 −50% 조정 — 수도권 2% · 비수도권 1%</option>
+            <option value="plus50">조례 +50% 조정 — 수도권 6% · 비수도권 3%</option>
+            <option value="seoul_le85">서울 조례 — 주택 전용 85㎡ 이하 2%</option>
+            <option value="seoul_gt85">서울 조례 — 주택 전용 85㎡ 초과 4% · 주택 외 시설 4%</option>
+            <option value="incheon_le60">인천 조례 — 주택 전용 60㎡ 이하 2%</option>
+            <option value="incheon_60_85">인천 조례 — 주택 전용 60㎡ 초과 85㎡ 이하 3%</option>
+            <option value="incheon_gt85">인천 조례 — 주택 전용 85㎡ 초과 4% · 주택 외 4%</option>
+            <option value="daegu_le60">대구 조례 — 주택 전용 60㎡ 이하 1%</option>
+            <option value="daegu_60_85">대구 조례 — 주택 전용 60㎡ 초과 85㎡ 이하 1.5%</option>
+            <option value="daegu_gt85">대구 조례 — 주택 전용 85㎡ 초과 2% · 주택 외 2%</option>
+            <option value="custom">직접 입력 (법정 기본의 ±50% 범위)</option>
+          </select>
+        </div>
+        <div class="field" id="grp-bRateCustom" style="display:none">
+          <label for="bRateCustom">직접 입력 부과율 <span class="sub">수도권 2~6% · 비수도권 1~3%</span></label>
+          <div class="input-wrap"><input id="bRateCustom" name="bRateCustom" type="number" inputmode="decimal" min="0" step="0.1" value="4"><span class="unit">%</span></div>
+        </div>
+      </div>
+
+      <h3>4. 부과대상 건축연면적 — 전체 연면적에서 제외 면적을 뺍니다</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="bGfa">전체 연면적 <span class="sub">주상복합(제6호)은 주택인 시설의 연면적 합계</span></label>
+          <div class="input-wrap"><input id="bGfa" name="bGfa" type="number" inputmode="numeric" min="0" step="any" value="100000"><span class="unit">㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="bExcl">제외 연면적 <span class="sub">지하층(주거용 제외)·주차장·부대복리시설·주민공동시설·종전 건축물 등</span></label>
+          <div class="input-wrap"><input id="bExcl" name="bExcl" type="number" inputmode="numeric" min="0" step="any" value="20000"><span class="unit">㎡</span></div>
+        </div>
+      </div>
+      <p class="hint">제외 항목은 시행령 제16조의2⑥(제4·5호)과 ⑦(제6호 주상복합 — ⑥1호·3호·3호의2·7호와 리모델링 종전 건축물만)을 따릅니다. 재개발·재건축은 구역 안 종전 건축물의 연면적도 제외합니다(⑥4호).</p>
+
+      <h3>5. 공제액 — 도시철도·철도, 사업지 밖 도로, 주차장·BRT·환승센터 (시행령 제16조의2④)</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="bDeduct">공제액 <span class="sub">증명 서류 제출로 인정된 금액만</span></label>
+          <div class="input-wrap"><input id="bDeduct" name="bDeduct" type="number" inputmode="numeric" min="0" step="any" value="0"><span class="unit">원</span></div>
+        </div>
+      </div>
+
+      <h3>6. 감면 — 법 제11조의2 (100% 면제 6호 · 50% 경감 7호 · 도시지역 50%/75%)</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="bRelief">감면 사유 <span class="sub">②1~7호 사업이 도시지역이면 75% 경감(② 단서)</span></label>
+          <select id="bRelief" name="bRelief">
+            <option value="none" selected>해당 없음</option>
+            <option value="zone_follow">[100% 면제] 부과 대상으로 결정된 지구·구역·사업지역에서 시행되는 제1~4호·제6호·제7호 사업 (제11조의2①1호)</option>
+            <option value="improvement">[100% 면제] 「도시 및 주거환경정비법」 주거환경개선사업 (①2호)</option>
+            <option value="rental">[100% 면제] 4년 이상 임대하는 국민주택규모 이하 민간·공공임대주택 건설사업 (①3호)</option>
+            <option value="resettle">[100% 면제] 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제78조 이주대책 주택지 조성·주택 건설 (①4호)</option>
+            <option value="ppp">[100% 면제] 「사회기반시설에 대한 민간투자법」 시설을 부대사업으로 시행 (①5호)</option>
+            <option value="multifunc">[100% 면제] 행정중심복합도시 예정지역에서 시행되는 주택의 건설사업 (①6호)</option>
+            <option value="state">[50% 경감] 국가나 지방자치단체가 시행하는 사업 (②1호)</option>
+            <option value="redev">[50% 경감] 「도시 및 주거환경정비법」 재개발사업 (②2호)</option>
+            <option value="rebuild">[50% 경감] 「도시 및 주거환경정비법」 재건축사업 (②3호)</option>
+            <option value="small_house">[50% 경감] 소규모주택정비 관리지역 내 소규모주택정비사업 — 제4호 사업 (②4호)</option>
+            <option value="urban_complex">[50% 경감] 「도심 복합개발 지원에 관한 법률」 복합개발사업 — 제4호 사업 (②5호)</option>
+            <option value="public_complex">[50% 경감] 「공공주택 특별법」 도심 공공주택 복합사업 — 제4호 사업 (②6호)</option>
+            <option value="innovative">[50% 경감] 「도시재생 활성화 및 지원에 관한 특별법」 혁신지구재생사업 — 제4호 사업 (②7호)</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label class="check" for="bUrban"><input type="checkbox" id="bUrban" name="bUrban" checked>
+            <span>도시지역에서 시행(「국토의 계획 및 이용에 관한 법률」 제6조제1호) — 50% 경감(②8호), 위 ②1~7호 사업과 겹치면 75% 경감(② 단서)</span></label>
+        </div>
+      </div>
+    </div>
+
+    <div id="grp-area" style="display:none">
+      <h3>1. 사업 유형 · 대도시권 지역 구분</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="aType">사업 유형 <span class="sub">법 제11조①1~3호</span></label>
+          <select id="aType" name="aType">
+            <option value="land" selected>택지개발사업 (제1호 — 택지개발촉진법)</option>
+            <option value="urban_dev">도시개발사업 (제2호 — 도시개발법)</option>
+            <option value="site">대지조성사업·아파트지구개발사업 (제3호 — 주택법)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="aRegion">지역 구분 <span class="sub">수도권이면 법정 부과율 2배</span></label>
+          <select id="aRegion" name="aRegion">
+            <option value="metro" selected>수도권 대도시권 (서울·인천·경기 — 기본 30%)</option>
+            <option value="local">비수도권 대도시권 (부산·울산·대구·광주·대전·전주권 — 기본 15%)</option>
+          </select>
+        </div>
+      </div>
+
+      <h3>2. 표준개발비 — 국토교통부고시 제2024-192호 (334,100원/㎡)</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="aStdSel">표준개발비</label>
+          <select id="aStdSel" name="aStdSel">
+            <option value="notice" selected>고시값 — 334,100원/㎡ (2024. 7. 1. 시행)</option>
+            <option value="custom">직접 입력 (원/㎡)</option>
+          </select>
+        </div>
+        <div class="field" id="grp-aStdCustom" style="display:none">
+          <label for="aStdCustom">직접 입력 표준개발비</label>
+          <div class="input-wrap"><input id="aStdCustom" name="aStdCustom" type="number" inputmode="numeric" min="0" step="100" value="334100"><span class="unit">원/㎡</span></div>
+        </div>
+      </div>
+
+      <h3>3. 부과율 — 법정 기본 또는 조례 조정(±50%) · 확인된 조례 사례</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="aRateSel">부과율 선택 <span class="sub">법 제11조의3③ · 시행령 제16조의2⑧1호</span></label>
+          <select id="aRateSel" name="aRateSel">
+            <option value="base" selected>법정 기본 — 수도권 30% · 비수도권 15% (시행령 제16조의2⑧1호)</option>
+            <option value="minus50">조례 −50% 조정 — 수도권 15% · 비수도권 7.5%</option>
+            <option value="plus50">조례 +50% 조정 — 수도권 45% · 비수도권 22.5%</option>
+            <option value="seoul">서울 조례 — 15%</option>
+            <option value="incheon">인천 조례 — 15%</option>
+            <option value="daegu">대구 조례 — 7.5%</option>
+            <option value="custom">직접 입력 (법정 기본의 ±50% 범위)</option>
+          </select>
+        </div>
+        <div class="field" id="grp-aRateCustom" style="display:none">
+          <label for="aRateCustom">직접 입력 부과율 <span class="sub">수도권 15~45% · 비수도권 7.5~22.5%</span></label>
+          <div class="input-wrap"><input id="aRateCustom" name="aRateCustom" type="number" inputmode="decimal" min="0" step="0.1" value="30"><span class="unit">%</span></div>
+        </div>
+      </div>
+
+      <h3>4. 개발면적 · 평균용적률</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="aTotal">전체 사업면적</label>
+          <div class="input-wrap"><input id="aTotal" name="aTotal" type="number" inputmode="numeric" min="0" step="any" value="300000"><span class="unit">㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="aExcl">제외 용지 면적 <span class="sub">무상귀속·기부채납, 임대주택 용지, 이주대책 용지, 청사·학교 용지</span></label>
+          <div class="input-wrap"><input id="aExcl" name="aExcl" type="number" inputmode="numeric" min="0" step="any" value="50000"><span class="unit">㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="aFar">평균용적률 <span class="sub">단독·공동주택 대지면적 가중평균 (%)</span></label>
+          <div class="input-wrap"><input id="aFar" name="aFar" type="number" inputmode="decimal" min="0" step="any" value="200"><span class="unit">%</span></div>
+        </div>
+      </div>
+
+      <h3>5. 공제액 — 시행령 제16조의2④</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="aDeduct">공제액 <span class="sub">증명 서류 제출로 인정된 금액만</span></label>
+          <div class="input-wrap"><input id="aDeduct" name="aDeduct" type="number" inputmode="numeric" min="0" step="any" value="0"><span class="unit">원</span></div>
+        </div>
+      </div>
+
+      <h3>6. 감면 — 법 제11조의2</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="aRelief">감면 사유 <span class="sub">택지·도시개발·대지조성 사업 자체에는 ①1호·①3호가 적용되지 않습니다</span></label>
+          <select id="aRelief" name="aRelief">
+            <option value="none" selected>해당 없음</option>
+            <option value="improvement">[100% 면제] 「도시 및 주거환경정비법」 주거환경개선사업 (①2호)</option>
+            <option value="resettle">[100% 면제] 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제78조 이주대책 주택지 조성·주택 건설 (①4호)</option>
+            <option value="ppp">[100% 면제] 「사회기반시설에 대한 민간투자법」 시설을 부대사업으로 시행 (①5호)</option>
+            <option value="multifunc">[100% 면제] 행정중심복합도시 예정지역에서 시행되는 주택의 건설사업 (①6호)</option>
+            <option value="state">[50% 경감] 국가나 지방자치단체가 시행하는 사업 (②1호)</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label class="check" for="aUrban"><input type="checkbox" id="aUrban" name="aUrban" checked>
+            <span>도시지역에서 시행(「국토의 계획 및 이용에 관한 법률」 제6조제1호) — 50% 경감(②8호), 국가·지방자치단체 시행과 겹치면 75% 경감(② 단서)</span></label>
+        </div>
+      </div>
+    </div>
+
+    <h3 id="h-overdue">7. 납부기한 경과 일수 — 두 탭 공통</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="overdue">납부기한 경과 일수 <span class="sub">가산금 1% + 1일 0.022%, 총 3% 상한 (법 제11조의4⑤⑥)</span></label>
+        <div class="input-wrap"><input id="overdue" name="overdue" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">일</span></div>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">광역교통시설부담금</span>
+      <span class="value" id="res-main">0</span><small id="res-unit">원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px" id="h-checks">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px" id="h-rate">부과율 비교</h3>
+    <div class="table-scroll" id="tbl-rate"></div>
+    <h3 style="margin:18px 0 6px" id="h-relief">감면별 비교</h3>
+    <div class="table-scroll" id="tbl-relief"></div>
+    <h3 style="margin:18px 0 6px" id="h-sens">면적별 민감도</h3>
+    <div class="table-scroll" id="tbl-sens"></div>
+    <div id="grp-tbl-far" style="display:none">
+      <h3 style="margin:18px 0 6px">평균용적률별 민감도</h3>
+      <div class="table-scroll" id="tbl-far"></div>
+    </div>
+    <h3 style="margin:18px 0 6px">분할납부 3회 일정 예시 (대구광역시 조례 방식)</h3>
+    <div class="table-scroll" id="tbl-split"></div>
+    <h3 style="margin:18px 0 6px" id="h-notice">부과·납부·분할납부·가산금·이의신청</h3>
+    <div class="table-scroll" id="tbl-notice"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>광역교통시설부담금이란 — 두 갈래 산식, 단가 × 부과율 × 면적 − 공제액</h2>
+  <p><strong>「대도시권 광역교통 관리에 관한 특별법」 제11조</strong>는 광역교통시행계획이 수립·고시된 <strong>대도시권</strong>에서
+  택지개발·도시개발·대지조성·주택건설·재개발·재건축·주상복합 건축 등 7개 사업을 시행하는 자에게
+  광역교통시설 등의 건설 및 개량을 위한 <strong>광역교통시설부담금</strong>을 내도록 정합니다.
+  부담금은 <strong>1㎡당 단가 × 부과율 × 면적</strong>에서 <strong>공제액</strong>을 빼고, <strong>감면(면제·경감)</strong>을 반영해 산정합니다.
+  단가는 사업 유형에 따라 <strong>표준개발비</strong>(택지·도시개발·대지조성) 또는 <strong>표준건축비</strong>(주택건설·재개발·재건축·주상복합)를 씁니다.</p>
+  <div class="note">
+    <strong>① 면적형 — 택지개발·도시개발·대지조성(제1~3호)</strong><br>
+    부담금 = {1㎡당 표준개발비 × 부과율 × 개발면적 × (용적률 ÷ 200)} − 공제액 (제11조의3①1호)<br>
+    · 표준개발비 <strong>334,100원/㎡</strong> (국토교통부고시 제2024-192호, 2024. 7. 1. 시행)<br>
+    · 부과율: 시행령 <strong>수도권 30% · 비수도권 15%</strong>, 시·도 조례로 ±50% 범위 조정 (예: 서울·인천 15%, 대구 7.5%)<br>
+    · 예: 수도권 택지개발 250,000㎡ · 용적률 200% · 도시지역 50% → <strong>12,528,750,000원</strong>
+  </div>
+  <div class="note">
+    <strong>② 건축형 — 주택건설·재개발·재건축(제4·5호) · 주상복합(제6호)</strong><br>
+    부담금 = {1㎡당 표준건축비 × 부과율 × 건축연면적} − 공제액 (제11조의3①2호·3호, 제6호는 주택인 시설의 연면적 합계)<br>
+    · 표준건축비: 「공공건설임대주택 표준건축비」 고시(국토교통부고시 제2023-64호) — 층수·주거전용면적별 <strong>1,109,500~1,226,100원/㎡</strong> (16개 단가)<br>
+    · 부과율: 시행령 <strong>수도권 4% · 비수도권 2%</strong>, 시·도 조례로 ±50% 범위 조정 (예: 서울 85㎡ 이하 2%, 대구 60㎡ 이하 1%)<br>
+    · 예: 수도권 주택건설 80,000㎡ · 11~20층 전용 60㎡ 초과 · 도시지역 50% → <strong>1,790,080,000원</strong>
+  </div>
+  <ul>
+    <li><strong>원문 시행 정보</strong> — 「대도시권 광역교통 관리에 관한 특별법」 [시행 2026. 6. 2.] [법률 제21738호, 2026. 6. 2., 타법개정](제11조의2② 8개 호·75% 경감 단서는 2025. 4. 22. 법률 제20936호, 2025. 10. 23. 시행) · 「대도시권 광역교통 관리에 관한 특별법 시행령」 [시행 2026. 12. 3.] [대통령령 제36878호, 2026. 12. 1., 타법개정](제16조의2는 2025. 10. 21. 대통령령 제35825호 개정 반영).</li>
+    <li><strong>부과권자·시기</strong> — 사업이 시행되는 지역의 <strong>시·도지사</strong>가 사업 승인·인가 등을 받은 날부터 <strong>60일 이내</strong> 부과합니다(법 제11조의4①). 조례로 부과·징수 사무를 시장·군수·구청장에게 위임할 수 있습니다(시행령 제17조의4).</li>
+    <li><strong>단가는 두 고시를 헷갈리지 마세요</strong> — 여기 쓰는 표준건축비는 <strong>공공건설임대주택 표준건축비</strong>(고시 제2023-64호)이고, 과밀부담금의 표준건축비(2026년 2,392,000원/㎡)와는 다른 단가입니다. 표준개발비(334,100원/㎡)도 별도 고시입니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>부담금 부과 대상 사업 — 대도시권 광역교통 관리에 관한 특별법 제11조① · 시행령 제16조의2 (2026-12-26 원문 대조)</caption><thead><tr><th>호</th><th>사업</th><th>산식 갈래</th><th>근거</th></tr></thead><tbody><tr><td>제1호</td><td>「택지개발촉진법」에 따른 택지개발사업</td><td>면적형 — 제11조의3①1호</td><td>시행령 제16조의2①·②·④</td></tr><tr><td>제2호</td><td>「도시개발법」에 따른 도시개발사업</td><td>면적형 — 제11조의3①1호</td><td>시행령 제16조의2①·②·④</td></tr><tr><td>제3호</td><td>「주택법」에 따른 대지조성사업 및 법률 제6916호 부칙 제9조에 따라 종전 규정을 따르는 아파트지구개발사업</td><td>면적형 — 제11조의3①1호</td><td>시행령 제16조의2①·②·④</td></tr><tr><td>제4호</td><td>「주택법」에 따른 주택건설사업(다른 법령에 따라 사업 승인이 의제되는 협의를 거친 경우 포함)</td><td>건축형 — 제11조의3①2호</td><td>시행령 제16조의2⑥</td></tr><tr><td>제5호</td><td>「도시 및 주거환경정비법」에 따른 재개발사업(20세대 이상 공동주택을 건설하는 경우만) 및 재건축사업</td><td>건축형 — 제11조의3①2호</td><td>시행령 제16조의2⑥4호</td></tr><tr><td>제6호</td><td>「건축법」 제11조 건축허가를 받아 주택 외의 시설과 20세대 이상의 주택을 동일 건축물로 건축하는 사업</td><td>건축형(주택인 시설의 건축연면적 합계) — 제11조의3①3호</td><td>시행령 제16조의2⑦</td></tr><tr><td>제7호</td><td>제1호부터 제6호까지의 사업과 유사한 사업으로서 대통령령으로 정하는 사업</td><td>대통령령</td><td>법 제11조의3②</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>대도시권의 범위 — 시행령 별표 1</h2>
+  <p>부담금은 <strong>광역교통시행계획이 수립·고시된 대도시권</strong>에서 시행되는 사업에만 부과됩니다(법 제11조① 본문).
+  시행령 별표 1은 6개 권역을 정하고, 수도권만 법정 부과율이 2배(면적형 30%·건축형 4%)입니다.
+  광주권은 2026. 6. 23. 대통령령 제36423호(전남광주통합특별시 설치)로 범위가 바뀌었습니다.</p>
+  <div class="table-scroll"><table><caption>대도시권의 범위 — 시행령 별표 1 (광주권 2026. 6. 23. 대통령령 제36423호 개정)</caption><thead><tr><th>권역</th><th>범위</th><th>법정 부과율 구분</th></tr></thead><tbody><tr><td>수도권</td><td>서울특별시, 인천광역시, 경기도</td><td>수도권</td></tr><tr><td>부산·울산권</td><td>부산광역시, 울산광역시, 경상북도 경주시, 경상남도 양산시·김해시·창원시·거제시·밀양시</td><td>비수도권 (기본 부과율 15%·2%)</td></tr><tr><td>대구권</td><td>대구광역시, 경상북도 구미시·경산시·영천시·청도군·고령군·성주군·칠곡군·의성군·청송군, 경상남도 창녕군</td><td>비수도권 (기본 부과율 15%·2%)</td></tr><tr><td>광주권</td><td>전남광주통합특별시 동구·서구·남구·북구·광산구, 나주시·담양군·화순군·함평군·장성군</td><td>비수도권 (기본 부과율 15%·2%)</td></tr><tr><td>대전권</td><td>대전광역시, 세종특별자치시, 충청남도 공주시·논산시·계룡시·금산군, 충청북도 청주시·보은군·옥천군</td><td>비수도권 (기본 부과율 15%·2%)</td></tr><tr><td>전주권</td><td>전북특별자치도 전주시, 김제시·익산시·군산시·완주군</td><td>비수도권 (기본 부과율 15%·2%)</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>사업지 위치로 판정</strong> — 사업이 시행되는 지구·구역·사업지역이 어느 권역에 속하는지로 부과율이 갈립니다. 수도권 밖 대도시권은 기본 부과율이 절반(면적형 15%·건축형 2%)입니다.</li>
+    <li><strong>부과 대상 사업의 승인일</strong> — 시행령 별표 3이 사업별 승인일과 사용승인일을 정합니다. 택지개발·도시개발은 실시계획 승인·인가일, 주택건설은 사업계획승인일, 재개발·재건축은 사업시행인가일, 제6호 건축사업은 건축허가일입니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>표준건축비 — 공공건설임대주택 표준건축비 고시(제2023-64호, 16개 단가)</h2>
+  <p>법 제11조의3④은 표준건축비를 「공공주택 특별법」 제50조의3에 따라 <strong>공공건설임대주택의 분양전환가격을 산정하는 기준으로 국토교통부장관이 고시하는 표준건축비</strong>로 정합니다.
+  현행 고시는 <strong>국토교통부고시 제2023-64호(2023. 2. 1. 전부개정)</strong>이고, 2026-12-26 현재까지 개정이 없습니다.
+  층수(4구간)와 주거전용면적(4구간)을 곱한 16개 단가이며, 단위는 천원/㎡(아래 표는 원/㎡), <strong>주택공급면적</strong>(「주택공급에 관한 규칙」 제21조제5항 공급면적 중 그 밖의 공용면적 제외)에 적용하고 <strong>부가가치세가 포함</strong>됩니다.</p>
+  <div class="table-scroll"><table><caption>공공건설임대주택 표준건축비 — 국토교통부고시 제2023-64호 (2023. 2. 1.) · 단위 원/㎡ · 부가가치세 포함</caption><thead><tr><th>층수 (주거전용면적 기준)</th><th class="num">40㎡ 이하</th><th class="num">40㎡ 초과~50㎡ 이하</th><th class="num">50㎡ 초과~60㎡ 이하</th><th class="num">60㎡ 초과</th></tr></thead><tbody><tr><td>5층 이하</td><td class="num">1,126,700</td><td class="num">1,145,200</td><td class="num">1,109,500</td><td class="num">1,120,800</td></tr><tr><td>6~10층</td><td class="num">1,209,800</td><td class="num">1,226,100</td><td class="num">1,188,500</td><td class="num">1,192,300</td></tr><tr><td>11~20층</td><td class="num">1,143,000</td><td class="num">1,154,100</td><td class="num">1,119,300</td><td class="num">1,118,800</td></tr><tr><td>21층 이상</td><td class="num">1,162,600</td><td class="num">1,173,800</td><td class="num">1,139,200</td><td class="num">1,138,400</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>적용 시점</strong> — 2023년 개정 고시 이후 최초로 입주자모집공고 승인을 신청하는 분(국가·지자체·LH·지방공사는 입주자모집공고) 또는 분양전환 승인을 신청하는 분부터 적용합니다. 광역교통시설부담금은 사업 승인·인가일 당시의 고시를 기준으로 산정합니다.</li>
+    <li><strong>개정 예고 없음</strong> — 국토교통부는 2026. 11.~12. 「공공건설임대주택 표준건축비 개선방안 연구」 용역을 발주했지만(입찰공고 제2026-1656호), 2026-12-26 현재 새 고시는 나오지 않았습니다. 인상되면 개정 고시 시행 이후 승인 사업부터 새 단가가 적용됩니다.</li>
+    <li><strong>단지 전체가 한 단가가 아닙니다</strong> — 층수와 전용면적 구분마다 단가가 달라, 한 단지라도 층·면적별로 부과대상 연면적을 나누어 각각 곱해 합산합니다. 계산기에서 층수·전용면적 구분을 고르거나 표준건축비를 직접 입력하세요.</li>
+    <li><strong>적용례</strong> — 표준건축비 고시에는 층·면적별 단가와 적용 시점 외에 특례가 없습니다. 직접 입력 칸은 조합·단지별 평균단가를 산정해 넣을 때 쓰세요.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>부과율 — 법정 기본에 시·도 조례 조정(±50%)이 붙습니다</h2>
+  <p>법 제11조의3③은 부과율을 <strong>대통령령으로 정하되</strong>, 시·도지사가 해당 지방자치단체의 <strong>조례</strong>로 정하는 바에 따라 사업이 시행되는 지구·구역·사업지역의 위치·규모·특성 등에 따라 <strong>100분의 50의 범위에서 조정</strong>할 수 있도록 합니다.
+  시행령 제16조의2⑧은 면적형(제1호)을 15%(수도권 30%), 건축형(제2·3호)을 2%(수도권 4%)로 정합니다. 따라서 조정 후 부과율은 기본 부과율의 50%~150% 범위입니다.</p>
+  <div class="table-scroll"><table><caption>부과율 — 시행령 제16조의2⑧ · 법 제11조의3③ · 확인된 시·도 조례 사례 (2026-12-26 확인)</caption><thead><tr><th>구분</th><th>면적형 (제1~3호)</th><th>건축형 (제4~6호)</th><th>근거</th></tr></thead><tbody><tr><td>법정 기본 — 시행령 제16조의2⑧</td><td>수도권 30% · 비수도권 15%</td><td>수도권 4% · 비수도권 2%</td><td>시행령 제16조의2⑧1호·2호 (별표 1 대도시권)</td></tr><tr><td>조례 −50% 조정</td><td>수도권 15% · 비수도권 7.5%</td><td>수도권 2% · 비수도권 1%</td><td>법 제11조의3③ — 기본 부과율의 100분의 50 범위에서 조정</td></tr><tr><td>조례 +50% 조정</td><td>수도권 45% · 비수도권 22.5%</td><td>수도권 6% · 비수도권 3%</td><td>법 제11조의3③ — 기본 부과율의 100분의 50 범위에서 조정</td></tr><tr><td>서울특별시 조례</td><td>15%</td><td>주택 전용 85㎡ 이하 2% · 85㎡ 초과 4% · 주택 외 시설 4%</td><td>서울특별시 조례 제3조 (시행 2023. 10. 4., 서울특별시조례 제8921호)</td></tr><tr><td>인천광역시 조례</td><td>15%</td><td>주택 전용 60㎡ 이하 2% · 60~85㎡ 3% · 85㎡ 초과 4% · 주택 외 4%</td><td>인천광역시 조례 제14조 (시행 2024. 6. 10.)</td></tr><tr><td>대구광역시 조례</td><td>7.5%</td><td>주택 전용 60㎡ 이하 1% · 60~85㎡ 1.5% · 85㎡ 초과 2% · 주택 외 2%</td><td>대구광역시 교통 안내 (2026. 12. 15. 확인)</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>조정은 법정 기본의 50% 범위</strong> — 예컨대 수도권 건축형 기본 4%면 조례 조정 범위는 2%~6%, 비수도권 기본 2%면 1%~3%입니다. 계산기에서 직접 입력할 때 이 범위를 벗어나면 오류로 알려 줍니다.</li>
+    <li><strong>조례는 전용면적별로 부과율을 나눕니다</strong> — 서울은 주택 전용 85㎡ 이하 2%·초과 4%, 인천은 60㎡ 이하 2%·60~85㎡ 3%·85㎡ 초과 4%, 대구는 60㎡ 이하 1%·60~85㎡ 1.5%·85㎡ 초과 2%입니다. 주택 외 시설은 2~4%를 적용합니다.</li>
+    <li><strong>확인된 조례만 수록</strong> — 서울(시행 2023. 10. 4.)·인천(시행 2024. 6. 10.)·대구(대구광역시 교통 안내 2026. 12. 15.) 조례만 확인해 넣었습니다. 다른 시·도는 조례를 직접 확인해 부과율을 고르거나 직접 입력하세요.</li>
+    <li><strong>면적형 조례 사례</strong> — 서울 15%, 인천 15%(기본 30%의 −50% 조정), 대구 7.5%(기본 15%의 −50% 조정)입니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>제외 면적과 공제액 — 여기서 금액이 크게 달라집니다</h2>
+  <p><strong>건축연면적</strong>(제4·5호)은 전체 연면적에서 시행령 제16조의2⑥의 연면적을 뺀 면적입니다. <strong>개발면적</strong>(제1~3호)은 전체 사업면적에서 ①의 4종 용지를 뺀 면적입니다.
+  주상복합(제6호)은 2024. 12. 10. 개정 시행령이 제7항을 신설해 ⑥1호·3호·3호의2·7호와 리모델링 종전 건축물만 제외합니다.
+  2023. 5. 18. 대법원 2022두68565 판결은 개정 전 제6항이 주상복합에 적용되지 않는다고 본 사안이었습니다.</p>
+  <div class="table-scroll"><table><caption>건축연면적 제외 항목 — 시행령 제16조의2⑥·⑦ (2024. 12. 10. 개정 반영)</caption><thead><tr><th>조항</th><th>제외되는 연면적</th><th>적용</th></tr></thead><tbody><tr><td>⑥1호</td><td>지하층(주거용인 경우를 제외한다)과 건축물 안의 주차장</td><td>주택건설·재개발·재건축 · 주상복합(⑦)</td></tr><tr><td>⑥2호</td><td>공용의 청사와 「학교용지 확보 등에 관한 특례법」 제1조에 따른 각급학교</td><td>주택건설·재개발·재건축</td></tr><tr><td>⑥3호</td><td>「주택법」 제2조제13호에 따른 부대시설 및 같은 조 제14호에 따른 복리시설</td><td>주택건설·재개발·재건축 · 주상복합(⑦)</td></tr><tr><td>⑥3호의2</td><td>「주택건설기준 등에 관한 규정」 제2조제3호에 따른 주민공동시설(제3호에 해당하는 시설은 제외)</td><td>주택건설·재개발·재건축 · 주상복합(⑦)</td></tr><tr><td>⑥4호</td><td>재개발사업 및 재건축사업의 경우 해당 사업이 시행되는 구역 내 종전 건축물의 연면적</td><td>재개발·재건축</td></tr><tr><td>⑥5호</td><td>소규모주택정비사업의 경우 사업 구역 내 종전 건축물의 연면적</td><td>소규모주택정비사업</td></tr><tr><td>⑥6호</td><td>「주택법」에 따른 리모델링사업의 경우 종전 건축물의 연면적</td><td>리모델링사업 · 주상복합(⑦2호)</td></tr><tr><td>⑥7호</td><td>「주택법」 제2조제6호의 국민주택 규모 이하인 임대주택의 연면적</td><td>주택건설·재개발·재건축 · 주상복합(⑦)</td></tr><tr><td>⑥8호</td><td>「도심 복합개발 지원에 관한 법률」 제2조제3호 복합개발사업의 구역 내 종전 건축물 연면적</td><td>복합개발사업</td></tr><tr><td>⑥9호</td><td>「공공주택 특별법」 제2조제3호마목 도심 공공주택 복합사업의 구역 내 종전 건축물 연면적</td><td>도심 공공주택 복합사업</td></tr><tr><td>⑥10호</td><td>「도시재생 활성화 및 지원에 관한 특별법」 제2조제1항제7호나목 혁신지구재생사업의 구역 내 종전 건축물 연면적</td><td>혁신지구재생사업</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>개발면적 제외 용지 — 시행령 제16조의2①</caption><thead><tr><th>조항</th><th>개발면적에서 제외되는 용지</th></tr></thead><tbody><tr><td>①1호</td><td>관계 법령에 따라 국가 또는 지방자치단체에 무상으로 귀속되거나 사업시행자가 국가·지방자치단체에 기부채납하는 용지</td></tr><tr><td>①2호</td><td>제16조에 따른 임대주택(국민주택규모 이하 임대주택)의 건설을 위한 용지</td></tr><tr><td>①3호</td><td>법 제11조의2①4호에 따른 이주대책의 실시에 따른 주택지의 조성 및 주택의 건설을 위한 용지</td></tr><tr><td>①4호</td><td>공용의 청사용지와 「학교용지 확보 등에 관한 특례법」 제1조에 따른 각급학교 용지</td></tr></tbody></table></div>
+  <h3>공제액 — 도시철도·철도, 사업지 밖 도로, 주차장·BRT·환승센터</h3>
+  <div class="table-scroll"><table><caption>공제액 — 시행령 제16조의2④ (증명 서류 제출은 ⑤)</caption><thead><tr><th>조항</th><th>공제 대상</th></tr></thead><tbody><tr><td>④1호</td><td>해당 사업과 관련하여 도시철도 또는 철도의 건설 및 개량에 소요되는 비용을 부담하는 경우 그 금액</td></tr><tr><td>④2호</td><td>사업이 시행되는 지구·구역·사업지역 밖에서 다음 각 목의 도로를 설치하거나 그 비용의 전부·일부를 부담하는 경우 그 금액 — 가. 고속국도·자동차전용도로·일반국도·특별시도·광역시도·지방도 / 나. 광역도로에 해당하는 시·군·구도 / 다. 광역교통개선대책에 따라 건설·개량되는 도로 / 라. 그 밖에 시·도지사가 광역교통에 영향을 미친다고 인정하는 도로</td></tr><tr><td>④3호</td><td>해당 사업과 관련하여 다음 각 목의 시설을 설치하거나 그 건설·개량 비용의 전부·일부를 부담하는 경우 그 금액 — 가. 법 제2조제2호다목 주차장 / 나. 법 제2조제2호라목 공영차고지 / 다. 법 제2조제2호바목·이 영 제4조의2① 간선급행버스체계 구성시설 / 라. 법 제2조제2호사목·이 영 제4조의2② 환승센터 구성시설</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>공제액은 증명 서류가 전제</strong> — 시·도지사에게 사유를 증명하는 서류를 제출해야 인정됩니다(제16조의2⑤). 승인 조건, 위·수탁 협약서, 노선 지정·인정 공고, 공사비 산출 자료를 승인 단계부터 갖춰 두세요.</li>
+    <li><strong>재포장 공사는 공제 대상이 아닙니다</strong> — 법제처 18-0557(2018. 12. 14.)은 기존 도로의 확장 없이 재포장만 하는 공사 비용은 공제액에 해당하지 않는다고 해석했습니다.</li>
+    <li><strong>공제 순서</strong> — 법 제11조의3① 산식 끝에 “− 공제액”이 있고, 감면은 그 결과에서 적용합니다. 즉 부담금 = (단가 × 부과율 × 면적 − 공제액) × (1 − 감면율)입니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>감면 — 100% 면제 6개 호, 50% 경감 8개 호, 겹치면 75%</h2>
+  <p>법 제11조의2①은 <strong>부담금을 부과하지 아니하는 사업</strong> 6개 호를, ②는 <strong>부담금의 100분의 50을 경감</strong>하는 8개 호를 정합니다.
+  ② 단서는 <strong>제8호(도시지역)의 사업 중 제1호부터 제7호까지에 해당하는 사업은 100분의 75를 경감</strong>하도록 합니다.
+  2025. 4. 22. 법률 제20936호 개정으로 제4~7호(소규모주택정비·도심 복합개발·도심 공공주택 복합·혁신지구재생)와 제8호·75% 단서가 들어왔습니다(2025. 10. 23. 시행).</p>
+  <div class="table-scroll"><table><caption>부과하지 아니하는 사업(100% 면제) — 법 제11조의2①1~6호 · 시행령 제16조</caption><thead><tr><th>사유</th><th>근거</th><th>요건·대상</th></tr></thead><tbody><tr><td>부과 대상 지구 안 후속 사업 (①1호)</td><td>법 제11조의2①1호</td><td>택지개발·도시개발·대지조성(제1~3호)으로 부담금 부과 대상이 결정된 지구 안에서 시행되는 제1~4호·제6호·제7호 사업. 이 사업 자체가 제1~3호 사업이면 적용되지 않습니다.</td></tr><tr><td>주거환경개선사업 (①2호)</td><td>법 제11조의2①2호</td><td>「도시 및 주거환경정비법」에 따른 주거환경개선사업 (법 제11조의2①2호)</td></tr><tr><td>4년 이상 임대 국민주택규모 이하 임대주택 (①3호)</td><td>법 제11조의2①3호 · 시행령 제16조</td><td>「주택법」 제2조제6호 국민주택규모(전용 85㎡) 이하 임대주택을 4년 이상 임대하기 위하여 건설하는 주택건설사업(제4호)·제6호 사업</td></tr><tr><td>이주대책 주택지·주택 (①4호)</td><td>법 제11조의2①4호</td><td>「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제78조 이주대책에 따른 주택지 조성·주택 건설 (법 제11조의2①4호)</td></tr><tr><td>민간투자 부대사업 (①5호)</td><td>법 제11조의2①5호</td><td>「사회기반시설에 대한 민간투자법」 제2조①가목~다목 시설을 부대사업으로 시행하는 사업 (법 제11조의2①5호)</td></tr><tr><td>행정중심복합도시 예정지역 주택 (①6호)</td><td>법 제11조의2①6호</td><td>행정중심복합도시 예정지역에서 시행되는 주택의 건설사업 (법 제11조의2①6호)</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>100분의 50 경감 사업 — 법 제11조의2②1~7호 (② 단서: 제8호 사업 중 제1~7호에 해당하면 75% 경감)</caption><thead><tr><th>사유</th><th>근거</th><th>대상</th></tr></thead><tbody><tr><td>국가·지방자치단체 시행 (②1호)</td><td>법 제11조의2②1호</td><td>국가나 지방자치단체가 시행하는 사업 (법 제11조의2②1호)</td></tr><tr><td>재개발사업 (②2호)</td><td>법 제11조의2②2호</td><td>「도시 및 주거환경정비법」에 따른 재개발사업 (법 제11조의2②2호)</td></tr><tr><td>재건축사업 (②3호)</td><td>법 제11조의2②3호</td><td>「도시 및 주거환경정비법」에 따른 재건축사업 (법 제11조의2②3호)</td></tr><tr><td>소규모주택정비사업 (②4호)</td><td>법 제11조의2②4호</td><td>소규모주택정비 관리지역 내 소규모주택정비사업 — 제11조①4호 사업 (법 제11조의2②4호)</td></tr><tr><td>도심 복합개발사업 (②5호)</td><td>법 제11조의2②5호</td><td>「도심 복합개발 지원에 관한 법률」 복합개발사업 — 제11조①4호 사업 (법 제11조의2②5호)</td></tr><tr><td>도심 공공주택 복합사업 (②6호)</td><td>법 제11조의2②6호</td><td>「공공주택 특별법」 도심 공공주택 복합사업 — 제11조①4호 사업 (법 제11조의2②6호)</td></tr><tr><td>혁신지구재생사업 (②7호)</td><td>법 제11조의2②7호</td><td>「도시재생 활성화 및 지원에 관한 특별법」 혁신지구재생사업 — 제11조①4호 사업 (법 제11조의2②7호)</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>도시지역 경감 (②8호)</strong> — 「국토의 계획 및 이용에 관한 법률」 제6조제1호의 도시지역에서 시행되는 제11조① 각 호 사업은 50%를 경감합니다. 도시지역 여부는 사업지의 용도지역으로 판단합니다.</li>
+    <li><strong>75% 경감 (② 단서)</strong> — 도시지역에서 시행되는 재개발·재건축·국가·지방자치단체 시행 사업 등 ②1~7호 사업은 50%가 아니라 75%를 경감합니다. 계산기에서는 감면 사유를 고르고 <strong>도시지역 체크</strong>를 켜면 자동으로 75%가 됩니다.</li>
+    <li><strong>감면은 법문대로</strong> — 감면 요건은 법문대로 해석하며 유추 적용되지 않습니다(대법원 2007두9884). 도시환경정비사업에 재개발·재건축 경감을 유추한 사례는 받아들여지지 않았습니다.</li>
+    <li><strong>적용 시점</strong> — 부담금은 사업의 승인·인가일 당시 법령으로 산정합니다. 개정 전 인가받은 사업은 인가 당시 법이 적용됩니다.</li>
+    <li><strong>임대주택 면제(①3호)</strong> — 4년 이상 임대하기 위하여 「주택법」 제2조제6호의 <strong>국민주택규모(전용 85㎡) 이하</strong> 민간임대주택·공공임대주택을 건설하는 주택건설사업(제4호)·제6호 사업만 해당합니다(시행령 제16조).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>납부·분할납부·가산금·이의신청·배분</h2>
+  <p>부과는 승인·인가일부터 60일 이내, 납부는 부과일부터 <strong>1년 이내</strong>가 원칙입니다. 그 안에 사용승인·사용검사·준공인가·준공검사를 받으면 그 신청일 이전까지 내고,
+  시·도지사의 허가를 받으면 <strong>사용승인등을 받는 날까지</strong> 분할납부할 수 있습니다(법 제11조의4② 단서).</p>
+  <div class="table-scroll"><table><caption>부과·납부·분할납부·가산금·이의신청·배분 — 법 제11조의4~제11조의6 · 시행령 제17조 (2026-12-26 원문 대조)</caption><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>부과권자</td><td>시·도지사(사업이 시행되는 지역) — 조례로 부과·징수 사무를 시장·군수·구청장에게 위임할 수 있음 (법 제11조의4① · 시행령 제17조의4)</td></tr><tr><td>부과 시기</td><td>사업시행자가 국가·지방자치단체로부터 사업의 승인 또는 인가 등을 받은 날부터 60일 이내 (법 제11조의4①)</td></tr><tr><td>납부기한</td><td>부과일부터 1년 이내. 그 안에 사용승인·사용검사·준공인가·준공검사(사용승인등)를 받는 경우에는 그 신청일 이전까지 (법 제11조의4②)</td></tr><tr><td>분할납부</td><td>시·도지사가 대통령령으로 정하는 바에 따라 납부의무자의 신청을 받아 사용승인등을 받는 날까지의 범위에서 분할납부 허용 (법 제11조의4② 단서) · 납부고지일부터 30일 이내 신청서, 신청받은 날부터 30일 이내 허용 여부 서면 통지 (시행령 제17조④⑤) · 세부 비율·이자는 시·도 조례</td></tr><tr><td>납부기한 연기</td><td>천재지변·소유권 분쟁·승인 조건 이행·주택건설경기 침체 등 정당한 사유로 착공이 연기되면 신청을 받아 착공 시까지 납부기한 연기 (법 제11조의4③ · 시행령 제17조⑦)</td></tr><tr><td>독촉장</td><td>납부기한까지 내지 않으면 납부기한이 지난 후 10일 이내 독촉장 발급, 독촉장의 납부기한은 발급일부터 10일 (법 제11조의4④)</td></tr><tr><td>가산금</td><td>부담금액의 100분의 1(법 제11조의4⑤) + 체납 부담금 × 1일 10만분의 22 × 납부기한 다음 날부터 납부일 전일까지의 일수(제11조의4⑥ · 시행령 제17조⑧). 가산금 총액은 체납 부담금의 100분의 3 초과 불가(⑥)</td></tr><tr><td>강제징수</td><td>독촉장을 받고 지정된 기한까지 내지 않으면 「지방행정제재·부과금의 징수 등에 관한 법률」에 따라 징수 (법 제11조의4⑧)</td></tr><tr><td>이의신청</td><td>부과받은 날부터 90일 이내 시·도지사에게 사유를 소명하는 자료를 첨부하여 이의신청 → 받은 날부터 15일 이내 심의해 서면 통보 (법 제11조의5). 그 밖에는 「행정기본법」 제36조</td></tr><tr><td>과오납·환급</td><td>과소·과다 부과·징수된 사실을 발견하면 조사하여 차액 추징·환급 (법 제11조의4⑦), 환급 시 이자 가산 (시행령 제17조⑨)</td></tr><tr><td>배분</td><td>징수된 부담금의 100분의 40은 지역균형발전특별회계 지역지원계정, 100분의 60은 시·도 지방광역교통시설 특별회계에 귀속 (법 제11조의6① ②)</td></tr><tr><td>지위 승계</td><td>사용승인등을 받기 전에 사업시행자의 지위를 승계하면 승계한 자가 납부 (법 제11조①2항). 변경승인 시 납부고지서 재발급 (시행령 제17조②)</td></tr></tbody></table></div>
+  <h3>분할납부 일정 사례 — 대구광역시 조례 방식(50%·30%·20%)</h3>
+  <p>법과 시행령은 분할납부의 절차(납부고지일부터 30일 이내 신청 → 30일 이내 통지)만 정하고, 비율·이자는 시·도 조례가 정합니다. 아래는 대구광역시 조례로 확인된 3회 일정을 기본 예시 금액에 적용한 것입니다.</p>
+  <div class="table-scroll"><table><caption>분할납부 일정 — 대구광역시 조례 사례 (2026. 12. 15. 대구광역시 교통 안내) · 시·도 조례마다 분할 비율·이자가 다릅니다</caption><thead><tr><th>차수</th><th>비율</th><th>납부시기</th><th class="num">금액 (건축형 기본 예시)</th></tr></thead><tbody><tr><td>1차</td><td>50%</td><td>당초 납부고지일부터 1년 이내</td><td class="num">895,040,000원</td></tr><tr><td>2차</td><td>30%</td><td>당초 납부고지일부터 1년 초과 2년 이내</td><td class="num">537,024,000원</td></tr><tr><td>3차</td><td>20%</td><td>당초 납부고지일부터 2년 초과 준공 또는 사용검사 이전</td><td class="num">358,016,000원</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>분할납부 일정 — 면적형 기본 예시(12,528,750,000원)에 같은 비율을 적용</caption><thead><tr><th>차수</th><th>비율</th><th>납부시기</th><th class="num">금액 (면적형 기본 예시)</th></tr></thead><tbody><tr><td>1차</td><td>50%</td><td>당초 납부고지일부터 1년 이내</td><td class="num">6,264,375,000원</td></tr><tr><td>2차</td><td>30%</td><td>당초 납부고지일부터 1년 초과 2년 이내</td><td class="num">3,758,625,000원</td></tr><tr><td>3차</td><td>20%</td><td>당초 납부고지일부터 2년 초과 준공 또는 사용검사 이전</td><td class="num">2,505,750,000원</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>가산금 계산</strong> — 납부기한까지 내지 않으면 부담금액의 <strong>100분의 1</strong> 가산금(법 제11조의4⑤)에, 체납 부담금 × <strong>1일 10만분의 22</strong>(시행령 제17조⑧) × 납부기한 다음 날부터 납부일 전일까지의 일수를 더합니다. 가산금 총액은 체납 부담금의 <strong>100분의 3</strong>을 넘지 못합니다(법 제11조의4⑥).</li>
+    <li><strong>가산금 예시</strong> — 건축형 기본 예시 1,790,080,000원이 50일 늦으면 1% 17,900,800원 + 1일 0.022% × 50일 19,690,880원 = 37,591,680원(합계 1,827,671,680원)이고, 91일째부터는 3% 상한 53,702,400원(합계 1,843,782,400원)입니다.</li>
+    <li><strong>이의신청</strong> — 부과받은 날부터 <strong>90일 이내</strong> 사유를 소명하는 자료를 첨부해 시·도지사에게 이의신청하면, 시·도지사는 받은 날부터 <strong>15일 이내</strong>에 심의해 서면으로 통보합니다(법 제11조의5). 그 밖에는 「행정기본법」 제36조를 따릅니다.</li>
+    <li><strong>배분</strong> — 징수된 부담금의 100분의 40은 지역균형발전특별회계 지역지원계정에, 100분의 60은 시·도 <strong>지방광역교통시설 특별회계</strong>에 귀속합니다(법 제11조의6① ② · 제11조의7).</li>
+    <li><strong>과소·과다 부과</strong> — 시·도지사는 과소 또는 과다 부과·징수된 사실을 발견하면 조사해 차액을 추징하거나 환급합니다(법 제11조의4⑦). 환급에는 이자를 가산합니다(시행령 제17조⑨).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>계산 예시 — 계산 엔진 실행 결과와 같은 금액</h2>
+  <div class="table-scroll"><table><caption>광역교통시설부담금 계산 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-26 원문 대조)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">부담금 (또는 합계)</th></tr></thead><tbody><tr><td>건축형 · 수도권 주택건설 — 11~20층 전용 60㎡ 초과 1,118,800원/㎡ · 4% · 80,000㎡ · 도시지역 50%</td><td>법 제11조의3①2호 · 제11조의2②8호</td><td>1,118,800 × 4% × 80,000 = 3,580,160,000 × 50%</td><td class="num"><strong>1,790,080,000원</strong></td></tr><tr><td>건축형 · 같은 조건, 도시지역 아님(감면 0%)</td><td>법 제11조의2②</td><td>3,580,160,000 × (1 − 0%)</td><td class="num">3,580,160,000원</td></tr><tr><td>건축형 · 비수도권(기본 2%) · 도시지역 50%</td><td>시행령 제16조의2⑧2호</td><td>1,118,800 × 2% × 80,000 = 1,790,080,000 × 50%</td><td class="num">895,040,000원</td></tr><tr><td>건축형 · 비수도권 · 도시지역 아님</td><td>시행령 제16조의2⑧2호</td><td>1,790,080,000 × (1 − 0%)</td><td class="num">1,790,080,000원</td></tr><tr><td>건축형 · 조례 −50% 조정(2%) · 도시지역</td><td>법 제11조의3③</td><td>1,118,800 × 2% × 80,000 × 50%</td><td class="num">895,040,000원</td></tr><tr><td>건축형 · 조례 +50% 조정(6%) · 도시지역</td><td>법 제11조의3③</td><td>1,118,800 × 6% × 80,000 = 5,370,240,000 × 50%</td><td class="num">2,685,120,000원</td></tr><tr><td>건축형 · 서울 조례 주택 전용 85㎡ 이하 2%</td><td>서울특별시 조례 제3조2호가</td><td>1,118,800 × 2% × 80,000 × 50%</td><td class="num">895,040,000원</td></tr><tr><td>건축형 · 서울 조례 주택 전용 85㎡ 초과·주택 외 4%</td><td>서울특별시 조례 제3조2호나·다</td><td>1,118,800 × 4% × 80,000 = 3,580,160,000 × 50%</td><td class="num">1,790,080,000원</td></tr><tr><td>건축형 · 인천 조례 주택 전용 60~85㎡ 3%</td><td>인천광역시 조례 제14조2호가</td><td>1,118,800 × 3% × 80,000 = 2,685,120,000 × 50%</td><td class="num">1,342,560,000원</td></tr><tr><td>건축형 · 대구 조례 주택 전용 60㎡ 이하 1%</td><td>대구광역시 조례</td><td>1,118,800 × 1% × 80,000 = 895,040,000 × 50%</td><td class="num">447,520,000원</td></tr><tr><td>건축형 · 대구 조례 주택 전용 60~85㎡ 1.5%</td><td>대구광역시 조례</td><td>1,118,800 × 1.5% × 80,000 = 1,342,560,000 × 50%</td><td class="num">671,280,000원</td></tr><tr><td>건축형 · 대구 조례 주택 전용 85㎡ 초과·주택 외 2%</td><td>대구광역시 조례</td><td>1,118,800 × 2% × 80,000 = 1,790,080,000 × 50%</td><td class="num">895,040,000원</td></tr><tr><td>건축형 · 직접 입력 3% · 도시지역</td><td>법 제11조의3③</td><td>1,118,800 × 3% × 80,000 × 50%</td><td class="num">1,342,560,000원</td></tr><tr><td>건축형 · 공제액 5억원</td><td>시행령 제16조의2④</td><td>(3,580,160,000 − 500,000,000) × 50%</td><td class="num">1,540,080,000원</td></tr><tr><td>건축형 · 공제액 50억원(산정액 이상)</td><td>시행령 제16조의2④</td><td>3,580,160,000 − 5,000,000,000 → 0원</td><td class="num">0원</td></tr><tr><td>건축형 · 재개발 + 도시지역 → 75% 경감</td><td>법 제11조의2②2호 · ② 단서</td><td>3,580,160,000 × (1 − 75%)</td><td class="num">895,040,000원</td></tr><tr><td>건축형 · 재개발, 도시지역 아님 → 50% 경감</td><td>법 제11조의2②2호</td><td>3,580,160,000 × (1 − 50%)</td><td class="num">1,790,080,000원</td></tr><tr><td>건축형 · 국가·지방자치단체 시행 + 도시지역 → 75%</td><td>법 제11조의2②1호 · ② 단서</td><td>3,580,160,000 × (1 − 75%)</td><td class="num">895,040,000원</td></tr><tr><td>건축형 · 4년 이상 임대 국민주택규모 이하 임대주택 → 100% 면제</td><td>법 제11조의2①3호 · 시행령 제16조</td><td>부과하지 아니함</td><td class="num">0원</td></tr><tr><td>건축형 · 부과 대상 지구 안 후속 사업 → 100% 면제</td><td>법 제11조의2①1호</td><td>부과하지 아니함</td><td class="num">0원</td></tr><tr><td>건축형 · 5층 이하 전용 40㎡ 이하 1,126,700원/㎡</td><td>고시 제2023-64호</td><td>1,126,700 × 4% × 80,000 = 3,605,440,000 × 50%</td><td class="num">1,802,720,000원</td></tr><tr><td>건축형 · 21층 이상 전용 60㎡ 초과 1,138,400원/㎡</td><td>고시 제2023-64호</td><td>1,138,400 × 4% × 80,000 = 3,642,880,000 × 50%</td><td class="num">1,821,440,000원</td></tr><tr><td>건축형 · 표준건축비 직접 입력 1,000,000원/㎡</td><td>법 제11조의3④</td><td>1,000,000 × 4% × 80,000 = 3,200,000,000 × 50%</td><td class="num">1,600,000,000원</td></tr><tr><td>건축형 · 주상복합(제6호) 같은 조건</td><td>법 제11조의3①3호</td><td>주택인 시설 연면적 합계 80,000㎡ × 4% × 1,118,800 × 50%</td><td class="num">1,790,080,000원</td></tr><tr><td>건축형 · 납부기한 50일 경과</td><td>법 제11조의4⑤⑥ · 시행령 제17조⑧</td><td>가산금 1% 17,900,800 + 1일 0.022% × 50일 19,690,880 = 37,591,680</td><td class="num">1,827,671,680원 (가산금 37,591,680원)</td></tr><tr><td>건축형 · 납부기한 90일 경과</td><td>법 제11조의4⑤⑥</td><td>가산금 17,900,800 + 19,690,880 × 1.8 = 53,344,384 (3% 미만)</td><td class="num">1,843,424,384원 (가산금 53,344,384원)</td></tr><tr><td>건축형 · 납부기한 91일 경과 → 3% 상한</td><td>법 제11조의4⑥</td><td>1,790,080,000 × 3% = 53,702,400 상한</td><td class="num">1,843,782,400원 (가산금 53,702,400원)</td></tr><tr><td>건축형 · 납부기한 100일 경과 → 3% 상한</td><td>법 제11조의4⑥</td><td>1,790,080,000 × 3% = 53,702,400 상한</td><td class="num">1,843,782,400원</td></tr><tr><td>면적형 · 수도권 택지개발 — 334,100원/㎡ · 30% · 250,000㎡ · 용적률 200% · 도시지역 50%</td><td>법 제11조의3①1호 · 제11조의2②8호</td><td>334,100 × 30% × 250,000 × (200 ÷ 200) = 25,057,500,000 × 50%</td><td class="num"><strong>12,528,750,000원</strong></td></tr><tr><td>면적형 · 같은 조건, 도시지역 아님(감면 0%)</td><td>법 제11조의2②</td><td>25,057,500,000 × (1 − 0%)</td><td class="num">25,057,500,000원</td></tr><tr><td>면적형 · 비수도권(기본 15%) · 도시지역 50%</td><td>시행령 제16조의2⑧1호</td><td>334,100 × 15% × 250,000 × 1.0 = 12,528,750,000 × 50%</td><td class="num">6,264,375,000원</td></tr><tr><td>면적형 · 평균용적률 300%</td><td>시행령 제16조의2②</td><td>334,100 × 30% × 250,000 × 1.5 = 37,586,250,000 × 50%</td><td class="num">18,793,125,000원</td></tr><tr><td>면적형 · 평균용적률 150%</td><td>시행령 제16조의2②</td><td>334,100 × 30% × 250,000 × 0.75 = 18,793,125,000 × 50%</td><td class="num">9,396,562,500원</td></tr><tr><td>면적형 · 평균용적률 100%</td><td>시행령 제16조의2②</td><td>334,100 × 30% × 250,000 × 0.5 = 12,528,750,000 × 50%</td><td class="num">6,264,375,000원</td></tr><tr><td>면적형 · 조례 −50% 조정(15%)</td><td>법 제11조의3③</td><td>334,100 × 15% × 250,000 × 1.0 × 50%</td><td class="num">6,264,375,000원</td></tr><tr><td>면적형 · 조례 +50% 조정(45%)</td><td>법 제11조의3③</td><td>334,100 × 45% × 250,000 × 1.0 = 37,586,250,000 × 50%</td><td class="num">18,793,125,000원</td></tr><tr><td>면적형 · 서울 조례 15%</td><td>서울특별시 조례 제3조1호</td><td>334,100 × 15% × 250,000 × 1.0 × 50%</td><td class="num">6,264,375,000원</td></tr><tr><td>면적형 · 대구 조례 7.5%</td><td>대구광역시 조례</td><td>334,100 × 7.5% × 250,000 × 1.0 = 6,264,375,000 × 50%</td><td class="num">3,132,187,500원</td></tr><tr><td>면적형 · 공제액 10억원</td><td>시행령 제16조의2④</td><td>(25,057,500,000 − 1,000,000,000) × 50%</td><td class="num">12,028,750,000원</td></tr><tr><td>면적형 · 국가 시행 + 도시지역 → 75%</td><td>법 제11조의2②1호 · ② 단서</td><td>25,057,500,000 × (1 − 75%)</td><td class="num">6,264,375,000원</td></tr><tr><td>면적형 · 국가 시행, 도시지역 아님 → 50%</td><td>법 제11조의2②1호</td><td>25,057,500,000 × (1 − 50%)</td><td class="num">12,528,750,000원</td></tr><tr><td>면적형 · 표준개발비 직접 입력 300,000원/㎡</td><td>법 제11조의3④</td><td>300,000 × 30% × 250,000 × 1.0 = 22,500,000,000 × 50%</td><td class="num">11,250,000,000원</td></tr><tr><td>면적형 · 납부기한 30일 경과</td><td>법 제11조의4⑤⑥ · 시행령 제17조⑧</td><td>가산금 1% 125,287,500 + 1일 0.022% × 30일 82,689,750 = 207,977,250</td><td class="num">12,736,727,250원 (가산금 207,977,250원)</td></tr><tr><td>면적형 · 납부기한 200일 경과 → 3% 상한</td><td>법 제11조의4⑥</td><td>12,528,750,000 × 3% = 375,862,500 상한</td><td class="num">12,904,612,500원 (가산금 375,862,500원)</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>이 계산기가 쓰는 공식과 한계</h2>
+  <ul>
+    <li><strong>건축형(제4~6호)</strong> — 표준건축비(원/㎡) × 부과율 × 부과대상 건축연면적 → 반올림 → 공제액 차감(0 미만은 0) → (1 − 감면율) → 부담금 → 납부기한 경과 시 가산금(1% + 1일 0.022%, 총 3% 상한).</li>
+    <li><strong>면적형(제1~3호)</strong> — 표준개발비(원/㎡) × 부과율 × 개발면적 × (용적률 ÷ 200) → 반올림 → 공제액 차감 → (1 − 감면율) → 부담금 → 가산금.</li>
+    <li><strong>반영하지 않는 것</strong> — 단지 안 층·면적별로 표준건축비가 다른 경우의 자동 분할 합산(직접 입력으로 평균 단가를 넣거나 구분별로 따로 계산), 승인일 당시 고시·법령 판정(경과규정·부칙), 부과권자가 산정하는 평균용적률의 가중평균 계산(입력값 사용), 조례로 정하는 분할납부 이자·연체료, 지구단위계획 등 조례로 정한 별도 감면, 변경승인·사업 양도에 따른 환급·정산, 물납·담보.</li>
+    <li><strong>부과 시점 법령</strong> — 부담금은 사업의 승인·인가일 당시 법령으로 산정해야 합니다(대법원·행정심판례). 시행령 제16조의2는 개정이 잦으므로, 승인·인가일과 부칙의 적용례를 먼저 확인하세요.</li>
+  </ul>
+  <div class="note warn"><strong>이 계산기는 참고값입니다.</strong> 실제 광역교통시설부담금은 시·도지사의 부과 고지서와 사업 승인·인가 자료가 우선합니다. 부과율·감면·분할납부 세부는 관할 시·도 조례를 확인하세요.</div>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>광역교통시설부담금은 무엇이고 누가 내나요?</summary><div class="a"><p>「대도시권 광역교통 관리에 관한 특별법」 제11조: 광역교통시행계획이 수립·고시된 <strong>대도시권</strong>에서 택지개발, 도시개발, 대지조성, 주택건설, 재개발·재건축, 주상복합 건축 등 7개 사업을 시행하는 자가 부담금을 냅니다. 부과·징수는 사업이 시행되는 지역의 <strong>시·도지사</strong>가 사업 승인·인가 등을 받은 날부터 <strong>60일 이내</strong>에 합니다(법 제11조의4①). 사용승인 등을 받기 전에 사업시행자 지위를 승계하면 승계한 자가 냅니다(법 제11조①2항).</p></div></details><details><summary>부담금 계산 공식은 어떻게 되나요?</summary><div class="a"><p>두 갈래입니다(법 제11조의3①). ① <strong>택지·도시개발·대지조성(제1~3호)</strong>: {1㎡당 표준개발비 × 부과율 × 개발면적 × (용적률 ÷ 200)} − 공제액. ② <strong>주택건설·재개발·재건축(제4·5호)</strong>: {1㎡당 표준건축비 × 부과율 × 건축연면적} − 공제액. 주상복합(제6호)은 같은 산식에 건축연면적을 <strong>주택인 시설의 건축연면적 합계</strong>로 봅니다. 감면은 공제 후 금액에 적용합니다.</p></div></details><details><summary>표준건축비는 얼마이고 어느 고시인가요?</summary><div class="a"><p>「공공주택 특별법」 제50조의3 분양전환가격 산정 기준인 <strong>공공건설임대주택 표준건축비</strong>(국토교통부고시 제2023-64호, 2023. 2. 1. 전부개정)입니다. 층수(5층 이하·6~10층·11~20층·21층 이상)와 주거전용면적(40㎡ 이하·40~50㎡·50~60㎡·60㎡ 초과)별로 16개 단가이며 <strong>1,109,500~1,226,100원/㎡</strong>입니다. 예: 11~20층 · 전용 60㎡ 초과 1,118,800원/㎡. 2026-12-26 현재까지 개정이 없습니다. 과밀부담금의 표준건축비(2026년 2,392,000원/㎡)와는 다른 단가입니다.</p></div></details><details><summary>표준개발비는 얼마인가요?</summary><div class="a"><p>국토교통부고시 제2024-192호 「광역교통시설부담금 부과를 위한 표준개발비」가 <strong>1㎡당 334,100원</strong>으로 정하고 있습니다(2024. 7. 1. 시행, 추후 고시일까지). 적용례는 고시의 적용기간 이후 최초로 승인 또는 인가 등(변경승인·변경인가 제외)을 받는 사업부터입니다.</p></div></details><details><summary>부과율은 얼마인가요?</summary><div class="a"><p>시행령 제16조의2⑧: 면적형(제1호)은 <strong>15%, 수도권 30%</strong>, 건축형(제2·3호)은 <strong>2%, 수도권 4%</strong>입니다. 시·도지사는 조례로 그 기본 부과율의 <strong>100분의 50 범위에서 조정</strong>할 수 있습니다(법 제11조의3③). 예를 들어 수도권 주택건설 기본 4% · 도시지역 50% · 80,000㎡면 1,790,080,000원입니다.</p></div></details><details><summary>시·도 조례 부과율은 어떻게 다른가요?</summary><div class="a"><p>확인된 사례: <strong>서울</strong>은 면적형 15%, 주택 전용 85㎡ 이하 2%·85㎡ 초과 4%·주택 외 4%(조례 제3조, 시행 2023. 10. 4.), <strong>인천</strong>은 면적형 15%, 주택 60㎡ 이하 2%·60~85㎡ 3%·85㎡ 초과 4%·주택 외 4%(조례 제14조, 시행 2024. 6. 10.), <strong>대구</strong>는 면적형 7.5%, 주택 60㎡ 이하 1%·60~85㎡ 1.5%·85㎡ 초과 2%·주택 외 2%입니다. 다른 시·도는 조례를 직접 확인해 부과율을 고르거나 직접 입력하세요.</p></div></details><details><summary>부과대상 건축연면적에서 빼는 면적은 무엇인가요?</summary><div class="a"><p>시행령 제16조의2⑥: 지하층(주거용 제외)과 건축물 안 주차장, 공용 청사·각급학교, 「주택법」 부대시설·복리시설, 주민공동시설, 재개발·재건축의 구역 내 종전 건축물 연면적, 소규모주택정비·리모델링의 종전 건축물, 국민주택규모 이하 임대주택, 도심 복합개발·도심 공공주택 복합사업·혁신지구재생사업의 종전 건축물입니다. 주상복합(제6호)은 ⑦에 따라 지하층·주차장·부대복리시설·주민공동시설·국민주택규모 이하 임대주택과 리모델링 종전 건축물만 뺍니다(2024. 12. 10. 개정).</p></div></details><details><summary>개발면적에서 빼는 용지는 무엇인가요?</summary><div class="a"><p>시행령 제16조의2①: ① 국가·지방자치단체에 무상으로 귀속되거나 기부채납하는 용지, ② 국민주택규모 이하 임대주택 건설을 위한 용지, ③ 이주대책에 따른 주택지 조성·주택 건설 용지, ④ 공용 청사용지와 각급학교 용지입니다. 공용 청사·학교용지를 시가나 감정평가액으로 공급해도 개발면적에서 뺍니다(법제처 07-0195).</p></div></details><details><summary>용적률은 어떻게 산정하나요?</summary><div class="a"><p>시행령 제16조의2②: 사업지구 안에서 사업계획 승인을 받아 단독주택·공동주택을 건립하는 경우 <strong>각 주택이 건립되는 대지의 면적에 따라 가중평균</strong>하여 산정하고, 그 값이 「국토의 계획 및 이용에 관한 법률」 제78조①1호가목 주거지역 용적률 최대한도를 넘으면 그 최대한도를 적용합니다. 승인·인가일부터 60일 이내 산정할 수 없으면 시·도지사가 조례 최대한도를 적용해 먼저 부과하고 나중에 차액을 이자와 함께 정산합니다(③).</p></div></details><details><summary>공제액으로 인정되는 것은 무엇인가요?</summary><div class="a"><p>시행령 제16조의2④: ① 해당 사업과 관련한 도시철도·철도의 건설·개량 비용, ② 사업지 밖에서 설치하거나 부담한 도로(고속국도·자동차전용도로·일반국도·특별시도·광역시도·지방도, 광역도로에 해당하는 시·군·구도, 광역교통개선대책 도로, 시·도지사가 인정하는 도로), ③ 주차장·공영차고지·간선급행버스체계(BRT)·환승센터 구성시설의 설치·부담 비용입니다. 증명 서류를 제출해야 인정되며(⑤), 기존 도로의 재포장 공사 비용은 공제되지 않습니다(법제처 18-0557).</p></div></details><details><summary>어떤 경우 부담금이 100% 면제되나요?</summary><div class="a"><p>법 제11조의2①: ① 택지·도시개발·대지조성 사업으로 부담금 부과 대상이 결정된 지구·구역에서 시행되는 제1~4호·제6호·제7호 사업, ② 주거환경개선사업, ③ 4년 이상 임대하는 국민주택규모 이하 민간·공공임대주택 건설사업(주택건설·제6호 사업, 시행령 제16조), ④ 이주대책에 따른 주택지 조성·주택 건설, ⑤ 민간투자법 시설을 부대사업으로 시행하는 사업, ⑥ 행정중심복합도시 예정지역 주택 건설사업입니다.</p></div></details><details><summary>50% 경감과 75% 경감은 어떻게 갈리나요?</summary><div class="a"><p>법 제11조의2②: 국가·지방자치단체 시행, 재개발, 재건축, 소규모주택정비 관리지역 내 소규모주택정비사업, 도심 복합개발사업, 도심 공공주택 복합사업, 혁신지구재생사업(제1~7호), 도시지역에서 시행되는 제11조① 각 호 사업(제8호)은 <strong>50% 경감</strong>입니다. 다만 <strong>제8호의 사업 중 제1~7호에 해당하는 사업은 75% 경감</strong>합니다(② 단서). 예: 재개발 + 도시지역 → 895,040,000원 · 재개발, 도시지역 아님 → 1,790,080,000원.</p></div></details><details><summary>부담금은 언제까지 내야 하나요?</summary><div class="a"><p>법 제11조의4②: 부과일부터 <strong>1년 이내</strong>에 내되, 그 안에 사용승인·사용검사·준공인가·준공검사(사용승인등)를 받는 경우에는 그 <strong>신청일 이전</strong>까지 냅니다. 납부의무자의 신청을 받아 시·도지사가 허용하면 <strong>사용승인등을 받는 날까지</strong> 분할납부할 수 있습니다(② 단서). 분할납부 신청은 납부고지일부터 30일 이내, 허용 여부 통지는 신청받은 날부터 30일 이내입니다(시행령 제17조④⑤).</p></div></details><details><summary>납부기한을 넘기면 가산금이 얼마인가요?</summary><div class="a"><p>법 제11조의4⑤⑥: 부담금액의 <strong>100분의 1</strong> 가산금에 체납 부담금 × <strong>1일 10만분의 22</strong>(시행령 제17조⑧) × 연체일수를 더하되, 가산금 총액은 체납 부담금의 <strong>100분의 3</strong>을 넘지 못합니다. 건축형 기본 예시 1,790,080,000원이 50일 늦으면 가산금 37,591,680원(합계 1,827,671,680원), 91일째부터는 3% 상한 53,702,400원입니다. 납부기한이 지나면 10일 이내 독촉장을 발급하고 독촉장 납부기한은 발급일부터 10일입니다(④).</p></div></details><details><summary>부담금에 이의가 있으면 어떻게 하나요?</summary><div class="a"><p>법 제11조의5: 부과받은 날부터 <strong>90일 이내</strong> 시·도지사에게 사유를 소명하는 자료를 첨부하여 이의를 신청할 수 있고, 시·도지사는 신청을 받은 날부터 <strong>15일 이내</strong>에 심의하여 서면으로 통보합니다. 그 밖에는 「행정기본법」 제36조에 따른 이의신청 절차를 따릅니다.</p></div></details><details><summary>걷은 부담금은 어디에 쓰이나요?</summary><div class="a"><p>법 제11조의6: 징수된 부담금의 <strong>100분의 40</strong>은 지역균형발전특별회계 지역지원계정에, <strong>100분의 60</strong>은 시·도에 설치된 <strong>지방광역교통시설 특별회계</strong>(법 제11조의7)에 귀속합니다. 용도는 광역교통시설의 건설·개량, 광역교통개선대책 교통시설, 시·도지사가 인정한 도로, 역 인근 주차장, 광역버스운송사업 지원 등입니다.</p></div></details><details><summary>주상복합(제6호) 건축연면적은 어떻게 계산하나요?</summary><div class="a"><p>법 제11조의3①3호는 제6호 사업의 건축연면적을 <strong>주택인 시설의 건축연면적 합계</strong>로 정합니다. 시행령 제16조의2⑦은 지하층(주거용 제외)·건축물 안 주차장·부대시설·복리시설·주민공동시설·국민주택규모 이하 임대주택과 리모델링 종전 건축물을 뺍니다. 2024. 12. 10. 개정으로 신설됐고 시행 이후 건축허가(변경허가 제외)를 받은 사업부터 적용됩니다. 그 전에는 대법원 2022두68565(2023. 5. 18.)가 제6항을 적용하지 않았습니다.</p></div></details><details><summary>부과율이 바뀌거나 사업을 변경하면 어떻게 되나요?</summary><div class="a"><p>사업계획 변경으로 부담금이 변경되는 사유가 발생하면 시·도지사는 납부고지서를 지체 없이 재발급합니다(시행령 제17조②). 과소·과다 부과·징수된 사실을 발견하면 조사해 차액을 추징하거나 환급하고(법 제11조의4⑦), 환급에는 이자를 가산합니다(시행령 제17조⑨). 부담금은 사업의 승인·인가일 당시 법령으로 산정하므로, 그 시점의 부과율·단가·감면을 확인하세요.</p></div></details><details><summary>계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?</summary><div class="a"><p>실제 부담금은 관할 <strong>시·도지사의 부과 고지서</strong>와 사업 승인·인가 자료가 우선합니다. 표준건축비의 층·면적별 구분, 건축연면적 제외 항목, 평균용적률 가중평균, 공제액 증명 서류, 조례 부과율과 감면, 분할납부 이자를 다시 확인해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li><li><a href="replot-settlement.html">환지 청산금 계산기</a></li><li><a href="acquisition-tax.html">주택 취득세 계산기</a></li><li><a href="real-estate-fee.html">부동산 중개보수 계산기</a></li><li><a href="ecosystem-conservation-fee.html">생태계보전부담금 계산기</a></li><li><a href="grassland-replacement-fee.html">대체초지조성비 계산기</a></li><li><a href="river-occupancy-fee.html">하천점용료 계산기</a></li><li><a href="public-waters-fee.html">공유수면 점용·사용료 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://govbrief.kr/scan/000106/11/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대도시권 광역교통 관리에 관한 특별법 제11조(광역교통시설 부담금의 부과 대상) (시행 2026. 6. 2., 법률 제21738호)</a> — ① 부과 대상 7개 호(택지개발, 도시개발, 대지조성·아파트지구개발, 주택건설, 재개발·재건축, 주상복합, 대통령령 사업), ② 사용승인등 전 지위 승계, ③ 지방세기본법·지방세징수법 준용</li><li><a href="https://govbrief.kr/scan/000106/11%EC%9D%982/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대도시권 광역교통 관리에 관한 특별법 제11조의2(부담금의 감면) (2025. 4. 22. 법률 제20936호 개정 반영)</a> — ① 부과하지 아니하는 사업 6개 호, ② 100분의 50 경감 8개 호와 단서(제8호의 사업 중 제1~7호는 100분의 75 경감)</li><li><a href="https://govbrief.kr/scan/000106/11%EC%9D%983/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대도시권 광역교통 관리에 관한 특별법 제11조의3(부담금의 산정기준)</a> — ①1호 {표준개발비 × 부과율 × 개발면적 × (용적률 ÷ 200)} − 공제액, ①2호·3호 {표준건축비 × 부과율 × 건축연면적} − 공제액, ③ 부과율 범위와 시·도 조례 ±50% 조정, ④ 단가는 국토교통부장관 고시</li><li><a href="https://govbrief.kr/scan/000106/11%EC%9D%984/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대도시권 광역교통 관리에 관한 특별법 제11조의4(부담금의 부과·징수 및 납부기한 등)</a> — ① 승인·인가일부터 60일 이내 부과, ② 부과일부터 1년 이내 납부·사용승인 신청일 이전·분할납부 단서, ③ 착공 연기, ④ 독촉장(10일·10일), ⑤ 100분의 1 가산금, ⑥ 1일 이자율·가산금 총액 100분의 3 상한, ⑦ 추징·환급, ⑧ 지방행정제재·부과금법 징수</li><li><a href="https://govbrief.kr/scan/000106/11%EC%9D%985/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대도시권 광역교통 관리에 관한 특별법 제11조의5(이의신청 특례) · 제11조의6(배분 및 사용) · 제11조의7(지방광역교통시설 특별회계)</a> — 제11조의5 이의신청 90일·15일 심의·행정기본법 제36조. 제11조의6 40% 지역균형발전특별회계 지역지원계정·60% 시·도 특별회계·용도 5호. 제11조의7 시·도 특별회계 설치</li><li><a href="https://govbrief.kr/scan/003305/16%EC%9D%982/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대도시권 광역교통 관리에 관한 특별법 시행령 제16조(부담금의 감면) · 제16조의2(부담금의 산정기준) (시행 2026. 12. 3., 대통령령 제36878호)</a> — 제16조 국민주택규모 이하 임대주택 건설사업. 제16조의2 ① 개발면적 제외 4호, ② 용적률 가중평균·최대한도, ③ 조례 최대한도·차액 정산, ④ 공제액 3호, ⑤ 증명 서류, ⑥ 건축연면적 제외 10호, ⑦ 주상복합(2024. 12. 10. 개정), ⑧ 부과율(15%/30%, 2%/4%)</li><li><a href="https://govbrief.kr/scan/003305/17/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대도시권 광역교통 관리에 관한 특별법 시행령 제17조(부담금의 부과·징수 및 방법 등) · 제17조의4(부과·징수사무의 위임)</a> — 제17조 ① 납부고지서, ② 변경 시 재발급, ③ 사유 소멸 후 30일, ④ 분할납부 신청 30일, ⑤ 통지 30일, ⑥ 별표 3, ⑦ 착공 연기 사유, ⑧ 이자율 1일 10만분의 22, ⑨ 환급 이자, ⑩ 분기 실적, ⑪ 조례. 제17조의4 시장·군수·구청장 위임</li><li><a href="https://govbrief.kr/scan/003305/17%EC%9D%982/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대도시권 광역교통 관리에 관한 특별법 시행령 별표 1(대도시권의 범위) · 별표 3(승인일·사용승인일) · 제17조의2(부담금의 납입)</a> — 별표 1 수도권·부산·울산권·대구권·광주권·대전권·전주권(광주권은 2026. 6. 23. 대통령령 제36423호 개정). 별표 3 사업별 승인일·사용승인일. 제17조의2 분기 다음 달 10일까지 한국은행 납입</li><li><a href="https://govbrief.kr/laws/2100000218618/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 공공건설임대주택 표준건축비 (시행 2023. 2. 1., 국토교통부고시 제2023-64호, 2023. 2. 1. 전부개정)</a> — 16개 단가(천원/㎡): 5층 이하 1,126.7·1,145.2·1,109.5·1,120.8 / 6~10층 1,209.8·1,226.1·1,188.5·1,192.3 / 11~20층 1,143.0·1,154.1·1,119.3·1,118.8 / 21층 이상 1,162.6·1,173.8·1,139.2·1,138.4. 주택공급면적(그 밖의 공용면적 제외)·부가가치세 포함</li><li><a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000239036" rel="nofollow noopener" target="_blank">국가법령정보센터 — 광역교통시설부담금 부과를 위한 표준개발비 (시행 2024. 7. 1., 국토교통부고시 제2024-192호, 2024. 4. 15. 전부개정)</a> — 1㎡당 334,100원, 적용기간 2024. 7. 1.~추후 고시일까지, 적용례: 적용기간 이후 최초 승인·인가 사업부터</li><li><a href="https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1859213" rel="nofollow noopener" target="_blank">서울특별시 — 서울특별시 광역교통시설부담금 부과·징수 및 광역교통시설특별회계 설치·운영 조례 제3조 부담금의 부과율 조정 (시행 2023. 10. 4., 서울특별시조례 제8921호)</a> — 제1호 면적형 100분의 15, 제2·3호 주택 전용 85㎡ 이하 2%·85㎡ 초과 4%·주택 외 시설 4%</li><li><a href="https://codebook.it/laws/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%EA%B4%91%EC%97%AD%EA%B5%90%ED%86%B5%EC%8B%9C%EC%84%A4%ED%8A%B9%EB%B3%84%ED%9A%8C%EA%B3%84%EC%84%A4%EC%B9%98%EB%B0%8F%EA%B4%91%EC%97%AD%EA%B5%90%ED%86%B5%EC%8B%9C%EC%84%A4%EB%B6%80%EB%8B%B4%EA%B8%88%EB%B6%80%EA%B3%BC%C2%B7%EC%A7%95%EC%88%98%EC%97%90%EA%B4%80%ED%95%9C%EC%A1%B0%EB%A1%80/articles/%EC%A0%9C14%EC%A1%B0" rel="nofollow noopener" target="_blank">인천광역시 — 인천광역시 광역교통시설 특별회계 설치 및 광역교통시설부담금 부과·징수에 관한 조례 제14조 부과율의 조정 (시행 2024. 6. 10.)</a> — 제1호 면적형 15%, 제2호 주택 전용 60㎡ 이하 2%·60~85㎡ 3%·85㎡ 초과 4%·주택 외 4%</li><li><a href="https://www.daegu.go.kr/tra/index.do?menu_id=00941670" rel="nofollow noopener" target="_blank">대구광역시 — 광역교통시설부담금 안내 (2026. 12. 15. 최근수정)</a> — 조례 부과율: 택지·도시개발·대지조성·아파트지구 7.5%, 주택 60㎡ 이하 1%·60~85㎡ 1.5%·85㎡ 초과 2%·주택 외 2%. 분할납부 1차 50%(1년 이내)·2차 30%(1~2년)·3차 20%(2년 초과~준공 전)</li><li><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=238417" rel="nofollow noopener" target="_blank">대법원 2023. 5. 18. 선고 2022두68565 판결(광역교통시설부담금부과처분취소) — 주상복합 건축연면적과 구 시행령 제16조의2⑥</a> — 주상복합 건축사업의 건축연면적에는 구 시행령 제16조의2⑥의 제외 규정이 적용되지 않는다 → 2024. 12. 10. 개정 시행령 제7항 신설(대통령령 제35060호, 시행 이후 건축허가부터)</li><li><a href="https://www.moleg.go.kr/lawinfo/nwLwAnInfo.mo?cs_seq=410254&mid=a10106020000&rowIdx=322" rel="nofollow noopener" target="_blank">법제처 법령해석 18-0557 (2018. 12. 14.) — 광역교통시설 부담금 산정기준에 따른 공제액의 범위</a> — 기존 도로의 확장 없이 재포장만 하는 공사 비용은 시행령 제16조의2④2호 공제액에 해당하지 않음</li><li><a href="https://www.molit.go.kr/USR/tender/m_83/mng.jsp?ID=32778" rel="nofollow noopener" target="_blank">국토교통부 — 공공건설임대주택 표준건축비 개선방안 연구 입찰공고 (국토교통부 제2026-1656호, 2026. 12. 14.) · 뉴스핌 2026. 11. 25.</a> — 2026. 11.~12. 표준건축비 현실화 연구 용역 — 2026-12-26 현재 개정 고시 없음(2023-64호 유지)</li><li><a href="https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1976787" rel="nofollow noopener" target="_blank">경기도 — 광역교통시설부담금 부과·징수 및 광역교통시설 특별회계 설치 조례 (시행 2024. 10. 11., 경기도조례 제8178호)</a> — 시·도 조례마다 부과율·분할납부 세부가 다름 — 경기도 조례는 부과율을 시·군·구별로 별도 확인</li><li><a href="https://ansan.go.kr/www/common/cntnts/selectContents.do?cntnts_id=C0001319" rel="nofollow noopener" target="_blank">안산시 — 광역교통시설부담금 안내(부과산식)</a> — 부과산식 {[1㎡당 표준건축비 × 부과율 × 건축연면적] − 공제액} × 감경율 — 공제 후 감면 순서 확인</li></ul><p class="updated">기준 확인일 2026-12-26. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-26
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/metro-transit-charge.js?v=20261226a"></script>
+<script>
+(function () {
+  var F = 'f-mt';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function decv(n, digits) {
+    n = Number(n) || 0;
+    var p = Math.pow(10, digits);
+    var r = Math.round(n * p) / p;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r));
+    var neg = r < 0;
+    var s = Math.abs(r).toFixed(digits).replace(/0+$/, '').replace(/\.$/, '');
+    var pp = s.split('.');
+    return (neg ? '-' : '') + App.comma(parseInt(pp[0], 10)) + (pp[1] ? '.' + pp[1] : '');
+  }
+  function numv(n) { return decv(n, 3); }
+  function pctv(r) { return decv(r * 100, 3) + '%'; }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleGroups() {
+    var m = App.val(F, 'mode') || 'build';
+    var isB = m !== 'area';
+    el('grp-build').style.display = isB ? '' : 'none';
+    el('grp-area').style.display = isB ? 'none' : '';
+    el('grp-tbl-far').style.display = isB ? 'none' : '';
+    el('grp-bStdCustom').style.display = ((App.val(F, 'bStdSel') || '20_over') === 'custom') ? '' : 'none';
+    el('grp-bRateCustom').style.display = ((App.val(F, 'bRateSel') || 'base') === 'custom') ? '' : 'none';
+    el('grp-aStdCustom').style.display = ((App.val(F, 'aStdSel') || 'notice') === 'custom') ? '' : 'none';
+    el('grp-aRateCustom').style.display = ((App.val(F, 'aRateSel') || 'base') === 'custom') ? '' : 'none';
+    el('h-sens').textContent = isB ? '부과대상 건축연면적별 민감도' : '개발면적별 민감도';
+    el('h-rate').textContent = isB ? '부과율 비교 — 건축형 (제4~6호)' : '부과율 비교 — 면적형 (제1~3호)';
+  }
+  function read() {
+    return {
+      mode: App.val(F, 'mode') || 'build',
+      bRegion: App.val(F, 'bRegion') || 'metro',
+      bType: App.val(F, 'bType') || 'housing',
+      bStdSel: App.val(F, 'bStdSel') || '20_over',
+      bStdCustom: App.nval(F, 'bStdCustom'),
+      bRateSel: App.val(F, 'bRateSel') || 'base',
+      bRateCustom: App.nval(F, 'bRateCustom'),
+      bGfa: App.nval(F, 'bGfa'),
+      bExcl: App.nval(F, 'bExcl'),
+      bDeduct: App.nval(F, 'bDeduct'),
+      bRelief: App.val(F, 'bRelief') || 'none',
+      bUrban: App.checked(F, 'bUrban'),
+      aRegion: App.val(F, 'aRegion') || 'metro',
+      aType: App.val(F, 'aType') || 'land',
+      aStdSel: App.val(F, 'aStdSel') || 'notice',
+      aStdCustom: App.nval(F, 'aStdCustom'),
+      aRateSel: App.val(F, 'aRateSel') || 'base',
+      aRateCustom: App.nval(F, 'aRateCustom'),
+      aTotal: App.nval(F, 'aTotal'),
+      aExcl: App.nval(F, 'aExcl'),
+      aFar: App.nval(F, 'aFar'),
+      aDeduct: App.nval(F, 'aDeduct'),
+      aRelief: App.val(F, 'aRelief') || 'none',
+      aUrban: App.checked(F, 'aUrban'),
+      bOverdue: App.nval(F, 'overdue'),
+      aOverdue: App.nval(F, 'overdue')
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + esc(c.badge) + '</strong></td></tr>';
+    });
+    return table(r.tableNotes.checksCaption, ['기준', '내용', '판정'], rows);
+  }
+  function rateHtml(r) {
+    var rows = r.rateTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + pctv(x.rate) + '</td><td>' + won(x.base) + '</td><td>' + won(x.charge) + '</td></tr>';
+    });
+    return table(r.tableNotes.rateCaption, ['부과율 구분', '부과율', '산정액', '부담금'], rows);
+  }
+  function reliefHtml(r) {
+    var rows = r.reliefTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + esc(x.detail) + '</td><td>' + x.pct + '%</td><td>' + won(x.charge) + '</td></tr>';
+    });
+    return table(r.tableNotes.reliefCaption, ['감면 구분', '사유', '경감률', '부담금'], rows);
+  }
+  function sensHtml(r) {
+    var rows = r.sensTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + numv(x.area) + '㎡' + (x.selected ? ' (입력값)' : '') + '</td>' +
+        '<td>' + won(x.base) + '</td><td>' + won(x.charge) + '</td></tr>';
+    });
+    var head = r.mode === 'build' ? ['부과대상 건축연면적', '산정액', '부담금'] : ['개발면적', '산정액', '부담금'];
+    return table(r.tableNotes.sensCaption, head, rows);
+  }
+  function farHtml(r) {
+    var rows = r.farTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + numv(x.far) + '%' + (x.selected ? ' (입력값)' : '') + '</td>' +
+        '<td>' + decv(x.factor, 3) + '</td><td>' + won(x.charge) + '</td></tr>';
+    });
+    return table(r.tableNotes.farCaption, ['평균용적률', '용적률 계수 (÷200)', '부담금'], rows);
+  }
+  function splitHtml(r) {
+    var rows = r.splitTable.map(function (x) {
+      return '<tr><td>' + esc(x.step) + '</td><td>' + esc(x.ratio) + '</td><td>' + esc(x.when) + '</td><td>' + won(x.amount) + '</td></tr>';
+    });
+    return table(r.tableNotes.splitCaption, ['차수', '비율', '납부시기', '금액'], rows);
+  }
+  function noticeHtml(r) {
+    var rows = r.noticeTable.map(function (x) {
+      return '<tr><td>' + esc(x.item) + '</td><td>' + esc(x.detail) + '</td></tr>';
+    });
+    return table(r.tableNotes.noticeCaption, ['항목', '내용'], rows);
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '광역교통시설부담금';
+    el('res-main').textContent = '0';
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-rate').innerHTML = '';
+    el('tbl-relief').innerHTML = '';
+    el('tbl-sens').innerHTML = '';
+    el('tbl-far').innerHTML = '';
+    el('tbl-split').innerHTML = '';
+    el('tbl-notice').innerHTML = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '광역교통시설부담금 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function warnHtml(r) {
+    var h = '';
+    if (r.warnings && r.warnings.length) {
+      h += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    return h;
+  }
+  function verdictOf(r) {
+    if (r.reliefPct === 100) return '부과 제외·면제 — 부담금 0원';
+    if (r.deductExcess) return '공제액이 산정액 이상 — 부담금 0원';
+    if (r.surcharge > 0) return '광역교통시설부담금 — 납기 후 합계 ' + won(r.total);
+    return '광역교통시설부담금 — ' + r.regionLabel + ' ' + r.typeShort;
+  }
+  function runBuild(r) {
+    var rows = [];
+    rows.push({ k: '사업 유형', v: esc(r.typeLabel) + ' (' + esc(r.typeBasis) + ') — ' + esc(r.typeNote) });
+    rows.push({ k: '지역 구분', v: esc(r.regionLabel) + ' — 법정 기본 부과율 ' + (r.region === 'local' ? '2%' : '4%') });
+    rows.push({ k: '표준건축비', v: r.stdLabel + ' (고시 제2023-64호)' });
+    rows.push({ k: '부과율 — ' + r.rateShort, v: pctv(r.rate) + ' (' + esc(r.rateBasis) + ')' });
+    rows.push({ k: '부과대상 건축연면적', v: numv(r.gfa) + '㎡ − ' + numv(r.excl) + '㎡ = ' + numv(r.taxable) + '㎡' });
+    rows.push({ k: '산정', v: numv(r.std) + '원/㎡ × ' + pctv(r.rate) + ' × ' + numv(r.taxable) + '㎡ = ' + won(r.base) });
+    rows.push({ k: '공제액 (시행령 제16조의2④)', v: r.deduct > 0 ? won(r.deduct) : '0원 — 해당 없음' });
+    rows.push({ k: '공제 후 금액', v: r.deductExcess ? '0원 (공제액이 산정액 이상)' : won(r.afterDeduct) });
+    rows.push({ k: '감면 — ' + r.reliefShort, v: r.reliefPct > 0 ? r.reliefPct + '% 경감 (' + esc(r.reliefBasis) + ')' : '해당 없음' });
+    rows.push({ k: '광역교통시설부담금', v: won(r.charge), cls: 'sum plus' });
+    if (r.charge > 0 && r.overdueDays > 0) {
+      rows.push({ k: '가산금 (1% + 1일 0.022%)', v: won(r.surchargeFlat) + ' + ' + won(r.surchargeDaily) + ' = ' + won(r.surcharge) + (r.surchargeCapped ? ' (3% 상한)' : '') + ' — 경과 ' + numv(r.overdueDays) + '일' });
+      rows.push({ k: '납기 후 합계', v: won(r.total), cls: 'sum' });
+    } else {
+      rows.push({ k: '가산금', v: '해당 없음 (납부기한 경과 0일)' });
+    }
+    rows.push({ k: '배분 — 국가 40%', v: won(r.nationalShare) + ' (지역균형발전특별회계 지역지원계정)' });
+    rows.push({ k: '배분 — 시·도 60%', v: won(r.localShare) + ' (지방광역교통시설 특별회계)' });
+
+    var verdict = el('verdict');
+    verdict.textContent = verdictOf(r);
+    verdict.className = 'verdict ok';
+    el('res-label').textContent = '광역교통시설부담금';
+    el('res-main').textContent = App.comma(r.charge);
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = numv(r.taxable) + '㎡ × ' + numv(r.std) + '원/㎡ (' + r.stdShort + ') × ' + pctv(r.rate) +
+      (r.deduct > 0 ? ' − 공제 ' + won(r.deduct) : '') +
+      (r.reliefPct > 0 ? ' × (1 − ' + r.reliefPct + '%)' : '') +
+      ' → ' + won(r.charge) + (r.surcharge > 0 ? ' · 가산금 ' + won(r.surcharge) + ' → 합계 ' + won(r.total) : '');
+    window.__lastResult = '광역교통시설부담금(건축형) — ' + r.typeShort + ' · ' + r.regionLabel + ' · ' + numv(r.taxable) + '㎡ × ' + numv(r.std) + '원/㎡ × ' + pctv(r.rate) +
+      (r.reliefPct > 0 ? ' · ' + r.reliefShort + ' ' + r.reliefPct + '% 경감' : '') +
+      ' → ' + won(r.charge) + (r.surcharge > 0 ? ' · 가산금 ' + won(r.surcharge) + ' → 합계 ' + won(r.total) : '') + ' · 바로계산';
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-rate').innerHTML = rateHtml(r);
+    el('tbl-relief').innerHTML = reliefHtml(r);
+    el('tbl-sens').innerHTML = sensHtml(r);
+    el('tbl-far').innerHTML = '';
+    el('tbl-split').innerHTML = splitHtml(r);
+    el('tbl-notice').innerHTML = noticeHtml(r);
+
+    var h = warnHtml(r) + '<div class="note">이 결과는 「대도시권 광역교통 관리에 관한 특별법」(시행 2026. 6. 2., 법률 제21738호) 제11조~제11조의7, ' +
+      '「대도시권 광역교통 관리에 관한 특별법 시행령」(시행 2026. 12. 3., 대통령령 제36878호) 제16조의2·제17조, ' +
+      '「공공건설임대주택 표준건축비」(국토교통부고시 제2023-64호)로 산정한 참고값입니다. 실제 부담금은 관할 시·도지사의 부과 고지서가 우선합니다.</div>';
+    el('reason-box').innerHTML = h;
+  }
+  function runArea(r) {
+    var rows = [];
+    rows.push({ k: '사업 유형', v: esc(r.typeLabel) + ' (' + esc(r.typeBasis) + ') — ' + esc(r.typeNote) });
+    rows.push({ k: '지역 구분', v: esc(r.regionLabel) + ' — 법정 기본 부과율 ' + (r.region === 'local' ? '15%' : '30%') });
+    rows.push({ k: '표준개발비', v: numv(r.std) + '원/㎡ (' + (r.stdSel === 'custom' ? '직접 입력' : '국토교통부고시 제2024-192호') + ')' });
+    rows.push({ k: '부과율 — ' + r.rateShort, v: pctv(r.rate) + ' (' + esc(r.rateBasis) + ')' });
+    rows.push({ k: '개발면적', v: numv(r.totalArea) + '㎡ − ' + numv(r.excl) + '㎡ = ' + numv(r.area) + '㎡' });
+    rows.push({ k: '평균용적률', v: numv(r.far) + '% → 계수 ' + decv(r.factor, 3) + ' (' + numv(r.far) + ' ÷ 200)' });
+    rows.push({ k: '산정', v: numv(r.std) + '원/㎡ × ' + pctv(r.rate) + ' × ' + numv(r.area) + '㎡ × ' + decv(r.factor, 3) + ' = ' + won(r.base) });
+    rows.push({ k: '공제액 (시행령 제16조의2④)', v: r.deduct > 0 ? won(r.deduct) : '0원 — 해당 없음' });
+    rows.push({ k: '공제 후 금액', v: r.deductExcess ? '0원 (공제액이 산정액 이상)' : won(r.afterDeduct) });
+    rows.push({ k: '감면 — ' + r.reliefShort, v: r.reliefPct > 0 ? r.reliefPct + '% 경감 (' + esc(r.reliefBasis) + ')' : '해당 없음' });
+    rows.push({ k: '광역교통시설부담금', v: won(r.charge), cls: 'sum plus' });
+    if (r.charge > 0 && r.overdueDays > 0) {
+      rows.push({ k: '가산금 (1% + 1일 0.022%)', v: won(r.surchargeFlat) + ' + ' + won(r.surchargeDaily) + ' = ' + won(r.surcharge) + (r.surchargeCapped ? ' (3% 상한)' : '') + ' — 경과 ' + numv(r.overdueDays) + '일' });
+      rows.push({ k: '납기 후 합계', v: won(r.total), cls: 'sum' });
+    } else {
+      rows.push({ k: '가산금', v: '해당 없음 (납부기한 경과 0일)' });
+    }
+    rows.push({ k: '배분 — 국가 40%', v: won(r.nationalShare) + ' (지역균형발전특별회계 지역지원계정)' });
+    rows.push({ k: '배분 — 시·도 60%', v: won(r.localShare) + ' (지방광역교통시설 특별회계)' });
+
+    var verdict = el('verdict');
+    verdict.textContent = verdictOf(r);
+    verdict.className = 'verdict ok';
+    el('res-label').textContent = '광역교통시설부담금';
+    el('res-main').textContent = App.comma(r.charge);
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = numv(r.area) + '㎡ × ' + numv(r.far) + '% ÷ 200 × ' + numv(r.std) + '원/㎡ × ' + pctv(r.rate) +
+      (r.deduct > 0 ? ' − 공제 ' + won(r.deduct) : '') +
+      (r.reliefPct > 0 ? ' × (1 − ' + r.reliefPct + '%)' : '') +
+      ' → ' + won(r.charge) + (r.surcharge > 0 ? ' · 가산금 ' + won(r.surcharge) + ' → 합계 ' + won(r.total) : '');
+    window.__lastResult = '광역교통시설부담금(면적형) — ' + r.typeShort + ' · ' + r.regionLabel + ' · ' + numv(r.area) + '㎡ × 용적률 ' + numv(r.far) + '% ÷ 200 × ' + numv(r.std) + '원/㎡ × ' + pctv(r.rate) +
+      (r.reliefPct > 0 ? ' · ' + r.reliefShort + ' ' + r.reliefPct + '% 경감' : '') +
+      ' → ' + won(r.charge) + (r.surcharge > 0 ? ' · 가산금 ' + won(r.surcharge) + ' → 합계 ' + won(r.total) : '') + ' · 바로계산';
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-rate').innerHTML = rateHtml(r);
+    el('tbl-relief').innerHTML = reliefHtml(r);
+    el('tbl-sens').innerHTML = sensHtml(r);
+    el('tbl-far').innerHTML = farHtml(r);
+    el('tbl-split').innerHTML = splitHtml(r);
+    el('tbl-notice').innerHTML = noticeHtml(r);
+
+    var h = warnHtml(r) + '<div class="note">이 결과는 「대도시권 광역교통 관리에 관한 특별법」(시행 2026. 6. 2., 법률 제21738호) 제11조~제11조의7, ' +
+      '「대도시권 광역교통 관리에 관한 특별법 시행령」(시행 2026. 12. 3., 대통령령 제36878호) 제16조의2·제17조, ' +
+      '「광역교통시설부담금 부과를 위한 표준개발비」(국토교통부고시 제2024-192호)로 산정한 참고값입니다. 실제 부담금은 관할 시·도지사의 부과 고지서가 우선합니다.</div>';
+    el('reason-box').innerHTML = h;
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcMetroTransitCharge.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    if (r.mode === 'area') runArea(r); else runBuild(r);
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '광역교통시설부담금 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
