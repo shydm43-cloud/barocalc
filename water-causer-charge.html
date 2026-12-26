@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상수도 원인자부담금 계산기 2026 — 단위사업비×수돗물 사용량+추가사업비 · 구경별 시설분담금 · 양산·서울·인천·남양주 고시 (수도법 제71조·시행령 제65조)</title>
+<meta name="description" content="수도법 제71조·시행령 제65조와 환경부 표준조례(안) 3유형으로 상수도 원인자부담금을 계산합니다. 대규모 시설·주택단지(제1호)는 단위사업비(양산 1,623,000원/톤, 서울 959,000·399,000원/㎥, 인천 753,000원/㎥ 2027년, 남양주 1,094,540원) × 수돗물 사용량(LPCD) + 추가사업비, 급수구역 밖·중소규모(제2·3호)는 순자산/시설용량 × 사용량(서울 구경별 평균 사용량 × 첨두부하율 1.17), 계량기 구경별(제3호)은 양산·인천 구경별 시설분담금 정액으로 계산합니다. 생산자물가상승률 반영, 기존 수량 공제, 손괴자부담금·분할납부 안내. 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/water-causer-charge.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="상수도 원인자부담금 계산기 2026 — 단위사업비×수돗물 사용량+추가사업비 · 구경별 시설분담금 · 양산·서울·인천·남양주 고시 (수도법 제71조·시행령 제65조)">
+<meta property="og:description" content="수도법 제71조·시행령 제65조와 환경부 표준조례(안) 3유형으로 상수도 원인자부담금을 계산합니다. 대규모 시설·주택단지(제1호)는 단위사업비(양산 1,623,000원/톤, 서울 959,000·399,000원/㎥, 인천 753,000원/㎥ 2027년, 남양주 1,094,540원) × 수돗물 사용량(LPCD) + 추가사업비, 급수구역 밖·중소규모(제2·3호)는 순자산/시설용량 × 사용량(서울 구경별 평균 사용량 × 첨두부하율 1.17), 계량기 구경별(제3호)은 양산·인천 구경별 시설분담금 정액으로 계산합니다. 생산자물가상승률 반영, 기존 수량 공제, 손괴자부담금·분할납부 안내. 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/water-causer-charge.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="상수도 원인자부담금 계산기 2026 — 단위사업비×수돗물 사용량+추가사업비 · 구경별 시설분담금 · 양산·서울·인천·남양주 고시 (수도법 제71조·시행령 제65조)">
+<meta name="twitter:description" content="수도법 제71조·시행령 제65조와 환경부 표준조례(안) 3유형으로 상수도 원인자부담금을 계산합니다. 대규모 시설·주택단지(제1호)는 단위사업비(양산 1,623,000원/톤, 서울 959,000·399,000원/㎥, 인천 753,000원/㎥ 2027년, 남양주 1,094,540원) × 수돗물 사용량(LPCD) + 추가사업비, 급수구역 밖·중소규모(제2·3호)는 순자산/시설용량 × 사용량(서울 구경별 평균 사용량 × 첨두부하율 1.17), 계량기 구경별(제3호)은 양산·인천 구경별 시설분담금 정액으로 계산합니다. 생산자물가상승률 반영, 기존 수량 공제, 손괴자부담금·분할납부 안내. 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 공유수면 점용·사용료(인공구조물·취수·토석·준설토 배출), 생태계보전부담금(용도지역·생태·자연도 계수·감면·반환), 대체초지조성비(초지전용·경운초지 단가·감면·분할납부·보증서 예치), 환지 청산금·비례율(권리면적·평균부담률·과소토지·감보율), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/water-causer-charge.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/water-causer-charge.html", "name": "상수도 원인자부담금 계산기 2026 — 단위사업비×수돗물 사용량+추가사업비 · 구경별 시설분담금 · 양산·서울·인천·남양주 고시 (수도법 제71조·시행령 제65조)", "description": "수도법 제71조·시행령 제65조와 환경부 표준조례(안) 3유형으로 상수도 원인자부담금을 계산합니다. 대규모 시설·주택단지(제1호)는 단위사업비(양산 1,623,000원/톤, 서울 959,000·399,000원/㎥, 인천 753,000원/㎥ 2027년, 남양주 1,094,540원) × 수돗물 사용량(LPCD) + 추가사업비, 급수구역 밖·중소규모(제2·3호)는 순자산/시설용량 × 사용량(서울 구경별 평균 사용량 × 첨두부하율 1.17), 계량기 구경별(제3호)은 양산·인천 구경별 시설분담금 정액으로 계산합니다. 생산자물가상승률 반영, 기존 수량 공제, 손괴자부담금·분할납부 안내. 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "상수도 원인자부담금은 무엇이고 누가 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "「수도법」 제71조: 수도사업자가 수도공사를 하는 데에 비용 발생의 원인을 제공한 자(주택단지·산업시설 등 수돗물을 많이 쓰는 시설을 설치해 수도시설의 신설·증설 원인을 제공한 자를 포함한다) 또는 수도시설을 손괴한 자에게 그 수도공사·수도시설의 유지나 손괴 예방에 필요한 비용의 전부 또는 일부를 부담하게 하는 금액입니다. 부과는 관할 수도사업자(지방자치단체의 상수도사업본부·상수도사업소 등)가 하고, 산정기준과 납부방법은 부담할 자와 미리 협의합니다(시행령 제65조①). 부담금은 수도의 신설·증설·이설·개축·개수 공사에 드는 비용으로만 쓸 수 있습니다(법 제71조③)."}}, {"@type": "Question", "name": "부과 대상은 어떻게 세 유형으로 나뉘나요?", "acceptedAnswer": {"@type": "Answer", "text": "환경부 표준조례(안) 제4조①은 ① 제1호 주택단지·산업시설 등 수돗물을 많이 쓰는 시설을 설치해 수도시설 신설·증설의 원인을 제공한 경우(대규모 개발), ② 제2호 급수구역 밖 건축물 등에 신규로 공급하기 위해 관로 등 송·배수시설의 신·증설공사가 필요한 경우, ③ 제3호 급수구역 내 건축물 등에 수돗물을 공급하는 경우(증·개축 등으로 시설용량이 늘면 증가분만)로 나눕니다. 이 계산기는 세 유형을 각각 ①·②·③ 탭에서 계산합니다."}}, {"@type": "Question", "name": "대규모 주택단지의 부담금 공식은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "제1호는 원인자부담금 = [단위사업비(총사업비 ÷ 시설용량) × 부과대상 사업의 수돗물 사용량] + 추가사업비입니다. 단위사업비는 양산시 1,623,000원/톤, 서울시 959,000원/㎥(사업지구 내 배수시설 미설치)·399,000원/㎥(설치), 인천광역시 753,000원/㎥(2027. 1. 1.~) 등입니다. 예: 양산시 1,623,000원/톤 × 500㎥/일 = 811,500,000원."}}, {"@type": "Question", "name": "수돗물 사용량(LPCD)은 어떻게 산정하나요?", "acceptedAnswer": {"@type": "Answer", "text": "사업계획서 또는 설계서를 기초로 산정한 인원에 준공예정연도의 1인당 1일 최대급수량(LPCD)을 곱합니다. LPCD = 1인 1일 급수량 × 첨두계수, 1인 1일 급수량 = (사용량 ÷ 사용인구) ÷ 365이며, 사용 인구는 준공 예정 시점 기준, 사용량은 주거시설은 가정용·비주거시설은 업종별 사용량 기준입니다. ① 탭 세대수 방식 예: 1,000세대 × 2.4명 = 2,400명, 300 L/인·일 × 첨두계수 1.2 = 360 L → 2,400 × 360 ÷ 1,000 = 864㎥/일 → 1,402,272,000원. LPCD는 해당 지자체 수도정비기본계획의 값을 입력하세요."}}, {"@type": "Question", "name": "단위사업비는 어떻게 정해지나요? 지자체마다 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "단위사업비는 수도시설 총사업비를 시설용량으로 나눈 1㎥당 사업비로, 지자체가 조례와 매년 고시로 정합니다. 확인된 2026-12-26 기준 사례: 양산시 1,623,000원/톤(시행 2025. 1. 1.), 서울시 대규모 959,000원·399,000원/㎥, 대규모 이외 517,000원/㎥(적용 2025. 1. 3.~다음 고시일까지), 인천광역시 원인자부담금 753,000원/㎥·시설분담금 450,000원/㎥(시행 2027. 1. 1., 그 전은 750,000·447,000원), 남양주시 1,094,540원/㎥(2026년)입니다. 확인되지 않은 지자체 금액은 수록하지 않았으니 관할 고시를 직접 입력하세요."}}, {"@type": "Question", "name": "생산자물가상승률은 어떻게 반영하나요?", "acceptedAnswer": {"@type": "Answer", "text": "기후에너지환경부 「상수도 원인자부담금 업무 가이드라인」(2026. 1. 제정, 보도 기준)은 단위사업비를 매년 고시하고 기준연도 이후 다시 적용할 때 전년도 생산자물가상승률을 곱해 산정하도록 합니다. 남양주시 2026년 공고는 2025년 연간생산자물가지수 전년 대비 1.9% 상승을 반영해 1,094,540원으로 정했습니다. ① 탭에서 물가 반영을 켜면 기준 단위사업비 × (1 + 상승률)^연수로 조정합니다 — 1.9%·1년이면 826,918,500원입니다. 연동 방식은 조례마다 다릅니다."}}, {"@type": "Question", "name": "급수구역 밖(제2호)과 급수구역 안(제3호)은 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "제2호는 급수구역 밖 건축물 등에 신규로 수돗물을 공급하기 위해 관로 등 송·배수시설의 신·증설공사가 필요한 경우로, (순자산/시설용량 × 사용량) + 추가사업비(관거 등 실소요공사비)를 부담합니다. 제3호는 급수구역 안 건축물 등에 기존 수도시설로 공급하는 경우로, 기존 수도시설의 건설비만 부담하며 추가사업비는 합산하지 않습니다(표준조례(안) 제4조①2·3호). 지자체에 따라 제2·3호 모두 구경별 정액으로 정하기도 합니다(양산시)."}}, {"@type": "Question", "name": "순자산 ÷ 시설용량 산식은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "여러 조례가 순자산 = (가동설비자산 + 건설중인자산 − 기부금 누계액) − 시설분담금 및 공사부담금 누계액 × (1 − 감가상각누계액 ÷ 가동설비자산 취득가액)으로 정합니다(영암군 사례·광주고등법원 2022. 9. 22. 선고 2021누12953). ② 탭에서 순자산과 시설용량을 넣으면 단위사업비가 계산됩니다. 예: 884,921,047,658원 ÷ 1,965,580㎥/일 = 450,208.61원/㎥ → 천원 미만 절사 450,000원/㎥(인천 고시 방식) → 50㎥/일이면 22,500,000원."}}, {"@type": "Question", "name": "계량기 구경별 시설분담금은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "급수구역 안 소규모 사용자에게는 계량기 구경별 정액(시설분담금)을 부과하는 지자체가 많습니다. 양산시는 15㎜ 286,000원 ~ 250㎜ 102,220,000원(11구경), 인천광역시는 주택 15㎜ 225,000원·비주택 15㎜ 315,000원 ~ 300㎜ 이상 1,673,775,000원(12구경, 2027. 1. 1. 시행)입니다. ③ 탭에서 구경과 수량을 넣으면 금액이 합산됩니다 — 양산시 25㎜ 2개소 = 2,578,000원."}}, {"@type": "Question", "name": "증축·개축으로 계량기 구경이 커지면 얼마를 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "건축물의 증·개축 등으로 계량기 구경이 증가하는 경우에는 증가된 용량에 한하여 부과합니다(표준조례(안) 제4조①3호). 신설 구경 금액에서 기존 구경 금액을 뺀 차액을 계산합니다. 예: 양산시 25㎜ 신설 − 기존 15㎜ = 1,289,000원 − 286,000원 = 1,003,000원. ③ 탭 '기존 계량기'에 기존 구경과 수량을 넣으세요."}}, {"@type": "Question", "name": "구경별 금액은 지자체마다 얼마나 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "양산시는 15·20·25·32·40·50·75·100·150·200·250㎜ 11구경, 인천광역시는 15·20·25·32·40·50·80·100·150·200·250·300㎜ 이상 12구경이며 주택·비주택 금액이 다릅니다. 인천은 일최대급수량(구경 전당 일평균사용량 × 첨두계수 1.2) × 시설분담금 단위사업비(450,000원/㎥, 2027. 1. 1. 시행)로 금액을 정했습니다. 서울시는 구경별 정액 대신 구경별 평균 사용량 × 첨두부하율 1.17 × 517,000원/㎥으로 계산합니다(② 탭)."}}, {"@type": "Question", "name": "추가사업비(관로 실비)와 급수공사비는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "추가사업비는 급수구역 밖 건축물 등에 수돗물을 공급하기 위해 관거 등 송·배수시설을 새로 설치·증설하는 실소요공사비입니다(제2호에만 합산). 급수공사비는 원인자부담금과 별도로 부과되는 공사비로, 양산시는 실액제(설계에 의하여 산정), 서울시는 구경별 정액공사비(서울특별시고시 제2021-150호, 15㎜ 기본 2,800,000원·맨홀식 계량기 추가 738,000원)입니다. 서울시는 급수공사비 = 정액공사비 + 원인자부담금입니다."}}, {"@type": "Question", "name": "분할납부와 납부기한은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령은 납부기한·분할납부를 정하지 않고 조례에 맡깁니다(제65조⑥). 예: 양산시 조례 제6조④는 납부기한을 고지일부터 30일 이내로 하고, 시장의 승인을 받은 경우 최대 24개월까지 4회 이내 분할납부할 수 있습니다(2014. 10. 29. 개정). 국민권익위원회는 2021. 11. 4. 상수도·하수도 원인자부담금의 분할납부를 허용하도록 지자체에 제도개선을 권고했습니다. 관할 조례를 확인하세요."}}, {"@type": "Question", "name": "손괴자부담금은 어떻게 구성되나요?", "acceptedAnswer": {"@type": "Answer", "text": "수도시설을 손괴한 사업·행위를 한 자에게는 수선·유지 비용 또는 손괴 예방 시설 설치비용을 부과합니다(시행령 제65조④). 금액은 ① 손괴 등으로 새거나 사용할 수 없게 된 수돗물의 요금에 상당하는 금액 + ② 원상복구 공사비, 단수로 인한 급수차 사용경비, 도로복구비·도로결빙 방지비용, 복구작업에 동원된 차량·직원 경비, 홍보 경비 등을 합산합니다(⑤). 누수량·도로복구 단가 산정은 조례를 따릅니다."}}, {"@type": "Question", "name": "부과 시점과 이의신청은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "양산시 조례 제6조②·서울시 조례 제7조②는 원인자에게 총금액을 우선 부과·징수한 후 시공함을 원칙으로 하고(긴급한 공사는 우선 복구 후 부과·징수 가능), 비용을 산출해 금액·납부기한·납부장소를 납입고지서에 적어 알립니다(시행령 제65조②). 「수도법」에 별도의 이의신청 특례는 없어, 「행정기본법」 제36조의 이의신청이나 「행정심판법」·「행정소송법」에 따른 불복으로 다툴 수 있고 조례에 별도 절차를 둔 지자체도 있습니다. 납부기한까지 내지 않으면 지방세 체납처분의 예에 따라 징수할 수 있습니다."}}, {"@type": "Question", "name": "협의로 수도시설을 직접 설치하면 부담금이 달라지나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 수도사업자와 협의해 원인자가 수도시설 신·증설 공사를 직접 시행한 경우에는, 실제 수돗물 사용량이 협의의 전제가 된 추정 사용량을 현저하게 초과하는 등 특별한 사정이 없으면 원인자부담금 부과사유가 소멸합니다(대법원 2021. 4. 8. 선고 2015두38788). 이미 협의로 비용을 부담한 뒤 개별 건축행위 때 다시 부담금을 물리면 부담금관리 기본법 제5조①의 이중부과 금지에 위배됩니다."}}, {"@type": "Question", "name": "급수구역 안이어도 대규모 사업이면 제1호로 부과되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 즉시 수도시설을 신·증설하지 않더라도 주택단지·산업시설 등 수돗물을 많이 쓰는 시설을 설치해 수도시설의 신·증설 원인을 제공했으면 제1호에 따라 원인자부담금을 부과할 수 있습니다(대법원 2024. 7. 25. 선고 2022두48837). 강릉시 사례에서는 국민임대주택(연면적 40,206.26㎡)에 대해 조례 제4조①1호로 부과한 처분이 적법하다고 봤습니다."}}, {"@type": "Question", "name": "계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 부담금은 관할 수도사업자의 납입고지서와 조례·협의 내용이 우선합니다. 단위사업비의 적용 시점(연도별 고시·부칙), LPCD·업종별 사용량 원단위, 기존 인정 수량, 추가사업비 증빙, 감면, 구경별 금액의 2026·2027년 구분을 다시 확인해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "상수도 원인자부담금 계산기", "url": "https://shydm43-cloud.github.io/barocalc/water-causer-charge.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-26", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "상수도 원인자부담금 계산기", "item": "https://shydm43-cloud.github.io/barocalc/water-causer-charge.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html">하천점용료</a><a href="public-waters-fee.html">공유수면료</a><a href="ecosystem-conservation-fee.html">생태보전부담금</a><a href="grassland-replacement-fee.html">대체초지조성비</a><a href="replot-settlement.html">환지청산금</a><a href="water-emission-charge.html">수질부과금</a><a href="air-emission-charge.html">대기부과금</a><a href="waste-disposal-charge.html">폐기물부담금</a><a href="groundwater-charge.html">지하수부담금</a><a href="metro-transit-charge.html">광역교통부담금</a><a href="water-causer-charge.html" aria-current="page">상수도부담금</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">상수도 원인자부담금 계산기</span></div>
+    <span class="kicker">수도법 제71조 · 수도법 시행령 제65조 (시행 2026. 11. 10., 대통령령 제36804호) · 표준조례(안) 3유형 · 양산시·서울시·인천광역시·남양주시 고시</span>
+    <h1>상수도 원인자부담금 계산기</h1>
+    <p class="lead">수도공사·수도시설의 신설·증설 원인을 제공한 건축주·사업시행자가 내는 상수도 원인자부담금을 「수도법」 제71조·시행령 제65조와 환경부 표준조례(안)의 세 유형으로 계산합니다. 대규모 시설·주택단지(제1호)는 단위사업비 × 수돗물 사용량 + 추가사업비, 급수구역 밖·중소규모(제2·3호)는 순자산/시설용량 × 사용량, 계량기 구경별(제3호)은 양산시·인천광역시 구경별 시설분담금 정액으로 계산하고, 생산자물가상승률 반영·기존 수량 공제·손괴자부담금까지 한 화면에서 보여 줍니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">① 대규모 시설·주택단지(제1호), ② 급수구역 밖·중소규모 건축물(제2·3호, 사용량 비례), ③ 계량기 구경별(제3호, 시설분담금) 중 하나를 고르면 아래 입력칸과 결과가 바뀝니다.
+  입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-wcause" autocomplete="off">
+    <div class="field full">
+      <label>계산 방식</label>
+      <div class="seg">
+        <input type="radio" id="w-mode-site" name="mode" value="site" checked><label for="w-mode-site">① 대규모 시설·주택단지 (제1호 — 단위사업비형)</label>
+        <input type="radio" id="w-mode-out" name="mode" value="out"><label for="w-mode-out">② 급수구역 밖·중소규모 (제2·3호 — 사용량 비례형)</label>
+        <input type="radio" id="w-mode-dia" name="mode" value="dia"><label for="w-mode-dia">③ 계량기 구경별 (제3호 — 시설분담금형)</label>
+      </div>
+    </div>
+
+    <div id="grp-site">
+      <h3>1. 단위사업비 — 공식 고시 프리셋 또는 직접 입력</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="sUnitSel">단위사업비 <span class="sub">원/㎥(톤) · 지자체 고시 시점 확인</span></label>
+          <select id="sUnitSel" name="sUnitSel"><option value="yangsan" selected>양산시 — 1,623,000원/톤 (시행 2025. 1. 1.)</option><option value="seoul_all">서울시 — 959,000원/㎥ (대규모 · 사업지구 내 배수시설 미설치)</option><option value="seoul_own">서울시 — 399,000원/㎥ (대규모 · 사업지구 내 배수시설 설치)</option><option value="incheon27">인천광역시 — 753,000원/㎥ (원인자부담금 · 시행 2027. 1. 1.)</option><option value="incheon26">인천광역시 — 750,000원/㎥ (원인자부담금 · 2025. 12. 31.부터)</option><option value="namyangju">남양주시 — 1,094,540원/㎥ (2026년도)</option><option value="custom">직접 입력 (원/㎥)</option></select>
+        </div>
+        <div class="field" id="grp-sUnitCustom" style="display:none">
+          <label for="sUnitCustom">직접 입력 단위사업비</label>
+          <div class="input-wrap"><input id="sUnitCustom" name="sUnitCustom" type="number" inputmode="numeric" min="0" step="1000" value="1623000"><span class="unit">원/㎥</span></div>
+        </div>
+      </div>
+
+      <h3>2. 생산자물가상승률 반영 (선택)</h3>
+      <div class="fields">
+        <div class="field full">
+          <label class="check" for="sPpiOn"><input type="checkbox" id="sPpiOn" name="sPpiOn"><span>전년도 연간생산자물가상승률을 곱해 당해 연도 단위사업비로 조정 — 기준 단위사업비 × (1 + 상승률)^연수</span></label>
+        </div>
+        <div class="field">
+          <label for="sPpiRate">생산자물가상승률 <span class="sub">2025년 연간 +1.9% (남양주시 공고)</span></label>
+          <div class="input-wrap"><input id="sPpiRate" name="sPpiRate" type="number" inputmode="decimal" min="-99" step="0.1" value="1.9"><span class="unit">%</span></div>
+        </div>
+        <div class="field">
+          <label for="sPpiYears">반영 연수</label>
+          <div class="input-wrap"><input id="sPpiYears" name="sPpiYears" type="number" inputmode="numeric" min="0" step="1" value="1"><span class="unit">년</span></div>
+        </div>
+      </div>
+
+      <h3>3. 수돗물 사용량 — 직접 입력 또는 세대수 × 세대당 인구 × LPCD</h3>
+      <div class="field full">
+        <label>사용량 산정 방식</label>
+        <div class="seg">
+          <input type="radio" id="w-sUse-direct" name="sUseMode" value="direct" checked><label for="w-sUse-direct">직접 입력 (㎥/일)</label>
+          <input type="radio" id="w-sUse-house" name="sUseMode" value="house"><label for="w-sUse-house">세대수 × 세대당 인구 × 1인 1일 최대급수량(LPCD)</label>
+        </div>
+      </div>
+      <div class="fields" id="grp-sDirect">
+        <div class="field">
+          <label for="sDaily">수돗물 사용량 <span class="sub">1㎥/일 = 1톤/일</span></label>
+          <div class="input-wrap"><input id="sDaily" name="sDaily" type="number" inputmode="decimal" min="0" step="any" value="500"><span class="unit">㎥/일</span></div>
+        </div>
+      </div>
+      <div class="fields" id="grp-sHouse" style="display:none">
+        <div class="field">
+          <label for="sHh">세대수</label>
+          <div class="input-wrap"><input id="sHh" name="sHh" type="number" inputmode="numeric" min="0" step="1" value="1000"><span class="unit">세대</span></div>
+        </div>
+        <div class="field">
+          <label for="sPph">세대당 인구</label>
+          <div class="input-wrap"><input id="sPph" name="sPph" type="number" inputmode="decimal" min="0" step="0.1" value="2.4"><span class="unit">명/세대</span></div>
+        </div>
+        <div class="field">
+          <label for="sLpcd">1인 1일 급수량 <span class="sub">관할 수도정비기본계획 값</span></label>
+          <div class="input-wrap"><input id="sLpcd" name="sLpcd" type="number" inputmode="numeric" min="0" step="1" value="300"><span class="unit">L/인·일</span></div>
+        </div>
+        <div class="field">
+          <label for="sPeak">첨두계수</label>
+          <div class="input-wrap"><input id="sPeak" name="sPeak" type="number" inputmode="decimal" min="0" step="0.01" value="1.2"><span class="unit">배</span></div>
+        </div>
+      </div>
+      <p class="hint">LPCD(1인 1일 최대급수량) = 1인 1일 급수량 × 첨두계수. 사용량(㎥/일) = 인원 × LPCD ÷ 1,000. 세대수 방식 기본값은 계산 예시용입니다 — 해당 지자체 수도정비기본계획의 준공예정연도 값을 넣으세요.</p>
+
+      <h3>4. 기존 인정 수량 공제 · 추가사업비</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="sOld">기존 인정 수량 <span class="sub">재개발 등 기존 시설 철거 시 공제</span></label>
+          <div class="input-wrap"><input id="sOld" name="sOld" type="number" inputmode="decimal" min="0" step="any" value="0"><span class="unit">㎥/일</span></div>
+        </div>
+        <div class="field">
+          <label for="sExtra">추가사업비 <span class="sub">관거 등 송·배수시설 실소요공사비</span></label>
+          <div class="input-wrap"><input id="sExtra" name="sExtra" type="number" inputmode="numeric" min="0" step="any" value="0"><span class="unit">원</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="grp-out" style="display:none">
+      <h3>1. 단위사업비 — 지자체 프리셋 또는 순자산 ÷ 시설용량</h3>
+      <div class="field full">
+        <label>단위사업비 산정</label>
+        <div class="seg">
+          <input type="radio" id="w-oUnit-preset" name="oUnitSource" value="preset" checked><label for="w-oUnit-preset">지자체 고시 · 프리셋</label>
+          <input type="radio" id="w-oUnit-calc" name="oUnitSource" value="calc"><label for="w-oUnit-calc">순자산 ÷ 시설용량으로 계산</label>
+        </div>
+      </div>
+      <div class="fields" id="grp-oPreset">
+        <div class="field full">
+          <label for="oUnitSel">단위사업비 <span class="sub">대규모 이외(순자산/시설용량) 기준</span></label>
+          <select id="oUnitSel" name="oUnitSel"><option value="seoul_other" selected>서울시 — 517,000원/㎥ (대규모 이외 · 순자산/시설용량)</option><option value="incheon_facil27">인천광역시 — 450,000원/㎥ (시설분담금 · 시행 2027. 1. 1.)</option><option value="incheon_facil26">인천광역시 — 447,000원/㎥ (시설분담금 · 2025. 12. 31.부터)</option><option value="custom">직접 입력 (원/㎥)</option></select>
+        </div>
+        <div class="field" id="grp-oUnitCustom" style="display:none">
+          <label for="oUnitCustom">직접 입력 단위사업비</label>
+          <div class="input-wrap"><input id="oUnitCustom" name="oUnitCustom" type="number" inputmode="numeric" min="0" step="1000" value="517000"><span class="unit">원/㎥</span></div>
+        </div>
+      </div>
+      <div class="fields" id="grp-oNet" style="display:none">
+        <div class="field">
+          <label for="oNetAsset">순자산 <span class="sub">(가동설비자산 + 건설중인자산 − 기부금 누계액) − 시설분담금·공사부담금 누계액 × (1 − 감가상각누계액 ÷ 취득가액)</span></label>
+          <div class="input-wrap"><input id="oNetAsset" name="oNetAsset" type="number" inputmode="numeric" min="0" step="any" value="884921047658"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="oCapacity">시설용량</label>
+          <div class="input-wrap"><input id="oCapacity" name="oCapacity" type="number" inputmode="numeric" min="0" step="any" value="1965580"><span class="unit">㎥/일</span></div>
+        </div>
+        <div class="field full">
+          <label class="check" for="oFloor"><input type="checkbox" id="oFloor" name="oFloor" checked><span>천원 미만 절사 (인천광역시 고시 방식) — 순자산 884,921,047,658원 ÷ 1,965,580㎥/일 = 450,208.61 → 450,000원/㎥</span></label>
+        </div>
+      </div>
+
+      <h3>2. 수돗물 사용량 — 직접 입력 또는 서울시 구경별 평균 사용량</h3>
+      <div class="field full">
+        <label>사용량 산정</label>
+        <div class="seg">
+          <input type="radio" id="w-oUse-direct" name="oUseSource" value="direct" checked><label for="w-oUse-direct">직접 입력 (㎥/일)</label>
+          <input type="radio" id="w-oUse-seoul" name="oUseSource" value="seoul"><label for="w-oUse-seoul">서울시 구경별 평균 사용량 × 첨두부하율 1.17</label>
+        </div>
+      </div>
+      <div class="fields" id="grp-oDirect">
+        <div class="field">
+          <label for="oDaily">수돗물 사용량 (일 최대)</label>
+          <div class="input-wrap"><input id="oDaily" name="oDaily" type="number" inputmode="decimal" min="0" step="any" value="50"><span class="unit">㎥/일</span></div>
+        </div>
+      </div>
+      <div class="fields" id="grp-oSeoul" style="display:none">
+        <div class="field">
+          <label for="oSeoulKind">업종</label>
+          <select id="oSeoulKind" name="oSeoulKind">
+            <option value="house" selected>가정용</option>
+            <option value="nhouse">비가정용</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="oSeoulDia">계량기 구경</label>
+          <select id="oSeoulDia" name="oSeoulDia"><option value="15" selected>15㎜ — 평균 0.96㎥/일 (가정용)</option><option value="20">20㎜ — 평균 2.9㎥/일 (가정용)</option><option value="25">25㎜ — 평균 4.66㎥/일 (가정용)</option><option value="32">32㎜ — 평균 7.41㎥/일 (가정용)</option><option value="40">40㎜ — 평균 10.43㎥/일 (가정용)</option><option value="50">50㎜ — 평균 23.9㎥/일 (가정용)</option><option value="80">80㎜ — 평균 82.27㎥/일 (가정용)</option><option value="100">100㎜ — 평균 154.79㎥/일 (가정용)</option><option value="150">150㎜ — 평균 273.75㎥/일 (가정용)</option><option value="200">200㎜ — 평균 563.81㎥/일 (가정용)</option><option value="250">250㎜ — 평균 1025.99㎥/일 (가정용)</option><option value="300">300㎜ — 평균 1655.53㎥/일 (가정용)</option></select>
+        </div>
+      </div>
+
+      <h3>3. 급수구역 구분 · 기존 인정 수량 · 추가사업비</h3>
+      <div class="field full">
+        <label class="check" for="oOut"><input type="checkbox" id="oOut" name="oOut" checked><span>급수구역 밖 신규 공급 (제2호) — 끄면 급수구역 안(제3호, 추가사업비 없음)</span></label>
+      </div>
+      <div class="fields">
+        <div class="field">
+          <label for="oOld">기존 인정 수량</label>
+          <div class="input-wrap"><input id="oOld" name="oOld" type="number" inputmode="decimal" min="0" step="any" value="0"><span class="unit">㎥/일</span></div>
+        </div>
+        <div class="field">
+          <label for="oExtra">추가사업비 <span class="sub">급수구역 밖 관로 실소요공사비</span></label>
+          <div class="input-wrap"><input id="oExtra" name="oExtra" type="number" inputmode="numeric" min="0" step="any" value="0"><span class="unit">원</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="grp-dia" style="display:none">
+      <h3>1. 지자체 구경별 금액 프리셋</h3>
+      <div class="fields">
+        <div class="field full">
+          <label for="dRegion">지역 · 구경별 시설분담금</label>
+          <select id="dRegion" name="dRegion"><option value="yangsan" selected>양산시 (시행 2025. 1. 1.)</option><option value="incheon_house">인천광역시 — 주택 (시행 2027. 1. 1.)</option><option value="incheon_nhouse">인천광역시 — 비주택 (시행 2027. 1. 1.)</option><option value="custom">직접 입력 (조례 별표 금액)</option></select>
+        </div>
+      </div>
+
+      <h3>2. 신설 계량기 (최대 3건) · 기존 계량기 공제</h3>
+      <div class="fields">
+        <div class="field" id="grp-dNew1">
+          <label for="dNew1">신설 계량기 1 — 구경</label>
+          <select id="dNew1" name="dNew1"><option value="none">선택 안 함</option><option value="15" selected>15㎜</option><option value="20">20㎜</option><option value="25">25㎜</option><option value="32">32㎜</option><option value="40">40㎜</option><option value="50">50㎜</option><option value="75">75㎜</option><option value="80">80㎜</option><option value="100">100㎜</option><option value="150">150㎜</option><option value="200">200㎜</option><option value="250">250㎜</option><option value="300">300㎜</option></select>
+        </div>
+        <div class="field">
+          <label for="dQty1">신설 수량 1 <span class="sub">직접 입력 모드에서는 이 수량을 씁니다</span></label>
+          <div class="input-wrap"><input id="dQty1" name="dQty1" type="number" inputmode="numeric" min="0" step="1" value="1"><span class="unit">개소</span></div>
+        </div>
+        <div class="field" id="grp-dNew2">
+          <label for="dNew2">신설 계량기 2 — 구경</label>
+          <select id="dNew2" name="dNew2"><option value="none" selected>선택 안 함</option><option value="15">15㎜</option><option value="20">20㎜</option><option value="25">25㎜</option><option value="32">32㎜</option><option value="40">40㎜</option><option value="50">50㎜</option><option value="75">75㎜</option><option value="80">80㎜</option><option value="100">100㎜</option><option value="150">150㎜</option><option value="200">200㎜</option><option value="250">250㎜</option><option value="300">300㎜</option></select>
+        </div>
+        <div class="field">
+          <label for="dQty2">신설 수량 2</label>
+          <div class="input-wrap"><input id="dQty2" name="dQty2" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">개소</span></div>
+        </div>
+        <div class="field" id="grp-dNew3">
+          <label for="dNew3">신설 계량기 3 — 구경</label>
+          <select id="dNew3" name="dNew3"><option value="none" selected>선택 안 함</option><option value="15">15㎜</option><option value="20">20㎜</option><option value="25">25㎜</option><option value="32">32㎜</option><option value="40">40㎜</option><option value="50">50㎜</option><option value="75">75㎜</option><option value="80">80㎜</option><option value="100">100㎜</option><option value="150">150㎜</option><option value="200">200㎜</option><option value="250">250㎜</option><option value="300">300㎜</option></select>
+        </div>
+        <div class="field">
+          <label for="dQty3">신설 수량 3</label>
+          <div class="input-wrap"><input id="dQty3" name="dQty3" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">개소</span></div>
+        </div>
+      </div>
+      <div class="fields" id="grp-dCustomAmt" style="display:none">
+        <div class="field">
+          <label for="dCustomNew">신설 구경별 금액 (1개소당)</label>
+          <div class="input-wrap"><input id="dCustomNew" name="dCustomNew" type="number" inputmode="numeric" min="0" step="any" value="286000"><span class="unit">원</span></div>
+        </div>
+        <div class="field">
+          <label for="dCustomOld">기존 구경별 금액 (1개소당)</label>
+          <div class="input-wrap"><input id="dCustomOld" name="dCustomOld" type="number" inputmode="numeric" min="0" step="any" value="0"><span class="unit">원</span></div>
+        </div>
+      </div>
+      <div class="fields">
+        <div class="field" id="grp-dOld">
+          <label for="dOld">기존 계량기 구경 <span class="sub">구경 증가 시 신설 − 기존 차액</span></label>
+          <select id="dOld" name="dOld"><option value="none" selected>기존 없음</option><option value="15">15㎜</option><option value="20">20㎜</option><option value="25">25㎜</option><option value="32">32㎜</option><option value="40">40㎜</option><option value="50">50㎜</option><option value="75">75㎜</option><option value="80">80㎜</option><option value="100">100㎜</option><option value="150">150㎜</option><option value="200">200㎜</option><option value="250">250㎜</option><option value="300">300㎜</option></select>
+        </div>
+        <div class="field">
+          <label for="dOldQty">기존 계량기 수량</label>
+          <div class="input-wrap"><input id="dOldQty" name="dOldQty" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">개소</span></div>
+        </div>
+        <div class="field">
+          <label for="dExtra">추가 급수공사비 <span class="sub">실액제 — 설계로 산정</span></label>
+          <div class="input-wrap"><input id="dExtra" name="dExtra" type="number" inputmode="numeric" min="0" step="any" value="0"><span class="unit">원</span></div>
+        </div>
+      </div>
+      <p class="hint">신설 구경 금액에서 기존 구경 금액을 뺀 차액을 계산합니다. 인천광역시 금액은 2027. 1. 1. 시행 고시 제2026-4호 기준입니다(2026년 현재는 2026년 단위사업비 기준).</p>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">상수도 원인자부담금</span>
+      <span class="value" id="res-main">0</span><small id="res-unit">원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <div id="grp-tbl-unit">
+      <h3 style="margin:18px 0 6px" id="h-unit">단위사업비 비교</h3>
+      <div class="table-scroll" id="tbl-unit"></div>
+    </div>
+    <div id="grp-tbl-sens">
+      <h3 style="margin:18px 0 6px">수돗물 사용량별 민감도</h3>
+      <div class="table-scroll" id="tbl-sens"></div>
+    </div>
+    <div id="grp-tbl-dia">
+      <h3 style="margin:18px 0 6px">구경별 시설분담금 금액표</h3>
+      <div class="table-scroll" id="tbl-dia"></div>
+    </div>
+    <div id="grp-tbl-diacmp">
+      <h3 style="margin:18px 0 6px">구경별 시설분담금 비교 — 양산시 · 인천 주택 · 인천 비주택</h3>
+      <div class="table-scroll" id="tbl-diacmp"></div>
+    </div>
+    <h3 style="margin:18px 0 6px">부과·납부·분할납부·손괴자부담금·이의신청</h3>
+    <div class="table-scroll" id="tbl-notice"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>상수도 원인자부담금이란 — 세 가지 유형과 공식</h2>
+  <p><strong>「수도법」 제71조</strong>는 수도사업자가 수도공사를 하는 데에 비용 발생의 원인을 제공한 자
+  (주택단지·산업시설 등 수돗물을 많이 쓰는 시설을 설치해 수도시설의 신설·증설 원인을 제공한 자를 포함) 또는
+  수도시설을 손괴한 자에게 그 비용의 전부 또는 일부를 부담하게 할 수 있다고 정합니다.
+  세부 산식은 해당 지방자치단체의 조례로 정하며(시행령 제65조⑥), 환경부 표준조례(안)
+  「상수도 원인자부담금 산정·징수 등에 관한 조례」는 부과대상을 <strong>세 유형</strong>으로 나눕니다.
+  대규모 개발의 <strong>제1호</strong>는 취·정수장·배수지 등 수도시설을 새로 짓거나 늘리는 비용을,
+  급수구역 안 소규모 사용자의 <strong>제2·3호</strong>는 이미 지은 수도시설의 건설비(시설분담금)를 원인자에게 나누어 부담시키는 것입니다.</p>
+  <div class="table-scroll"><table><caption>상수도 원인자부담금 3유형 — 환경부 표준조례(안) 제4조① · 제5조 별표 1 (2026-12-26 원문 대조)</caption><thead><tr><th>유형</th><th>부과대상</th><th>산식</th><th>이 계산기</th></tr></thead><tbody><tr><td>제1호</td><td>주택단지·산업시설 등 수돗물을 많이 쓰는 시설을 설치하여 수도시설의 신설·증설 원인을 제공한 경우 (대규모 개발·다량 사용)</td><td>[단위사업비(총사업비/시설용량) × 수돗물 사용량] + 추가사업비</td><td>이 계산기 ① 탭</td></tr><tr><td>제2호</td><td>급수구역 밖에 위치하는 건축물 등에 신규로 수돗물을 공급하기 위하여 관로 등 송·배수시설의 신·증설공사가 필요한 경우</td><td>(순자산/시설용량 × 수돗물 사용량) + 추가사업비 — 지자체에 따라 구경별 정액 + 추가사업비</td><td>이 계산기 ② 탭(사용량 비례) · ③ 탭(구경별 정액)</td></tr><tr><td>제3호</td><td>급수구역 내에 위치하는 건축물 등에 수돗물을 공급하는 경우 (증·개축 등으로 계량기 구경·시설용량이 늘면 증가분만)</td><td>순자산/시설용량 × 수돗물 사용량 — 또는 구경별 시설분담금 정액 (구경 증가 시 신설 − 기존)</td><td>이 계산기 ② 탭(사용량 비례) · ③ 탭(구경별 정액)</td></tr></tbody></table></div>
+  <div class="note">
+    <strong>수돗물 사용량 = 인원 × 1인 1일 최대급수량(LPCD)</strong><br>
+    · LPCD = 1인 1일 급수량 × 첨두계수, 1인 1일 급수량 = (사용량 ÷ 사용인구) ÷ 365<br>
+    · 사용 인구는 준공 예정 시점 기준, 사용량은 주거시설은 가정용, 비주거시설은 그 시설의 업종별 사용량 기준<br>
+    · ① 탭 세대수 방식 예: 1,000세대 × 2.4명 = 2,400명 · 300 L/인·일 × 첨두계수 1.2 = 360 L → 2,400 × 360 ÷ 1,000 = <strong>864㎥/일</strong><br>
+    · ① 탭 기본 예: 양산시 1,623,000원/톤 × 500㎥/일 = <strong>811,500,000원</strong>
+  </div>
+  <ul>
+    <li><strong>부담금은 어떻게 쓰이나</strong> — 수도의 신설, 증설, 이설, 개축 및 개수 등 공사에 드는 비용으로만 쓸 수 있습니다(수도법 제71조③).</li>
+    <li><strong>부과 시점은 협의가 먼저</strong> — 수도사업자는 산정기준과 납부방법을 부담할 자와 미리 협의하여야 하고, 협의가 안 되면 수돗물 사용량에 따라 비용 등을 고려해 정합니다(시행령 제65조①).</li>
+    <li><strong>단위사업비(총사업비/시설용량)</strong> — 취·정수장·배수지 등 수도시설 총사업비를 시설용량으로 나눈 1㎥당 사업비입니다. 신·증설되는 배수시설은 실소요공사비를 쓰는 경우가 있습니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>수도법 제71조 · 시행령 제65조 — 원문 요약</h2>
+  <p>「수도법」 [시행 2026. 9. 18.] [법률 제21462호, 2026. 3. 17., 타법개정] 제71조와
+  「수도법 시행령」 [시행 2026. 11. 10.] [대통령령 제36804호, 2026. 11. 10., 타법개정] 제65조의 현행 원문입니다.
+  시행령 제65조는 원인자부담금(①~③)과 손괴자부담금(④⑤)을 같은 조에 규정하고, 세부기준은 조례로 넘깁니다(⑥).</p>
+  <div class="table-scroll"><table><caption>수도법 제71조 · 수도법 시행령 제65조 — 국가법령정보센터 원문 (2026-12-26 대조)</caption><thead><tr><th>조문</th><th>내용</th></tr></thead><tbody><tr><td>수도법 제71조①</td><td>수도사업자는 수도공사를 하는 데에 비용 발생의 원인을 제공한 자(주택단지·산업시설 등 수돗물을 많이 쓰는 시설을 설치하여 수도시설의 신설이나 증설 등의 원인을 제공한 자를 포함한다) 또는 수도시설을 손괴하는 사업이나 행위를 한 자에게 그 수도공사·수도시설의 유지나 손괴 예방을 위하여 필요한 비용의 전부 또는 일부를 부담하게 할 수 있다.</td></tr><tr><td>수도법 제71조②</td><td>제1항에 따른 부담금의 산정 기준과 징수방법, 그 밖에 필요한 사항은 대통령령으로 정한다.</td></tr><tr><td>수도법 제71조③</td><td>제1항에 따른 부담금은 수도의 신설, 증설, 이설, 개축 및 개수 등 공사에 드는 비용으로만 사용할 수 있다. (2011. 7. 28. 신설)</td></tr><tr><td>시행령 제65조①</td><td>수도사업자는 원인자부담금을 부담하게 하려면 산정기준과 납부방법 등에 대하여 이를 부담할 자와 미리 협의하여야 한다. 협의가 이루어지지 아니하면 수도사업자는 수돗물 사용량에 따라 수도공사에 드는 비용 등을 고려하여 그 부담금액을 정할 수 있다.</td></tr><tr><td>시행령 제65조②</td><td>수도공사 등에 드는 비용을 산출하여 그 금액·납부기한 및 납부장소를 납입고지서에 적어 부담금을 낼 자에게 알려야 한다.</td></tr><tr><td>시행령 제65조③</td><td>원인자부담금은 다음 각 호의 비용을 합산한 금액으로 한다 — 1. 수도시설의 신설·증설 비용 2. 시설물의 원상복구에 드는 공사비 3. 수도시설의 세척 등으로 인하여 사용할 수 없게 된 수돗물의 요금에 상당하는 금액 4. 단수(斷水)로 인한 급수차 사용경비 5. 도로복구비와 도로결빙 방지비용 6. 복구작업에 동원된 차량 및 직원의 경비 7. 그 밖에 홍보에 든 경비 등</td></tr><tr><td>시행령 제65조④⑤</td><td>수도시설을 손괴하는 사업이나 행위를 한 자에게 부담하게 하려면 수선·유지 비용 또는 손괴 예방 시설 설치비용을 산출해 고지하고, 그 부담금은 ① 손괴 등으로 인하여 새거나 사용할 수 없게 된 수돗물의 요금에 상당하는 금액 + ② 제3항 제2호 및 제4호부터 제7호까지의 비용을 합산한 금액으로 한다. (2008. 1. 3. 신설)</td></tr><tr><td>시행령 제65조⑥</td><td>제3항 및 제5항에 따른 비용의 산출에 필요한 세부기준은 해당 지방자치단체의 조례로 정한다.</td></tr></tbody></table></div>
+  <h3>원인자부담금과 손괴자부담금은 무엇을 합산하나</h3>
+  <div class="table-scroll"><table><caption>시행령 제65조③(원인자부담금 7호) · 제65조⑤(손괴자부담금 2호) — 합산 금액</caption><thead><tr><th>구분</th><th>호</th><th>비용 항목</th></tr></thead><tbody><tr><td>원인자부담금</td><td>③1호</td><td>수도시설의 신설·증설 비용</td></tr><tr><td>원인자부담금</td><td>③2호</td><td>시설물의 원상복구에 드는 공사비</td></tr><tr><td>원인자부담금</td><td>③3호</td><td>수도시설의 세척 등으로 인하여 사용할 수 없게 된 수돗물의 요금에 상당하는 금액</td></tr><tr><td>원인자부담금</td><td>③4호</td><td>단수(斷水)로 인한 급수차 사용경비</td></tr><tr><td>원인자부담금</td><td>③5호</td><td>도로복구비와 도로결빙 방지비용</td></tr><tr><td>원인자부담금</td><td>③6호</td><td>복구작업에 동원된 차량 및 직원의 경비</td></tr><tr><td>원인자부담금</td><td>③7호</td><td>그 밖에 홍보에 든 경비 등</td></tr><tr><td>손괴자부담금</td><td>⑤1호</td><td>수도시설의 손괴 등으로 인하여 새거나 사용할 수 없게 된 수돗물의 요금에 상당하는 금액</td></tr><tr><td>손괴자부담금</td><td>⑤2호</td><td>제3항 제2호 및 제4호부터 제7호까지의 규정에 따른 비용 — 원상복구 공사비, 급수차 사용경비, 도로복구비·도로결빙 방지비용, 차량·직원 경비, 홍보 경비 등</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>손괴자부담금</strong> — 수도관을 파손해 누수·단수가 생기면 새어 나간 수돗물 요금 상당액과 원상복구 공사비, 급수차 사용경비, 도로복구비·도로결빙 방지비용, 차량·직원 경비, 홍보 경비 등을 합산해 부과합니다(시행령 제65조⑤).</li>
+    <li><strong>협의로 직접 시공하면 부과사유가 소멸</strong> — 수도사업자와 협의해 원인자가 수도시설 신·증설 공사를 직접 시행한 경우에는, 실제 사용량이 협의의 전제인 추정 사용량을 현저하게 초과하는 등 특별한 사정이 없으면 원인자부담금을 다시 부과할 수 없습니다(대법원 2021. 4. 8. 선고 2015두38788 · 부담금관리 기본법 제5조① 이중부과 금지).</li>
+    <li><strong>급수구역 안이어도 제1호를 부과할 수 있습니다</strong> — 즉시 수도시설을 신·증설하지 않더라도 수돗물을 많이 쓰는 시설을 설치해 신·증설 원인을 제공했으면 제1호 부과가 가능합니다(대법원 2024. 7. 25. 선고 2022두48837).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>확인된 지자체 단위사업비 — 공식 안내·고시 원문만</h2>
+  <p>단위사업비는 지자체마다 조례와 매년 고시로 정합니다. 아래 표는 2026-12-26 현재 공식 홈페이지·고시에서 직접 확인한
+  <strong>양산시·서울특별시·인천광역시·남양주시</strong>의 금액만 수록했습니다. 확인되지 않은 지자체 수치는 넣지 않았습니다.</p>
+  <div class="table-scroll"><table><caption>지자체 단위사업비 — 공식 고시·안내 (2026-12-26 확인) · 단위사업비 × 수돗물 사용량(㎥/일) = 원인자부담금</caption><thead><tr><th>지자체</th><th>단위사업비</th><th>적용 시점</th><th>근거</th></tr></thead><tbody><tr><td>양산시</td><td>1,623,000원/톤</td><td>시행 2025. 1. 1.</td><td>제1호 단위사업비 — 양산시 상수도원인자부담금 안내 · 조례 제4조①1호</td></tr><tr><td>서울특별시</td><td>959,000원/㎥ (대규모 · 사업지구 내 배수시설 미설치)</td><td>적용 2025. 1. 3.~다음 고시일까지</td><td>서울시 아리수본부 급수공사비 안내</td></tr><tr><td>서울특별시</td><td>399,000원/㎥ (대규모 · 사업지구 내 배수시설 설치)</td><td>적용 2025. 1. 3.~다음 고시일까지</td><td>서울시 아리수본부 급수공사비 안내</td></tr><tr><td>서울특별시</td><td>517,000원/㎥ (대규모 이외 · 순자산/시설용량)</td><td>적용 2025. 1. 3.~다음 고시일까지</td><td>서울시 아리수본부 급수공사비 안내</td></tr><tr><td>인천광역시</td><td>753,000원/㎥ (원인자부담금 · 총자산 기준)</td><td>시행 2027. 1. 1.</td><td>인천광역시상수도사업본부고시 제2026-4호 (2026. 12. 14.)</td></tr><tr><td>인천광역시</td><td>750,000원/㎥ (원인자부담금 · 총자산 기준)</td><td>2025. 12. 31.부터</td><td>인천광역시 상수도 원인자부담금 등 단위사업비 변경 안내 (2025. 11. 15.)</td></tr><tr><td>인천광역시</td><td>450,000원/㎥ (시설분담금 · 순자산 기준)</td><td>시행 2027. 1. 1.</td><td>인천광역시상수도사업본부고시 제2026-4호 (2026. 12. 14.)</td></tr><tr><td>인천광역시</td><td>447,000원/㎥ (시설분담금 · 순자산 기준)</td><td>2025. 12. 31.부터</td><td>인천광역시 상수도 원인자부담금 등 단위사업비 변경 안내 (2025. 11. 15.)</td></tr><tr><td>남양주시</td><td>1,094,540원/㎥</td><td>2026. 1. 26.~2027년 공고일까지</td><td>남양주시 상하수도관리센터 공고 제2026-5호 — 2025년 연간생산자물가지수 전년 대비 1.9% 상승 반영</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>인천광역시는 2027. 1. 1.부터 인상</strong> — 원인자부담금 단위사업비 750,000원 → 753,000원/㎥, 시설분담금 단위사업비 447,000원 → 450,000원/㎥(고시 제2026-4호, 2026. 12. 14.). 2026년 부과분은 2026년 금액(750,000·447,000원)입니다.</li>
+    <li><strong>남양주시는 생산자물가상승률을 반영</strong> — 2025년 연간생산자물가지수 전년 대비 1.9% 상승을 반영해 1,094,540원으로 공고했습니다(공고 제2026-5호, 2026. 1. 26.~2027년 공고일까지).</li>
+    <li><strong>기후에너지환경부 가이드라인(2026. 1. 제정, 보도 기준)</strong> — 단위사업비를 매년 고시하고, 기준연도 이후 다시 적용할 때는 전년도 생산자물가상승률을 곱해 산정한 뒤 단위사업비에 반영하도록 했습니다. 증평군이 과거 단가를 고쳐 쓰고 소비자물가상승률을 적용한 사례가 충북도 감사에서 지적됐습니다(2026. 12. 보도).</li>
+    <li><strong>다른 지자체</strong> — 경주시 등 다른 지자체도 매년 단가를 조정하므로, 관할 수도사업자의 최신 고시를 확인해 ① 탭 '직접 입력'에 넣으세요.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>서울시 구경별 평균 사용량 × 첨두부하율 1.17 — 소규모 건축물 사용량 산정</h2>
+  <p>서울시는 대규모 주택단지·산업시설 <strong>이외</strong>의 건축물에 대해
+  <strong>단위사업비 517,000원/㎥ × 수돗물 사용량</strong>으로 원인자부담금을 계산합니다.
+  사용량은 업종별·구경별 <strong>평균 수돗물 사용량</strong>에 <strong>첨두부하율 1.17</strong>(2040 서울 수도정비기본계획, 2020~2040년)을
+  곱해 <strong>최대 수돗물 사용량</strong>을 구합니다. 적용기간은 2025. 1. 3.~다음 고시일까지입니다.</p>
+  <div class="table-scroll"><table><caption>서울시 구경별 평균 수돗물 사용량 — 서울시 아리수본부 급수공사비 안내 (적용 2025. 1. 3.~다음 고시일까지)</caption><thead><tr><th>계량기 구경</th><th class="num">가정용 평균 (㎥/일)</th><th class="num">가정용 최대 = 평균 × 1.17</th><th class="num">비가정용 평균 (㎥/일)</th><th class="num">비가정용 최대 = 평균 × 1.17</th></tr></thead><tbody><tr><td>15㎜</td><td class="num">0.96</td><td class="num">1.1232</td><td class="num">1.12</td><td class="num">1.3104</td></tr><tr><td>20㎜</td><td class="num">2.9</td><td class="num">3.393</td><td class="num">2.82</td><td class="num">3.2994</td></tr><tr><td>25㎜</td><td class="num">4.66</td><td class="num">5.4522</td><td class="num">5.35</td><td class="num">6.2595</td></tr><tr><td>32㎜</td><td class="num">7.41</td><td class="num">8.6697</td><td class="num">9.11</td><td class="num">10.6587</td></tr><tr><td>40㎜</td><td class="num">10.43</td><td class="num">12.2031</td><td class="num">13.47</td><td class="num">15.7599</td></tr><tr><td>50㎜</td><td class="num">23.9</td><td class="num">27.963</td><td class="num">28.83</td><td class="num">33.7311</td></tr><tr><td>80㎜</td><td class="num">82.27</td><td class="num">96.2559</td><td class="num">58.4</td><td class="num">68.328</td></tr><tr><td>100㎜</td><td class="num">154.79</td><td class="num">181.104</td><td class="num">128.8</td><td class="num">150.696</td></tr><tr><td>150㎜</td><td class="num">273.75</td><td class="num">320.288</td><td class="num">350.21</td><td class="num">409.746</td></tr><tr><td>200㎜</td><td class="num">563.81</td><td class="num">659.658</td><td class="num">816.23</td><td class="num">954.989</td></tr><tr><td>250㎜</td><td class="num">1025.99</td><td class="num">1200.41</td><td class="num">1993.06</td><td class="num">2331.88</td></tr><tr><td>300㎜</td><td class="num">1655.53</td><td class="num">1936.97</td><td class="num">2682.65</td><td class="num">3138.7</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>② 탭에서 바로 계산</strong> — ② 탭의 사용량 산정을 '서울시 구경별 평균 사용량 × 첨두부하율 1.17'로 바꾸면 업종·구경을 고르는 것만으로 사용량이 계산됩니다. 예: 가정용 15㎜ 0.96 × 1.17 = 1.1232㎥/일 × 517,000원 = 580,694원.</li>
+    <li><strong>대규모는 LPCD 방식</strong> — 서울시 대규모 주택단지·산업시설은 사업계획서·설계서 기초 인원에 준공예정연도의 1인당 1일 최대급수량(LPCD = 1인 1일 급수량 × 첨두부하율)을 곱합니다(단위사업비 959,000원 / 399,000원).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>구경별 시설분담금 — 양산시 11구경 · 인천광역시 주택·비주택 12구경</h2>
+  <p>급수구역 안 소규모 사용자에게는 <strong>수도계량기 구경별 정액(시설분담금)</strong>을 부과하는 지자체가 많습니다.
+  양산시는 구경별 금액표를 조례 별표 1로 정하고(제1호는 단위사업비형, 제2호는 구경별 부담금 + 추가사업비, 제3호는 구경별 부담금),
+  인천광역시는 일최대급수량(구경 전당 일평균사용량 × 첨두계수 1.2) × 시설분담금 단위사업비로 주택·비주택 금액을 고시합니다.</p>
+  <div class="table-scroll"><table><caption>구경별 시설분담금 — 양산시 상수도원인자부담금 안내 · 인천광역시상수도사업본부고시 제2026-4호 (단위 원/개소)</caption><thead><tr><th>구경</th><th class="num">양산시 (2025. 1. 1.~)</th><th class="num">인천 주택 (2027. 1. 1.~)</th><th class="num">인천 비주택 (2027. 1. 1.~)</th></tr></thead><tbody><tr><td>15㎜</td><td class="num">286,000</td><td class="num">225,000</td><td class="num">315,000</td></tr><tr><td>20㎜</td><td class="num">802,000</td><td class="num">1,800,000</td><td class="num">1,620,000</td></tr><tr><td>25㎜</td><td class="num">1,289,000</td><td class="num">1,845,000</td><td class="num">1,620,000</td></tr><tr><td>32㎜</td><td class="num">2,291,000</td><td class="num">2,475,000</td><td class="num">2,970,000</td></tr><tr><td>40㎜</td><td class="num">3,866,000</td><td class="num">4,770,000</td><td class="num">5,175,000</td></tr><tr><td>50㎜</td><td class="num">5,926,000</td><td class="num">14,220,000</td><td class="num">8,820,000</td></tr><tr><td>75㎜</td><td class="num">14,374,000</td><td class="num">—</td><td class="num">—</td></tr><tr><td>80㎜</td><td class="num">—</td><td class="num">63,855,000</td><td class="num">19,800,000</td></tr><tr><td>100㎜</td><td class="num">24,510,000</td><td class="num">148,545,000</td><td class="num">56,655,000</td></tr><tr><td>150㎜</td><td class="num">53,406,000</td><td class="num">282,105,000</td><td class="num">210,015,000</td></tr><tr><td>200㎜</td><td class="num">75,878,000</td><td class="num">495,585,000</td><td class="num">274,410,000</td></tr><tr><td>250㎜</td><td class="num">102,220,000</td><td class="num">790,785,000</td><td class="num">331,335,000</td></tr><tr><td>300㎜</td><td class="num">—</td><td class="num">1,673,775,000</td><td class="num">1,563,390,000</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>인천은 2027. 1. 1. 시행 고시 기준</strong> — 2026년 현재는 2026년 시설분담금 단위사업비(447,000원/㎥) 기준 금액이 적용됩니다. 2026년 부과분은 인천 상수도사업본부에 확인하세요.</li>
+    <li><strong>양산시는 75㎜가, 인천은 80㎜·300㎜ 이상이 있습니다</strong> — 구경 체계가 지자체마다 달라 표의 빈칸(—)은 해당 구경이 없는 것입니다.</li>
+    <li><strong>급수공사비는 따로</strong> — 양산시는 급수공사비를 실액제(설계에 의하여 산정)로, 서울시는 구경별 정액공사비(서울특별시고시 제2021-150호)를 원인자부담금과 합해 급수공사비로 부과합니다. 아래는 서울시 정액공사비입니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>서울시 인입 급수관 구경별 정액공사비 — 서울특별시고시 제2021-150호 (2021. 3. 25.) · 적용 2025. 1. 3.~다음 고시일까지 · 급수공사비 = 정액공사비 + 원인자부담금</caption><thead><tr><th>인입 급수관 구경</th><th class="num">기본공사비 (원/개소)</th><th class="num">추가공사비 — 맨홀식 계량기 (원/개소)</th><th class="num">추가공사비 — 벽면식 계량기 (원/개소)</th></tr></thead><tbody><tr><td>15㎜</td><td class="num">2,800,000</td><td class="num">738,000</td><td class="num">85,830</td></tr><tr><td>20㎜</td><td class="num">3,600,000</td><td class="num">863,000</td><td class="num">해당 없음</td></tr><tr><td>25㎜</td><td class="num">4,100,000</td><td class="num">917,000</td><td class="num">해당 없음</td></tr><tr><td>30㎜</td><td class="num">4,300,000</td><td class="num">1,072,000</td><td class="num">해당 없음</td></tr><tr><td>40㎜</td><td class="num">4,700,000</td><td class="num">1,522,000</td><td class="num">해당 없음</td></tr><tr><td>50㎜</td><td class="num">5,700,000</td><td class="num">1,753,000</td><td class="num">해당 없음</td></tr><tr><td>80㎜</td><td class="num">13,000,000</td><td class="num">해당 없음</td><td class="num">해당 없음</td></tr><tr><td>100㎜</td><td class="num">14,500,000</td><td class="num">해당 없음</td><td class="num">해당 없음</td></tr><tr><td>150㎜</td><td class="num">18,000,000</td><td class="num">해당 없음</td><td class="num">해당 없음</td></tr><tr><td>200㎜</td><td class="num">22,000,000</td><td class="num">해당 없음</td><td class="num">해당 없음</td></tr><tr><td>250㎜</td><td class="num">26,500,000</td><td class="num">해당 없음</td><td class="num">해당 없음</td></tr><tr><td>300㎜</td><td class="num">38,500,000</td><td class="num">해당 없음</td><td class="num">해당 없음</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>부과·납부·분할납부·손괴자부담금·이의신청</h2>
+  <p>시행령은 원인자부담금의 구성(제65조③)과 손괴자부담금의 구성(⑤)만 정하고, 납부기한·분할납부·감면·부과 절차는 조례가 정합니다.
+  아래 표는 법령 원문과 확인된 조례 사례(양산시·서울시)를 정리한 것입니다.</p>
+  <div class="table-scroll"><table><caption>부과·납부·분할납부·손괴자부담금·이의신청 — 수도법 제71조 · 시행령 제65조 · 양산시·서울시 조례 사례</caption><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>부과권자</td><td>수도사업자(지방자치단체의 상수도사업본부·상수도사업소 등) — 수도법 제71조①</td></tr><tr><td>협의 우선</td><td>원인자부담금을 부담하게 하려면 산정기준과 납부방법 등을 부담할 자와 미리 협의하여야 합니다. 협의가 이루어지지 아니하면 수도사업자는 수돗물 사용량에 따라 수도공사에 드는 비용 등을 고려하여 부담금액을 정할 수 있습니다 (시행령 제65조①)</td></tr><tr><td>납입고지</td><td>수도공사 등에 드는 비용을 산출하여 금액·납부기한·납부장소를 납입고지서에 적어 알립니다 (시행령 제65조②)</td></tr><tr><td>원인자부담금의 구성 (7가지)</td><td>① 수도시설의 신설·증설 비용 ② 시설물의 원상복구에 드는 공사비 ③ 수도시설의 세척 등으로 사용할 수 없게 된 수돗물의 요금에 상당하는 금액 ④ 단수로 인한 급수차 사용경비 ⑤ 도로복구비와 도로결빙 방지비용 ⑥ 복구작업에 동원된 차량 및 직원의 경비 ⑦ 그 밖에 홍보에 든 경비 등 (시행령 제65조③)</td></tr><tr><td>손괴자부담금</td><td>수도시설을 손괴한 사업·행위를 한 자에게는 수선·유지 비용 또는 손괴 예방 시설 설치비용을 부과합니다 — ① 손괴 등으로 새거나 사용할 수 없게 된 수돗물 요금 상당액 + ② 제3항 제2호·제4호~제7호 비용(원상복구 공사비, 급수차 사용경비, 도로복구비·도로결빙 방지비용, 차량·직원 경비, 홍보 경비 등) (시행령 제65조④⑤)</td></tr><tr><td>세부기준은 조례</td><td>제3항·제5항 비용의 산출에 필요한 세부기준은 해당 지방자치단체의 조례로 정합니다 (시행령 제65조⑥). 단위사업비·구경별 금액·감면·분할납부도 조례·고시에서 정합니다.</td></tr><tr><td>부과 시점</td><td>양산시 조례 제6조②: 원인자에게 총금액을 우선 부과·징수한 후 시공함이 원칙입니다(긴급한 공사는 우선 복구 후 부과·징수 가능). 서울시 조례 제7조②도 같은 원칙과 긴급공사 예외를 둡니다.</td></tr><tr><td>납부기한 · 분할납부</td><td>조례마다 다릅니다. 예: 양산시 조례 제6조④ — 납부기한은 고지일부터 30일 이내, 시장의 승인을 받은 경우 최대 24개월까지 4회 이내 분할납부(2014. 10. 29. 개정). 분할납부 허용은 국민권익위원회 2021. 11. 4. 제도개선 권고 이후 확대되었습니다.</td></tr><tr><td>미납 · 강제징수</td><td>납부기한까지 내지 아니하면 지방세 체납처분의 예에 따라 징수할 수 있습니다 (양산시 조례 제6조⑤ · 서울시 조례 제7조④ · 수도법 제68조)</td></tr><tr><td>이의신청 · 불복</td><td>「수도법」에 별도의 이의신청 특례는 없습니다. 「행정기본법」 제36조에 따른 이의신청 또는 「행정심판법」에 따른 행정심판·「행정소송법」에 따른 행정소송으로 다툴 수 있고, 조례에 이의신청 절차를 둔 지자체도 있습니다.</td></tr><tr><td>사용 용도</td><td>부담금은 수도의 신설, 증설, 이설, 개축 및 개수 등 공사에 드는 비용으로만 사용할 수 있습니다 (수도법 제71조③). 조례에 따라 상수도 특별회계에 편입합니다.</td></tr><tr><td>이중부과 금지</td><td>부담금관리 기본법 제5조① — 수도사업자와 협의하여 수도시설 신·증설 공사를 원인자가 직접 시행한 경우에는 원인자부담금 부과사유가 소멸합니다 (대법원 2021. 4. 8. 선고 2015두38788).</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>분할납부</strong> — 국민권익위원회는 2021. 11. 4. 상수도·하수도 원인자부담금의 분할납부를 허용하도록 지자체에 제도개선을 권고했습니다. 양산시 조례는 고지일부터 30일 이내 납부, 시장 승인 시 최대 24개월까지 4회 이내 분할납부이고, 다른 지자체는 조례를 확인하세요.</li>
+    <li><strong>납부기한을 넘기면</strong> — 지방세 체납처분의 예에 따라 징수할 수 있습니다(양산시 조례 제6조⑤ · 서울시 조례 제7조④). 가산금률은 지자체 조례·기준에 따릅니다.</li>
+    <li><strong>이의신청</strong> — 「수도법」에 별도의 이의신청 특례 규정은 없습니다. 「행정기본법」 제36조에 따른 이의신청, 「행정심판법」의 행정심판, 「행정소송법」의 행정소송으로 다툴 수 있고, 조례에 별도 이의신청 절차를 둔 지자체도 있습니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>계산 예시 — 계산 엔진 실행 결과와 같은 금액</h2>
+  <div class="table-scroll"><table><caption>상수도 원인자부담금 계산 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-26 원문 대조)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">원인자부담금</th></tr></thead><tbody><tr><td>① 대규모 · 양산시 1,623,000원/톤 · 500㎥/일</td><td>시행령 제65조③1호 · 양산시 조례 제4조①1호</td><td>1,623,000 × 500 = 811,500,000</td><td class="num"><strong>811,500,000원</strong></td></tr><tr><td>① 서울 대규모 · 배수시설 미설치 959,000원/㎥ · 500㎥/일</td><td>서울시 아리수본부 안내</td><td>959,000 × 500 = 479,500,000</td><td class="num">479,500,000원</td></tr><tr><td>① 서울 대규모 · 배수시설 설치 399,000원/㎥ · 500㎥/일</td><td>서울시 아리수본부 안내</td><td>399,000 × 500 = 199,500,000</td><td class="num">199,500,000원</td></tr><tr><td>① 인천광역시 753,000원/㎥ (2027. 1. 1. 시행) · 500㎥/일</td><td>고시 제2026-4호</td><td>753,000 × 500 = 376,500,000</td><td class="num">376,500,000원</td></tr><tr><td>① 인천광역시 750,000원/㎥ (2025. 12. 31.부터) · 500㎥/일</td><td>단위사업비 변경 안내</td><td>750,000 × 500 = 375,000,000</td><td class="num">375,000,000원</td></tr><tr><td>① 남양주시 1,094,540원/㎥ (2026년) · 500㎥/일</td><td>공고 제2026-5호</td><td>1,094,540 × 500 = 547,270,000</td><td class="num">547,270,000원</td></tr><tr><td>① 직접 입력 1,000,000원/㎥ · 500㎥/일</td><td>단위사업비 직접 입력</td><td>1,000,000 × 500 = 500,000,000</td><td class="num">500,000,000원</td></tr><tr><td>① 세대수 방식 — 1,000세대 × 2.4명 × (300 L × 첨두계수 1.2) = 864㎥/일</td><td>준공예정연도 LPCD = 1인 1일 급수량 × 첨두계수</td><td>2,400명 × 360 L ÷ 1,000 = 864㎥/일 × 1,623,000</td><td class="num">1,402,272,000원</td></tr><tr><td>① 기존 인정 수량 100㎥/일 공제 → 400㎥/일</td><td>협의·증빙으로 인정된 기존 수량</td><td>(500 − 100) × 1,623,000 = 649,200,000</td><td class="num">649,200,000원</td></tr><tr><td>① 추가사업비(관로 실비) 50,000,000원 합산</td><td>관거 등 송·배수시설 실소요공사비</td><td>811,500,000 + 50,000,000</td><td class="num">861,500,000원</td></tr><tr><td>① 생산자물가상승률 1.9% · 1년 반영</td><td>기준 단위사업비 × (1 + 1.9%)^1</td><td>1,623,000 × 1.019 = 1,653,837 × 500</td><td class="num">826,918,500원</td></tr><tr><td>① 생산자물가상승률 1.9% · 2년 반영</td><td>기준 단위사업비 × (1 + 1.9%)^2</td><td>1,623,000 × 1.038361 × 500 = 842,629,951.5 → 반올림 842,629,952</td><td class="num">842,629,952원</td></tr><tr><td>① 기존 인정 수량 500㎥/일 (신규 500㎥/일과 같음)</td><td>표준조례(안) 제4조①1호 · 부과대상 수량 0</td><td>500 − 500 = 0㎥/일</td><td class="num">0원</td></tr><tr><td>① 사용량 1,000㎥/일</td><td>양산시 단위사업비</td><td>1,623,000 × 1,000 = 1,623,000,000</td><td class="num">1,623,000,000원</td></tr><tr><td>② 서울 대규모 이외 517,000원/㎥ · 50㎥/일</td><td>서울시 아리수본부 안내</td><td>517,000 × 50 = 25,850,000</td><td class="num"><strong>25,850,000원</strong></td></tr><tr><td>② 인천광역시 시설분담금 450,000원/㎥ (2027. 1. 1. 시행) · 50㎥/일</td><td>고시 제2026-4호</td><td>450,000 × 50 = 22,500,000</td><td class="num">22,500,000원</td></tr><tr><td>② 인천광역시 시설분담금 447,000원/㎥ (2025. 12. 31.부터) · 50㎥/일</td><td>단위사업비 변경 안내</td><td>447,000 × 50 = 22,350,000</td><td class="num">22,350,000원</td></tr><tr><td>② 직접 입력 600,000원/㎥ · 50㎥/일</td><td>단위사업비 직접 입력</td><td>600,000 × 50 = 30,000,000</td><td class="num">30,000,000원</td></tr><tr><td>② 순자산 884,921,047,658원 ÷ 시설용량 1,965,580㎥/일 = 450,208.61 → 천원 미만 절사 450,000원/㎥ · 50㎥/일</td><td>표준조례(안) 제4조①2·3호 · 인천 고시 절사 방식</td><td>450,000 × 50 = 22,500,000</td><td class="num">22,500,000원</td></tr><tr><td>② 같은 순자산÷시설용량, 절사 안 함 · 50㎥/일</td><td>절사 미적용 비교</td><td>450,208.61 × 50 = 22,510,430.5 → 반올림</td><td class="num">22,510,431원</td></tr><tr><td>② 서울 가정용 15㎜ 평균 사용량 0.96㎥/일 × 첨두부하율 1.17 = 1.1232㎥/일 · 517,000원/㎥</td><td>서울시 구경별 평균 사용량</td><td>0.96 × 1.17 = 1.1232㎥/일 × 517,000</td><td class="num">580,694원</td></tr><tr><td>② 서울 가정용 50㎜ 평균 사용량 23.90㎥/일 × 1.17 = 27.963㎥/일 · 517,000원/㎥</td><td>서울시 구경별 평균 사용량</td><td>23.90 × 1.17 = 27.963㎥/일 × 517,000</td><td class="num">14,456,871원</td></tr><tr><td>② 서울 비가정용 15㎜ 평균 사용량 1.12㎥/일 × 1.17 = 1.3104㎥/일 · 517,000원/㎥</td><td>서울시 구경별 평균 사용량</td><td>1.12 × 1.17 = 1.3104㎥/일 × 517,000</td><td class="num">677,477원</td></tr><tr><td>② 기존 인정 수량 20㎥/일 공제 → 30㎥/일</td><td>표준조례(안) 제4조①3호</td><td>(50 − 20) × 517,000 = 15,510,000</td><td class="num">15,510,000원</td></tr><tr><td>② 추가사업비 10,000,000원 합산 (급수구역 밖 제2호)</td><td>관거 등 송·배수시설 실소요공사비</td><td>25,850,000 + 10,000,000</td><td class="num">35,850,000원</td></tr><tr><td>② 급수구역 안(제3호)으로 바꾸면 추가사업비 10,000,000원은 제외</td><td>제3호는 추가사업비 미합산</td><td>517,000 × 50 = 25,850,000</td><td class="num">25,850,000원</td></tr><tr><td>② 사용량 100㎥/일</td><td>서울 대규모 이외 단위사업비</td><td>517,000 × 100 = 51,700,000</td><td class="num">51,700,000원</td></tr><tr><td>③ 양산시 15㎜ 1개소</td><td>시행 2025. 1. 1. 구경별 시설분담금</td><td>286,000 × 1</td><td class="num"><strong>286,000원</strong></td></tr><tr><td>③ 양산시 50㎜ 1개소</td><td>양산시 구경별 표</td><td>5,926,000 × 1</td><td class="num">5,926,000원</td></tr><tr><td>③ 양산시 25㎜ 2개소</td><td>수량 지원</td><td>1,289,000 × 2 = 2,578,000</td><td class="num">2,578,000원</td></tr><tr><td>③ 양산시 25㎜ 1개소 + 15㎜ 3개소</td><td>다중 계량기 합산</td><td>1,289,000 + 286,000 × 3 = 2,147,000</td><td class="num">2,147,000원</td></tr><tr><td>③ 양산시 25㎜ 신설 − 기존 15㎜ 공제</td><td>구경 증가분만 부과</td><td>1,289,000 − 286,000 = 1,003,000</td><td class="num">1,003,000원</td></tr><tr><td>③ 인천광역시 주택 15㎜ (2027. 1. 1. 시행)</td><td>고시 제2026-4호</td><td>225,000 × 1</td><td class="num">225,000원</td></tr><tr><td>③ 인천광역시 비주택 15㎜ (2027. 1. 1. 시행)</td><td>고시 제2026-4호</td><td>315,000 × 1</td><td class="num">315,000원</td></tr><tr><td>③ 인천광역시 주택 50㎜</td><td>고시 제2026-4호</td><td>14,220,000 × 1</td><td class="num">14,220,000원</td></tr><tr><td>③ 인천광역시 주택 80㎜</td><td>고시 제2026-4호</td><td>63,855,000 × 1</td><td class="num">63,855,000원</td></tr><tr><td>③ 인천광역시 주택 300㎜ 이상</td><td>고시 제2026-4호</td><td>1,673,775,000 × 1</td><td class="num">1,673,775,000원</td></tr><tr><td>③ 양산시 75㎜</td><td>양산시 구경별 표</td><td>14,374,000 × 1</td><td class="num">14,374,000원</td></tr><tr><td>③ 양산시 250㎜</td><td>양산시 구경별 표</td><td>102,220,000 × 1</td><td class="num">102,220,000원</td></tr><tr><td>③ 양산시 15㎜ + 추가 급수공사비 1,500,000원</td><td>급수공사비 실액제</td><td>286,000 + 1,500,000</td><td class="num">1,786,000원</td></tr><tr><td>③ 직접 입력 — 신설 500,000원/개소 × 2개소</td><td>조례 별표 금액 직접 입력</td><td>500,000 × 2 = 1,000,000</td><td class="num">1,000,000원</td></tr><tr><td>③ 직접 입력 — 신설 500,000원 × 2개소 − 기존 200,000원 × 1개소</td><td>구경 증가 차액</td><td>1,000,000 − 200,000 = 800,000</td><td class="num">800,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>이 계산기가 쓰는 공식과 한계</h2>
+  <ul>
+    <li><strong>① 대규모(제1호)</strong> — [단위사업비(원/㎥) × (1 + 생산자물가상승률)^연수 × (신규 수돗물 사용량 − 기존 인정 수량)] → 반올림 + 추가사업비. 사용량은 직접 입력(㎥/일) 또는 세대수 × 세대당 인구 × 1인 1일 급수량 × 첨두계수 ÷ 1,000.</li>
+    <li><strong>② 사용량 비례형(제2·3호)</strong> — 단위사업비(프리셋 또는 순자산 ÷ 시설용량, 천원 미만 절사 선택) × (사용량 − 기존 인정 수량) → 반올림 + (급수구역 밖 제2호일 때만) 추가사업비.</li>
+    <li><strong>③ 구경별(제3호)</strong> — 신설 계량기 구경별 금액 × 수량(최대 3건) − 기존 구경 금액 × 수량 → 차액 + 추가 급수공사비(실비).</li>
+    <li><strong>반영하지 않는 것</strong> — 지자체별 업종별 사용량 원단위(별표) 전체, 수도정비기본계획 목표연도별 LPCD 자동 적용, 감면·경감 조항(지자체 조례별), 부과 시점의 단가 적용례(부칙)·경과규정, 지연가산금·독촉, 국고금관리법 10원 미만 절사, 손괴자부담금 세부 산정(원상복구 실비·도로복구 단가).</li>
+    <li><strong>부과 시점 기준</strong> — 단위사업비·구경별 금액은 매년 고시·개정됩니다. 부과 시점의 관할 지자체 고시와 조례를 확인하고, 이 계산기에는 최신 고시 금액을 직접 입력해 쓰세요.</li>
+  </ul>
+  <div class="note warn"><strong>이 계산기는 참고값입니다.</strong> 실제 상수도 원인자부담금은 관할 수도사업자의 납입고지서와 조례·협의 내용이 우선합니다. 단위사업비·구경별 금액·감면·분할납부는 관할 지자체 조례를 확인하세요.</div>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>상수도 원인자부담금은 무엇이고 누가 내나요?</summary><div class="a"><p>「수도법」 제71조: 수도사업자가 수도공사를 하는 데에 비용 발생의 원인을 제공한 자(주택단지·산업시설 등 수돗물을 많이 쓰는 시설을 설치해 수도시설의 신설·증설 원인을 제공한 자를 포함한다) 또는 수도시설을 손괴한 자에게 그 수도공사·수도시설의 유지나 손괴 예방에 필요한 비용의 전부 또는 일부를 부담하게 하는 금액입니다. 부과는 관할 수도사업자(지방자치단체의 상수도사업본부·상수도사업소 등)가 하고, 산정기준과 납부방법은 부담할 자와 <strong>미리 협의</strong>합니다(시행령 제65조①). 부담금은 수도의 신설·증설·이설·개축·개수 공사에 드는 비용으로만 쓸 수 있습니다(법 제71조③).</p></div></details><details><summary>부과 대상은 어떻게 세 유형으로 나뉘나요?</summary><div class="a"><p>환경부 표준조례(안) 제4조①은 ① <strong>제1호</strong> 주택단지·산업시설 등 수돗물을 많이 쓰는 시설을 설치해 수도시설 신설·증설의 원인을 제공한 경우(대규모 개발), ② <strong>제2호</strong> 급수구역 밖 건축물 등에 신규로 공급하기 위해 관로 등 송·배수시설의 신·증설공사가 필요한 경우, ③ <strong>제3호</strong> 급수구역 내 건축물 등에 수돗물을 공급하는 경우(증·개축 등으로 시설용량이 늘면 증가분만)로 나눕니다. 이 계산기는 세 유형을 각각 ①·②·③ 탭에서 계산합니다.</p></div></details><details><summary>대규모 주택단지의 부담금 공식은 어떻게 되나요?</summary><div class="a"><p>제1호는 <strong>원인자부담금 = [단위사업비(총사업비 ÷ 시설용량) × 부과대상 사업의 수돗물 사용량] + 추가사업비</strong>입니다. 단위사업비는 양산시 1,623,000원/톤, 서울시 959,000원/㎥(사업지구 내 배수시설 미설치)·399,000원/㎥(설치), 인천광역시 753,000원/㎥(2027. 1. 1.~) 등입니다. 예: 양산시 1,623,000원/톤 × 500㎥/일 = 811,500,000원.</p></div></details><details><summary>수돗물 사용량(LPCD)은 어떻게 산정하나요?</summary><div class="a"><p>사업계획서 또는 설계서를 기초로 산정한 인원에 준공예정연도의 <strong>1인당 1일 최대급수량(LPCD)</strong>을 곱합니다. <strong>LPCD = 1인 1일 급수량 × 첨두계수</strong>, 1인 1일 급수량 = (사용량 ÷ 사용인구) ÷ 365이며, 사용 인구는 준공 예정 시점 기준, 사용량은 주거시설은 가정용·비주거시설은 업종별 사용량 기준입니다. ① 탭 세대수 방식 예: 1,000세대 × 2.4명 = 2,400명, 300 L/인·일 × 첨두계수 1.2 = 360 L → 2,400 × 360 ÷ 1,000 = 864㎥/일 → 1,402,272,000원. LPCD는 해당 지자체 수도정비기본계획의 값을 입력하세요.</p></div></details><details><summary>단위사업비는 어떻게 정해지나요? 지자체마다 다른가요?</summary><div class="a"><p>단위사업비는 수도시설 총사업비를 시설용량으로 나눈 1㎥당 사업비로, 지자체가 조례와 매년 고시로 정합니다. 확인된 2026-12-26 기준 사례: <strong>양산시</strong> 1,623,000원/톤(시행 2025. 1. 1.), <strong>서울시</strong> 대규모 959,000원·399,000원/㎥, 대규모 이외 517,000원/㎥(적용 2025. 1. 3.~다음 고시일까지), <strong>인천광역시</strong> 원인자부담금 753,000원/㎥·시설분담금 450,000원/㎥(시행 2027. 1. 1., 그 전은 750,000·447,000원), <strong>남양주시</strong> 1,094,540원/㎥(2026년)입니다. 확인되지 않은 지자체 금액은 수록하지 않았으니 관할 고시를 직접 입력하세요.</p></div></details><details><summary>생산자물가상승률은 어떻게 반영하나요?</summary><div class="a"><p>기후에너지환경부 「상수도 원인자부담금 업무 가이드라인」(2026. 1. 제정, 보도 기준)은 단위사업비를 매년 고시하고 기준연도 이후 다시 적용할 때 <strong>전년도 생산자물가상승률</strong>을 곱해 산정하도록 합니다. 남양주시 2026년 공고는 2025년 연간생산자물가지수 전년 대비 1.9% 상승을 반영해 1,094,540원으로 정했습니다. ① 탭에서 물가 반영을 켜면 기준 단위사업비 × (1 + 상승률)^연수로 조정합니다 — 1.9%·1년이면 826,918,500원입니다. 연동 방식은 조례마다 다릅니다.</p></div></details><details><summary>급수구역 밖(제2호)과 급수구역 안(제3호)은 무엇이 다른가요?</summary><div class="a"><p>제2호는 급수구역 밖 건축물 등에 신규로 수돗물을 공급하기 위해 관로 등 송·배수시설의 신·증설공사가 필요한 경우로, <strong>(순자산/시설용량 × 사용량) + 추가사업비</strong>(관거 등 실소요공사비)를 부담합니다. 제3호는 급수구역 안 건축물 등에 기존 수도시설로 공급하는 경우로, <strong>기존 수도시설의 건설비</strong>만 부담하며 추가사업비는 합산하지 않습니다(표준조례(안) 제4조①2·3호). 지자체에 따라 제2·3호 모두 구경별 정액으로 정하기도 합니다(양산시).</p></div></details><details><summary>순자산 ÷ 시설용량 산식은 어떻게 계산하나요?</summary><div class="a"><p>여러 조례가 <strong>순자산 = (가동설비자산 + 건설중인자산 − 기부금 누계액) − 시설분담금 및 공사부담금 누계액 × (1 − 감가상각누계액 ÷ 가동설비자산 취득가액)</strong>으로 정합니다(영암군 사례·광주고등법원 2022. 9. 22. 선고 2021누12953). ② 탭에서 순자산과 시설용량을 넣으면 단위사업비가 계산됩니다. 예: 884,921,047,658원 ÷ 1,965,580㎥/일 = 450,208.61원/㎥ → 천원 미만 절사 450,000원/㎥(인천 고시 방식) → 50㎥/일이면 22,500,000원.</p></div></details><details><summary>계량기 구경별 시설분담금은 어떻게 계산하나요?</summary><div class="a"><p>급수구역 안 소규모 사용자에게는 계량기 구경별 정액(시설분담금)을 부과하는 지자체가 많습니다. 양산시는 15㎜ 286,000원 ~ 250㎜ 102,220,000원(11구경), 인천광역시는 주택 15㎜ 225,000원·비주택 15㎜ 315,000원 ~ 300㎜ 이상 1,673,775,000원(12구경, 2027. 1. 1. 시행)입니다. ③ 탭에서 구경과 수량을 넣으면 금액이 합산됩니다 — 양산시 25㎜ 2개소 = 2,578,000원.</p></div></details><details><summary>증축·개축으로 계량기 구경이 커지면 얼마를 내나요?</summary><div class="a"><p>건축물의 증·개축 등으로 계량기 구경이 증가하는 경우에는 <strong>증가된 용량에 한하여</strong> 부과합니다(표준조례(안) 제4조①3호). 신설 구경 금액에서 기존 구경 금액을 뺀 차액을 계산합니다. 예: 양산시 25㎜ 신설 − 기존 15㎜ = 1,289,000원 − 286,000원 = 1,003,000원. ③ 탭 '기존 계량기'에 기존 구경과 수량을 넣으세요.</p></div></details><details><summary>구경별 금액은 지자체마다 얼마나 다른가요?</summary><div class="a"><p>양산시는 15·20·25·32·40·50·75·100·150·200·250㎜ 11구경, 인천광역시는 15·20·25·32·40·50·80·100·150·200·250·300㎜ 이상 12구경이며 주택·비주택 금액이 다릅니다. 인천은 일최대급수량(구경 전당 일평균사용량 × 첨두계수 1.2) × 시설분담금 단위사업비(450,000원/㎥, 2027. 1. 1. 시행)로 금액을 정했습니다. 서울시는 구경별 정액 대신 구경별 평균 사용량 × 첨두부하율 1.17 × 517,000원/㎥으로 계산합니다(② 탭).</p></div></details><details><summary>추가사업비(관로 실비)와 급수공사비는 무엇인가요?</summary><div class="a"><p><strong>추가사업비</strong>는 급수구역 밖 건축물 등에 수돗물을 공급하기 위해 관거 등 송·배수시설을 새로 설치·증설하는 <strong>실소요공사비</strong>입니다(제2호에만 합산). <strong>급수공사비</strong>는 원인자부담금과 별도로 부과되는 공사비로, 양산시는 실액제(설계에 의하여 산정), 서울시는 구경별 정액공사비(서울특별시고시 제2021-150호, 15㎜ 기본 2,800,000원·맨홀식 계량기 추가 738,000원)입니다. 서울시는 급수공사비 = 정액공사비 + 원인자부담금입니다.</p></div></details><details><summary>분할납부와 납부기한은 어떻게 되나요?</summary><div class="a"><p>시행령은 납부기한·분할납부를 정하지 않고 조례에 맡깁니다(제65조⑥). 예: <strong>양산시 조례 제6조④</strong>는 납부기한을 고지일부터 <strong>30일 이내</strong>로 하고, 시장의 승인을 받은 경우 <strong>최대 24개월까지 4회 이내</strong> 분할납부할 수 있습니다(2014. 10. 29. 개정). 국민권익위원회는 2021. 11. 4. 상수도·하수도 원인자부담금의 분할납부를 허용하도록 지자체에 제도개선을 권고했습니다. 관할 조례를 확인하세요.</p></div></details><details><summary>손괴자부담금은 어떻게 구성되나요?</summary><div class="a"><p>수도시설을 손괴한 사업·행위를 한 자에게는 수선·유지 비용 또는 손괴 예방 시설 설치비용을 부과합니다(시행령 제65조④). 금액은 ① 손괴 등으로 새거나 사용할 수 없게 된 수돗물의 요금에 상당하는 금액 + ② 원상복구 공사비, 단수로 인한 급수차 사용경비, 도로복구비·도로결빙 방지비용, 복구작업에 동원된 차량·직원 경비, 홍보 경비 등을 합산합니다(⑤). 누수량·도로복구 단가 산정은 조례를 따릅니다.</p></div></details><details><summary>부과 시점과 이의신청은 어떻게 되나요?</summary><div class="a"><p>양산시 조례 제6조②·서울시 조례 제7조②는 원인자에게 총금액을 <strong>우선 부과·징수한 후 시공</strong>함을 원칙으로 하고(긴급한 공사는 우선 복구 후 부과·징수 가능), 비용을 산출해 금액·납부기한·납부장소를 납입고지서에 적어 알립니다(시행령 제65조②). 「수도법」에 별도의 이의신청 특례는 없어, 「행정기본법」 제36조의 이의신청이나 「행정심판법」·「행정소송법」에 따른 불복으로 다툴 수 있고 조례에 별도 절차를 둔 지자체도 있습니다. 납부기한까지 내지 않으면 지방세 체납처분의 예에 따라 징수할 수 있습니다.</p></div></details><details><summary>협의로 수도시설을 직접 설치하면 부담금이 달라지나요?</summary><div class="a"><p>네. 수도사업자와 협의해 원인자가 수도시설 신·증설 공사를 <strong>직접 시행</strong>한 경우에는, 실제 수돗물 사용량이 협의의 전제가 된 추정 사용량을 현저하게 초과하는 등 특별한 사정이 없으면 원인자부담금 부과사유가 소멸합니다(대법원 2021. 4. 8. 선고 2015두38788). 이미 협의로 비용을 부담한 뒤 개별 건축행위 때 다시 부담금을 물리면 부담금관리 기본법 제5조①의 이중부과 금지에 위배됩니다.</p></div></details><details><summary>급수구역 안이어도 대규모 사업이면 제1호로 부과되나요?</summary><div class="a"><p>네. 즉시 수도시설을 신·증설하지 않더라도 주택단지·산업시설 등 수돗물을 많이 쓰는 시설을 설치해 수도시설의 신·증설 원인을 제공했으면 제1호에 따라 원인자부담금을 부과할 수 있습니다(대법원 2024. 7. 25. 선고 2022두48837). 강릉시 사례에서는 국민임대주택(연면적 40,206.26㎡)에 대해 조례 제4조①1호로 부과한 처분이 적법하다고 봤습니다.</p></div></details><details><summary>계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?</summary><div class="a"><p>실제 부담금은 관할 <strong>수도사업자의 납입고지서</strong>와 조례·협의 내용이 우선합니다. 단위사업비의 적용 시점(연도별 고시·부칙), LPCD·업종별 사용량 원단위, 기존 인정 수량, 추가사업비 증빙, 감면, 구경별 금액의 2026·2027년 구분을 다시 확인해 보세요. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="groundwater-charge.html">지하수이용부담금 계산기</a></li><li><a href="metro-transit-charge.html">광역교통시설부담금 계산기</a></li><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li><li><a href="replot-settlement.html">환지 청산금 계산기</a></li><li><a href="ecosystem-conservation-fee.html">생태계보전부담금 계산기</a></li><li><a href="grassland-replacement-fee.html">대체초지조성비 계산기</a></li><li><a href="river-occupancy-fee.html">하천점용료 계산기</a></li><li><a href="public-waters-fee.html">공유수면 점용·사용료 계산기</a></li><li><a href="waste-disposal-charge.html">폐기물처분부담금 계산기</a></li><li><a href="water-emission-charge.html">수질 기본배출부과금 계산기</a></li><li><a href="air-emission-charge.html">대기 기본배출부과금 계산기</a></li><li><a href="acquisition-tax.html">주택 취득세 계산기</a></li><li><a href="real-estate-fee.html">부동산 중개보수 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://govbrief.kr/scan/001818/71/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 수도법 제71조(원인자부담금) (시행 2026. 9. 18., 법률 제21462호, 2026. 3. 17., 타법개정)</a> — ① 수도사업자는 수도공사를 하는 데에 비용 발생의 원인을 제공한 자(주택단지·산업시설 등 수돗물을 많이 쓰는 시설을 설치한 자 포함) 또는 수도시설을 손괴한 자에게 필요한 비용의 전부·일부를 부담하게 할 수 있음, ② 산정기준·징수방법은 대통령령, ③ 신설·증설·이설·개축·개수 공사 비용으로만 사용(2011. 7. 28. 신설)</li><li><a href="https://govbrief.kr/scan/004004/65/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 수도법 시행령 제65조(원인자부담금) (시행 2026. 11. 10., 대통령령 제36804호, 2026. 11. 10., 타법개정)</a> — ① 부담할 자와 미리 협의(협의 불성립 시 수돗물 사용량에 따라 비용 고려), ② 납입고지서(금액·납부기한·납부장소), ③ 원인자부담금 7개 호(신설·증설 비용 등), ④⑤ 손괴자부담금(누수 수돗물 요금 + ③2호·4~7호), ⑥ 세부기준은 지방자치단체 조례</li><li><a href="https://yangsan.go.kr/water/contents.do?mid=0203000000" rel="nofollow noopener" target="_blank">양산시 — 상수도원인자부담금 (시행일 2025. 1. 1.) 민원사무 안내</a> — 단위사업비 1,623,000원/톤 · 구경별 시설분담금 15~250㎜ 11구경(286,000~102,220,000원) · 제1호 [단위사업비 × 수돗물사용량] + 추가사업비, 제2호 구경별부담금 + 추가사업비, 제3호 구경별부담금 · 급수공사비 실액제(설계로 산정)</li><li><a href="https://jachiro.kr/ordin/ordinance/2091569" rel="nofollow noopener" target="_blank">양산시 상수도 원인자부담금 산정·징수 등에 관한 조례 (공포 2025. 12. 11.)</a> — 제4조① 3유형 부과대상, 제5조① 별표 1(원가계산 예정가격), 제6조② 우선 부과·징수 후 시공, 제6조④ 납부기한 고지일부터 30일 이내·시장 승인 시 최대 24개월까지 4회 이내 분할납부(2014. 10. 29. 개정), 제6조⑤ 지방세 체납처분의 예</li><li><a href="https://i121.seoul.go.kr/cyber/front/cvplsvc/NR_inquireCostGuide.do?_m=m2_3" rel="nofollow noopener" target="_blank">서울시 아리수 요금고객센터 — 급수공사비 안내 (원인자부담금 · 정액공사비 · 구경별 평균 사용량)</a> — 적용기간 2025. 1. 3.~다음 고시일까지 · 대규모 단위사업비 959,000원(배수시설 미설치)·399,000원(설치), LPCD 방식 · 대규모 이외 517,000원, 구경별 평균 사용량 × 첨두부하율 1.17(2040 서울 수도정비기본계획 2020~2040) · 정액공사비 12구경(서울특별시고시 제2021-150호, 2021. 3. 25.)</li><li><a href="https://jachiro.kr/ordin/ordinance/2009311" rel="nofollow noopener" target="_blank">서울특별시 수도시설 이설 등 원인자부담금 징수 조례 (공포 2025. 1. 3.)</a> — 제3조 부담금 부과대상(대규모 주택단지·산업시설 등 / 그 밖의 시설), 제4조 별표 부담금액, 제7조② 우선 부과·징수 후 시공(긴급공사 예외) · 제7조④ 지방세 체납처분의 예</li><li><a href="https://www.incheon.go.kr/water/WA020101/3097778" rel="nofollow noopener" target="_blank">인천광역시 상수도사업본부 — 상수도 원인자부담금 등 단위사업비 변경 안내 (2026. 12. 7., 2027. 1. 1.부터)</a> — 원인자부담금 단위사업비 753,000원/㎥(총자산 1,480,560,012,917원 ÷ 1,965,580㎥/일, 천원 미만 절사) · 시설분담금 단위사업비 450,000원/㎥(순자산 884,921,047,658원) · 구경별 12구경 주택·비주택(일최대급수량 = 일평균사용량 × 첨두계수 1.2, 시설분담금 = 단위사업비 × 일최대급수량)</li><li><a href="https://www.incheon.go.kr/water/WA020201/3098972" rel="nofollow noopener" target="_blank">인천광역시상수도사업본부고시 제2026-4호 — 인천광역시 상수도 원인자부담금 등 단위사업비 고시 (2026. 12. 14., 부칙 시행 2027. 1. 1.)</a> — 조례 제5조① [별표 1]·제11조① [별표 4] 단위사업비 고시 — 753,000원/㎥·450,000원/㎥과 구경별 시설분담금(15㎜ 주택 225,000원·비주택 315,000원 ~ 300㎜ 이상 주택 1,673,775,000원·비주택 1,563,390,000원)</li><li><a href="https://www.incheon.go.kr/water/WA020101/3046526" rel="nofollow noopener" target="_blank">인천광역시 상수도사업본부 — 상수도 원인자부담금 등 단위사업비 변경 안내 (2025. 11. 15., 2025. 12. 31.부터)</a> — 2025. 12. 31.부터 적용: 원인자부담금 단위사업비 750,000원/㎥(총자산 1,474,548,856,327원) · 시설분담금 단위사업비 447,000원/㎥(순자산 880,356,702,856원) · 백원 단위 절사</li><li><a href="https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2059207" rel="nofollow noopener" target="_blank">인천광역시 상수도 원인자부담금 등 징수 조례 [시행 2025. 7. 18.] [인천광역시조례 제7563호]</a> — 원인자부담금(제7조④)·시설분담금(제11조①)·별표 1·별표 4 단위사업비 위임, 부칙 적용례</li><li><a href="https://www.nyj.go.kr/main/selectEminwonWebView.do?cpn=92&key=2492&pk=84742" rel="nofollow noopener" target="_blank">남양주시 — 2026년도 상수도 원인자부담금 단위사업비 공고 (남양주시 상하수도관리센터 공고 제2026-5호)</a> — 2025년 연간생산자물가지수 전년 대비 1.9% 상승 · 단위사업비 1,094,540원 · 적용 2026. 1. 26.~2027년도 단위사업비 공고일까지</li><li><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=218235" rel="nofollow noopener" target="_blank">대법원 2021. 4. 8. 선고 2015두38788 판결(원인자부담금부과처분무효확인) — 협의로 수도시설을 직접 시행한 경우 부과사유 소멸</a> — 원인제공자의 비용으로 수도시설 신·증설 공사를 직접 시행하기로 협의·이행한 경우 부담한 것으로 봄. 실제 사용량이 추정 사용량을 현저하게 초과하는 등 특별한 사정이 없으면 부과사유 소멸(부담금관리 기본법 제5조① 이중부과 금지)</li><li><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=241237" rel="nofollow noopener" target="_blank">대법원 2024. 7. 25. 선고 2022두48837 판결(상수도원인자부담금부과처분취소) — 급수구역 내·신증설 없어도 제1호 부과 가능</a> — 강릉시 조례 제4조①1호 — 즉시 수도시설의 신설·증설이 없더라도 주택단지 등 수돗물을 많이 쓰는 시설을 설치해 신·증설 원인을 제공했으면 부과 가능. 국민임대주택 연면적 40,206.26㎡</li><li><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=219451" rel="nofollow noopener" target="_blank">대법원 2021. 7. 8. 선고 2017두74818 판결(기타부담금부과처분취소) — 제2호 '수돗물을 사용할 자'에 사업시행자 포함</a> — 표준조례(안) 제4조①1호는 대규모 택지개발·도심재개발 등에, 제2호는 그 밖의 일정 규모 시설에 적용. 제2호 원인자부담금 = (순자산/시설용량 × 수돗물 사용량) + 추가사업비</li><li><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=241543" rel="nofollow noopener" target="_blank">광주지방법원 2021. 10. 14. 선고 2018구합10897 판결 · 광주고등법원 2022. 9. 22. 선고 2021누12953 판결 — 순자산 산식과 추가사업비 정의</a> — 순자산 = (가동설비자산 + 건설중인자산 − 기부금 누계액) − 시설분담금 및 공사부담금 누계액 × (1 − 감가상각 누계액 ÷ 가동설비자산 취득가액), 추가사업비 = 건축물 등에 수돗물을 공급하기 위한 관거 등 송·배수시설의 실소요공사비용</li><li><a href="https://www.acrc.go.kr/board.es?act=view&bid=4A&list_no=10138&mid=a10402010000" rel="nofollow noopener" target="_blank">국민권익위원회 — 국민권익위, '상수도·하수도 원인자부담금' 분할 납부할 수 있도록 제도개선 권고 (2021. 11. 4. 보도자료)</a> — 상수도·하수도 원인자부담금 분할납부 허용 권고 · 2020년 상수도 원인자부담금 76,832건 316,876백만원 · 건당 평균 약 400만원</li><li><a href="https://www.creditnews.kr/news/articleView.html?idxno=33486" rel="nofollow noopener" target="_blank">한국신용신문 2026. 12. 8. — 11년 전 단가 58만원 고수한 증평군… 상수도 부담금 추가 징수 (충북도 특정감사)</a> — 기후에너지환경부 2026. 1. 「상수도 원인자부담금 업무 가이드라인」 제정·배포 — 단위사업비 매년 고시, 기준연도 이후 전년도 생산자물가상승률을 곱해 산정. 증평군이 소비자물가상승률을 적용해 지적됨</li><li><a href="https://cc.newdaily.co.kr/site/data/html/2026/12/09/2026120950305.html" rel="nofollow noopener" target="_blank">뉴데일리 2026. 12. 9. — '생산자' 자리에 '소비자'…증평군, 도 감사서 13건 줄지적</a> — 충북도 감사: 전년도 연간 생산자 물가상승률을 곱해야 하는데 소비자 물가상승률을 적용 · 2015년 단위사업비 58만원 고정</li></ul><p class="updated">기준 확인일 2026-12-26. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-26
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/water-causer-charge.js?v=20261226a"></script>
+<script>
+(function () {
+  var F = 'f-wcause';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function decv(n, digits) {
+    n = Number(n) || 0;
+    var p = Math.pow(10, digits);
+    var r = Math.round(n * p) / p;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r));
+    var neg = r < 0;
+    var s = Math.abs(r).toFixed(digits).replace(/0+$/, '').replace(/\.$/, '');
+    var pp = s.split('.');
+    return (neg ? '-' : '') + App.comma(parseInt(pp[0], 10)) + (pp[1] ? '.' + pp[1] : '');
+  }
+  function numv(n) { return decv(n, 4); }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleGroups() {
+    var m = App.val(F, 'mode') || 'site';
+    el('grp-site').style.display = m === 'site' ? '' : 'none';
+    el('grp-out').style.display = m === 'out' ? '' : 'none';
+    el('grp-dia').style.display = m === 'dia' ? '' : 'none';
+    el('grp-tbl-unit').style.display = (m === 'site' || m === 'out') ? '' : 'none';
+    el('grp-tbl-sens').style.display = (m === 'site' || m === 'out') ? '' : 'none';
+    el('grp-tbl-dia').style.display = m === 'dia' ? '' : 'none';
+    el('grp-tbl-diacmp').style.display = m === 'dia' ? '' : 'none';
+    el('grp-sUnitCustom').style.display = (App.val(F, 'sUnitSel') || 'yangsan') === 'custom' ? '' : 'none';
+    var sm = App.val(F, 'sUseMode') || 'direct';
+    el('grp-sDirect').style.display = sm === 'direct' ? '' : 'none';
+    el('grp-sHouse').style.display = sm === 'house' ? '' : 'none';
+    var os = App.val(F, 'oUnitSource') || 'preset';
+    el('grp-oPreset').style.display = os === 'preset' ? '' : 'none';
+    el('grp-oNet').style.display = os === 'calc' ? '' : 'none';
+    el('grp-oUnitCustom').style.display = (App.val(F, 'oUnitSel') || 'seoul_other') === 'custom' ? '' : 'none';
+    var us = App.val(F, 'oUseSource') || 'direct';
+    el('grp-oDirect').style.display = us === 'direct' ? '' : 'none';
+    el('grp-oSeoul').style.display = us === 'seoul' ? '' : 'none';
+    var dc = (App.val(F, 'dRegion') || 'yangsan') === 'custom';
+    el('grp-dNew1').style.display = dc ? 'none' : '';
+    el('grp-dNew2').style.display = dc ? 'none' : '';
+    el('grp-dNew3').style.display = dc ? 'none' : '';
+    el('grp-dOld').style.display = dc ? 'none' : '';
+    el('grp-dCustomAmt').style.display = dc ? '' : 'none';
+    el('h-unit').textContent = m === 'site' ? '단위사업비 비교 — 제1호 (대규모)' : '단위사업비 비교 — 제2·3호 (사용량 비례형)';
+  }
+  function read() {
+    return {
+      mode: App.val(F, 'mode') || 'site',
+      sUnitSel: App.val(F, 'sUnitSel') || 'yangsan',
+      sUnitCustom: App.nval(F, 'sUnitCustom'),
+      sPpiOn: App.checked(F, 'sPpiOn'),
+      sPpiRate: App.nval(F, 'sPpiRate'),
+      sPpiYears: App.nval(F, 'sPpiYears'),
+      sUseMode: App.val(F, 'sUseMode') || 'direct',
+      sDaily: App.nval(F, 'sDaily'),
+      sHh: App.nval(F, 'sHh'),
+      sPph: App.nval(F, 'sPph'),
+      sLpcd: App.nval(F, 'sLpcd'),
+      sPeak: App.nval(F, 'sPeak'),
+      sOld: App.nval(F, 'sOld'),
+      sExtra: App.nval(F, 'sExtra'),
+      oUnitSel: App.val(F, 'oUnitSel') || 'seoul_other',
+      oUnitCustom: App.nval(F, 'oUnitCustom'),
+      oUnitSource: App.val(F, 'oUnitSource') || 'preset',
+      oNetAsset: App.nval(F, 'oNetAsset'),
+      oCapacity: App.nval(F, 'oCapacity'),
+      oFloor: App.checked(F, 'oFloor'),
+      oUseSource: App.val(F, 'oUseSource') || 'direct',
+      oDaily: App.nval(F, 'oDaily'),
+      oSeoulKind: App.val(F, 'oSeoulKind') || 'house',
+      oSeoulDia: App.val(F, 'oSeoulDia') || '15',
+      oOld: App.nval(F, 'oOld'),
+      oExtra: App.nval(F, 'oExtra'),
+      oOut: App.checked(F, 'oOut'),
+      dRegion: App.val(F, 'dRegion') || 'yangsan',
+      dNew1: App.val(F, 'dNew1') || '15',
+      dQty1: App.nval(F, 'dQty1'),
+      dNew2: App.val(F, 'dNew2') || 'none',
+      dQty2: App.nval(F, 'dQty2'),
+      dNew3: App.val(F, 'dNew3') || 'none',
+      dQty3: App.nval(F, 'dQty3'),
+      dOld: App.val(F, 'dOld') || 'none',
+      dOldQty: App.nval(F, 'dOldQty'),
+      dExtra: App.nval(F, 'dExtra'),
+      dCustomNew: App.nval(F, 'dCustomNew'),
+      dCustomOld: App.nval(F, 'dCustomOld')
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + esc(c.badge) + '</strong></td></tr>';
+    });
+    return table(r.tableNotes.checksCaption, ['기준', '내용', '판정'], rows);
+  }
+  function unitHtml(r) {
+    var rows = r.unitTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + numv(x.unit) + '원/㎥</td><td>' + won(x.charge) + '</td></tr>';
+    });
+    return table(r.tableNotes.unitCaption, ['단위사업비 구분', '단위사업비', '부담금'], rows);
+  }
+  function sensHtml(r) {
+    var rows = r.sensTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + numv(x.use) + '㎥/일' + (x.selected ? ' (입력값)' : '') + '</td>' +
+        '<td>' + won(x.charge) + '</td></tr>';
+    });
+    return table(r.tableNotes.sensCaption, ['수돗물 사용량 (㎥/일 = 톤/일)', '부담금'], rows);
+  }
+  function diaHtml(r) {
+    if (!r.diaTable || !r.diaTable.length) return '';
+    var rows = r.diaTable.map(function (x) {
+      return '<tr><td>' + x.dia + '㎜</td><td>' + won(x.amount) + '</td></tr>';
+    });
+    return table(r.tableNotes.diaCaption, ['구경', '금액 (원/개소)'], rows);
+  }
+  function diaCmpHtml(r) {
+    var rows = r.diaCmp.map(function (x) {
+      return '<tr><td>' + x.dia + '㎜</td><td>' + won(x.yangsan) + '</td><td>' + won(x.inchHouse) + '</td><td>' + won(x.inchNhouse) + '</td></tr>';
+    });
+    return table(r.tableNotes.diaCmpCaption, ['구경', '양산시', '인천 · 주택 (2027. 1. 1.~)', '인천 · 비주택 (2027. 1. 1.~)'], rows);
+  }
+  function noticeHtml(r) {
+    var rows = r.noticeTable.map(function (x) {
+      return '<tr><td>' + esc(x.item) + '</td><td>' + esc(x.detail) + '</td></tr>';
+    });
+    return table(r.tableNotes.noticeCaption, ['항목', '내용'], rows);
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '상수도 원인자부담금';
+    el('res-main').textContent = '0';
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-unit').innerHTML = '';
+    el('tbl-sens').innerHTML = '';
+    el('tbl-dia').innerHTML = '';
+    el('tbl-diacmp').innerHTML = '';
+    el('tbl-notice').innerHTML = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '상수도 원인자부담금 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function warnHtml(r) {
+    var h = '';
+    if (r.warnings && r.warnings.length) {
+      h += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    return h;
+  }
+  function baseNote() {
+    return '<div class="note">이 결과는 「수도법」(시행 2026. 9. 18., 법률 제21462호) 제71조, ' +
+      '「수도법 시행령」(시행 2026. 11. 10., 대통령령 제36804호) 제65조, 환경부 표준조례(안) 3유형과 ' +
+      '확인된 지자체 공식 고시·안내(양산시·서울시·인천광역시·남양주시)로 산정한 참고값입니다. ' +
+      '실제 부담금은 관할 수도사업자의 납입고지서와 조례가 우선합니다.</div>';
+  }
+  function runSite(r) {
+    var rows = [];
+    rows.push({ k: '부과 유형', v: '제1호 — 주택단지·산업시설 등 대규모 수돗물 사용시설' });
+    rows.push({ k: '단위사업비 — ' + esc(r.unitShort), v: numv(r.unit) + '원/㎥ (' + esc(r.unitBasis) + ')' });
+    if (r.ppiOn) rows.push({ k: '생산자물가상승률 반영', v: numv(r.unit) + '원/㎥ × (1 + ' + numv(r.ppiRate) + '%)^' + numv(r.ppiYears) + ' = ' + numv(r.effUnit) + '원/㎥' });
+    if (r.useMode === 'house') {
+      rows.push({ k: '인구', v: numv(r.hh) + '세대 × ' + numv(r.pph) + '명/세대 = ' + numv(r.pop) + '명' });
+      rows.push({ k: 'LPCD (1인 1일 최대급수량)', v: numv(r.lpcdBase) + ' L/인·일 × 첨두계수 ' + numv(r.peak) + ' = ' + numv(r.lpcd) + ' L/인·일' });
+    }
+    rows.push({ k: '신규 수돗물 사용량', v: numv(r.dailyUse) + '㎥/일' + (r.useMode === 'house' ? ' (' + numv(r.pop) + '명 × ' + numv(r.lpcd) + ' L ÷ 1,000)' : '') });
+    rows.push({ k: '기존 인정 수량 공제', v: numv(r.oldUse) + '㎥/일 → 부과대상 ' + numv(r.billable) + '㎥/일' });
+    rows.push({ k: '산정', v: numv(r.effUnit) + '원/㎥ × ' + numv(r.billable) + '㎥/일 = ' + won(r.base) });
+    rows.push({ k: '추가사업비', v: r.extra > 0 ? won(r.extra) : '0원 — 해당 없음' });
+    rows.push({ k: '상수도 원인자부담금', v: won(r.charge), cls: 'sum plus' });
+
+    var verdict = el('verdict');
+    verdict.textContent = r.zeroByOld ? '기존 인정 수량 전액 공제 — 부담금 0원' : '상수도 원인자부담금 — ' + r.unitShort;
+    verdict.className = 'verdict ok';
+    el('res-label').textContent = '상수도 원인자부담금';
+    el('res-main').textContent = App.comma(r.charge);
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = numv(r.billable) + '㎥/일 × ' + numv(r.effUnit) + '원/㎥' +
+      (r.extra > 0 ? ' + 추가사업비 ' + won(r.extra) : '') + ' → ' + won(r.charge) +
+      (r.ppiOn ? ' · 물가 ' + numv(r.ppiRate) + '% × ' + numv(r.ppiYears) + '년 반영' : '');
+    window.__lastResult = '상수도 원인자부담금(제1호 대규모) — ' + numv(r.billable) + '㎥/일 × ' + numv(r.effUnit) + '원/㎥ (' + r.unitShort + ')' +
+      (r.extra > 0 ? ' + 추가사업비 ' + won(r.extra) : '') + ' → ' + won(r.charge) + ' · 바로계산';
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-unit').innerHTML = unitHtml(r);
+    el('tbl-sens').innerHTML = sensHtml(r);
+    el('tbl-dia').innerHTML = '';
+    el('tbl-diacmp').innerHTML = '';
+    el('tbl-notice').innerHTML = noticeHtml(r);
+    el('reason-box').innerHTML = warnHtml(r) + baseNote();
+  }
+  function runOut(r) {
+    var rows = [];
+    rows.push({ k: '부과 유형', v: r.isOut ? '제2호 — 급수구역 밖 신규 공급 (기존 시설 건설비 + 신·증설 공사비)' : '제3호 — 급수구역 안 공급 (기존 시설 건설비)' });
+    rows.push({ k: '단위사업비 — ' + esc(r.unitShort), v: r.unitLabel + ' (' + esc(r.unitBasis) + ')' });
+    if (r.useSource === 'seoul') {
+      rows.push({ k: '수돗물 사용량', v: '서울시 ' + (r.seoulKind === 'nhouse' ? '비가정용' : '가정용') + ' ' + r.seoulDia + '㎜ 평균 ' + numv(r.seoulAvg) + '㎥/일 × 첨두부하율 ' + r.seoulPeak + ' = ' + numv(r.dailyUse) + '㎥/일' });
+    } else {
+      rows.push({ k: '수돗물 사용량', v: numv(r.dailyUse) + '㎥/일 (직접 입력)' });
+    }
+    rows.push({ k: '기존 인정 수량 공제', v: numv(r.oldUse) + '㎥/일 → 부과대상 ' + numv(r.billable) + '㎥/일' });
+    rows.push({ k: '산정', v: numv(r.unit) + '원/㎥ × ' + numv(r.billable) + '㎥/일 = ' + won(r.base) });
+    rows.push({ k: '추가사업비', v: r.isOut ? (r.extra > 0 ? won(r.extra) : '0원 — 해당 없음') : '0원 — 급수구역 안(제3호)은 미합산' });
+    rows.push({ k: '상수도 원인자부담금', v: won(r.charge), cls: 'sum plus' });
+
+    var verdict = el('verdict');
+    verdict.textContent = r.zeroByOld ? '기존 인정 수량 전액 공제 — 부담금 0원' :
+      '상수도 원인자부담금 — ' + (r.isOut ? '급수구역 밖 제2호' : '급수구역 안 제3호');
+    verdict.className = 'verdict ok';
+    el('res-label').textContent = '상수도 원인자부담금';
+    el('res-main').textContent = App.comma(r.charge);
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = numv(r.billable) + '㎥/일 × ' + numv(r.unit) + '원/㎥' +
+      (r.extraUse > 0 ? ' + 추가사업비 ' + won(r.extraUse) : '') + ' → ' + won(r.charge) +
+      ' (' + (r.isOut ? '제2호' : '제3호') + ')';
+    window.__lastResult = '상수도 원인자부담금(' + (r.isOut ? '제2호 급수구역 밖' : '제3호 급수구역 안') + ') — ' +
+      numv(r.billable) + '㎥/일 × ' + numv(r.unit) + '원/㎥' + (r.extraUse > 0 ? ' + 추가사업비 ' + won(r.extraUse) : '') +
+      ' → ' + won(r.charge) + ' · 바로계산';
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-unit').innerHTML = unitHtml(r);
+    el('tbl-sens').innerHTML = sensHtml(r);
+    el('tbl-dia').innerHTML = '';
+    el('tbl-diacmp').innerHTML = '';
+    el('tbl-notice').innerHTML = noticeHtml(r);
+    el('reason-box').innerHTML = warnHtml(r) + baseNote();
+  }
+  function runDia(r) {
+    var rows = [];
+    rows.push({ k: '부과 유형', v: '제3호 — 급수구역 내 · 계량기 구경별 시설분담금형' });
+    rows.push({ k: '지역 — ' + esc(r.regionLabel), v: esc(r.regionBasis) });
+    r.rows.forEach(function (x) {
+      rows.push({ k: x.label + (x.dia ? ' (' + x.dia + '㎜)' : ''),
+        v: numv(x.unit) + '원 × ' + numv(x.qty) + '개소 = ' + won(x.amount) });
+    });
+    rows.push({ k: '신설 합계', v: won(r.newTotal) });
+    rows.push({ k: '기존 구경 공제', v: r.oldTotal > 0 ? '−' + won(r.oldTotal) : '0원 — 해당 없음' });
+    rows.push({ k: '차감 후 부담금', v: won(r.billable) });
+    rows.push({ k: '추가 급수공사비', v: r.extra > 0 ? won(r.extra) : '0원 — 해당 없음' });
+    rows.push({ k: '상수도 원인자부담금', v: won(r.charge), cls: 'sum plus' });
+
+    var verdict = el('verdict');
+    verdict.textContent = '상수도 원인자부담금 — ' + r.regionShort + ' 구경별';
+    verdict.className = 'verdict ok';
+    el('res-label').textContent = '상수도 원인자부담금';
+    el('res-main').textContent = App.comma(r.charge);
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = '신설 ' + won(r.newTotal) + ' − 기존 ' + won(r.oldTotal) +
+      (r.extra > 0 ? ' + 추가 급수공사비 ' + won(r.extra) : '') + ' → ' + won(r.charge);
+    window.__lastResult = '상수도 원인자부담금(제3호 구경별 · ' + r.regionShort + ') — 신설 ' + won(r.newTotal) +
+      ' − 기존 ' + won(r.oldTotal) + (r.extra > 0 ? ' + 추가 급수공사비 ' + won(r.extra) : '') +
+      ' → ' + won(r.charge) + ' · 바로계산';
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-unit').innerHTML = '';
+    el('tbl-sens').innerHTML = '';
+    el('tbl-dia').innerHTML = diaHtml(r);
+    el('tbl-diacmp').innerHTML = diaCmpHtml(r);
+    el('tbl-notice').innerHTML = noticeHtml(r);
+    el('grp-tbl-dia').style.display = (r.diaTable && r.diaTable.length) ? '' : 'none';
+    el('reason-box').innerHTML = warnHtml(r) + baseNote();
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcWaterCauserCharge.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    if (r.mode === 'out') runOut(r);
+    else if (r.mode === 'dia') runDia(r);
+    else runSite(r);
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '상수도 원인자부담금 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
