@@ -271,9 +271,9 @@
     return comma(p[0]) + '.' + p[1];
   }
   function pctStr(rate) {
-    // 0.04 → "4%", 0.015 → "1.5%"
+    // 0.04 → "4%", 0.015 → "1.5%", 0.30 → "30%" (정수 끝의 0은 지우지 않는다)
     var p = Math.round(rate * 100 * 1000) / 1000;
-    return String(p).replace(/\.?0+$/, '') + '%';
+    return p.toFixed(3).replace(/\.?0+$/, '') + '%';
   }
 
   function stdList() {
