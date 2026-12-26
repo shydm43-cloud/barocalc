@@ -262,7 +262,7 @@
         checks.push({ label: '배출된 수질오염물질 양', detail: '직접 입력 ' + fmtNum(ctx.excessKg) + ' kg — 기준초과배출량 = 수질오염물질을 배출한 양(제45조④2호)', badge: '직접 입력' });
       } else {
         checks.push({ label: '일일기준초과배출량', detail: '배출농도 ' + fmtNum(ctx.nConc) + 'mg/L × 일일유량 ' + fmtNum(ctx.nFlow) + '㎥/일 ÷ 1,000 = ' + fmtNum(ctx.dailyRaw) + 'kg/일 → 소수점 ' + ctx.roundDigits + '자리 ' + fmtNum(ctx.dailyExcess) + 'kg/일 (배출농도 = 초과농도, 별표 15 비고 1나)', badge: '산출' });
-        checks.push({ label: '기준초과배출량', detail: fmtNum(ctx.dailyExcess) + 'kg/일 × 배출기간 ' + fmtNum(ctx.days) + '일 = ' + fmtNum(ctx.excessKg) + 'kg (시행령 제48조①, 제47조③ 첫날 산입)', badge: '기준초과배출량' });
+        checks.push({ label: '기준초과배출량', detail: fmtNum(ctx.dailyExcess) + 'kg/일 × 배출기간 ' + fmtNum(ctx.nDays) + '일 = ' + fmtNum(ctx.excessKg) + 'kg (시행령 제48조①, 제47조③ 첫날 산입)', badge: '기준초과배출량' });
       }
       checks.push({ label: '유출·누출계수', detail: '폐수무방류배출시설 유출·누출계수 → 400% 이상 구간 7.0 (별표 14 비고 — 배출허용기준초과율별 부과계수 400% 이상 적용)', badge: '7.0' });
       checks.push({ label: '지역별 부과계수', detail: '청정지역 및 가 지역 → 2.0 (별표 14 비고 — 폐수무방류배출시설은 청정지역 및 가 지역 적용)', badge: '2.0' });
