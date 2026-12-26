@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대기 총량초과과징금 계산기 2026 — 초과배출량×5배 단가·초과율 8구간·위반횟수별 계수·배출부과금 감액 (대기관리권역법 제22조·제23조·시행령 별표 6)</title>
+<meta name="description" content="대기관리권역법 제22조·제23조와 시행령 제28조·별표 6, 2026년 대기 총량초과과징금 과징금산정지수 1.7480(기후에너지환경부고시 제2025-58호)으로 총량초과과징금을 계산합니다. 3종 단가(황산화물 2,500·질소산화물 10,650·먼지 3,850원 — 대기환경보전법 시행령 별표 4의 5배), 배출허용총량 초과율별 부과계수 8구간(1.20~7.00), 지역별 부과계수(Ⅰ 2·Ⅱ 1·Ⅲ 1.5), 위반횟수별 부과계수(1회 1.0~5회 1.8), 배출부과금 감액(법 제22조②), 국고금 관리법 10원 미만 절사, 납부기한 경과 가산금 3%·납부지연가산금(1일 0.022%). 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/air-cap-penalty.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="대기 총량초과과징금 계산기 2026 — 초과배출량×5배 단가·초과율 8구간·위반횟수별 계수·배출부과금 감액 (대기관리권역법 제22조·제23조·시행령 별표 6)">
+<meta property="og:description" content="대기관리권역법 제22조·제23조와 시행령 제28조·별표 6, 2026년 대기 총량초과과징금 과징금산정지수 1.7480(기후에너지환경부고시 제2025-58호)으로 총량초과과징금을 계산합니다. 3종 단가(황산화물 2,500·질소산화물 10,650·먼지 3,850원 — 대기환경보전법 시행령 별표 4의 5배), 배출허용총량 초과율별 부과계수 8구간(1.20~7.00), 지역별 부과계수(Ⅰ 2·Ⅱ 1·Ⅲ 1.5), 위반횟수별 부과계수(1회 1.0~5회 1.8), 배출부과금 감액(법 제22조②), 국고금 관리법 10원 미만 절사, 납부기한 경과 가산금 3%·납부지연가산금(1일 0.022%). 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/air-cap-penalty.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="대기 총량초과과징금 계산기 2026 — 초과배출량×5배 단가·초과율 8구간·위반횟수별 계수·배출부과금 감액 (대기관리권역법 제22조·제23조·시행령 별표 6)">
+<meta name="twitter:description" content="대기관리권역법 제22조·제23조와 시행령 제28조·별표 6, 2026년 대기 총량초과과징금 과징금산정지수 1.7480(기후에너지환경부고시 제2025-58호)으로 총량초과과징금을 계산합니다. 3종 단가(황산화물 2,500·질소산화물 10,650·먼지 3,850원 — 대기환경보전법 시행령 별표 4의 5배), 배출허용총량 초과율별 부과계수 8구간(1.20~7.00), 지역별 부과계수(Ⅰ 2·Ⅱ 1·Ⅲ 1.5), 위반횟수별 부과계수(1회 1.0~5회 1.8), 배출부과금 감액(법 제22조②), 국고금 관리법 10원 미만 절사, 납부기한 경과 가산금 3%·납부지연가산금(1일 0.022%). 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 공유수면 점용·사용료(인공구조물·취수·토석·준설토 배출), 생태계보전부담금(용도지역·생태·자연도 계수·감면·반환), 대체초지조성비(초지전용·경운초지 단가·감면·분할납부·보증서 예치), 환지 청산금·비례율(권리면적·평균부담률·과소토지·감보율), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/air-cap-penalty.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/air-cap-penalty.html", "name": "대기 총량초과과징금 계산기 2026 — 초과배출량×5배 단가·초과율 8구간·위반횟수별 계수·배출부과금 감액 (대기관리권역법 제22조·제23조·시행령 별표 6)", "description": "대기관리권역법 제22조·제23조와 시행령 제28조·별표 6, 2026년 대기 총량초과과징금 과징금산정지수 1.7480(기후에너지환경부고시 제2025-58호)으로 총량초과과징금을 계산합니다. 3종 단가(황산화물 2,500·질소산화물 10,650·먼지 3,850원 — 대기환경보전법 시행령 별표 4의 5배), 배출허용총량 초과율별 부과계수 8구간(1.20~7.00), 지역별 부과계수(Ⅰ 2·Ⅱ 1·Ⅲ 1.5), 위반횟수별 부과계수(1회 1.0~5회 1.8), 배출부과금 감액(법 제22조②), 국고금 관리법 10원 미만 절사, 납부기한 경과 가산금 3%·납부지연가산금(1일 0.022%). 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-27"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "대기 총량초과과징금은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "「대기관리권역의 대기환경개선에 관한 특별법」 제22조제1항: 기후에너지환경부장관은 총량관리사업자가 제17조제1항에 따라 할당받은 배출허용총량을 초과하여 총량관리대상 오염물질(질소산화물·황산화물·먼지 3종)을 배출하면 총량초과과징금을 부과·징수할 수 있습니다. 대기관리권역 내 총량관리 대상 사업장이 연간 배출허용총량을 넘겨 배출했을 때 연 단위로 부과됩니다."}}, {"@type": "Question", "name": "계산 공식이 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제23조제1항: 배출허용총량 초과배출량(kg) × 오염물질 1kg당 부과금액 × 연도별 과징금 산정지수 × 지역별 부과계수 × 배출허용총량 초과율별 부과계수 × 위반횟수별 부과계수. 예: 질소산화물 · 배출허용총량 100,000kg/년 · 연간 배출량 110,000kg/년(초과 10,000kg · 초과율 10% → 2.50) · Ⅲ지역(1.5) · 1회(1.0) · 2026년(1.7480) → 10,000 × 10,650 × 1.7480 × 1.5 × 2.50 × 1.0 = 698,107,500원 → 10원 미만 절사 698,107,500원입니다."}}, {"@type": "Question", "name": "오염물질 1kg당 부과금액은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 6은 오염물질 1킬로그램당 부과금액을 「대기환경보전법 시행령」 별표 4의 해당 오염물질 1킬로그램당 부과금액의 5배로 정합니다. 황산화물 500×5 = 2,500원, 질소산화물 2,130×5 = 10,650원, 먼지 770×5 = 3,850원입니다. 질소산화물은 대기환경보전법 시행령 부칙(대통령령 제29452호) 제2조에 따라 2020년 1,490원·2021년 1,810원을 거쳐 2022년 1월 1일부터 2,130원이 적용됩니다."}}, {"@type": "Question", "name": "초과배출량과 배출허용총량 초과율은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "초과배출량 = 당해 연도 배출량 − 당해 연도 배출허용총량(양의 정수, 업무편람 186쪽·시행규칙 별지 제7호서식). 시행령 별표 6 비고 1: 배출허용총량 초과율(%) = (연간 배출량 − 배출허용총량) ÷ 배출허용총량 × 100. 예: 110,000 − 100,000 = 10,000kg, 10,000 ÷ 100,000 × 100 = 10%. 고지서의 초과배출량·초과율을 알고 있으면 '직접 입력'으로 바꿔 검산할 수 있습니다."}}, {"@type": "Question", "name": "배출허용총량 초과율별 부과계수는 어떻게 적용되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 6 8구간: 2% 미만 1.20 · 2% 이상 4% 미만 1.45 · 4% 이상 8% 미만 1.70 · 8% 이상 10% 미만 2.00 · 10% 이상 20% 미만 2.50 · 20% 이상 30% 미만 3.50 · 30% 이상 40% 미만 5.00 · 40% 이상 7.00입니다. 기본 예시(초과율 10%)는 2.50 → 698,107,500원이고, 초과율 1%(배출 101,000kg)는 1.20 → 33,509,160원, 40%(배출 140,000kg)는 7.00 → 7,818,804,000원입니다."}}, {"@type": "Question", "name": "지역별 부과계수는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 6: Ⅰ지역 2.0(주거지역·상업지역·취락지구·택지개발지구), Ⅱ지역 1.0(공업지역·개발진흥지구(관광·휴양 제외)·수산자원보호구역·국가·일반·도시첨단산업단지·전원개발사업구역), Ⅲ지역 1.5(녹지지역·관리지역·농림지역·자연환경보전지역·관광·휴양개발진흥지구)입니다. 비고 3에 따라 「대기환경보전법 시행령」 별표 4 비고 2~4의 구분을 그대로 씁니다. 기본 예시(Ⅲ지역) 698,107,500원 · Ⅰ지역 930,810,000원 · Ⅱ지역 465,405,000원입니다. 대기 기본배출부과금(별표 7: Ⅰ 1.5·Ⅱ 0.5·Ⅲ 1.0)과는 다릅니다."}}, {"@type": "Question", "name": "위반횟수별 부과계수는 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 6은 1회 1.0, 2회 1.2, 3회 1.4, 4회 1.6, 5회 1.8을 정합니다. 비고 2: 위반횟수는 법 제17조제1항에 따른 총량관리대상 오염물질의 연도별 배출허용총량이 할당된 기간(5년) 동안 연도별 배출허용총량을 초과하여 오염물질을 배출한 누적 횟수입니다. 기본 예시에서 2회차는 837,729,000원, 5회차는 1,256,593,500원입니다(입력 상한 5회). 대기 초과배출부과금의 1.05ⁿ(처음 1.05, 다음 위반부터 ×1.05)과는 다른 표입니다."}}, {"@type": "Question", "name": "2026년 대기 총량초과과징금 산정지수는 몇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년도 대기 총량초과과징금 과징금산정지수는 1.7480입니다(기후에너지환경부고시 제2025-58호, 2025. 12. 12., 시행 2026. 1. 1. ⑤). 같은 고시 ①의 2025년도 가격변동지수는 1.0155입니다. 2025년 1.7213(환경부고시 제2024-280호, 2024년도 가격변동지수 1.0207 반영), 2024년 1.6864(환경부고시 제2024-4호 ⑤)입니다. 대기 초과배출부과금(6.8876)·기본배출부과금(1.1825/2.0604)과 다른 숫자이므로 구분하세요."}}, {"@type": "Question", "name": "대기 초과배출부과금과 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "초과배출부과금(대기환경보전법 제35조②2호)은 배출허용기준(농도)을 초과하여 배출하는 전 사업장에 9종·초과율 8구간(1.2~5.4)·위반횟수별 1.05ⁿ·산정지수 6.8876으로 부과됩니다. 총량초과과징금은 배출허용총량(연간 총량)을 초과할 때 총량관리사업장에 3종·단가 5배·초과율 8구간(1.20~7.00)·위반횟수별 1회 1.0~5회 1.8·산정지수 1.7480으로 부과됩니다. 두 제도가 함께 걸리면 배출부과금 부과액을 총량초과과징금에서 감액합니다(법 제22조②)."}}, {"@type": "Question", "name": "배출부과금이 함께 부과되면 감액되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 법 제22조제2항: “과징금을 부과할 때 「대기환경보전법」 제35조에 따른 배출부과금이 부과된 경우에는 그에 해당하는 금액을 감액하여야 한다.” 업무편람 197쪽(질문 10-4)도 같은 내용을 안내합니다. 이 계산기는 감액 칸에 배출부과금 고지 금액을 넣으면 산정 과징금에서 빼고 다시 10원 미만을 절사합니다. 기본 예시에서 감액 10,000,000원이면 688,107,500원입니다. 대기 기본배출부과금(42호)·대기 초과배출부과금(48호) 계산기로 금액을 확인하세요."}}, {"@type": "Question", "name": "10원 미만 절사와 3천원 미만 면제는 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "「국고금 관리법」 제47조제1항: 국고금의 수입 또는 지출에서 10원 미만의 끝수는 계산하지 아니하고, 전액이 10원 미만일 때에도 그 전액을 계산하지 않습니다. 반면 「배출부과금 사무처리규정」 제8조②의 3천원 미만 면제 규정은 배출부과금에만 적용되고, 대기관리권역법의 총량초과과징금에는 같은 면제 조항이 없습니다(물환경 오염총량초과과징금 사무처리규정 제6조②도 삭제)."}}, {"@type": "Question", "name": "납부기한을 넘기면 가산금은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제22조제3항·제4항: 납부기한까지 내지 아니하면 가산금을 징수하고, 가산금에 관하여는 「국세기본법」 제47조의4를 준용합니다(이 경우 “국세”는 “과징금”). 시행규칙 별지 제7호서식은 가산금 = 총량초과과징금 × 3/100(국세기본법 제47조의4①3호)으로 적고, 같은 조 제1항제1호는 1일 10만분의 22(0.022%)의 납부지연가산세를 정합니다. 기본 예시 698,107,500원이 30일 늦으면 가산금 20,943,220원 + 납부지연가산금 4,607,500원 = 723,658,220원입니다. 2026년 1월 1일부터는 지정납부기한 경과 후 매 1개월 월 1만분의 67(150만원 미만 미적용)이 신설되었고, 지정납부기한 다음 날부터의 기간은 5년 상한이 있습니다(⑦)."}}, {"@type": "Question", "name": "납부통지와 납부기간은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제29조: 부과사유가 발생한 날부터 60일 이내에 납부통지를 해야 하고(①), 납부기간은 납부통지서를 발급한 날부터 30일입니다(②). 부과사유가 발생한 날은 배출량이 확정된 날(이의신청 기간 포함)입니다(업무편람 188쪽). 납부통지서(시행규칙 별지 제6호서식)에는 총량초과과징금 산정명세서(별지 제7호서식)가 첨부됩니다(시행규칙 제23조)."}}, {"@type": "Question", "name": "산정명세서(별지 제7호서식)에는 무엇이 적혀 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "사업장명·소재지·대표자, 오염물질명별 배출허용총량(kg/년)·배출량(kg/년)·초과배출량(kg/년)·지역·배출허용총량 초과율(%)·위반횟수, 그리고 (A) 오염물질 1kg당 부과금액, (B) 초과배출량, (C) 지역별 부과계수, (D) 초과율별 부과계수, (E) 위반횟수별 부과계수, (F) 연도별 총량초과과징금 산정지수, 총량초과과징금 = (A)×(B)×(C)×(D)×(E)×(F), 가산금 = 총량초과과징금 × 3/100, 납기 후 부과금 = 총량초과과징금 + 가산금이 적힙니다. 이 계산기의 결과와 항목별로 대조해 보세요."}}, {"@type": "Question", "name": "총량관리사업장이 아닌 일반 사업장도 해당되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 총량초과과징금은 대기관리권역법 제17조제1항에 따라 연도별 배출허용총량을 할당받은 총량관리사업자만 대상입니다. 총량관리 대상이 아닌 사업장은 「대기환경보전법」 제35조의 배출부과금(기본·초과)만 적용됩니다. 다만 총량관리사업장의 배출허용총량 할당 대상 오염물질에는 기본부과금이 면제됩니다(시행령 제23조①)."}}, {"@type": "Question", "name": "과징금을 부과받으면 다음 연도 배출허용총량도 줄어드나요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 별개 제재입니다. 법 제21조제2항·시행령 제26조: 연간 배출허용총량을 초과해 배출한 경우 그 초과배출량의 2배 범위에서 다음 연도의 배출허용총량을 줄이며, 시행령 제26조는 초과배출량에 별표 5의 위반횟수별 위반계수(1회 0.0 · 2회 1.0 · 3회 1.2 · 4회 1.5)를 곱한 값을 다음 연도 배출허용총량에서 줄입니다. 이 계산기는 과징금만 계산합니다."}}, {"@type": "Question", "name": "자발적 협약을 맺으면 감액되나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제25조제1항제2호: 자발적 협약을 체결한 총량관리사업자가 협약을 이행하면 “과징금을 부과하는 경우 전년도에 할당된 배출허용총량보다 더 줄인 양에 해당하는 금액의 감액”을 받을 수 있습니다. 구체적인 금액은 관할 기관이 정하므로 이 계산기는 자동 반영하지 않고 감액 칸에 입력하도록 합니다."}}, {"@type": "Question", "name": "계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 총량초과과징금은 기후에너지환경부장관 또는 권한을 위임받은 시·도지사가 부과하며(법 제22조①⑥·시행령 제35조①7호), 납부통지서와 총량초과과징금 산정명세서(시행규칙 별지 제7호서식)가 우선합니다. 배출허용총량·연간 배출량·지역 구분·위반횟수·산정지수·감액 입력값을 다시 대조해 보세요. 이의가 있으면 처분서를 받은 날부터 30일 이내 이의신청(행정기본법 제36조), 통지서를 받은 날부터 90일 이내 행정심판·행정소송을 할 수 있습니다. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "대기 총량초과과징금 계산기", "url": "https://shydm43-cloud.github.io/barocalc/air-cap-penalty.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-27", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "대기 총량초과과징금 계산기", "item": "https://shydm43-cloud.github.io/barocalc/air-cap-penalty.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html">하천점용료</a><a href="public-waters-fee.html">공유수면료</a><a href="ecosystem-conservation-fee.html">생태보전부담금</a><a href="grassland-replacement-fee.html">대체초지조성비</a><a href="replot-settlement.html">환지청산금</a><a href="water-emission-charge.html">수질부과금</a><a href="water-excess-charge.html">수질초과부과금</a><a href="air-emission-charge.html">대기부과금</a><a href="air-excess-charge.html">대기초과부과금</a><a href="air-cap-penalty.html" aria-current="page">대기총량과징금</a><a href="waste-disposal-charge.html">폐기물부담금</a><a href="groundwater-charge.html">지하수부담금</a><a href="metro-transit-charge.html">광역교통부담금</a><a href="water-causer-charge.html">상수도부담금</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">대기 총량초과과징금 계산기</span></div>
+    <span class="kicker">대기관리권역법 제22조·제23조 · 시행령 제28조·제29조·별표 6 (시행 2026. 7. 1., 대통령령 제36423호) · 기후에너지환경부고시 제2025-58호 (2026년 대기 총량초과과징금 과징금산정지수 1.7480)</span>
+    <h1>대기 총량초과과징금 계산기</h1>
+    <p class="lead">대기관리권역 내 총량관리사업자가 할당받은 배출허용총량을 초과하여 질소산화물·황산화물·먼지를 배출하면 부과되는 총량초과과징금을 「대기관리권역의 대기환경개선에 관한 특별법」 제22조·제23조와 시행령 제28조·별표 6의 공식으로 계산합니다. 배출허용총량·연간 배출량으로 초과배출량과 초과율을 구하고, 오염물질 3종 단가(대기환경보전법 시행령 별표 4의 5배)·초과율별 부과계수(1.20~7.00)·지역별 부과계수(Ⅰ 2·Ⅱ 1·Ⅲ 1.5)·위반횟수별 부과계수(1회 1.0~5회 1.8)·2026년 과징금산정지수(1.7480)를 적용하며, 배출부과금 감액(법 제22조②)·10원 미만 절사·납부기한 경과 가산금까지 함께 계산합니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">사업장의 배출허용총량과 연간 배출량을 넣거나, 고지서에 적힌 초과배출량·초과율을 직접 넣어 총량초과과징금을 계산합니다.
+  배출부과금이 함께 부과됐으면 감액 칸에 넣고, 납부기한을 넘겼으면 경과 일수를 입력하세요. 입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-acp" autocomplete="off">
+    <h3>1. 총량관리대상 오염물질 (3종 · 시행령 별표 6)</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="pollutant">오염물질 <span class="sub">오염물질별로 각각 부과</span></label>
+        <select id="pollutant" name="pollutant">
+          <option value="sox">황산화물(SOx) · 2,500원/kg (별표 4 500원 × 5)</option>
+          <option value="nox" selected>질소산화물(NOx) · 10,650원/kg (별표 4 2,130원 × 5)</option>
+          <option value="dust">먼지 · 3,850원/kg (별표 4 770원 × 5)</option>
+        </select>
+      </div>
+    </div>
+
+    <h3>2. 배출허용총량 · 연간 배출량 (또는 직접 입력)</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="amountMode">입력 방법</label>
+        <select id="amountMode" name="amountMode">
+          <option value="total" selected>배출허용총량·연간 배출량으로 산출</option>
+          <option value="kg">초과배출량(kg)·초과율(%) 직접 입력</option>
+        </select>
+      </div>
+      <div class="field" id="fld-allocated">
+        <label for="allocated">배출허용총량 <span class="sub">그 해 할당량 (kg/년)</span></label>
+        <div class="input-wrap"><input id="allocated" name="allocated" type="number" inputmode="decimal" min="0" step="any" value="100000"><span class="unit">kg/년</span></div>
+      </div>
+      <div class="field" id="fld-emitted">
+        <label for="emitted">연간 배출량 <span class="sub">확정 배출량 (kg/년)</span></label>
+        <div class="input-wrap"><input id="emitted" name="emitted" type="number" inputmode="decimal" min="0" step="any" value="110000"><span class="unit">kg/년</span></div>
+      </div>
+      <div class="field" id="fld-excessKg" style="display:none">
+        <label for="excessKg">배출허용총량 초과배출량 <span class="sub">배출량 − 배출허용총량</span></label>
+        <div class="input-wrap"><input id="excessKg" name="excessKg" type="number" inputmode="decimal" min="0" step="any" value="10000"><span class="unit">kg</span></div>
+      </div>
+      <div class="field" id="fld-ratePct" style="display:none">
+        <label for="ratePct">배출허용총량 초과율 <span class="sub">(연간 배출량 − 배출허용총량) ÷ 배출허용총량 × 100</span></label>
+        <div class="input-wrap"><input id="ratePct" name="ratePct" type="number" inputmode="decimal" min="0" step="0.1" value="10"><span class="unit">%</span></div>
+      </div>
+    </div>
+
+    <h3>3. 지역·위반횟수·산정지수·감액·가산금</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="region">지역 구분 <span class="sub">별표 6 비고 3 — 대기 초과부과금과 같음</span></label>
+        <select id="region" name="region">
+          <option value="I">Ⅰ지역 — 주거·상업·취락지구·택지개발지구 — 2.0</option>
+          <option value="II">Ⅱ지역 — 공업지역·산업단지·개발진흥지구(관광·휴양 제외) — 1.0</option>
+          <option value="III" selected>Ⅲ지역 — 녹지·관리·농림·자연환경보전·관광·휴양개발진흥지구 — 1.5</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="violationCount">위반횟수 <span class="sub">할당기간 5년의 연도별 초과 누적 (1~5회)</span></label>
+        <div class="input-wrap"><input id="violationCount" name="violationCount" type="number" inputmode="numeric" min="1" max="5" step="1" value="1"><span class="unit">회차</span></div>
+      </div>
+      <div class="field">
+        <label for="yearIdx">연도별 과징금산정지수</label>
+        <select id="yearIdx" name="yearIdx">
+          <option value="2026" selected>2026년 — 1.7480 (고시 제2025-58호 ⑤)</option>
+          <option value="2025">2025년 — 1.7213 (고시 제2024-280호)</option>
+          <option value="2024">2024년 — 1.6864 (고시 제2024-4호)</option>
+          <option value="custom">직접 입력</option>
+        </select>
+      </div>
+      <div class="field" id="grp-customidx" style="display:none">
+        <label for="customIndex">과징금산정지수 직접 입력</label>
+        <div class="input-wrap"><input id="customIndex" name="customIndex" type="number" inputmode="decimal" min="0" step="0.0001" value="1.7480"></div>
+      </div>
+      <div class="field">
+        <label for="deduction">감액 — 대기환경보전법 제35조 배출부과금 <span class="sub">고지서 부과액, 없으면 0</span></label>
+        <div class="input-wrap"><input id="deduction" name="deduction" type="number" inputmode="numeric" min="0" step="10" value="0"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="overdueDays">납부기한 경과 일수 <span class="sub">0이면 납기 내 — 가산금 없음 (최대 1,825일)</span></label>
+        <div class="input-wrap"><input id="overdueDays" name="overdueDays" type="number" inputmode="numeric" min="0" max="1825" step="1" value="0"><span class="unit">일</span></div>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">총량초과과징금 (납기 내)</span>
+      <span class="value" id="res-main">0</span><small id="res-unit">원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px" id="h-checks">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px" id="h-sens">배출허용총량 초과율 구간별 민감도</h3>
+    <div class="table-scroll" id="tbl-sens"></div>
+    <h3 style="margin:18px 0 6px" id="h-region">지역별 부과계수 비교</h3>
+    <div class="table-scroll" id="tbl-region"></div>
+    <h3 style="margin:18px 0 6px" id="h-count">위반횟수별 부과계수 (1~5회차)</h3>
+    <div class="table-scroll" id="tbl-count"></div>
+    <h3 style="margin:18px 0 6px" id="h-year">연도별 과징금산정지수 비교</h3>
+    <div class="table-scroll" id="tbl-year"></div>
+    <h3 style="margin:18px 0 6px" id="h-poll">오염물질 3종 단가 비교 (같은 초과배출량)</h3>
+    <div class="table-scroll" id="tbl-poll"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>대기 총량초과과징금이란 — 할당받은 배출허용총량을 초과하면 부과</h2>
+  <p><strong>「대기관리권역의 대기환경개선에 관한 특별법」 제22조제1항</strong>은 기후에너지환경부장관이
+  <strong>총량관리사업자</strong>가 제17조제1항에 따라 할당받은 <strong>배출허용총량</strong>을 초과하여
+  <strong>총량관리대상 오염물질</strong>을 배출하면 <strong>총량초과과징금</strong>(이하 “과징금”)을 부과·징수할 수 있다고 정합니다.
+  총량관리대상 오염물질은 <strong>질소산화물·황산화물·먼지 3종</strong>입니다.
+  대기오염물질 배출량은 사업장별로 연도별 배출허용총량이 할당된 기간(5년) 동안 연도별로 할당되며(제17조①),
+  사업자는 해당 연도의 배출허용총량을 초과하여 배출하여서는 안 됩니다(제17조④).</p>
+  <div class="note">
+    <strong>총량초과과징금 = 배출허용총량 초과배출량(kg) × 오염물질 1kg당 부과금액 × 연도별 과징금 산정지수 × 지역별 부과계수 × 배출허용총량 초과율별 부과계수 × 위반횟수별 부과계수</strong> (법 제23조①)<br>
+    · <strong>1kg당 부과금액 = 「대기환경보전법 시행령」 별표 4의 해당 오염물질 1kg당 부과금액 × 5</strong> (시행령 별표 6) —
+      황산화물 500×5 = <strong>2,500원</strong> · 질소산화물 2,130×5 = <strong>10,650원</strong> · 먼지 770×5 = <strong>3,850원</strong><br>
+    · 배출허용총량 초과율 = (연간 배출량 − 배출허용총량) ÷ 배출허용총량 × 100 (별표 6 비고 1) → 8구간 <strong>1.20~7.00</strong><br>
+    · 지역별 부과계수 <strong>Ⅰ지역 2 · Ⅱ지역 1 · Ⅲ지역 1.5</strong> · 위반횟수별 부과계수 <strong>1회 1.0 · 2회 1.2 · 3회 1.4 · 4회 1.6 · 5회 1.8</strong><br>
+    · 연도별 과징금 산정지수: 2026년 <strong>1.7480</strong> (기후에너지환경부고시 제2025-58호 ⑤)<br>
+    · <strong>감액</strong>: 「대기환경보전법」 제35조에 따른 배출부과금이 부과된 경우에는 그에 해당하는 금액을 감액 (법 제22조②)<br>
+    · 예: 질소산화물 · 배출허용총량 100,000kg/년 · 연간 배출량 110,000kg/년 → 초과 10,000kg · 초과율 10%(2.50) · Ⅲ지역(1.5) · 1회(1.0) · 2026년(1.7480) →
+      10,000 × 10,650 × 1.7480 × 1.5 × 2.50 × 1.0 = 698,107,500원 → 10원 미만 절사 <strong>698,107,500원</strong>
+  </div>
+  <ul>
+    <li><strong>원문 시행 정보</strong> — 「대기관리권역의 대기환경개선에 관한 특별법」 [시행 2025. 10. 1.] [법률 제21065호] · 「같은 법 시행령」 [시행 2026. 7. 1.] [대통령령 제36423호] · 「같은 법 시행규칙」 [시행 2026. 6. 22.] [기후에너지환경부령 제42호] · 「국세기본법」 [시행 2026. 10. 2.] [법률 제21987호] 제47조의4 · 「국고금 관리법」 [시행 2026. 1. 2.] [법률 제21065호] 제47조①</li>
+    <li><strong>부과권자</strong> — 기후에너지환경부장관이 부과·징수합니다(법 제22조①). 같은 조 제6항·법 제44조와 시행령 제35조제1항제7호에 따라 시·도지사에게 위임되어 있어, 실제 부과는 관할 시·도지사(또는 지방환경관서)의 납부통지서와 총량초과과징금 산정명세서(시행규칙 별지 제7호서식)가 우선합니다.</li>
+    <li><strong>대기 초과배출부과금과 다른 점</strong> — 초과배출부과금은 <strong>배출허용기준</strong>(농도)을 초과할 때 전 사업장에 부과되고 9종·초과율 8구간(1.2~5.4)·위반횟수별 1.05ⁿ입니다. 총량초과과징금은 <strong>배출허용총량</strong>(연간 총량)을 초과할 때 총량관리사업장에 3종·1kg당 단가 5배·초과율 8구간(1.20~7.00)·위반횟수별 1회 1.0~5회 1.8로 부과됩니다. 같은 사업장에 두 제도가 함께 걸리면 배출부과금 부과액을 과징금에서 감액합니다(법 제22조②).</li>
+    <li><strong>총량관리사업장의 기본부과금 특례</strong> — 시행령 제23조①: 황산화물·먼지·질소산화물에 대한 배출허용총량을 할당받은 총량관리사업자는 해당 오염물질의 「대기환경보전법」 제35조②1호 기본부과금을 면제받습니다(할당받은 해의 1월 1일부터).</li>
+  </ul>
+  <div class="table-scroll"><table><caption>총량초과과징금과 대기 배출부과금 비교 — 대기관리권역법 제22조·제23조·시행령 별표 6 / 대기환경보전법 제35조·시행령 별표 4·7·8 (2026-12-27 원문 대조 · 업무편람 188쪽)</caption><thead><tr><th>구분</th><th>총량초과과징금</th><th>대기 초과배출부과금</th><th>대기 기본배출부과금</th></tr></thead><tbody><tr><td>부과 기준</td><td>배출허용총량을 초과한 오염물질의 배출량(연간 배출량 − 배출허용총량)</td><td>배출허용기준을 초과하여 배출하는 경우의 배출량·배출농도(지도점검 결과 배출량 기준)</td><td>배출허용기준 이하로 배출한 오염물질의 배출량·배출농도</td></tr><tr><td>부과 시기</td><td>부과사유 발생 시(연 단위) — 배출량 확정일(이의신청 기간 포함)부터 60일 이내 통지</td><td>초과 배출 납부통지사유 발생 시 — 부과사유가 발생한 때(자동측정 반기 종료일부터 60일 이내)</td><td>반기별(상반기 6.30.·하반기 12.31. 기준)</td></tr><tr><td>산정식</td><td>초과배출량 × 1kg당 부과금액 × 산정지수 × 지역별 계수 × 초과율별 계수 × 위반횟수별 계수</td><td>기준초과배출량 × 1kg당 부과금액 × 초과율별 계수 × 지역별 계수 × 산정지수 × 위반횟수별 계수</td><td>기준 이내 배출량 × 1kg당 부과금액 × 산정지수 × 지역별 계수 × 농도별 계수</td></tr><tr><td>부과 대상</td><td>대기관리권역 내 총량관리를 받는 사업장(총량관리사업자)</td><td>배출허용기준을 초과하여 배출하는 전 사업장</td><td>대기오염물질을 배출하는 사업자</td></tr><tr><td>항목</td><td>질소산화물 · 황산화물 · 먼지 (3종)</td><td>황산화물·먼지·질소산화물·암모니아·황화수소·이황화탄소·불소화물·염화수소·시안화수소 (9종)</td><td>황산화물·먼지·질소산화물 (3종)</td></tr><tr><td>1kg당 부과금액</td><td>「대기환경보전법 시행령」 별표 4의 해당 오염물질 1kg당 부과금액의 <strong>5배</strong> — 황산화물 2,500 · 질소산화물 10,650 · 먼지 3,850원</td><td>별표 4 — 황산화물 500 · 먼지 770 · 질소산화물 2,130원 등 9종</td><td>별표 4 — 황산화물 500 · 먼지 770 · 질소산화물 2,130원</td></tr><tr><td>초과율별 부과계수</td><td>배출허용총량 초과율 8구간 <strong>1.20~7.00</strong> (2% 미만 1.20 … 40% 이상 7.00)</td><td>배출허용기준 초과율 8구간 1.2~5.4 (20% 미만 1.2 … 400% 이상 5.4)</td><td>농도별 부과계수 8구간 0~0.95</td></tr><tr><td>지역별 부과계수</td><td>Ⅰ지역 2 · Ⅱ지역 1 · Ⅲ지역 1.5 (별표 6 비고 3 → 대기환경보전법 시행령 별표 4 비고 2~4)</td><td>Ⅰ지역 2 · Ⅱ지역 1 · Ⅲ지역 1.5</td><td>Ⅰ지역 1.5 · Ⅱ지역 0.5 · Ⅲ지역 1.0 (별표 7)</td></tr><tr><td>위반횟수별 부과계수</td><td>1회 1.0 · 2회 1.2 · 3회 1.4 · 4회 1.6 · 5회 1.8 (할당기간 5년의 연도별 초과 누적)</td><td>처음 위반 1.05, 다음 위반부터 직전 계수 × 1.05 (배출구별 최근 2년)</td><td>—</td></tr><tr><td>2026년 산정지수</td><td><strong>1.7480</strong> (기후에너지환경부고시 제2025-58호 ⑤)</td><td>6.8876 (같은 고시 ④)</td><td>질소산화물 1.1825 · 먼지·황산화물 2.0604 (③)</td></tr><tr><td>감액</td><td>「대기환경보전법」 제35조에 따른 배출부과금이 부과된 경우 그에 해당하는 금액을 감액 (법 제22조②)</td><td>—</td><td>—</td></tr><tr><td>관련 법령</td><td>대기관리권역법 제22조·제23조 · 시행령 제28조·별표 6</td><td>대기환경보전법 제35조②2호 · 시행령 제24조·별표 4</td><td>대기환경보전법 제35조②1호 · 시행령 제28조·별표 7·8</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>공통 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-27 원문 대조)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>기본 — 질소산화물 · 배출허용총량 100,000㎏/년 · 연간 배출량 110,000㎏/년 · Ⅲ지역 · 1회 · 2026년</td><td>법 제23조① · 시행령 별표 6</td><td>초과배출량 110,000 − 100,000 = 10,000kg · 초과율 10% → 10% 이상 20% 미만 2.50 → 10,000 × 10,650 × 1.7480 × 1.5 × 2.50 × 1.0 = 698,107,500 → 10원 절사</td><td class="num"><strong>698,107,500원</strong></td></tr><tr><td>Ⅰ지역(주거·상업·취락지구·택지개발지구) 2.0</td><td>별표 6 비고 3</td><td>지역 계수 1.5 → 2.0</td><td class="num">930,810,000원</td></tr><tr><td>Ⅱ지역(공업·산업단지·개발진흥지구) 1.0</td><td>별표 6 비고 3</td><td>지역 계수 1.5 → 1.0</td><td class="num">465,405,000원</td></tr><tr><td>2025년 산정지수 1.7213</td><td>환경부고시 제2024-280호</td><td>기본 예시에서 지수만 교체(1.6864 × 1.0207 = 1.7213)</td><td class="num">687,444,180원</td></tr><tr><td>2024년 산정지수 1.6864</td><td>환경부고시 제2024-4호 ⑤</td><td>기본 예시에서 지수만 교체</td><td class="num">673,506,000원</td></tr><tr><td>산정지수 직접 입력 2</td><td>법 제23조③</td><td>기본 예시에서 지수만 교체</td><td class="num">798,750,000원</td></tr><tr><td>위반 2회차 — 1.2</td><td>별표 6 위반횟수별 부과계수</td><td>10,000 × 10,650 × 1.7480 × 1.5 × 2.50 × 1.2</td><td class="num">837,729,000원</td></tr><tr><td>위반 3회차 — 1.4</td><td>별표 6</td><td>위반횟수별 계수 1.4</td><td class="num">977,350,500원</td></tr><tr><td>위반 4회차 — 1.6</td><td>별표 6</td><td>위반횟수별 계수 1.6</td><td class="num">1,116,972,000원</td></tr><tr><td>위반 5회차 — 1.8 (입력 상한, 9회 입력도 1.8)</td><td>별표 6 비고 2</td><td>할당기간 5년의 연도별 초과 누적 횟수 — 별표 6은 5회까지</td><td class="num">1,256,593,500원</td></tr><tr><td>초과율 1% — 배출 101,000㎏ (2% 미만 1.20)</td><td>별표 6 비고 1</td><td>(101,000 − 100,000) ÷ 100,000 × 100 = 1% → 1,000kg × 10,650 × 1.7480 × 1.5 × 1.20 → 절사</td><td class="num">33,509,160원</td></tr><tr><td>초과율 2% — 배출 102,000㎏ (2~4% 1.45)</td><td>별표 6</td><td>2,000kg · 초과율 2% → 1.45 → 절사</td><td class="num">80,980,470원</td></tr><tr><td>초과율 4% — 배출 104,000㎏ (4~8% 1.70)</td><td>별표 6</td><td>4,000kg · 초과율 4% → 1.70 → 절사</td><td class="num">189,885,240원</td></tr><tr><td>초과율 8% — 배출 108,000㎏ (8~10% 2.00)</td><td>별표 6</td><td>8,000kg · 초과율 8% → 2.00 → 절사</td><td class="num">446,788,800원</td></tr><tr><td>초과율 20% — 배출 120,000㎏ (20~30% 3.50)</td><td>별표 6</td><td>20,000kg · 초과율 20% → 3.50 → 절사</td><td class="num">1,954,701,000원</td></tr><tr><td>초과율 30% — 배출 130,000㎏ (30~40% 5.00)</td><td>별표 6</td><td>30,000kg · 초과율 30% → 5.00 → 절사</td><td class="num">4,188,645,000원</td></tr><tr><td>초과율 40% — 배출 140,000㎏ (40% 이상 7.00)</td><td>별표 6</td><td>40,000kg · 초과율 40% → 7.00 → 절사</td><td class="num">7,818,804,000원</td></tr><tr><td>황산화물 — 같은 초과배출량 10,000kg · 2,500원/kg</td><td>별표 6</td><td>10,000 × 2,500 × 1.7480 × 1.5 × 2.50</td><td class="num">163,875,000원</td></tr><tr><td>먼지 — 같은 초과배출량 10,000kg · 3,850원/kg</td><td>별표 6</td><td>10,000 × 3,850 × 1.7480 × 1.5 × 2.50</td><td class="num">252,367,500원</td></tr><tr><td>초과배출량 10,000kg · 초과율 10% 직접 입력</td><td>시행규칙 별지 제7호서식</td><td>기본 예시와 같은 금액</td><td class="num">698,107,500원</td></tr><tr><td>감액 10,000,000원 (배출부과금 부과액)</td><td>법 제22조②</td><td>698,107,500원 − 10,000,000 = 688,107,500</td><td class="num"><strong>688,107,500원</strong></td></tr><tr><td>감액 1,234,567원 → 감액 후 10원 절사</td><td>국고금 관리법 제47조①</td><td>698,107,500 − 1,234,567 = 696,872,933 → 696,872,930</td><td class="num">696,872,930원</td></tr><tr><td>감액이 산정 과징금을 넘음 — 999,999,999원</td><td>법 제22조②</td><td>감액 후 0원 (음수 불가)</td><td class="num">0원</td></tr><tr><td>납부기한 30일 경과 — 가산금 3% + 납부지연가산금 1일 0.022%</td><td>국세기본법 제47조의4①3호·①1호</td><td>가산금 698,107,500 × 3% = 20,943,220 + 납부지연 698,107,500 × 0.022% × 30 = 4,607,500 → 합계</td><td class="num">723,658,220원</td></tr><tr><td>납부기한 1일 경과</td><td>국세기본법 제47조의4</td><td>가산금 20,943,220 + 납부지연 153,580 → 합계</td><td class="num">719,204,300원</td></tr><tr><td>납부기한 2,000일 경과 → 5년(1,825일) 상한</td><td>국세기본법 제47조의4⑦</td><td>납부지연 698,107,500 × 0.022% × 1,825 = 280,290,160 → 합계</td><td class="num">999,340,880원</td></tr><tr><td>감액 10,000,000원 후 30일 경과 — 감액 후 과징금 기준</td><td>국세기본법 제47조의4</td><td>688,107,500 × 3% = 20,643,220 + 688,107,500 × 0.022% × 30 = 4,541,500 → 합계</td><td class="num">713,292,220원</td></tr><tr><td>연간 배출량 100,000㎏ = 배출허용총량 — 초과 없음</td><td>법 제22조①</td><td>배출허용총량을 초과하지 않아 부과 대상 아님</td><td class="num">0원</td></tr><tr><td>연간 배출량 90,000㎏ < 배출허용총량 — 초과율 −10%</td><td>법 제22조①</td><td>부과 대상 아님</td><td class="num">0원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>다섯 가지 값 — 5배 단가·초과율·지역·위반횟수·산정지수</h2>
+  <p>총량초과과징금은 초과배출량에 다섯 가지 값을 곱해 만듭니다. 단가와 계수는 시행령 별표 6, 산정지수는 매년 고시에서 나오므로
+  내 사업장의 오염물질·초과율·지역·위반횟수만 확인하면 고지서가 어떻게 나왔는지 직접 검산할 수 있습니다.</p>
+
+  <h3>① 오염물질 1kg당 부과금액 — 시행령 별표 6 (3종, 대기환경보전법 시행령 별표 4의 5배)</h3>
+  <div class="table-scroll"><table><caption>시행령 별표 6 오염물질 1kg당 부과금액 — 총량관리대상 오염물질 3종(황산화물·질소산화물·먼지)</caption><thead><tr><th>오염물질</th><th class="num">대기환경보전법 시행령 별표 4</th><th class="num">5배</th><th class="num">총량초과과징금 1kg당 부과금액</th><th>근거</th></tr></thead><tbody><tr><td>황산화물(SOx)</td><td class="num">500원/kg</td><td class="num">× 5</td><td class="num">2,500원/kg</td><td>「대기환경보전법 시행령」 별표 4 황산화물 500원/kg × 5 = 2,500원/kg</td></tr><tr><td>질소산화물(NOx)</td><td class="num">2,130원/kg</td><td class="num">× 5</td><td class="num">10,650원/kg</td><td>「대기환경보전법 시행령」 별표 4 질소산화물 2,130원/kg × 5 = 10,650원/kg (부칙 제2조: 2020년 1,490·2021년 1,810원 → 2022. 1. 1.부터 2,130원)</td></tr><tr><td>먼지</td><td class="num">770원/kg</td><td class="num">× 5</td><td class="num">3,850원/kg</td><td>「대기환경보전법 시행령」 별표 4 먼지 770원/kg × 5 = 3,850원/kg</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>5배</strong> — 시행령 별표 6은 오염물질 1킬로그램당 부과금액을 “「대기환경보전법 시행령」 별표 4의 해당 오염물질 1킬로그램당 부과금액의 5배”로 정합니다. 업무편람 186쪽도 같은 계산을 안내합니다.</li>
+    <li><strong>질소산화물</strong> — 「대기환경보전법 시행령」 부칙(대통령령 제29452호) 제2조에 따라 2020년 1,490원·2021년 1,810원을 거쳐 2022년 1월 1일부터 별표 4의 2,130원이 적용되므로, 5배는 <strong>10,650원</strong>입니다.</li>
+    <li><strong>대기 초과배출부과금과 비교</strong> — 같은 오염물질이라도 초과부과금 단가(황산화물 500·먼지 770·질소산화물 2,130원)와 5배 차이가 납니다. 두 계산기의 단가를 섞지 마세요.</li>
+  </ul>
+
+  <h3>② 배출허용총량 초과율별 부과계수 — 시행령 별표 6 (8구간)</h3>
+  <div class="note">
+    <strong>배출허용총량 초과율(%) = (연간 배출량 − 배출허용총량) ÷ 배출허용총량 × 100</strong> (별표 6 비고 1)<br>
+    · 2% 미만 1.20 · 2~4% 1.45 · 4~8% 1.70 · 8~10% 2.00 · 10~20% 2.50 · 20~30% 3.50 · 30~40% 5.00 · 40% 이상 7.00
+  </div>
+  <div class="table-scroll"><table><caption>시행령 별표 6 배출허용총량 초과율별 부과계수 — 3종 공통 8구간(1.20~7.00)</caption><thead><tr><th>초과율 구간</th><th class="num">부과계수</th></tr></thead><tbody><tr><td>2% 미만</td><td class="num">1.2</td></tr><tr><td>2% 이상 4% 미만</td><td class="num">1.45</td></tr><tr><td>4% 이상 8% 미만</td><td class="num">1.7</td></tr><tr><td>8% 이상 10% 미만</td><td class="num">2.0</td></tr><tr><td>10% 이상 20% 미만</td><td class="num">2.5</td></tr><tr><td>20% 이상 30% 미만</td><td class="num">3.5</td></tr><tr><td>30% 이상 40% 미만</td><td class="num">5.0</td></tr><tr><td>40% 이상</td><td class="num">7.0</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>초과율 구간별 민감도 — 기본 예시(질소산화물 10,000kg · 10,650원 · 2026년 · Ⅲ지역 · 1회) 기준</caption><thead><tr><th>초과율 구간</th><th class="num">부과계수</th><th class="num">총량초과과징금</th><th>현재</th></tr></thead><tbody><tr><td>2% 미만</td><td class="num">1.2</td><td class="num">335,091,600원</td><td>—</td></tr><tr><td>2% 이상 4% 미만</td><td class="num">1.45</td><td class="num">404,902,350원</td><td>—</td></tr><tr><td>4% 이상 8% 미만</td><td class="num">1.7</td><td class="num">474,713,100원</td><td>—</td></tr><tr><td>8% 이상 10% 미만</td><td class="num">2.0</td><td class="num">558,486,000원</td><td>—</td></tr><tr><td>10% 이상 20% 미만 (적용)</td><td class="num">2.5</td><td class="num">698,107,500원</td><td>적용</td></tr><tr><td>20% 이상 30% 미만</td><td class="num">3.5</td><td class="num">977,350,500원</td><td>—</td></tr><tr><td>30% 이상 40% 미만</td><td class="num">5.0</td><td class="num">1,396,215,000원</td><td>—</td></tr><tr><td>40% 이상</td><td class="num">7.0</td><td class="num">1,954,701,000원</td><td>—</td></tr></tbody></table></div>
+
+  <h3>③ 지역별 부과계수 — 시행령 별표 6 비고 3</h3>
+  <div class="table-scroll"><table><caption>시행령 별표 6 지역별 부과계수 — Ⅰ지역 2 · Ⅱ지역 1 · Ⅲ지역 1.5 (대기 초과배출부과금과 같은 구분·계수)</caption><thead><tr><th>지역 구분</th><th class="num">부과계수</th><th>구분(대기환경보전법 시행령 별표 4 비고 2~4)</th><th class="num">기본 예시 금액</th><th>현재</th></tr></thead><tbody><tr><td>Ⅰ지역 — 주거지역·상업지역·취락지구·택지개발지구</td><td class="num">2.0</td><td>주거지역·상업지역·취락지구·택지개발지구</td><td class="num">930,810,000원</td><td>—</td></tr><tr><td>Ⅱ지역 — 공업지역·개발진흥지구(관광·휴양 제외)·수산자원보호구역·산업단지·전원개발사업구역</td><td class="num">1.0</td><td>공업지역·개발진흥지구(관광·휴양 제외)·수산자원보호구역·국가·일반·도시첨단산업단지·전원개발사업구역</td><td class="num">465,405,000원</td><td>—</td></tr><tr><td>Ⅲ지역 — 녹지지역·관리지역·농림지역·자연환경보전지역·관광·휴양개발진흥지구</td><td class="num">1.5</td><td>녹지지역·관리지역·농림지역·자연환경보전지역·관광·휴양개발진흥지구</td><td class="num">698,107,500원</td><td>기본 예시</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>Ⅰ지역</strong> — 「국토의 계획 및 이용에 관한 법률」 제36조의 주거지역·상업지역, 제37조의 취락지구, 제42조의 택지개발지구</li>
+    <li><strong>Ⅱ지역</strong> — 같은 법 제36조의 공업지역, 제37조의 개발진흥지구(관광·휴양개발진흥지구 제외), 제40조의 수산자원보호구역, 제42조의 국가산업단지·일반산업단지·도시첨단산업단지, 전원개발사업구역 및 예정구역</li>
+    <li><strong>Ⅲ지역</strong> — 같은 법 제36조의 녹지지역·관리지역·농림지역·자연환경보전지역, 제37조 및 같은 법 시행령 제31조의 관광·휴양개발진흥지구</li>
+    <li><strong>대기 기본배출부과금과 다름</strong> — 기본배출부과금의 지역별 부과계수(별표 7: Ⅰ 1.5·Ⅱ 0.5·Ⅲ 1.0)와 다릅니다. 총량초과과징금은 대기 초과배출부과금과 같은 Ⅰ 2·Ⅱ 1·Ⅲ 1.5입니다.</li>
+  </ul>
+
+  <h3>④ 위반횟수별 부과계수 — 시행령 별표 6 비고 2</h3>
+  <div class="table-scroll"><table><caption>위반횟수별 부과계수 1~5회차 — 1회 1.0 · 2회 1.2 · 3회 1.4 · 4회 1.6 · 5회 1.8 (2026년 · 기본 예시 기준)</caption><thead><tr><th>회차</th><th class="num">위반횟수별 부과계수</th><th>계수</th><th class="num">총량초과과징금</th><th>현재</th></tr></thead><tbody><tr><td>1회차 (기본)</td><td class="num">1.0</td><td>1.0</td><td class="num">698,107,500원</td><td>적용</td></tr><tr><td>2회차</td><td class="num">1.2</td><td>1.2</td><td class="num">837,729,000원</td><td>—</td></tr><tr><td>3회차</td><td class="num">1.4</td><td>1.4</td><td class="num">977,350,500원</td><td>—</td></tr><tr><td>4회차</td><td class="num">1.6</td><td>1.6</td><td class="num">1,116,972,000원</td><td>—</td></tr><tr><td>5회차</td><td class="num">1.8</td><td>1.8</td><td class="num">1,256,593,500원</td><td>—</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>위반횟수의 뜻</strong> — 법 제17조제1항에 따른 총량관리대상 오염물질의 연도별 배출허용총량이 할당된 기간(5년) 동안 연도별 배출허용총량을 초과하여 오염물질을 배출한 <strong>누적 횟수</strong>입니다(별표 6 비고 2).</li>
+    <li><strong>1회~5회</strong> — 별표 6은 1회 1.0, 2회 1.2, 3회 1.4, 4회 1.6, 5회 1.8의 다섯 줄을 정합니다. 5년 할당기간의 연도별 초과이므로 입력은 1~5회로 받으며, 5회를 넘는 입력은 1.8로 맞춥니다.</li>
+    <li><strong>대기 초과배출부과금과 다름</strong> — 초과부과금은 처음 위반 1.05, 다음 위반부터 직전 계수 × 1.05(1.05ⁿ)이고 배출구별 최근 2년을 셉니다. 총량초과과징금은 1회 1.0에서 시작해 0.2씩 올라가는 별도 표를 씁니다.</li>
+  </ul>
+
+  <h3>⑤ 연도별 대기 총량초과과징금 과징금산정지수 — 법 제23조③ · 매년 고시</h3>
+  <div class="table-scroll"><table><caption>연도별 대기 총량초과과징금 과징금산정지수 — 전년도 과징금산정지수 × 전년도 가격변동지수 · 기본 예시 기준</caption><thead><tr><th>연도</th><th>과징금산정지수</th><th>가격변동지수 (전년도)</th><th>고시</th><th class="num">총량초과과징금</th></tr></thead><tbody><tr><td>2026년 (적용)</td><td>1.7480</td><td>1.0155 (2025년도)</td><td>기후에너지환경부고시 제2025-58호(2025. 12. 12., 시행 2026. 1. 1.) ⑤</td><td class="num">698,107,500원</td></tr><tr><td>2025년</td><td>1.7213</td><td>1.0207 (2024년도)</td><td>환경부고시 제2024-280호(2024. 12. 27., 시행 2025. 1. 1.) — 2024년도 가격변동지수 1.0207 반영(1.6864 × 1.0207 = 1.7213)</td><td class="num">687,444,180원</td></tr><tr><td>2024년</td><td>1.6864</td><td>1.0319 (2023년도)</td><td>환경부고시 제2024-4호(2024. 1. 3.) ⑤</td><td class="num">673,506,000원</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>2026년 1.7480</strong> — 기후에너지환경부고시 제2025-58호(2025. 12. 12., 시행 2026. 1. 1.) ⑤ “2026년도 대기 총량초과과징금 과징금산정지수는 1.7480으로 한다.” 같은 고시 ①의 2025년도 가격변동지수는 1.0155입니다(수질·대기배출부과금과 같은 값).</li>
+    <li><strong>2025년 1.7213</strong> — 환경부고시 제2024-280호(2024. 12. 27., 시행 2025. 1. 1.)의 2024년도 가격변동지수 1.0207을 2024년 지수 1.6864에 곱하면 1.72131…이며, 2026년 지수 1.7480 ÷ 1.0155도 1.7213으로 같습니다.</li>
+    <li><strong>2024년 1.6864</strong> — 환경부고시 제2024-4호(2024. 1. 3.) ⑤ “2024년도 대기 총량초과과징금 과징금산정지수는 1.6864로 한다.” 같은 고시의 2023년도 가격변동지수는 1.0319입니다.</li>
+    <li><strong>다른 제도와 숫자가 다름</strong> — 2026년 대기 초과배출부과금 산정지수는 6.8876(고시 ④), 대기 기본배출부과금은 질소산화물 1.1825·먼지·황산화물 2.0604(③)입니다. 총량초과과징금만 1.7480입니다.</li>
+  </ul>
+
+  <h3>⑥ 오염물질 3종 단가 비교 — 같은 초과배출량 10,000kg · 초과율 10% · Ⅲ지역 · 1회 기준</h3>
+  <div class="table-scroll"><table><caption>오염물질 3종 비교 — 기본 예시의 초과배출량·초과율·지역·위반횟수를 그대로 적용 (오염물질별 배출량은 따로 산정)</caption><thead><tr><th>오염물질</th><th class="num">대기환경보전법 시행령 별표 4</th><th class="num">총량초과과징금 1kg당</th><th class="num">총량초과과징금</th></tr></thead><tbody><tr><td>황산화물(SOx)</td><td class="num">500원/kg</td><td class="num">2,500원/kg</td><td class="num">163,875,000원</td></tr><tr><td>질소산화물(NOx) (적용)</td><td class="num">2,130원/kg</td><td class="num">10,650원/kg</td><td class="num">698,107,500원</td></tr><tr><td>먼지</td><td class="num">770원/kg</td><td class="num">3,850원/kg</td><td class="num">252,367,500원</td></tr></tbody></table></div>
+  <p class="hint">오염물질별 초과배출량은 배출량 기록에서 따로 뽑아 각각 계산하고 합산합니다(오염물질별 각각 부과). 위 표는 같은 kg을 넣었을 때 단가 차이만 보여 줍니다.</p>
+</section>
+
+<section>
+  <h2>초과배출량·초과율·감액 — 시행규칙 별지 제7호서식 순서</h2>
+  <p>부과의 출발점은 <strong>배출허용총량 초과배출량 = 당해 연도 배출량 − 당해 연도 배출허용총량</strong>(양의 정수)입니다.
+  업무편람 186쪽과 시행규칙 별지 제7호서식(총량초과과징금 산정명세서)의 항목 A~F 순서대로 곱합니다.</p>
+  <div class="note">
+    <strong>초과배출량(kg) = 연간 배출량(kg) − 배출허용총량(kg)</strong> (양의 정수)<br>
+    <strong>배출허용총량 초과율(%) = (연간 배출량 − 배출허용총량) ÷ 배출허용총량 × 100</strong> (시행령 별표 6 비고 1)<br>
+    <strong>총량초과과징금 = (A) 1kg당 부과금액 × (B) 초과배출량 × (C) 지역별 부과계수 × (D) 초과율별 부과계수 × (E) 위반횟수별 부과계수 × (F) 연도별 과징금산정지수</strong><br>
+    <strong>감액 후 과징금 = 산정 과징금 − 「대기환경보전법」 제35조에 따른 배출부과금 부과액</strong> (법 제22조②, 0원 미만은 0원)<br>
+    · 예: 질소산화물 110,000 − 100,000 = 10,000kg → 초과율 10% → (D) 2.50 → 10,000 × 10,650 × 1.5 × 2.50 × 1.0 × 1.7480 = <strong>698,107,500원</strong>
+  </div>
+  <div class="table-scroll"><table><caption>초과배출량 산정 예시 — 기본 조건(질소산화물 · 배출허용총량 100,000kg/년 · 연간 배출량 110,000kg/년 · Ⅲ지역 · 1회)</caption><thead><tr><th>단계</th><th>계산</th><th class="num">값</th><th>근거</th></tr></thead><tbody><tr><td>배출허용총량</td><td>연도별로 할당받은 총량(사업장 기준)</td><td class="num">100,000kg/년</td><td>법 제17조① · 시행규칙 별지 제7호서식</td></tr><tr><td>연간 배출량</td><td>자동측정기기 등으로 산정·확정된 연간 배출량</td><td class="num">110,000kg/년</td><td>법 제17조⑤⑥ · 시행령 별표 3</td></tr><tr><td>초과배출량(B)</td><td>110,000 − 100,000</td><td class="num">10,000kg</td><td>업무편람 186쪽</td></tr><tr><td>초과율</td><td>(110,000 − 100,000) ÷ 100,000 × 100</td><td class="num">10% → 2.50</td><td>별표 6 비고 1 · (D)</td></tr><tr><td>1kg당 부과금액(A)</td><td>대기환경보전법 시행령 별표 4 질소산화물 2,130원 × 5</td><td class="num">10,650원/kg</td><td>별표 6</td></tr><tr><td>지역별 부과계수(C)</td><td>Ⅲ지역</td><td class="num">1.5</td><td>별표 6 비고 3</td></tr><tr><td>위반횟수별 부과계수(E)</td><td>1회차</td><td class="num">1.0</td><td>별표 6 비고 2</td></tr><tr><td>연도별 과징금산정지수(F)</td><td>2026년</td><td class="num">1.7480</td><td>고시 제2025-58호 ⑤</td></tr><tr><td>산정 금액</td><td>10,000 × 10,650 × 1.5 × 2.50 × 1.0 × 1.7480</td><td class="num">698,107,500원</td><td>법 제23조①</td></tr><tr><td>총량초과과징금</td><td>10원 미만 절사</td><td class="num">698,107,500원</td><td>국고금 관리법 제47조①</td></tr><tr><td>감액 후(감액 10,000,000원)</td><td>698,107,500원 − 10,000,000</td><td class="num">688,107,500원</td><td>법 제22조②</td></tr></tbody></table></div>
+
+  <h3>감액 — 배출부과금이 부과된 경우 그에 해당하는 금액을 감액 (법 제22조②)</h3>
+  <ul>
+    <li><strong>법 제22조제2항</strong> — “과징금을 부과할 때 「대기환경보전법」 제35조에 따른 배출부과금이 부과된 경우에는 그에 해당하는 금액을 감액하여야 한다.”</li>
+    <li><strong>업무편람 197쪽(질문 10-4)</strong> — 배출허용총량을 초과 배출하여 총량초과과징금 부과 대상이 되는 사업장이 초과부과금도 부과된 경우, “총량초과과징금을 부과할 때 「대기환경보전법」 제35조에 따른 배출부과금이 부과된 경우에는 그에 해당하는 금액을 감액”한다고 안내합니다.</li>
+    <li><strong>입력 방법</strong> — 관할 기관의 배출부과금 고지서(기본배출부과금 + 초과배출부과금)에 적힌 부과액을 감액 칸에 넣습니다.
+      <a href="air-emission-charge.html">대기 기본배출부과금 계산기</a>와 <a href="air-excess-charge.html">대기 초과배출부과금 계산기</a>로 같은 조건의 금액을 먼저 확인할 수 있습니다.</li>
+    <li><strong>감액 순서</strong> — 이 계산기는 산정 과징금을 10원 미만 절사한 뒤 감액을 빼고 다시 10원 미만을 절사합니다. 감액이 산정 과징금을 넘으면 0원으로 처리합니다. 구체적인 감액 범위·순서는 관할 기관의 산정명세서를 확인하세요.</li>
+  </ul>
+
+  <h3>자발적 협약 감액 (법 제25조①2호) · 다음 연도 배출허용총량 감량 (시행령 제26조·별표 5)</h3>
+  <ul>
+    <li><strong>자발적 협약</strong> — 총량관리사업자가 배출허용총량보다 더 줄이기 위한 계획을 수립해 기후에너지환경부장관과 협약을 체결하면 “과징금을 부과하는 경우 전년도에 할당된 배출허용총량보다 더 줄인 양에 해당하는 금액의 감액”을 받을 수 있습니다(법 제25조①2호). 금액은 관할 기관이 정하므로 이 계산기는 자동 반영하지 않고 감액 칸에 입력하도록 합니다.</li>
+    <li><strong>다음 연도 배출허용총량 감량</strong> — 총량관리대상 오염물질을 연간 배출허용총량을 초과해 배출한 경우, 기후에너지환경부장관은 해당 연도의 초과배출량에 별표 5의 위반횟수별 위반계수(1회 0.0 · 2회 1.0 · 3회 1.2 · 4회 1.5)를 곱한 값을 다음 연도의 배출허용총량에서 줄입니다(법 제21조②·시행령 제26조). 과징금과 별개 제재입니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>부과 절차·납부·가산금 — 부과사유 발생일부터 60일 내 통지, 납부기간 30일</h2>
+  <p>총량초과과징금은 <strong>부과사유가 발생한 날부터 60일 이내</strong>에 납부통지를 해야 하고(시행령 제29조①),
+  납부기간은 납부통지서를 발급한 날부터 <strong>30일</strong>입니다(②). 부과사유가 발생한 날은 배출량이 확정된 날(이의신청 기간 포함)입니다.
+  납부통지서(시행규칙 별지 제6호서식)에는 총량초과과징금 산정명세서(별지 제7호서식)가 첨부됩니다(시행규칙 제23조).</p>
+  <div class="table-scroll"><table><caption>부과·납부·가산금·감액 절차 — 대기관리권역법 제22조·제23조·제25조 · 시행령 제26조·제28조·제29조·별표 6 · 국세기본법 제47조의4</caption><thead><tr><th>절차</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>부과권자</td><td>기후에너지환경부장관(법 제44조·시행령 제35조①7호에 따라 시·도지사에게 위임). 실제로는 시·도지사가 부과·징수</td><td>법 제22조①⑥ · 시행령 제35조①7호</td></tr><tr><td>부과 대상</td><td>법 제17조①에 따라 연도별 배출허용총량을 할당받은 총량관리사업자(대기관리권역 내 총량관리 대상 사업장)</td><td>법 제17조① · 제22조①</td></tr><tr><td>부과사유 발생일</td><td>배출량이 확정된 날(이의신청 기간 포함)</td><td>업무편람 188쪽</td></tr><tr><td>납부통지</td><td>부과사유가 발생한 날부터 60일 이내에 납부통지. 부과대상 오염물질량·부과금액·납부기간·납부장소 등을 적은 서면</td><td>시행령 제29조①</td></tr><tr><td>납부기간</td><td>납부통지서를 발급한 날부터 30일</td><td>시행령 제29조②</td></tr><tr><td>납부통지서·산정명세서</td><td>별지 제6호서식 총량초과과징금 납부통지서에 별지 제7호서식 총량초과과징금 산정명세서를 첨부</td><td>시행규칙 제23조</td></tr><tr><td>감액</td><td>과징금을 부과할 때 「대기환경보전법」 제35조에 따른 배출부과금이 부과된 경우 그에 해당하는 금액을 감액</td><td>법 제22조②</td></tr><tr><td>가산금</td><td>납부기한까지 내지 아니하면 가산금을 징수. 가산금에 관하여는 「국세기본법」 제47조의4를 준용(이 경우 “국세”는 “과징금”)</td><td>법 제22조③④</td></tr><tr><td>가산금 3%</td><td>법정납부기한까지 납부하여야 할 세액 중 지정납부기한까지 납부하지 아니한 세액 × 100분의 3 (별지 제7호서식: 총량초과과징금 × 3/100)</td><td>국세기본법 제47조의4①3호</td></tr><tr><td>납부지연가산금 1일 0.022%</td><td>미납 세액 × 기간 일수 × 1일 10만분의 22</td><td>국세기본법 제47조의4①1호 · 시행령 제27조의4①</td></tr><tr><td>월 단위 0.67% (2026. 1. 1. 신설)</td><td>지정납부기한까지 납부하지 아니한 세액 × 경과한 개월 수 × 월 1만분의 67. 납부고지서별·세목별 세액 150만원 미만이면 미적용(⑧)</td><td>국세기본법 제47조의4①1호의2·⑧ · 시행령 제27조의4②</td></tr><tr><td>5년 상한·독촉 비용</td><td>지정납부기한 다음 날부터 납부일까지 기간이 5년을 초과하면 5년으로 봄(⑦). 독촉에 드는 비용도 가산세에 포함(①4호)</td><td>국세기본법 제47조의4①4호·⑦</td></tr><tr><td>절사</td><td>국고금의 수입에서 10원 미만의 끝수는 계산하지 아니하고, 전액이 10원 미만일 때에도 그 전액을 계산하지 않음</td><td>국고금 관리법 제47조①</td></tr><tr><td>체납처분</td><td>납부기한까지 내지 아니하면 국세 체납처분의 예 또는 「지방행정제재·부과금의 징수 등에 관한 법률」에 따라 징수</td><td>법 제22조⑦</td></tr><tr><td>이의신청·행정심판</td><td>처분서를 받은 날부터 30일 이내 이의신청(행정기본법 제36조), 통지서를 받은 날부터 90일 이내 행정심판·행정소송(납부통지서 안내)</td><td>시행규칙 별지 제6호서식</td></tr><tr><td>자발적 협약 감액</td><td>자발적 협약 이행 시 전년도에 할당된 배출허용총량보다 더 줄인 양에 해당하는 금액 감액</td><td>법 제25조①2호</td></tr><tr><td>다음 연도 총량 감량</td><td>초과배출량 × 별표 5 위반횟수별 위반계수(1회 0.0·2회 1.0·3회 1.2·4회 1.5)를 다음 연도 배출허용총량에서 감량(초과배출량의 2배 범위)</td><td>법 제21조② · 시행령 제26조·별표 5</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>절사·가산금 — 국고금 관리법 제47조① · 국세기본법 제47조의4 · 시행령 제27조의4 · 시행규칙 별지 제7호서식</caption><thead><tr><th>항목</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>10원 미만 절사</td><td>국고금의 수입 또는 지출에서 10원 미만의 끝수는 계산하지 아니하고, 전액이 10원 미만일 때에도 그 전액을 계산하지 않음</td><td>국고금 관리법 제47조①</td></tr><tr><td>3천원 미만 면제 — 없음</td><td>대기관리권역법에는 3천원 미만 징수 면제 규정이 없음. 「배출부과금 사무처리규정」 제8조②는 배출부과금에만 적용되고, 오염총량초과과징금 사무처리규정 제6조②(물환경)는 삭제됨</td><td>법 제22조·제23조 · 배출부과금 사무처리규정 제8조②</td></tr><tr><td>가산금 3%</td><td>납부기한까지 납부하지 아니하면 100분의 3 (시행규칙 별지 제7호서식: 가산금 = 총량초과과징금 × 3/100, 납기 후 부과금 = 총량초과과징금 + 가산금)</td><td>국세기본법 제47조의4①3호 · 시행규칙 별지 제7호서식</td></tr><tr><td>납부지연가산금 1일 10만분의 22</td><td>미납 세액 × 기간 일수 × 1일 10만분의 22(0.022%). 대통령령으로 정하는 이자율</td><td>국세기본법 제47조의4①1호 · 시행령 제27조의4①</td></tr><tr><td>월 0.67% (신설)</td><td>2026년 1월 1일부터 지정납부기한 다음 날부터 납부일 전날까지 경과한 개월 수 × 월 1만분의 67. 납부고지서별·세목별 세액 150만원 미만은 적용하지 않음</td><td>국세기본법 제47조의4①1호의2·⑧ · 시행령 제27조의4②</td></tr><tr><td>5년 상한</td><td>지정납부기한 다음 날부터 납부일까지의 기간이 5년을 초과하는 경우에는 그 기간을 5년으로 봄</td><td>국세기본법 제47조의4⑦</td></tr><tr><td>독촉 비용</td><td>「국세징수법」 제10조에 따른 독촉에 드는 비용을 가산세에 포함</td><td>국세기본법 제47조의4①4호</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>가산금 계산 예</strong> — 기본 예시 698,107,500원을 납부기한 다음 날부터 30일 뒤에 납부하면 가산금 3% = 20,943,220원, 납부지연가산금 = 698,107,500원 × 0.022% × 30 = 4,607,500원, 합계 <strong>723,658,220원</strong>입니다. 1일 경과면 가산금 20,943,220원 + 납부지연가산금 153,580원 = 719,204,300원입니다.</li>
+    <li><strong>5년 상한</strong> — 국세기본법 제47조의4⑦은 지정납부기한 다음 날부터 납부일까지의 기간이 5년을 초과하면 그 기간을 5년으로 봅니다. 이 계산기는 1,825일을 상한으로 둡니다(기본 예시 2,000일 경과 → 999,340,880원).</li>
+    <li><strong>감액 후 과징금 기준</strong> — 가산금은 감액 후의 총량초과과징금에 붙습니다. 감액 10,000,000원 · 30일 경과 → 과징금 688,107,500원, 가산금 20,643,220원, 납부지연가산금 4,541,500원, 합계 713,292,220원입니다.</li>
+    <li><strong>2026년 신설 월 0.67%</strong> — 국세기본법 제47조의4제1항제1호의2(2026. 1. 1. 시행)는 지정납부기한(독촉장 등에서 정한 납부기한)까지 납부하지 아니한 세액에 대해 지정납부기한 다음 날부터 납부일 전날까지 경과한 개월 수 × 월 1만분의 67을 가산하고, 납부고지서별·세목별 세액이 150만원 미만이면 이 가산세를 적용하지 않습니다(⑧). 이 계산기는 납부기한 경과 일수만으로 3% + 1일 0.022%를 단순 계산하며, 월 0.67%·독촉 비용(①4호)은 반영하지 않습니다.</li>
+    <li><strong>3천원 미만 면제 없음</strong> — 대기관리권역법에는 3천원 미만 징수 면제 조항이 없습니다. 10원 미만의 끝수만 계산하지 않습니다(국고금 관리법 제47조①).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>특례와 주의점 — 총량관리사업장·이월·차입·외부 감축활동·이의신청</h2>
+  <ul>
+    <li><strong>총량관리사업자만 대상</strong> — 대기관리권역법 제15조·제17조①에 따라 사업장 설치허가를 받고 연도별 배출허용총량을 할당받은 총량관리사업자가 대상입니다. 대기관리권역 내 총량관리 대상이 아닌 사업장에는 대기환경보전법의 배출부과금만 적용됩니다.</li>
+    <li><strong>배출허용총량의 이전·이월·차입·조정</strong> — 총량관리사업자는 같은 연도의 연도별 배출허용총량을 다른 총량관리사업자에게 이전할 수 있고(법 제20조), 사용하지 않은 총량을 다음 연도로 이월하거나 다른 연도에서 차입할 수 있으며(제20조의2, 시행령 제24조·별표 4), 외부 감축활동으로 저감한 양을 배출량에서 감축량으로 인정받을 수 있습니다(제20조의3). 에너지·전력수급 등의 사유로 총량이 조정될 수도 있습니다(제21조①·시행령 제25조). 조정 후의 할당량을 입력하세요.</li>
+    <li><strong>3종 사업장의 배출허용기준 특례</strong> — 총량관리사업자 중 3종 사업장의 배출시설에는 「대기환경보전법」 제16조①의 배출허용기준의 130%를 배출허용기준으로 합니다(법 제19조②·시행규칙 제19조). 이 경우 초과배출부과금은 완화된 기준을 기준으로 부과됩니다(업무편람 190쪽).</li>
+    <li><strong>사업장 기준 합산</strong> — 배출허용총량의 할당은 사업장을 기준으로 하므로, 호기(배출구)별로 나누어 보지 않고 사업장 전체의 연간 배출량과 할당량을 비교합니다(업무편람 질문 10-3).</li>
+    <li><strong>총량관리 제외 시점</strong> — 변경·폐쇄로 총량관리 대상에서 제외되는 경우에도 변경·폐쇄 시점에서 연간 배출허용총량을 초과한 경우에는 당해 연도의 총량초과과징금 부과 대상에 포함됩니다(업무편람 질문 10-2).</li>
+    <li><strong>이의신청·행정심판·행정소송</strong> — 통지서에 이의가 있는 경우 「행정기본법」 제36조에 따라 처분서를 받은 날부터 30일 이내에 이의신청을 할 수 있고, 이의신청과 관계없이 통지서를 받은 날부터 90일 이내에 행정심판을 청구하거나 행정소송을 제기할 수 있습니다(시행규칙 별지 제6호서식 안내).</li>
+    <li><strong>다음 연도 배출허용총량 감량과 별개</strong> — 과징금과 별개로 초과배출량에 위반계수(별표 5)를 곱한 값을 다음 연도 할당량에서 줄 수 있습니다(시행령 제26조).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>이 계산기가 쓰는 공식과 한계</h2>
+  <ul>
+    <li><strong>산식</strong> — 초과배출량(연간 배출량 − 배출허용총량, 또는 직접 입력) × 1kg당 부과금액(황산화물 2,500·질소산화물 10,650·먼지 3,850원) × 연도별 과징금산정지수 × 지역별 부과계수 × 배출허용총량 초과율별 부과계수 × 위반횟수별 부과계수.</li>
+    <li><strong>마무리</strong> — 10원 미만 절사(국고금 관리법 제47조①) → 배출부과금 감액(법 제22조②) → 다시 10원 미만 절사 → 납부기한 경과 시 가산금 3% + 납부지연가산금 1일 0.022%(국세기본법 제47조의4①3호·①1호, 5년 상한).</li>
+    <li><strong>반영하지 않는 것</strong> — 국세기본법 제47조의4①1호의2의 월 0.67% 가산(2026년 신설)·①4호 독촉 비용, 자발적 협약 감액(법 제25조①2호 — 감액 칸에 직접 입력), 다음 연도 배출허용총량 감량(시행령 제26조·별표 5), 배출허용총량 이전·이월·차입·외부감축량 인정 계산, 외부 감축활동 감축량 산정, 여러 오염물질의 자동 합산(오염물질별로 따로 계산해 합산), 3천원 미만 면제(규정 없음)는 반영하지 않습니다.</li>
+    <li><strong>배출량 확정</strong> — 연간 배출량은 굴뚝 자동측정기기(TMS) 등으로 산정해 확정된 값(시행령 별표 3)입니다. 이 계산기는 입력한 할당량·배출량을 그대로 씁니다.</li>
+  </ul>
+  <div class="note warn"><strong>이 계산기는 참고값입니다.</strong> 실제 총량초과과징금은 기후에너지환경부장관(또는 권한을 위임받은 시·도지사)이 부과·징수하며, 납부통지서와 총량초과과징금 산정명세서(시행규칙 별지 제7호서식)가 우선합니다. 배출허용총량·연간 배출량·지역 구분·위반횟수·산정지수·감액 입력값을 다시 확인하세요.</div>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>대기 총량초과과징금은 무엇인가요?</summary><div class="a"><p>「대기관리권역의 대기환경개선에 관한 특별법」 제22조제1항: 기후에너지환경부장관은 <strong>총량관리사업자</strong>가 제17조제1항에 따라 할당받은 <strong>배출허용총량</strong>을 초과하여 <strong>총량관리대상 오염물질</strong>(질소산화물·황산화물·먼지 3종)을 배출하면 <strong>총량초과과징금</strong>을 부과·징수할 수 있습니다. 대기관리권역 내 총량관리 대상 사업장이 연간 배출허용총량을 넘겨 배출했을 때 연 단위로 부과됩니다.</p></div></details><details><summary>계산 공식이 어떻게 되나요?</summary><div class="a"><p>법 제23조제1항: <strong>배출허용총량 초과배출량(kg) × 오염물질 1kg당 부과금액 × 연도별 과징금 산정지수 × 지역별 부과계수 × 배출허용총량 초과율별 부과계수 × 위반횟수별 부과계수</strong>. 예: 질소산화물 · 배출허용총량 100,000kg/년 · 연간 배출량 110,000kg/년(초과 10,000kg · 초과율 10% → 2.50) · Ⅲ지역(1.5) · 1회(1.0) · 2026년(1.7480) → 10,000 × 10,650 × 1.7480 × 1.5 × 2.50 × 1.0 = 698,107,500원 → 10원 미만 절사 <strong>698,107,500원</strong>입니다.</p></div></details><details><summary>오염물질 1kg당 부과금액은 얼마인가요?</summary><div class="a"><p>시행령 별표 6은 오염물질 1킬로그램당 부과금액을 <strong>「대기환경보전법 시행령」 별표 4의 해당 오염물질 1킬로그램당 부과금액의 5배</strong>로 정합니다. 황산화물 500×5 = <strong>2,500원</strong>, 질소산화물 2,130×5 = <strong>10,650원</strong>, 먼지 770×5 = <strong>3,850원</strong>입니다. 질소산화물은 대기환경보전법 시행령 부칙(대통령령 제29452호) 제2조에 따라 2020년 1,490원·2021년 1,810원을 거쳐 2022년 1월 1일부터 2,130원이 적용됩니다.</p></div></details><details><summary>초과배출량과 배출허용총량 초과율은 어떻게 계산하나요?</summary><div class="a"><p><strong>초과배출량 = 당해 연도 배출량 − 당해 연도 배출허용총량</strong>(양의 정수, 업무편람 186쪽·시행규칙 별지 제7호서식). 시행령 별표 6 비고 1: <strong>배출허용총량 초과율(%) = (연간 배출량 − 배출허용총량) ÷ 배출허용총량 × 100</strong>. 예: 110,000 − 100,000 = 10,000kg, 10,000 ÷ 100,000 × 100 = 10%. 고지서의 초과배출량·초과율을 알고 있으면 '직접 입력'으로 바꿔 검산할 수 있습니다.</p></div></details><details><summary>배출허용총량 초과율별 부과계수는 어떻게 적용되나요?</summary><div class="a"><p>시행령 별표 6 8구간: 2% 미만 1.20 · 2% 이상 4% 미만 1.45 · 4% 이상 8% 미만 1.70 · 8% 이상 10% 미만 2.00 · 10% 이상 20% 미만 2.50 · 20% 이상 30% 미만 3.50 · 30% 이상 40% 미만 5.00 · 40% 이상 7.00입니다. 기본 예시(초과율 10%)는 2.50 → 698,107,500원이고, 초과율 1%(배출 101,000kg)는 1.20 → 33,509,160원, 40%(배출 140,000kg)는 7.00 → 7,818,804,000원입니다.</p></div></details><details><summary>지역별 부과계수는 얼마인가요?</summary><div class="a"><p>시행령 별표 6: <strong>Ⅰ지역 2.0</strong>(주거지역·상업지역·취락지구·택지개발지구), <strong>Ⅱ지역 1.0</strong>(공업지역·개발진흥지구(관광·휴양 제외)·수산자원보호구역·국가·일반·도시첨단산업단지·전원개발사업구역), <strong>Ⅲ지역 1.5</strong>(녹지지역·관리지역·농림지역·자연환경보전지역·관광·휴양개발진흥지구)입니다. 비고 3에 따라 「대기환경보전법 시행령」 별표 4 비고 2~4의 구분을 그대로 씁니다. 기본 예시(Ⅲ지역) 698,107,500원 · Ⅰ지역 930,810,000원 · Ⅱ지역 465,405,000원입니다. 대기 기본배출부과금(별표 7: Ⅰ 1.5·Ⅱ 0.5·Ⅲ 1.0)과는 다릅니다.</p></div></details><details><summary>위반횟수별 부과계수는 어떻게 계산하나요?</summary><div class="a"><p>시행령 별표 6은 1회 <strong>1.0</strong>, 2회 <strong>1.2</strong>, 3회 1.4, 4회 1.6, 5회 1.8을 정합니다. 비고 2: 위반횟수는 법 제17조제1항에 따른 총량관리대상 오염물질의 <strong>연도별 배출허용총량이 할당된 기간(5년) 동안</strong> 연도별 배출허용총량을 초과하여 오염물질을 배출한 <strong>누적 횟수</strong>입니다. 기본 예시에서 2회차는 837,729,000원, 5회차는 1,256,593,500원입니다(입력 상한 5회). 대기 초과배출부과금의 1.05ⁿ(처음 1.05, 다음 위반부터 ×1.05)과는 다른 표입니다.</p></div></details><details><summary>2026년 대기 총량초과과징금 산정지수는 몇인가요?</summary><div class="a"><p>2026년도 대기 총량초과과징금 과징금산정지수는 <strong>1.7480</strong>입니다(기후에너지환경부고시 제2025-58호, 2025. 12. 12., 시행 2026. 1. 1. ⑤). 같은 고시 ①의 2025년도 가격변동지수는 1.0155입니다. 2025년 1.7213(환경부고시 제2024-280호, 2024년도 가격변동지수 1.0207 반영), 2024년 1.6864(환경부고시 제2024-4호 ⑤)입니다. 대기 초과배출부과금(6.8876)·기본배출부과금(1.1825/2.0604)과 다른 숫자이므로 구분하세요.</p></div></details><details><summary>대기 초과배출부과금과 무엇이 다른가요?</summary><div class="a"><p>초과배출부과금(대기환경보전법 제35조②2호)은 <strong>배출허용기준</strong>(농도)을 초과하여 배출하는 전 사업장에 9종·초과율 8구간(1.2~5.4)·위반횟수별 1.05ⁿ·산정지수 6.8876으로 부과됩니다. 총량초과과징금은 <strong>배출허용총량</strong>(연간 총량)을 초과할 때 총량관리사업장에 3종·단가 5배·초과율 8구간(1.20~7.00)·위반횟수별 1회 1.0~5회 1.8·산정지수 1.7480으로 부과됩니다. 두 제도가 함께 걸리면 배출부과금 부과액을 총량초과과징금에서 감액합니다(법 제22조②).</p></div></details><details><summary>배출부과금이 함께 부과되면 감액되나요?</summary><div class="a"><p>네. 법 제22조제2항: “과징금을 부과할 때 「대기환경보전법」 제35조에 따른 배출부과금이 부과된 경우에는 그에 해당하는 금액을 감액하여야 한다.” 업무편람 197쪽(질문 10-4)도 같은 내용을 안내합니다. 이 계산기는 감액 칸에 배출부과금 고지 금액을 넣으면 산정 과징금에서 빼고 다시 10원 미만을 절사합니다. 기본 예시에서 감액 10,000,000원이면 688,107,500원입니다. 대기 기본배출부과금(42호)·대기 초과배출부과금(48호) 계산기로 금액을 확인하세요.</p></div></details><details><summary>10원 미만 절사와 3천원 미만 면제는 어떻게 되나요?</summary><div class="a"><p>「국고금 관리법」 제47조제1항: 국고금의 수입 또는 지출에서 <strong>10원 미만의 끝수는 계산하지 아니하고</strong>, 전액이 10원 미만일 때에도 그 전액을 계산하지 않습니다. 반면 「배출부과금 사무처리규정」 제8조②의 <strong>3천원 미만 면제 규정은 배출부과금에만 적용</strong>되고, 대기관리권역법의 총량초과과징금에는 같은 면제 조항이 없습니다(물환경 오염총량초과과징금 사무처리규정 제6조②도 삭제).</p></div></details><details><summary>납부기한을 넘기면 가산금은 얼마인가요?</summary><div class="a"><p>법 제22조제3항·제4항: 납부기한까지 내지 아니하면 가산금을 징수하고, 가산금에 관하여는 <strong>「국세기본법」 제47조의4</strong>를 준용합니다(이 경우 “국세”는 “과징금”). 시행규칙 별지 제7호서식은 <strong>가산금 = 총량초과과징금 × 3/100</strong>(국세기본법 제47조의4①3호)으로 적고, 같은 조 제1항제1호는 1일 <strong>10만분의 22</strong>(0.022%)의 납부지연가산세를 정합니다. 기본 예시 698,107,500원이 30일 늦으면 가산금 20,943,220원 + 납부지연가산금 4,607,500원 = <strong>723,658,220원</strong>입니다. 2026년 1월 1일부터는 지정납부기한 경과 후 매 1개월 월 1만분의 67(150만원 미만 미적용)이 신설되었고, 지정납부기한 다음 날부터의 기간은 5년 상한이 있습니다(⑦).</p></div></details><details><summary>납부통지와 납부기간은 어떻게 되나요?</summary><div class="a"><p>시행령 제29조: 부과사유가 발생한 날부터 <strong>60일 이내</strong>에 납부통지를 해야 하고(①), 납부기간은 납부통지서를 발급한 날부터 <strong>30일</strong>입니다(②). 부과사유가 발생한 날은 배출량이 확정된 날(이의신청 기간 포함)입니다(업무편람 188쪽). 납부통지서(시행규칙 별지 제6호서식)에는 총량초과과징금 산정명세서(별지 제7호서식)가 첨부됩니다(시행규칙 제23조).</p></div></details><details><summary>산정명세서(별지 제7호서식)에는 무엇이 적혀 있나요?</summary><div class="a"><p>사업장명·소재지·대표자, 오염물질명별 배출허용총량(kg/년)·배출량(kg/년)·초과배출량(kg/년)·지역·배출허용총량 초과율(%)·위반횟수, 그리고 (A) 오염물질 1kg당 부과금액, (B) 초과배출량, (C) 지역별 부과계수, (D) 초과율별 부과계수, (E) 위반횟수별 부과계수, (F) 연도별 총량초과과징금 산정지수, 총량초과과징금 = (A)×(B)×(C)×(D)×(E)×(F), 가산금 = 총량초과과징금 × 3/100, 납기 후 부과금 = 총량초과과징금 + 가산금이 적힙니다. 이 계산기의 결과와 항목별로 대조해 보세요.</p></div></details><details><summary>총량관리사업장이 아닌 일반 사업장도 해당되나요?</summary><div class="a"><p>아니요. 총량초과과징금은 대기관리권역법 제17조제1항에 따라 연도별 배출허용총량을 할당받은 <strong>총량관리사업자</strong>만 대상입니다. 총량관리 대상이 아닌 사업장은 「대기환경보전법」 제35조의 배출부과금(기본·초과)만 적용됩니다. 다만 총량관리사업장의 배출허용총량 할당 대상 오염물질에는 기본부과금이 면제됩니다(시행령 제23조①).</p></div></details><details><summary>과징금을 부과받으면 다음 연도 배출허용총량도 줄어드나요?</summary><div class="a"><p>네, 별개 제재입니다. 법 제21조제2항·시행령 제26조: 연간 배출허용총량을 초과해 배출한 경우 그 초과배출량의 2배 범위에서 다음 연도의 배출허용총량을 줄이며, 시행령 제26조는 초과배출량에 별표 5의 위반횟수별 위반계수(1회 0.0 · 2회 1.0 · 3회 1.2 · 4회 1.5)를 곱한 값을 다음 연도 배출허용총량에서 줄입니다. 이 계산기는 과징금만 계산합니다.</p></div></details><details><summary>자발적 협약을 맺으면 감액되나요?</summary><div class="a"><p>법 제25조제1항제2호: 자발적 협약을 체결한 총량관리사업자가 협약을 이행하면 “과징금을 부과하는 경우 전년도에 할당된 배출허용총량보다 더 줄인 양에 해당하는 금액의 감액”을 받을 수 있습니다. 구체적인 금액은 관할 기관이 정하므로 이 계산기는 자동 반영하지 않고 감액 칸에 입력하도록 합니다.</p></div></details><details><summary>계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?</summary><div class="a"><p>실제 총량초과과징금은 기후에너지환경부장관 또는 권한을 위임받은 시·도지사가 부과하며(법 제22조①⑥·시행령 제35조①7호), <strong>납부통지서와 총량초과과징금 산정명세서</strong>(시행규칙 별지 제7호서식)가 우선합니다. 배출허용총량·연간 배출량·지역 구분·위반횟수·산정지수·감액 입력값을 다시 대조해 보세요. 이의가 있으면 처분서를 받은 날부터 30일 이내 이의신청(행정기본법 제36조), 통지서를 받은 날부터 90일 이내 행정심판·행정소송을 할 수 있습니다. 이 페이지는 참고값을 제공하며 특정 사안에 대한 법률 자문이 아닙니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="air-emission-charge.html">대기 기본배출부과금 계산기</a></li><li><a href="air-excess-charge.html">대기 초과배출부과금 계산기</a></li><li><a href="water-excess-charge.html">수질 초과배출부과금 계산기</a></li><li><a href="water-emission-charge.html">수질 기본배출부과금 계산기</a></li><li><a href="waste-disposal-charge.html">폐기물처분부담금 계산기</a></li><li><a href="groundwater-charge.html">지하수이용부담금 계산기</a></li><li><a href="water-causer-charge.html">상수도 원인자부담금 계산기</a></li><li><a href="metro-transit-charge.html">광역교통시설부담금 계산기</a></li><li><a href="ecosystem-conservation-fee.html">생태계보전부담금 계산기</a></li><li><a href="grassland-replacement-fee.html">대체초지조성비 계산기</a></li><li><a href="river-occupancy-fee.html">하천점용료 계산기</a></li><li><a href="public-waters-fee.html">공유수면 점용·사용료 계산기</a></li><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://lawindex.kr/law-013458" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기관리권역의 대기환경개선에 관한 특별법 (시행 2025. 10. 1., 법률 제21065호)</a> — 제17조① 배출허용총량 할당·④ 초과 배출 금지, 제21조② 다음 연도 감량, 제22조(총량초과과징금) ①~⑦, 제23조(과징금의 산정기준 및 방법) ①~③, 제25조①2호 자발적 협약 감액</li><li><a href="https://govbrief.kr/scan/013458/22/" rel="nofollow noopener" target="_blank">govbrief — 대기관리권역의 대기환경개선에 관한 특별법 제22조(총량초과과징금) 현행 원문</a> — ① 할당받은 배출허용총량 초과 배출 시 과징금 부과·징수, ② 「대기환경보전법」 제35조 배출부과금이 부과된 경우 그에 해당하는 금액을 감액, ③ 가산금, ④ 국세기본법 제47조의4 준용, ⑤ 환경개선특별회계, ⑥ 시·도지사 위임 시 징수비용, ⑦ 체납처분</li><li><a href="https://govbrief.kr/scan/013458/23/" rel="nofollow noopener" target="_blank">govbrief — 대기관리권역의 대기환경개선에 관한 특별법 제23조(과징금의 산정기준 및 방법) 현행 원문</a> — ① 과징금 = 배출허용총량 초과배출량 × 1kg당 부과금액 × 지역별 부과계수 × 연도별 과징금 산정지수 × 배출허용총량 초과율별 부과계수 × 위반횟수별 부과계수, ② 시행령 위임, ③ 산정지수 = 전년도 지수 × 가격변동지수</li><li><a href="https://govbrief.kr/scan/013458/25/" rel="nofollow noopener" target="_blank">govbrief — 대기관리권역의 대기환경개선에 관한 특별법 제25조(자발적 협약체결기업에 대한 특례 등) 현행 원문</a> — ①2호 과징금을 부과하는 경우 전년도에 할당된 배출허용총량보다 더 줄인 양에 해당하는 금액의 감액</li><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%8C%80%EA%B8%B0%EA%B4%80%EB%A6%AC%EA%B6%8C%EC%97%AD%EC%9D%98%20%EB%8C%80%EA%B8%B0%ED%99%98%EA%B2%BD%EA%B0%9C%EC%84%A0%EC%97%90%20%EA%B4%80%ED%95%9C%20%ED%8A%B9%EB%B3%84%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기관리권역의 대기환경개선에 관한 특별법 시행령 (시행 2026. 7. 1., 대통령령 제36423호, 2026. 6. 23., 타법개정)</a> — 제23조① 총량관리사업자 기본부과금 면제, 제26조 다음 연도 배출허용총량 감량(별표 5), 제28조 과징금의 산정기준(별표 6), 제29조 과징금의 납부통지(60일·30일), 제35조①7호 시·도지사 위임</li><li><a href="https://govbrief.kr/scan/013722/28/" rel="nofollow noopener" target="_blank">govbrief — 대기관리권역의 대기환경개선에 관한 특별법 시행령 제28조(과징금의 산정기준) 현행 원문</a> — 제28조 — 법 제23조①의 1kg당 부과금액·지역별·초과율별·위반횟수별 부과계수는 별표 6과 같다</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=166002605" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기관리권역의 대기환경개선에 관한 특별법 시행령 [별표 6] 과징금의 산정기준 (제28조 관련)</a> — 별표 6 원문 — 오염물질 3종(황산화물·질소산화물·먼지) 1kg당 부과금액 = 「대기환경보전법 시행령」 별표 4의 해당 오염물질 1kg당 부과금액의 5배, 지역별 부과계수 Ⅰ 2·Ⅱ 1·Ⅲ 1.5, 초과율별 부과계수 8구간(1.20·1.45·1.70·2.00·2.50·3.50·5.00·7.00), 위반횟수별 부과계수 1회 1.0·2회 1.2·3회 1.4·4회 1.6·5회 1.8, 비고 1~3</li><li><a href="https://govbrief.kr/scan/013722/29/" rel="nofollow noopener" target="_blank">govbrief — 대기관리권역의 대기환경개선에 관한 특별법 시행령 제29조(과징금의 납부통지) 현행 원문</a> — 제29조① 부과사유가 발생한 날부터 60일 이내 납부통지, ② 납부기간은 납부통지서 발급일부터 30일</li><li><a href="https://www.taxcanvas.kr/core/law/0137222026062336423/history/2026-07-01/articles/0028001" rel="nofollow noopener" target="_blank">택스캔버스 — 대기관리권역의 대기환경개선에 관한 특별법 시행령 (시행 2026. 7. 1.) 제23조·제25조·제26조·제27조·제28조·제29조 원문</a> — 제23조 배출부과금 등 특례(기본부과금 면제), 제25조 배출허용총량 조정, 제26조 다음 연도 감량, 제27조 징수비용 지급(100분의 10), 제28조·제29조, 별표 5 위반횟수별 위반계수(1회 0.0·2회 1.0·3회 1.2·4회 1.5)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=166002599" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기관리권역의 대기환경개선에 관한 특별법 시행령 [별표 5] 위반횟수별 위반계수 (제26조 관련)</a> — 별표 5 — 1회 0.0 · 2회 1.0 · 3회 1.2 · 4회 1.5 (다음 연도 배출허용총량 감량)</li><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%8C%80%EA%B8%B0%EA%B4%80%EB%A6%AC%EA%B6%8C%EC%97%AD%EC%9D%98%EB%8C%80%EA%B8%B0%ED%99%98%EA%B2%BD%EA%B0%9C%EC%84%A0%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C21%EC%A1%B0" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기관리권역의 대기환경개선에 관한 특별법 시행규칙 (시행 2026. 6. 22., 기후에너지환경부령 제42호)</a> — 제23조(총량초과과징금의 납부통지서 등) — 영 제29조에 따라 별지 제6호서식 총량초과과징금 납부통지서에 별지 제7호서식 총량초과과징금 산정명세서를 첨부하여 통지</li><li><a href="https://govbrief.kr/scan/013725/23/" rel="nofollow noopener" target="_blank">govbrief — 대기관리권역의 대기환경개선에 관한 특별법 시행규칙 제23조 현행 원문</a> — 제23조 — 별지 제6호서식 납부통지서·별지 제7호서식 산정명세서 첨부(교차 확인)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=165920105" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기관리권역의 대기환경개선에 관한 특별법 시행규칙 [별지 제6호서식] 총량초과과징금 납부통지서 (개정 2025. 12. 26.)</a> — 납기 내 금액·가산금·납기 후 금액, 이의신청 30일·행정심판·행정소송 90일 안내</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=165920115" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기관리권역의 대기환경개선에 관한 특별법 시행규칙 [별지 제7호서식] 총량초과과징금 산정명세서</a> — 항목 A~F(1kg당 부과금액·초과배출량·지역별 부과계수·초과율별 부과계수·위반횟수별 부과계수·연도별 과징금산정지수), 총량초과과징금 = (A)×(B)×(C)×(D)×(E)×(F), 가산금 = 총량초과과징금×3/100, 납기 후 부과금 = 총량초과과징금+가산금</li><li><a href="https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/2025%EB%85%84%EB%8F%84%EA%B0%80%EA%B2%A9%EB%B3%80%EB%8F%99%EC%A7%80%EC%88%98%EB%B0%8F2026%EB%85%84%EB%8F%84%EB%B6%80%EA%B3%BC%EA%B8%88(%EA%B3%BC%EC%A7%95%EA%B8%88)%EC%82%B0%EC%A0%95%EC%A7%80%EC%88%98/(2025-58,20251212)" rel="nofollow noopener" target="_blank">법제처 국가법령정보센터 — 2025년도 가격변동지수 및 2026년도 부과금(과징금) 산정지수 (기후에너지환경부고시 제2025-58호, 2025. 12. 12., 시행 2026. 1. 1.)</a> — ① 2025년도 수질배출부과금, 대기배출부과금 및 대기총량초과과징금의 가격변동지수 1.0155, ④ 2026년도 대기 초과배출부과금 6.8876, ⑤ 2026년도 대기 총량초과과징금 과징금산정지수 1.7480, 부칙 시행 2026. 1. 1.</li><li><a href="https://govbrief.kr/laws/2100000269480/" rel="nofollow noopener" target="_blank">govbrief — 2025년도 가격변동지수 및 2026년도 부과금(과징금) 산정지수 공식 전문</a> — ①~⑤ 전문 — ⑤ 2026년도 대기 총량초과과징금 과징금산정지수 1.7480(교차 확인)</li><li><a href="https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/2024%EB%85%84%EB%8F%84%20%EA%B0%80%EA%B2%A9%EB%B3%80%EB%8F%99%EC%A7%80%EC%88%98%20%EB%B0%8F%202025%EB%85%84%EB%8F%84%20%EB%B6%80%EA%B3%BC%EA%B8%88(%EA%B3%BC%EC%A0%95%EA%B8%88)%EC%82%B0%EC%A0%95%EC%A7%80%EC%88%98/(2024-280,20241227)" rel="nofollow noopener" target="_blank">국가법령정보센터 — 2024년도 가격변동지수 및 2025년도 부과금(과징금)산정지수 (환경부고시 제2024-280호, 2024. 12. 27., 시행 2025. 1. 1.)</a> — 2024년도 가격변동지수 1.0207 — 2024년 지수 1.6864 × 1.0207 = 1.7213(2025년 지수), 1.7480 ÷ 1.0155 = 1.7213으로도 확인</li><li><a href="https://www.ulex.co.kr/%EB%B2%95%EB%A5%A0/2100000234566-26053-2023%EB%85%84" rel="nofollow noopener" target="_blank">U-LEX 법률우주 — 2023년도 가격변동지수 및 2024년도 부과금(과징금)산정지수 (환경부고시 제2024-4호, 2024. 1. 3.)</a> — ⑤ 2024년도 대기 총량초과과징금 과징금산정지수 1.6864, 2023년도 가격변동지수 1.0319</li><li><a href="https://www.law.go.kr/lsLinkProc.do?joNo=004704&lsNm=%EA%B5%AD%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95&mode=10" rel="nofollow noopener" target="_blank">국가법령정보센터 — 국세기본법 제47조의4(납부지연가산세) (시행 2026. 10. 2., 법률 제21987호)</a> — ①1호 1일 10만분의 22, ①1호의2(2026. 1. 1. 신설) 월 1만분의 67, ①3호 100분의 3, ①4호 독촉 비용, ⑦ 5년 상한, ⑧ 150만원 미만이면 ①1호의2·②2호의2·④호 미적용</li><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032166199" rel="nofollow noopener" target="_blank">국가법령정보센터 — 국세기본법 시행령 제27조의4(납부지연가산세 및 원천징수 등 납부지연가산세의 이자율 등) (시행 2026. 7. 1., 대통령령 제36125호)</a> — ① 법 제47조의4제1항제1호·제2호의 이자율 1일 10만분의 22, ② 제1호의2·제2호의2의 이자율 월 1만분의 67</li><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031453581" rel="nofollow noopener" target="_blank">국가법령정보센터 — 국고금 관리법 제47조(국고금의 끝수 계산) (시행 2026. 1. 2., 법률 제21065호)</a> — 제47조① 국고금의 수입 또는 지출에서 10원 미만의 끝수는 계산하지 아니하고, 전액이 10원 미만일 때에도 그 전액을 계산하지 아니함</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=171316831" rel="nofollow noopener" target="_blank">국가법령정보센터 — 대기환경보전법 시행령 [별표 4] 초과부과금 산정기준 (제24조제2항 관련)</a> — 황산화물 500·먼지 770·질소산화물 2,130원/kg — 시행령 별표 6이 5배를 곱하는 원 단가</li><li><a href="https://www.nepla.ai/law/%EB%8C%80%EA%B8%B0%ED%99%98%EA%B2%BD%EB%B3%B4%EC%A0%84%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9" rel="nofollow noopener" target="_blank">네플라 — 대기환경보전법 시행령 (현행 2026. 12. 22.) 부칙 제2조</a> — 대통령령 제29452호 부칙 제2조 — 질소산화물 1kg당 부과금액 2020년 1,490원·2021년 1,810원, 2022년 1월 1일부터 별표 4의 2,130원</li><li><a href="https://www.kesol.co.kr/files/36/173259663/1.pdf" rel="nofollow noopener" target="_blank">한국환경공단 — 사업장 대기오염물질 총량관리제도 업무편람 (기후에너지환경부·한국환경공단, 2026. 6.)</a> — 186~188쪽 총량초과과징금 산정(1kg당 부과금액 = 대기환경보전법 시행령 별표 4의 5배, 초과배출량 = 당해 연도 배출량 − 배출허용총량, 초과율 8구간, 위반횟수별 위반계수), 부과사유 발생일 = 배출량 확정일(이의신청 기간 포함), 197쪽 질문 10-2~10-4(총량초과과징금과 초과부과금 비교·감액)</li><li><a href="https://www.gwangju.go.kr/envi/contentsView.do?pageId=envi170" rel="nofollow noopener" target="_blank">광주광역시 환경 — 대기배출부과금제도 (초과부과금·기본부과금 안내)</a> — 대기 초과부과금(9종 단가·지역별 2/1/1.5·초과율 8구간 1.2~5.4)과 기본부과금(지역별 별표 7) 안내 — 총량초과과징금과의 차이 교차 확인</li></ul><p class="updated">기준 확인일 2026-12-27. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-27
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/air-cap-penalty.js?v=20261227a"></script>
+<script>
+(function () {
+  var F = 'f-acp';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function fmtWon(x) {
+    var v = Number(x) || 0;
+    var r = Math.round(v * 100) / 100;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r)) + '원';
+    return decv(r, 2) + '원';
+  }
+  function decv(n, digits) {
+    n = Number(n) || 0;
+    var p = Math.pow(10, digits);
+    var r = Math.round(n * p) / p;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r));
+    var neg = r < 0;
+    var s = Math.abs(r).toFixed(digits).replace(/0+$/, '').replace(/\.$/, '');
+    var pp = s.split('.');
+    return (neg ? '-' : '') + App.comma(parseInt(pp[0], 10)) + (pp[1] ? '.' + pp[1] : '');
+  }
+  function numv(n) { return decv(n, 4); }
+  function pctv(x) { return decv(x, 2) + '%'; }
+  function coefv(x) { var v = Number(x) || 0; return Math.abs(v - Math.round(v * 10)) < 1e-9 ? v.toFixed(1) : String(v); }
+  function coefx(x) { var v = Number(x) || 0; return String(Math.round(v * 100) / 100); }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleIds(ids, on) {
+    for (var i = 0; i < ids.length; i++) { var e = el(ids[i]); if (e) e.style.display = on ? '' : 'none'; }
+  }
+  function toggleGroups() {
+    var am = App.val(F, 'amountMode') || 'total';
+    var isTotal = (am === 'total');
+    toggleIds(['fld-allocated', 'fld-emitted'], isTotal);
+    toggleIds(['fld-excessKg', 'fld-ratePct'], !isTotal);
+    var yk = App.val(F, 'yearIdx') || '2026';
+    el('grp-customidx').style.display = (yk === 'custom') ? '' : 'none';
+  }
+  function read() {
+    return {
+      pollutant: App.val(F, 'pollutant') || 'nox',
+      amountMode: App.val(F, 'amountMode') || 'total',
+      allocated: App.nval(F, 'allocated'), emitted: App.nval(F, 'emitted'),
+      excessKg: App.nval(F, 'excessKg'), ratePct: App.nval(F, 'ratePct'),
+      region: App.val(F, 'region') || 'III',
+      violationCount: App.nval(F, 'violationCount'),
+      yearIdx: App.val(F, 'yearIdx') || '2026', customIndex: App.nval(F, 'customIndex'),
+      deduction: App.nval(F, 'deduction'),
+      overdueDays: App.nval(F, 'overdueDays')
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + esc(c.badge) + '</strong></td></tr>';
+    });
+    return table(r.tableNotes.checksCaption, ['기준', '내용', '판정'], rows);
+  }
+  function sensHtml(r) {
+    if (!r.bracketTable.length) return '';
+    var rows = r.bracketTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + coefv(x.coef) + '</td><td>' + won(x.charge) + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.bracketCaption + ' · 현재 초과율 ' + pctv(r.pctRaw), ['초과율 구간', '부과계수', '총량초과과징금', '현재'], rows);
+  }
+  function regionHtml(r) {
+    if (!r.regionTable.length) return '';
+    var rows = r.regionTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + coefv(x.coef) + '</td><td>' + won(x.charge) + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.regionCaption, ['지역 구분', '부과계수', '총량초과과징금', '현재'], rows);
+  }
+  function countHtml(r) {
+    if (!r.countTable.length) return '';
+    var rows = r.countTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + x.count + '회차' + (x.selected ? ' (현재)' : '') + '</td>' +
+        '<td>' + coefx(x.violCoef) + '</td><td>' + won(x.charge) + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.countCaption, ['위반횟수', '위반횟수별 부과계수', '총량초과과징금', '현재'], rows);
+  }
+  function yearHtml(r) {
+    var rows = r.yearTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + x.year + '년' + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + x.index.toFixed(4) + '</td><td>' + esc(x.notice) + '</td><td>' + won(x.charge) + '</td>' +
+        '<td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.yearCaption, ['연도', '과징금산정지수', '고시', '총량초과과징금', '현재'], rows);
+  }
+  function pollHtml(r) {
+    if (!r.pollutantTable.length) return '';
+    var rows = r.pollutantTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + (x.selected ? ' (적용)' : '') + '</td>' +
+        '<td>' + App.comma(x.baseUnit) + '원/kg</td><td>' + App.comma(x.unit) + '원/kg</td>' +
+        '<td>' + won(x.charge) + '</td></tr>';
+    });
+    return table(r.tableNotes.pollutantCaption, ['오염물질', '대기환경보전법 시행령 별표 4', '총량초과과징금 1kg당', '총량초과과징금'], rows);
+  }
+  function toggleTable(headId, tblId, has) {
+    var h = el(headId), t = el(tblId);
+    if (h) h.style.display = has ? '' : 'none';
+    if (t) t.style.display = has ? '' : 'none';
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '총량초과과징금 (납기 내)';
+    el('res-main').textContent = '0';
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-sens').innerHTML = '';
+    el('tbl-region').innerHTML = '';
+    el('tbl-count').innerHTML = '';
+    el('tbl-year').innerHTML = '';
+    el('tbl-poll').innerHTML = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '대기 총량초과과징금 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcAirCapPenalty.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    var verdict = el('verdict');
+    var rows = [];
+
+    rows.push({ k: '오염물질 · 1kg당 부과금액', v: r.pollutantLabel + ' · ' + App.comma(r.pollutantUnit) + '원/kg (대기환경보전법 시행령 별표 4 ' +
+      App.comma(r.pollutantBaseUnit) + '원/kg × 5 · 시행령 별표 6)' });
+
+    if (r.noCharge) {
+      rows.push({ k: '배출허용총량 · 연간 배출량', v: numv(r.allocated) + 'kg ≤ ' + numv(r.emitted) + 'kg' });
+      rows.push({ k: '판정', v: '배출허용총량을 초과하지 않아 총량초과과징금 부과 대상이 아닙니다 (법 제22조①)' });
+    } else if (r.amountMode === 'kg') {
+      rows.push({ k: '배출허용총량 초과배출량', v: numv(r.excessKg) + 'kg (직접 입력)' });
+      rows.push({ k: '배출허용총량 초과율', v: pctv(r.pctRaw) + ' (직접 입력) → ' + r.bracketLabel + ' → ' + coefv(r.bracketCoef) });
+    } else {
+      rows.push({ k: '배출허용총량', v: numv(r.allocated) + 'kg/년' });
+      rows.push({ k: '연간 배출량', v: numv(r.emitted) + 'kg/년' });
+      rows.push({ k: '배출허용총량 초과배출량', v: numv(r.emitted) + ' − ' + numv(r.allocated) + ' = ' + numv(r.excessKg) + 'kg', cls: 'sum' });
+      rows.push({ k: '배출허용총량 초과율', v: '(' + numv(r.emitted) + ' − ' + numv(r.allocated) + ') ÷ ' + numv(r.allocated) + ' × 100 = ' + pctv(r.pctRaw) + ' → ' + r.bracketLabel + ' → ' + coefv(r.bracketCoef) });
+    }
+    if (!r.noCharge) {
+      rows.push({ k: '초과율별 부과계수', v: coefv(r.bracketCoef) + ' (' + r.bracketLabel + ')' });
+      rows.push({ k: '지역별 부과계수', v: r.regionLabel + ' → ' + coefv(r.regionCoef) });
+      rows.push({ k: '위반횟수별 부과계수', v: r.violationCount + '회차 → ' + coefx(r.violCoef) + ' (1회 1.0 · 2회 1.2 · 3회 1.4 · 4회 1.6 · 5회 1.8)' });
+    }
+    rows.push({ k: '연도별 과징금산정지수', v: (r.year ? r.year + '년 ' : '') + r.index + ' — ' + r.indexNotice });
+    if (!r.noCharge) {
+      rows.push({ k: '산식', v: numv(r.excessKg) + 'kg × ' + App.comma(r.pollutantUnit) + ' × ' + r.index + ' × ' + coefv(r.regionCoef) +
+        ' × ' + coefv(r.bracketCoef) + ' × ' + coefx(r.violCoef) + ' = ' + fmtWon(r.grossRaw) });
+      rows.push({ k: '10원 미만 절사', v: r.gross > 0 ? fmtWon(r.grossRaw) + ' → ' + App.comma(r.gross) + '원' : '0원' });
+      if (r.deduction > 0) {
+        rows.push({ k: '감액 — 대기환경보전법 제35조 배출부과금', v: r.deductionCapped
+          ? App.comma(r.deduction) + '원 > ' + App.comma(r.gross) + '원 → 감액 후 0원 (법 제22조②)'
+          : App.comma(r.gross) + '원 − ' + App.comma(r.deduction) + '원 = ' + App.comma(r.chargeBeforeFloor) + '원' });
+      } else {
+        rows.push({ k: '감액 — 배출부과금', v: '없음 (0원)' });
+      }
+      rows.push({ k: '총량초과과징금 (납기 내)', v: won(r.charge), cls: 'sum plus' });
+      if (r.overdueDays > 0 && r.charge > 0) {
+        rows.push({ k: '가산금 (3%) — 경과 ' + r.overdueDays + '일', v: won(r.surcharge) });
+        rows.push({ k: '납부지연가산금 (1일 0.022%)', v: won(r.lateFee) });
+        rows.push({ k: '납기 후 합계', v: won(r.dueTotal), cls: 'sum' });
+      } else {
+        rows.push({ k: '가산금·납부지연가산금', v: '납기 내 납부 — 해당 없음 (납부기한 경과 일수 0일)' });
+      }
+      rows.push({ k: '납부통지·납부기간', v: '부과사유가 발생한 날부터 60일 이내 납부통지 · 납부기간은 납부통지서 발급일부터 30일 (시행령 제29조①②)' });
+    }
+
+    if (r.noCharge) {
+      verdict.textContent = '총량초과과징금 부과 대상 아님 — 배출허용총량 이하';
+      verdict.className = 'verdict ok';
+    } else if (r.charge === 0) {
+      verdict.textContent = '감액 후 0원 — 배출부과금 감액이 산정 과징금 이상';
+      verdict.className = 'verdict ok';
+    } else {
+      verdict.textContent = r.overdueDays > 0 ? '총량초과과징금 — 납기 후 합계 ' + won(r.dueTotal) : '총량초과과징금 — 납기 내';
+      verdict.className = 'verdict ok';
+    }
+    el('res-label').textContent = '총량초과과징금 (납기 내)';
+    el('res-main').textContent = App.comma(r.charge);
+    el('res-unit').textContent = '원';
+
+    var cap = '';
+    if (r.noCharge) {
+      cap = '연간 배출량 ' + numv(r.emitted) + 'kg ≤ 배출허용총량 ' + numv(r.allocated) + 'kg — 총량초과과징금 부과 대상이 아닙니다.';
+    } else if (r.charge === 0 && r.deduction > 0) {
+      cap = '산정 과징금 ' + won(r.gross) + ' − 배출부과금 감액 ' + App.comma(r.deduction) + '원 → 0원 (법 제22조②)';
+    } else {
+      cap = r.pollutantShort + ' ' + numv(r.excessKg) + 'kg · 초과율 ' + pctv(r.pctRaw) + ' → ' + coefv(r.bracketCoef) +
+        ' · 지수 ' + r.index + ' · ' + r.regionShort + ' ' + coefv(r.regionCoef) + ' · 위반 ' + r.violationCount + '회차 ' + coefx(r.violCoef) +
+        (r.deduction > 0 ? ' · 감액 ' + App.comma(r.deduction) + '원' : '') + ' → ' + won(r.charge);
+    }
+    if (r.overdueDays > 0 && r.charge > 0) cap += ' · 납기 후 합계 ' + won(r.dueTotal);
+    el('res-caption').textContent = cap;
+
+    var lr = '대기 총량초과과징금 — ';
+    if (r.noCharge) {
+      lr += r.pollutantShort + ' · 연간 배출량 ' + numv(r.emitted) + 'kg ≤ 배출허용총량 ' + numv(r.allocated) + 'kg → 부과 대상 아님';
+    } else if (r.charge === 0 && r.deduction > 0) {
+      lr += r.pollutantShort + ' 초과 ' + numv(r.excessKg) + 'kg · 산정 과징금 ' + won(r.gross) + ' − 배출부과금 감액 ' + App.comma(r.deduction) + '원 → 0원';
+    } else {
+      lr += r.pollutantShort + ' 초과 ' + numv(r.excessKg) + 'kg · 초과율 ' + pctv(r.pctRaw) + '(' + coefv(r.bracketCoef) + ') · 지역 ' + r.regionShort + '(' + coefv(r.regionCoef) +
+        ') · 위반 ' + r.violationCount + '회차(' + coefx(r.violCoef) + ') · 산정지수 ' + r.index +
+        (r.deduction > 0 ? ' · 감액 ' + App.comma(r.deduction) + '원' : '') + ' → ' + won(r.charge);
+    }
+    if (r.overdueDays > 0 && r.charge > 0) lr += ' · 가산금 ' + won(r.surcharge) + ' + 납부지연가산금 ' + won(r.lateFee) + ' = ' + won(r.dueTotal);
+    lr += ' · 바로계산';
+    window.__lastResult = lr;
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-sens').innerHTML = sensHtml(r);
+    el('tbl-region').innerHTML = regionHtml(r);
+    el('tbl-count').innerHTML = countHtml(r);
+    el('tbl-year').innerHTML = yearHtml(r);
+    el('tbl-poll').innerHTML = pollHtml(r);
+    toggleTable('h-sens', 'tbl-sens', r.bracketTable.length > 0);
+    toggleTable('h-region', 'tbl-region', r.regionTable.length > 0);
+    toggleTable('h-count', 'tbl-count', r.countTable.length > 0);
+    toggleTable('h-year', 'tbl-year', r.yearTable.length > 0);
+    toggleTable('h-poll', 'tbl-poll', r.pollutantTable.length > 0);
+
+    var warnHtml = '';
+    if (r.warnings && r.warnings.length) {
+      warnHtml += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    warnHtml += '<div class="note">이 결과는 「대기관리권역의 대기환경개선에 관한 특별법」(시행 2025. 10. 1., 법률 제21065호) 제22조·제23조, ' +
+      '「같은 법 시행령」(시행 2026. 7. 1., 대통령령 제36423호) 제28조·제29조·별표 6, ' +
+      '「같은 법 시행규칙」(시행 2026. 6. 22., 기후에너지환경부령 제42호) 제23조, ' +
+      '기후에너지환경부고시 제2025-58호(2026년 대기 총량초과과징금 과징금산정지수 1.7480), 환경부고시 제2024-280호·제2024-4호, ' +
+      '「국세기본법」(시행 2026. 10. 2., 법률 제21987호) 제47조의4, 「국고금 관리법」 제47조①로 산정한 참고값입니다. ' +
+      '실제 부과액은 관할 기관의 납부통지서와 총량초과과징금 산정명세서(시행규칙 별지 제7호서식)가 우선합니다.</div>';
+    el('reason-box').innerHTML = warnHtml;
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '대기 총량초과과징금 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
