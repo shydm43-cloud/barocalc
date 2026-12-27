@@ -598,7 +598,8 @@
     } else {
       var chain = '';
       if (r.reliefRate > 0) chain += ' · 감액 ' + r.reliefRate + '% → ' + won(r.afterRelief);
-      if (r.deductionApplied > 0) chain += ' · 공제 ' + won(r.deductionApplied) + ' → ' + won(r.charge);
+      if (r.deductionApplied > 0) chain += ' · 공제 ' + won(r.deductionApplied) + ' → ' + won(r.afterDeduction);
+      if (r.floorCut > 0) chain += ' · 10원 미만 절사 → ' + won(r.charge);
       if (r.unitKind === 'case') {
         cap = numv(r.count) + '건 × ' + App.comma(r.unitRate) + '원 = ' + won(r.rawAmount) + chain + ' · 납부기한 ' + r.dueDate;
       } else if (r.unitKind === 'ton') {
