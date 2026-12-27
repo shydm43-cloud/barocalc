@@ -595,18 +595,17 @@
       cap = '면제 사유: ' + r.exemptLabel + ' — 법 제44조②에 따라 조성금을 부과하지 않습니다.';
     } else if (r.ineligible) {
       cap = '별표 14 비고 — 법 제35조제1항 각 호의 명령을 위반하여 수산자원의 피해가 발생한 경우로 한정 → 부과 요건을 충족하지 못했습니다.';
-    } else if (r.unitKind === 'case') {
-      cap = numv(r.count) + '건 × ' + App.comma(r.unitRate) + '원 = ' + won(r.charge) +
-        (r.reliefRate > 0 ? ' · 감액 ' + r.reliefRate + '%' : '') +
-        (r.catItem === 4 && r.deductionApplied > 0 ? ' · 공제 ' + won(r.deductionApplied) : '') +
-        ' · 납부기한 ' + r.dueDate;
-    } else if (r.unitKind === 'ton') {
-      cap = numv(r.excessTon) + '톤 × 5,000,000원 = ' + won(r.charge) +
-        (r.reliefRate > 0 ? ' · 감액 ' + r.reliefRate + '%' : '') + ' · 납부기한 ' + r.dueDate;
     } else {
-      cap = numv(r.areaHa) + 'ha × 216,000원 = ' + won(r.charge) +
-        (r.reliefRate > 0 ? ' · 감액 ' + r.reliefRate + '%' : '') +
-        (r.deductionApplied > 0 ? ' · 공제 ' + won(r.deductionApplied) : '') + ' · 납부기한 ' + r.dueDate;
+      var chain = '';
+      if (r.reliefRate > 0) chain += ' · 감액 ' + r.reliefRate + '% → ' + won(r.afterRelief);
+      if (r.deductionApplied > 0) chain += ' · 공제 ' + won(r.deductionApplied) + ' → ' + won(r.charge);
+      if (r.unitKind === 'case') {
+        cap = numv(r.count) + '건 × ' + App.comma(r.unitRate) + '원 = ' + won(r.rawAmount) + chain + ' · 납부기한 ' + r.dueDate;
+      } else if (r.unitKind === 'ton') {
+        cap = numv(r.excessTon) + '톤 × 5,000,000원 = ' + won(r.rawAmount) + chain + ' · 납부기한 ' + r.dueDate;
+      } else {
+        cap = numv(r.areaHa) + 'ha × 216,000원 = ' + won(r.rawAmount) + chain + ' · 납부기한 ' + r.dueDate;
+      }
     }
     el('res-caption').textContent = cap;
 
