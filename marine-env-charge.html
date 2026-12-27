@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>해양환경개선부담금 계산기 2026 — 선박·해양시설 기름 배출 350원/ℓ×해역·오염도계수·폐기물 1,100원/㎥×부과계수 (해양환경관리법 제19조·시행령 제25조·별표 3)</title>
+<meta name="description" content="해양환경관리법 제19조·시행령 제25조·제25조의2·별표 3·3의2·3의3으로 해양환경개선부담금을 계산합니다. 선박·해양시설 기름 배출(1,000ℓ 이상) 배출량 × 350원/ℓ × 해역계수(환경보전 1.2·특별관리 1.4·그 밖 1.0) × 오염도계수, 폐기물해양배출업자 배출량(㎥) × 1,100원/㎥ × 폐기물 10종 부과계수(A×B×C), 1㎥ 미만 반올림·톤 환산(1.2), 10원 미만 절사, 가산금 1일 0.1%·3% 상한, 분할납부 3회·연 6% 이자. 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/marine-env-charge.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="해양환경개선부담금 계산기 2026 — 선박·해양시설 기름 배출 350원/ℓ×해역·오염도계수·폐기물 1,100원/㎥×부과계수 (해양환경관리법 제19조·시행령 제25조·별표 3)">
+<meta property="og:description" content="해양환경관리법 제19조·시행령 제25조·제25조의2·별표 3·3의2·3의3으로 해양환경개선부담금을 계산합니다. 선박·해양시설 기름 배출(1,000ℓ 이상) 배출량 × 350원/ℓ × 해역계수(환경보전 1.2·특별관리 1.4·그 밖 1.0) × 오염도계수, 폐기물해양배출업자 배출량(㎥) × 1,100원/㎥ × 폐기물 10종 부과계수(A×B×C), 1㎥ 미만 반올림·톤 환산(1.2), 10원 미만 절사, 가산금 1일 0.1%·3% 상한, 분할납부 3회·연 6% 이자. 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/marine-env-charge.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="해양환경개선부담금 계산기 2026 — 선박·해양시설 기름 배출 350원/ℓ×해역·오염도계수·폐기물 1,100원/㎥×부과계수 (해양환경관리법 제19조·시행령 제25조·별표 3)">
+<meta name="twitter:description" content="해양환경관리법 제19조·시행령 제25조·제25조의2·별표 3·3의2·3의3으로 해양환경개선부담금을 계산합니다. 선박·해양시설 기름 배출(1,000ℓ 이상) 배출량 × 350원/ℓ × 해역계수(환경보전 1.2·특별관리 1.4·그 밖 1.0) × 오염도계수, 폐기물해양배출업자 배출량(㎥) × 1,100원/㎥ × 폐기물 10종 부과계수(A×B×C), 1㎥ 미만 반올림·톤 환산(1.2), 10원 미만 절사, 가산금 1일 0.1%·3% 상한, 분할납부 3회·연 6% 이자. 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 공유수면 점용·사용료(인공구조물·취수·토석·준설토 배출), 생태계보전부담금(용도지역·생태·자연도 계수·감면·반환), 대체초지조성비(초지전용·경운초지 단가·감면·분할납부·보증서 예치), 환지 청산금·비례율(권리면적·평균부담률·과소토지·감보율), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/marine-env-charge.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/marine-env-charge.html", "name": "해양환경개선부담금 계산기 2026 — 선박·해양시설 기름 배출 350원/ℓ×해역·오염도계수·폐기물 1,100원/㎥×부과계수 (해양환경관리법 제19조·시행령 제25조·별표 3)", "description": "해양환경관리법 제19조·시행령 제25조·제25조의2·별표 3·3의2·3의3으로 해양환경개선부담금을 계산합니다. 선박·해양시설 기름 배출(1,000ℓ 이상) 배출량 × 350원/ℓ × 해역계수(환경보전 1.2·특별관리 1.4·그 밖 1.0) × 오염도계수, 폐기물해양배출업자 배출량(㎥) × 1,100원/㎥ × 폐기물 10종 부과계수(A×B×C), 1㎥ 미만 반올림·톤 환산(1.2), 10원 미만 절사, 가산금 1일 0.1%·3% 상한, 분할납부 3회·연 6% 이자. 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-27"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "해양환경개선부담금은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "「해양환경관리법」 제19조제1항은 해양수산부장관이 해양환경 및 해양생태계에 현저한 영향을 미치는 행위에 대하여 해양환경개선부담금을 부과·징수한다고 정합니다. 제1호는 폐기물해양배출업자가 폐기물을 해양에 배출하는 행위, 제2호는 선박 또는 해양시설에서 대통령령이 정하는 규모 이상의 오염물질을 해양에 배출하는 행위입니다. 같은 조 제3항은 “오염물질의 배출량에 단위당 부과금액을 곱한 후 오염물질의 종류별 부과계수를 적용하여 부과한다”고 정합니다. 부담금과 가산금은 수산발전기금으로 납입됩니다(제19조⑤·제21조)."}}, {"@type": "Question", "name": "선박·해양시설 부담금은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "기름 해양배출량(ℓ) × 350원/ℓ × 부과계수(해역계수 × 오염도계수)입니다(시행령 제25조의2②⑤ · 별표 3의3). 예: 중유 · 특별관리해역 · 5,000ℓ → 5,000 × 350 × 1.96 = 3,430,000원 → 10원 미만 절사 3,430,000원입니다. 해역계수는 환경보전해역 1.2, 특별관리해역 1.4, 그 밖의 해역 1.0이고, 오염도계수는 원유·중유 1.4, 윤활유 1.0, 경유 0.6, 휘발유·등유·탄화수소유 0.3입니다."}}, {"@type": "Question", "name": "부과 대상이 되는 오염물질 규모는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제25조의2제1항이 “대통령령이 정하는 규모 이상의 오염물질”을 별표 3의2로 정하며, 별표 3의2는 기름 1,000리터(ℓ)입니다. 배출량이 1,000ℓ 이상이면 부담금 대상이고, 999ℓ 이하이면 부과 대상 기준 미만으로 부담금이 0원입니다(예: 999ℓ → 0원)."}}, {"@type": "Question", "name": "배출량(ℓ)은 어떻게 산정하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제25조의2제3항: 배출 전에 선적 또는 저장한 양에서 배출 후 이적 또는 잔존한 양을 제외한 값입니다. 선박 연료유의 경우에는 선적한 양에서 선박의 운항 중 사용량을 포함해 뺍니다. 침몰·파손 등으로 잔존한 양을 알 수 없는 등 부득이한 경우에는 오염물질의 종류와 기상조건을 고려해 유체역학적 원리 등을 이용해 산정할 수 있으나(단서), 이 계산기는 입력한 값을 그대로 씁니다."}}, {"@type": "Question", "name": "폐기물해양배출업자 부담금은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "폐기물해양배출량(㎥) × 1,100원/㎥ × 부과계수(A×B×C)입니다(시행령 제25조①③ · 별표 3). A는 육·해상배출 비용차액계수, B는 오염도계수, C는 정책계수입니다. 예: 폐수처리 오니(1.1 × 1.5 × 1.4 = 2.31) 1,000㎥ → 1,000 × 1,100 × 2.31 = 2,541,000원 → 10원 미만 절사 2,541,000원입니다."}}, {"@type": "Question", "name": "폐기물 배출량이 1㎥ 미만이거나 톤으로 거래되면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 3 비고: 배출량이 1세제곱미터 미만은 반올림합니다(0.5㎥ → 1㎥ → 2,540원, 0.4㎥ → 0㎥ → 0원). 무게단위(톤)로 거래가 이루어지는 폐기물은 그 비중을 1.2의 계수로 나누어 환산·적용합니다(비고 2). 예: 폐수처리 오니 100톤 → 100 ÷ 1.2 = 83.3333㎥ → 211,750원(211,750원)."}}, {"@type": "Question", "name": "폐기물 10종의 부과계수는 각각 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 3(개정 2021. 1. 5.): 분뇨 1.2 · 가축분뇨 1.2 · 폐수 1.32 · 분뇨처리 오니 2.34 · 폐수처리 오니 2.31 · 하수처리 오니 1.5 · 원료동식물폐기물 1.8 · 수산화알루미늄의 광물성폐기물 2.31 · 수산가공잔재물 1.65 · 수저준설토사 1.0입니다. 각각 A×B×C의 곱이며, 1㎥당 부과금액은 1,100원 × 부과계수입니다."}}, {"@type": "Question", "name": "면제되는 경우가 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제19조제2항은 제1항제2호(선박·해양시설)의 배출행위가 ① 전쟁·천재지변 또는 그 밖의 불가항력에 의하여 발생한 경우, ② 제3자의 고의만으로 발생한 경우(선박 또는 해양시설의 설치·관리에 하자가 없는 경우로 한정), ③ 법 제3조제1항제1호 및 제2호의 해역·수역 밖에서 발생한 경우로서 같은 해역·수역 안으로 유입되지 아니한 경우(시행령 제25조의2④)에는 부담금을 부과하지 아니합니다. 폐기물해양배출업자 부담금에는 별도 면제·감면 규정이 없습니다."}}, {"@type": "Question", "name": "납부기한은 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제26조제1항은 폐기물해양배출업자 부담금을 매분기별로, 선박·해양시설 부담금을 배출행위 발생 시 산정·부과하고, 그 분기 또는 산정한 달의 다음 달 15일까지 납부고지하도록 합니다. 같은 조 제3항: 납부기한은 납부고지를 한 달의 마지막 날입니다. 폐기물해양배출업이 분기 중 종료되면 그 종료된 것을 안 날부터 15일 이내 고지하고 고지한 날부터 15일 이내로 납부기한을 정할 수 있습니다(④)."}}, {"@type": "Question", "name": "납부기한을 넘기면 가산금은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제20조제1항: 납부기한의 다음 날부터 납부한 날까지의 기간에 대하여 가산금을 징수하되 체납된 부담금의 100분의 3을 초과하여서는 아니 됩니다. 시행령 제32조제1항: 가산금은 체납기간 1일 당 체납된 부담금의 1천분의 1(0.1%)입니다. 즉 30일이면 3% 상한입니다. 기본 예시 3,430,000원 기준 1일 3,430원·합계 3,433,430원, 15일 3,481,450원, 30일 3,532,900원이며 60일이 지나도 더 늘지 않습니다. 「국세기본법」 제47조의4의 납부지연가산금·중가산금은 준용 규정이 없어 적용되지 않습니다."}}, {"@type": "Question", "name": "분할납부는 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제27조·제28조: 납부고지를 받은 날부터 5일 이내 신청하고, 부담금이 1천만원 이상이거나 천재지변·재해로 재산에 현저한 손실을 받은 경우 허가할 수 있습니다. 분할납부 횟수는 3회로 한정되며, 첫 회분 납부기한은 납부고지를 한 달의 마지막 날, 매회 납부기한은 매월 마지막 날입니다. 이자는 직전 회차 기한 다음 날부터 각 회차 기한까지의 일수에 대해 잔액 × 연 100분의 6입니다(제28조③). 기본 예시 3,430,000원을 3회로 나누면 1회차 1,143,330원, 2회차 1,154,980원, 3회차 1,148,600원로 총액 3,446,910원입니다."}}, {"@type": "Question", "name": "100만ℓ를 초과해 배출하면 75% 감면이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "없습니다. 2009년 시행령 신설 당시에는 “해양배출량이 1백만리터 이상인 경우 1백만리터를 초과한 부분에 대해서는 산정된 금액의 100분의 75를 감한다”는 다만서가 있었지만, 2018. 4. 30. 개정(대통령령 제28846호)으로 삭제되었습니다. 시행령 제31조의 감면 규정도 함께 삭제되어 현재는 감면이 없습니다. 1,000,000ℓ × 350원/ℓ × 1.96 = 686,000,000원이 그대로 적용됩니다."}}, {"@type": "Question", "name": "10원 미만 절사나 최소 부과금액 규정이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "「국고금 관리법」 제47조제1항: 국고금의 수입 또는 지출에서 10원 미만의 끝수는 계산하지 아니하고, 전액이 10원 미만일 때에도 그 전액을 계산하지 않습니다. 해양환경관리법·시행령에는 최소 부과금액이나 3천원 미만 면제 같은 소액 부과제외 규정이 없습니다. 예: 12,345ℓ × 350원 × 1.96 = 8,468,670원 → 8,468,670원."}}, {"@type": "Question", "name": "누가 부과하고, 이의가 있으면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제94조: 선박·해양시설 부담금(법 제19조①2호)의 부과·징수는 해양경찰서장(②1호), 폐기물해양배출업자 부담금(제2호 제외)은 지방해양수산청장(④1의3호)에게 위임되어 있습니다. 부과대상·산정방법 오류 등이면 납부고지·분할납부허가를 받은 날부터 30일 이내 조정을 신청할 수 있고(시행령 제30조), 고지서를 받은 날부터 30일 이내 「행정기본법」 제36조에 따라 이의신청을 할 수 있으며, 90일 이내 행정심판·행정소송을 제기할 수 있습니다(시행규칙 별지 제3호서식)."}}, {"@type": "Question", "name": "부담금을 내지 않으면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제20조제2항: 납부기한까지 부담금을 내지 아니하면 30일 이상의 기간을 정하여 독촉하고, 그 기간에 부담금과 가산금을 내지 아니하면 국세 체납처분의 예에 따라 징수할 수 있습니다. 시행령 제32조의2는 독촉 때 부담금·가산금·납부기한·장소를 알리도록 합니다."}}, {"@type": "Question", "name": "해양투기가 금지된 폐기물도 계산기로 계산할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "계산은 별표 3의 부과계수대로 할 수 있지만, 현재 해양배출 가능 폐기물은 「해양폐기물 및 해양오염퇴적물 관리법 시행령」 별표 6의 수산물가공잔재물·수저준설토사·동식물폐기물 등 소수입니다. 하수처리 오니·가축분뇨(2012년), 음식물류 폐수·분뇨·분뇨처리 오니(2013년), 산업폐수·폐수처리 오니(2016년부터 전면 금지)는 해양투기가 금지되어 있어 실제 부과 대상이 되지 않습니다."}}, {"@type": "Question", "name": "다른 배출부과금과 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "수질·대기 배출부과금은 1kg당 부과금액 × 산정지수 × 사업장별·지역별·초과율별 부과계수에 3천원 미만 면제와 가산금 3% + 중가산금을 적용합니다. 해양환경개선부담금은 배출량(ℓ 또는 ㎥) × 단위당 부과금액(350원/ℓ 또는 1,100원/㎥) × 부과계수로 단순하고, 가산금은 1일 0.1%·3% 상한, 분할납부는 3회 한정·연 6% 이자입니다."}}, {"@type": "Question", "name": "계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 부담금은 부과권자가 처리실적서·선적·저장 기록·해역 지정 고시를 근거로 산정한 납부고지서가 우선합니다. 배출량, 기름 유형·해역(또는 폐기물 종류), 부과계수, 경과 일수를 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 법률 자문이 아닙니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "해양환경개선부담금 계산기", "url": "https://shydm43-cloud.github.io/barocalc/marine-env-charge.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-27", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "해양환경개선부담금 계산기", "item": "https://shydm43-cloud.github.io/barocalc/marine-env-charge.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html">하천점용료</a><a href="public-waters-fee.html">공유수면료</a><a href="ecosystem-conservation-fee.html">생태보전부담금</a><a href="grassland-replacement-fee.html">대체초지조성비</a><a href="replot-settlement.html">환지청산금</a><a href="water-emission-charge.html">수질부과금</a><a href="water-excess-charge.html">수질초과부과금</a><a href="air-emission-charge.html">대기부과금</a><a href="air-excess-charge.html">대기초과부과금</a><a href="air-cap-penalty.html">대기총량과징금</a><a href="water-cap-penalty.html">수질총량과징금</a><a href="greenbelt-conservation-fee.html">그린벨트부담금</a><a href="ets-penalty.html">배출권과징금</a><a href="marine-env-charge.html" aria-current="page">해양환경부담금</a><a href="waste-disposal-charge.html">폐기물부담금</a><a href="groundwater-charge.html">지하수부담금</a><a href="metro-transit-charge.html">광역교통부담금</a><a href="water-causer-charge.html">상수도부담금</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">해양환경개선부담금 계산기</span></div>
+    <span class="kicker">해양환경관리법 제19조·제20조 · 시행령 제25조·제25조의2·제26조~제32조·별표 3·3의2·3의3 (시행 2026. 8. 28., 대통령령 제36478호) · 국고금 관리법 제47조①</span>
+    <h1>해양환경개선부담금 계산기</h1>
+    <p class="lead">선박·해양시설에서 기름을 해양에 배출(별표 3의2: 1,000ℓ 이상)하거나 폐기물해양배출업자가 폐기물을 해양에 배출할 때 부과되는 해양환경개선부담금을 「해양환경관리법」 제19조와 시행령 제25조·제25조의2·별표 3·3의2·3의3의 공식으로 계산합니다. 선박·해양시설은 배출량(ℓ) × 350원/ℓ × 해역계수 × 오염도계수, 폐기물은 배출량(㎥) × 1,100원/㎥ × 부과계수(A×B×C)를 적용하고, 1㎥ 미만 반올림·톤 환산(비중 1.2), 10원 미만 절사, 체납 가산금 1일 0.1%(3% 상한), 분할납부 3회·연 6% 이자까지 함께 계산합니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">① 선박·해양시설의 기름 해양배출(법 제19조①2호 · 시행령 제25조의2 · 별표 3의2·3의3) 또는 ② 폐기물해양배출업자의 폐기물 해양배출(법 제19조①1호 · 시행령 제25조 · 별표 3)을 고릅니다.
+  납부기한 경과 일수를 넣으면 가산금(1일 0.1%·3% 상한)까지, 분할납부 횟수를 넣으면 연 6% 이자까지 시뮬레이션합니다. 입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-mec" autocomplete="off">
+    <h3>1. 부과 유형 — 법 제19조①1호 · ①2호</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="mode">계산 모드</label>
+        <select id="mode" name="mode">
+          <option value="ship" selected>① 선박·해양시설 기름 배출 (시행령 제25조의2 · 별표 3의2·3의3)</option>
+          <option value="waste">② 폐기물해양배출업자 (시행령 제25조 · 별표 3)</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="grp-ship">
+      <h3>1-1. 기름 유형 · 해역 · 배출량 (ℓ)</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="oil">기름 유형 <span class="sub">별표 3의3 오염도계수</span></label>
+          <select id="oil" name="oil">
+            <option value="crude">원유 — 오염도계수 1.4</option>
+            <option value="heavy" selected>중유 — 오염도계수 1.4</option>
+            <option value="lube">윤활유 — 오염도계수 1.0</option>
+            <option value="diesel">경유 — 오염도계수 0.6</option>
+            <option value="light">휘발유·등유·탄화수소유 — 오염도계수 0.3</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="area">해역 <span class="sub">별표 3의3 해역계수</span></label>
+          <select id="area" name="area">
+            <option value="eco">환경보전해역 — 해역계수 1.2</option>
+            <option value="special" selected>특별관리해역 — 해역계수 1.4</option>
+            <option value="other">그 밖의 해역 — 해역계수 1.0</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="dischargeMode">배출량 입력 방법</label>
+          <select id="dischargeMode" name="dischargeMode">
+            <option value="direct" selected>배출량(ℓ) 직접 입력</option>
+            <option value="calc">선적·저장량 − 이적·잔존량 − 운항 사용량 (시행령 제25조의2③)</option>
+          </select>
+        </div>
+        <div class="field" id="fld-discharge">
+          <label for="discharge">기름 해양배출량 <span class="sub">별표 3의2 기준 1,000ℓ 이상</span></label>
+          <div class="input-wrap"><input id="discharge" name="discharge" type="number" inputmode="decimal" min="0" step="any" value="5000"><span class="unit">ℓ</span></div>
+        </div>
+        <div class="field" id="fld-loaded" style="display:none">
+          <label for="loaded">선적·저장량 <span class="sub">배출 전 선적 또는 저장한 양</span></label>
+          <div class="input-wrap"><input id="loaded" name="loaded" type="number" inputmode="decimal" min="0" step="any" value="10000"><span class="unit">ℓ</span></div>
+        </div>
+        <div class="field" id="fld-transferred" style="display:none">
+          <label for="transferred">이적·잔존량 <span class="sub">배출 후 이적 또는 잔존한 양</span></label>
+          <div class="input-wrap"><input id="transferred" name="transferred" type="number" inputmode="decimal" min="0" step="any" value="2000"><span class="unit">ℓ</span></div>
+        </div>
+        <div class="field" id="fld-used" style="display:none">
+          <label for="used">운항 중 사용량 <span class="sub">선박 연료유만 해당 · 없으면 0</span></label>
+          <div class="input-wrap"><input id="used" name="used" type="number" inputmode="decimal" min="0" step="any" value="3000"><span class="unit">ℓ</span></div>
+        </div>
+        <div class="field">
+          <label for="exempt">면제 사유 <span class="sub">법 제19조② (선박·해양시설만)</span></label>
+          <select id="exempt" name="exempt">
+            <option value="none" selected>해당 없음</option>
+            <option value="force">전쟁·천재지변 등 불가항력 — 제19조②1호</option>
+            <option value="third">제3자의 고의만 — 설치·관리에 하자 없음 (②2호)</option>
+            <option value="outside">해역·수역 밖 배출로 유입되지 않음 (②3호·시행령 제25조의2④)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div id="grp-waste" style="display:none">
+      <h3>1-2. 폐기물 종류 · 배출량 (㎥ 또는 톤)</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="wasteType">폐기물 종류 <span class="sub">별표 3 부과계수 A×B×C</span></label>
+          <select id="wasteType" name="wasteType">
+            <option value="manure">분뇨 — 1.0 × 1.0 × 1.2 = 1.2</option>
+            <option value="livestock">가축분뇨 — 1.0 × 1.0 × 1.2 = 1.2</option>
+            <option value="wastewater">폐수 — 1.2 × 1.0 × 1.1 = 1.32</option>
+            <option value="manureSludge">분뇨처리 오니(오염된 침전물) — 1.3 × 1.5 × 1.2 = 2.34</option>
+            <option value="wastewaterSludge" selected>폐수처리 오니 — 1.1 × 1.5 × 1.4 = 2.31</option>
+            <option value="sewageSludge">하수처리 오니 — 1.0 × 1.5 × 1.0 = 1.5</option>
+            <option value="plantWaste">원료동식물폐기물 — 1.2 × 1.5 × 1.0 = 1.8</option>
+            <option value="aluWaste">제조공정에서 발생하는 수산화알루미늄의 광물성폐기물 — 1.1 × 1.5 × 1.4 = 2.31</option>
+            <option value="fishResidue">제조공정에서 발생하는 수산가공잔재물 — 1.1 × 1.5 × 1.0 = 1.65</option>
+            <option value="dredged">수저준설토사 — 1.0 × 1.0 × 1.0 = 1.0</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="volumeMode">배출량 입력 방법</label>
+          <select id="volumeMode" name="volumeMode">
+            <option value="m3" selected>배출량(㎥) 직접 입력</option>
+            <option value="ton">중량(톤) 입력 — 비중 1.2로 나누어 환산 (별표 3 비고 2)</option>
+          </select>
+        </div>
+        <div class="field" id="fld-volume">
+          <label for="volume">폐기물 해양배출량 <span class="sub">1㎥ 미만은 반올림 (별표 3 비고)</span></label>
+          <div class="input-wrap"><input id="volume" name="volume" type="number" inputmode="decimal" min="0" step="any" value="1000"><span class="unit">㎥</span></div>
+        </div>
+        <div class="field" id="fld-tonnage" style="display:none">
+          <label for="tonnage">폐기물 중량 <span class="sub">톤 ÷ 1.2 = ㎥</span></label>
+          <div class="input-wrap"><input id="tonnage" name="tonnage" type="number" inputmode="decimal" min="0" step="any" value="100"><span class="unit">톤</span></div>
+        </div>
+      </div>
+    </div>
+
+    <h3>2. 체납 가산금 · 분할납부</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="overdueDays">납부기한 경과 일수 <span class="sub">1일마다 0.1% · 3%(30일) 상한</span></label>
+        <div class="input-wrap"><input id="overdueDays" name="overdueDays" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"><span class="unit">일</span></div>
+      </div>
+      <div class="field">
+        <label for="installCount">분할납부 횟수 <span class="sub">0 = 일시납 · 3회 한정 (시행령 제28조①)</span></label>
+        <div class="input-wrap"><input id="installCount" name="installCount" type="number" inputmode="numeric" min="0" max="3" step="1" value="0"><span class="unit">회</span></div>
+      </div>
+      <div class="field">
+        <label for="noticeDate">납부고지일 <span class="sub">분할납부 기한 기준 — 고지월 말일이 1회차</span></label>
+        <div class="input-wrap"><input id="noticeDate" name="noticeDate" type="date" value="2026-12-15"></div>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">해양환경개선부담금 (납기 내)</span>
+      <span class="value" id="res-main">0</span><small id="res-unit">원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px" id="h-checks">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px" id="h-compare">부과계수 비교</h3>
+    <div class="table-scroll" id="tbl-compare"></div>
+    <h3 style="margin:18px 0 6px" id="h-sens">배출량 민감도</h3>
+    <div class="table-scroll" id="tbl-sens"></div>
+    <h3 style="margin:18px 0 6px" id="h-month">체납 가산금 민감도</h3>
+    <div class="table-scroll" id="tbl-month"></div>
+    <h3 style="margin:18px 0 6px" id="h-split">분할납부 시뮬레이션</h3>
+    <div class="table-scroll" id="tbl-split"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>해양환경개선부담금이란 — 오염물질 배출량 × 단위당 부과금액 × 부과계수</h2>
+  <p><strong>「해양환경관리법」 제19조제1항</strong>은 해양수산부장관이 해양환경 및 해양생태계에 현저한 영향을 미치는 다음 각 호의 행위에 대하여
+  <strong>해양환경개선부담금</strong>을 부과·징수한다고 정합니다.
+  제1호는 <strong>폐기물해양배출업자</strong>가 폐기물을 해양에 배출하는 행위, 제2호는 <strong>선박 또는 해양시설</strong>에서 대통령령이 정하는 규모 이상의 오염물질을 해양에 배출하는 행위입니다.
+  같은 조 제3항은 “부담금은 오염물질의 종류 및 배출량을 고려하여 산정하되, 오염물질의 배출량에 단위당 부과금액을 곱한 후 오염물질의 종류별 부과계수를 적용하여 부과한다”고 정하고,
+  배출량·단위당 부과금액·부과계수는 대통령령(시행령·별표 3·3의2·3의3)에 위임합니다.</p>
+  <div class="note">
+    <strong>선박·해양시설 (법 제19조①2호) = 배출량(ℓ) × 350원/ℓ × 부과계수(해역계수 × 오염도계수)</strong> — 시행령 제25조의2② · 별표 3의2(기름 1,000ℓ) · 별표 3의3<br>
+    · <strong>해역계수</strong> — 환경보전해역 1.2 · 특별관리해역 1.4 · 그 밖의 해역 1.0<br>
+    · <strong>오염도계수</strong> — 원유·중유 1.4 · 윤활유 1.0 · 경유 0.6 · 휘발유·등유·탄화수소유 0.3<br>
+    · <strong>배출량</strong> = 배출 전에 선적 또는 저장한 양 − 배출 후 이적 또는 잔존한 양 (선박 연료유는 운항 중 사용량 포함) — 시행령 제25조의2③<br>
+    <br>
+    <strong>폐기물해양배출업자 (법 제19조①1호) = 배출량(㎥) × 1,100원/㎥ × 부과계수(A×B×C)</strong> — 시행령 제25조① · 별표 3<br>
+    · <strong>부과계수</strong> = A 육·해상배출 비용차액계수 × B 오염도계수 × C 정책계수 (10종, 1.0~2.34)<br>
+    · <strong>배출량</strong> = 「해양폐기물 및 해양오염퇴적물 관리법」 제21조① 처리실적서를 근거로 산정, 1㎥ 미만은 반올림, 톤으로 거래되면 비중 1.2로 나누어 환산<br>
+    <br>
+    <strong>공통</strong> — 10원 미만 절사(국고금 관리법 제47조①) · 가산금 1일 0.1%·3% 상한(법 제20조①·시행령 제32조①) · 분할납부 3회 한정·연 6% 이자(시행령 제27조·제28조) · 조정신청 30일 이내(제30조)<br>
+    · 예: 중유 · 특별관리해역 · 5,000ℓ → 5,000 × 350 × 1.96 = <strong>3,430,000원</strong> → 10원 미만 절사
+  </div>
+  <ul>
+    <li><strong>원문 시행 정보</strong> — 「해양환경관리법」 [시행 2026. 8. 28.] [법률 제21416호, 2026. 2. 27., 일부개정] ·
+      「해양환경관리법 시행령」 [시행 2026. 8. 28.] [대통령령 제36478호, 2026. 6. 30., 일부개정] ·
+      「해양환경관리법 시행규칙」 [시행 2026. 10. 6.] [해양수산부령 제829호, 2026. 10. 6., 일부개정] ·
+      「국고금 관리법」 [시행 2026. 1. 2.] [법률 제21065호] 제47조① · 「행정기본법」 제36조</li>
+    <li><strong>부과권자</strong> — 법 제19조①은 해양수산부장관으로 정하지만, 시행령 제94조가 권한을 위임합니다. <strong>선박·해양시설 부담금은 해양경찰서장</strong>(제94조②1호),
+      <strong>폐기물해양배출업자 부담금은 지방해양수산청장</strong>(제94조④1의3호)이 부과·징수합니다. 실제 부과액은 납부고지서가 우선합니다.</li>
+    <li><strong>부담금의 용도</strong> — 부담금과 가산금은 「수산업·어촌 발전 기본법」 제46조의 <strong>수산발전기금</strong>으로 납입되어 해양오염방지·해양환경 복원, 해양환경 보전·관리,
+      친환경 선박 기술개발 지원 등에 쓰입니다(법 제19조⑤·제21조).</li>
+    <li><strong>이 계산기가 다루는 범위</strong> — 시행령에 산정식이 있는 <strong>1호(폐기물해양배출업자)</strong>와 <strong>2호(선박·해양시설)</strong>만 계산합니다.
+      3호(폐기물 고립 격리 배출)·4호(이산화탄소 스트림 해양 지중저장)는 시행령에 부과금액 산식이 확인되지 않아 반영하지 않았습니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>해양환경개선부담금 4가지 부과 대상 행위 — 해양환경관리법 제19조① · 시행령 제25조·제25조의2 (2026-12-27 원문 대조)</caption><thead><tr><th>법 제19조①</th><th>부과 대상 행위</th><th>산정식 (시행령)</th><th>이 계산기</th></tr></thead><tbody><tr><td>1호 — 폐기물해양배출업자</td><td>「해양폐기물 및 해양오염퇴적물 관리법」 제19조제1항제1호에 따른 폐기물해양배출업을 하는 자가 폐기물을 해양에 배출하는 행위</td><td>시행령 제25조 · 별표 3: 배출량(㎥) × 1,100원/㎥ × 부과계수(A×B×C)</td><td>모드 ②에서 계산</td></tr><tr><td>2호 — 선박·해양시설</td><td>선박 또는 해양시설에서 대통령령이 정하는 규모 이상의 오염물질을 해양에 배출하는 행위 — 별표 3의2: 기름 1,000리터(ℓ)</td><td>시행령 제25조의2 · 별표 3의3: 배출량(ℓ) × 350원/ℓ × 부과계수(해역계수 × 오염도계수)</td><td>모드 ①에서 계산</td></tr><tr><td>3호 — 고립 격리 배출</td><td>「해양폐기물 및 해양오염퇴적물 관리법」 제9조제1항제2호에 따라 폐기물을 고립시키는 방법으로 해양에 배출하는 행위</td><td>시행령에 부과금액 산식 없음</td><td>미반영</td></tr><tr><td>4호 — 이산화탄소 해양 지중저장</td><td>「해양폐기물 및 해양오염퇴적물 관리법」 제10조제1항에 따라 이산화탄소 스트림을 해양 지중저장하는 행위</td><td>시행령에 부과금액 산식 없음</td><td>미반영</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>① 선박·해양시설 기름 배출 — 배출량(ℓ) × 350원/ℓ × 해역계수 × 오염도계수</h2>
+  <p>법 제19조제1항제2호의 “대통령령이 정하는 규모 이상의 오염물질”은 <strong>시행령 별표 3의2</strong>에서
+  <strong>기름 1,000리터(ℓ)</strong>로 정합니다. 배출량이 1,000ℓ 이상이면 부담금 대상이고, 1,000ℓ 미만이면 대상이 아닙니다.
+  부담금은 시행령 제25조의2제2항에 따라 <strong>오염물질의 해양배출량(리터) × 단위당 부과금액 × 부과계수</strong>로 산출하며,
+  단위당 부과금액은 <strong>350원/ℓ</strong>, 부과계수는 별표 3의3의 <strong>해역계수 × 오염도계수</strong>입니다.</p>
+  <div class="note">
+    <strong>선박·해양시설 해양환경개선부담금 = 기름 해양배출량(ℓ) × 350원/ℓ × (해역계수 × 오염도계수)</strong> (시행령 제25조의2②⑤ · 별표 3의3)<br>
+    · <strong>배출량</strong> — 배출 전에 선적 또는 저장한 양 − 배출 후 이적 또는 잔존한 양. 선박 연료유의 경우에는 선적한 양에서 <strong>운항 중 사용량</strong>을 포함해 뺍니다(제25조의2③).<br>
+    · <strong>기준</strong> — 별표 3의2: 기름 1,000리터(ℓ) 이상 (1,000ℓ 미만은 부과 대상 아님)<br>
+    · <strong>면제</strong> — ① 전쟁·천재지변 등 불가항력 ② 제3자의 고의만(설치·관리에 하자 없음) ③ 해역·수역 밖 배출로 유입되지 않음 (법 제19조②·시행령 제25조의2④)<br>
+    · 예: 중유 · 특별관리해역 · 5,000ℓ → 5,000 × 350 × 1.96 = 3,430,000원 → 10원 미만 절사 <strong>3,430,000원</strong>
+  </div>
+  <div class="table-scroll"><table><caption>별표 3의3 종류별 부과계수 — 기름 5종 × 해역 3종 (단위당 부과금액 350원/ℓ) · 2026-12-27 원문 대조</caption><thead><tr><th>기름 유형</th><th class="num">오염도계수 D</th><th class="num">환경보전해역 (해역계수 1.2)</th><th class="num">특별관리해역 (해역계수 1.4)</th><th class="num">그 밖의 해역 (해역계수 1.0)</th><th>부과계수 = 해역계수 × D</th></tr></thead><tbody><tr><td>원유</td><td class="num">1.4</td><td class="num"><strong>1.68</strong></td><td class="num"><strong>1.96</strong></td><td class="num"><strong>1.40</strong></td><td>1.68 / 1.96 / 1.40</td></tr><tr><td>중유</td><td class="num">1.4</td><td class="num"><strong>1.68</strong></td><td class="num"><strong>1.96</strong></td><td class="num"><strong>1.40</strong></td><td>1.68 / 1.96 / 1.40</td></tr><tr><td>윤활유</td><td class="num">1</td><td class="num"><strong>1.20</strong></td><td class="num"><strong>1.40</strong></td><td class="num"><strong>1.00</strong></td><td>1.20 / 1.40 / 1.00</td></tr><tr><td>경유</td><td class="num">0.6</td><td class="num"><strong>0.72</strong></td><td class="num"><strong>0.84</strong></td><td class="num"><strong>0.60</strong></td><td>0.72 / 0.84 / 0.60</td></tr><tr><td>휘발유·등유·탄화수소유</td><td class="num">0.3</td><td class="num"><strong>0.36</strong></td><td class="num"><strong>0.42</strong></td><td class="num"><strong>0.30</strong></td><td>0.36 / 0.42 / 0.30</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>혼합 배출</strong> — 별표 3의3 비고: 기름의 종류가 2가지 이상 혼합 배출되어 그 배출비율을 알 수 없는 경우에는 <strong>오염계수가 큰 기름종류</strong>를 기준으로 적용합니다.</li>
+    <li><strong>원유와 중유는 오염도계수가 같습니다</strong> — 둘 다 1.4이므로 5,000ℓ · 특별관리해역이면 원유와 중유 모두 3,430,000원입니다.</li>
+    <li><strong>100만ℓ 초과 75% 감면은 폐지</strong> — 2009년 시행령 신설 당시 다만서(“해양배출량이 1백만리터 이상인 경우 1백만리터를 초과한 부분에 대해서는 산정된 금액의 100분의 75를 감한다”)는
+      2018. 4. 30. 개정(대통령령 제28846호)으로 삭제되었습니다. 현재는 100만ℓ를 넘어도 감면이 없고 시행령 제31조의 감면 규정도 삭제되었습니다.</li>
+    <li><strong>기름만 다룹니다</strong> — 별표 3의2는 기름 1,000ℓ만 규정하고, 유해액체물질 등 다른 오염물질의 배출 규모 기준은 이 별표에 없습니다.</li>
+    <li><strong>해역 구분</strong> — 환경보전해역·특별관리해역은 법 제15조에 따라 해양수산부장관이 지정·고시한 해역입니다. 배출 지점이 어느 해역에 속하는지는 지정 고시로 확인하세요.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>선박·해양시설 산정 예시 — 기본 조건(중유 · 특별관리해역 · 배출량 5,000ℓ)</caption><thead><tr><th>단계</th><th>내용·계산</th><th class="num">값</th><th>근거</th></tr></thead><tbody><tr><td>기름 유형</td><td>별표 3의3 오염도계수 — 원유·중유 1.4 · 윤활유 1.0 · 경유 0.6 · 휘발유·등유·탄화수소유 0.3</td><td class="num">중유 (1.4)</td><td>별표 3의3</td></tr><tr><td>해역</td><td>별표 3의3 해역계수 — 환경보전해역 1.2 · 특별관리해역 1.4 · 그 밖의 해역 1.0</td><td class="num">특별관리해역 (1.4)</td><td>별표 3의3 · 법 제15조</td></tr><tr><td>부과계수</td><td>해역계수 × 오염도계수</td><td class="num">1.4 × 1.4 = 1.96</td><td>별표 3의3</td></tr><tr><td>배출량(ℓ)</td><td>선적·저장량 − 이적·잔존량 − 운항 중 사용량(선박 연료유)</td><td class="num">5,000ℓ (직접 입력)</td><td>시행령 제25조의2③</td></tr><tr><td>부과 대상 기준</td><td>별표 3의2: 기름 1,000리터(ℓ) 이상</td><td class="num">5,000ℓ ≥ 1,000ℓ</td><td>시행령 제25조의2① · 별표 3의2</td></tr><tr><td>단위당 부과금액</td><td>기름 350원/리터(ℓ)</td><td class="num">350원/ℓ</td><td>별표 3의3</td></tr><tr><td>산정 금액</td><td>5,000ℓ × 350원/ℓ × 1.96</td><td class="num">3,430,000원</td><td>시행령 제25조의2②</td></tr><tr><td>10원 미만 절사</td><td>국고금의 수입·지출에서 10원 미만 끝수는 계산하지 않음</td><td class="num">3,430,000원</td><td>국고금 관리법 제47조①</td></tr><tr><td>면제 여부</td><td>법 제19조② 3가지 사유에 해당하지 않음</td><td class="num">해당 없음</td><td>법 제19조②</td></tr><tr><td>납부고지</td><td>배출행위 발생 시 산정·부과, 그 달의 다음 달 15일까지 납부고지</td><td class="num">배출행위가 발생한 달의 다음 달 15일까지</td><td>시행령 제26조①2호</td></tr><tr><td>납부기한</td><td>납부고지를 한 달의 마지막 날</td><td class="num">고지월 말일</td><td>시행령 제26조③</td></tr><tr><td>가산금 (1일 경과)</td><td>3,430,000 × 0.1% × 1일</td><td class="num">3,430원</td><td>시행령 제32조① · 법 제20조①</td></tr><tr><td>가산금 포함 합계 (1일)</td><td>3,430,000 + 3,430</td><td class="num">3,433,430원</td><td>시행령 제32조①</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>선박·해양시설 공통 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-27 원문 대조)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>기본 — 중유 · 특별관리해역 · 5,000ℓ</td><td>별표 3의3</td><td>5,000 × 350 × 1.96 = 3,430,000</td><td class="num"><strong>3,430,000원</strong></td></tr><tr><td>원유 · 특별관리해역 · 5,000ℓ (원유 오염도계수 1.4 — 중유와 같음)</td><td>별표 3의3</td><td>5,000 × 350 × 1.96</td><td class="num">3,430,000원</td></tr><tr><td>중유 · 환경보전해역 · 5,000ℓ (해역계수 1.2 → 1.68)</td><td>별표 3의3</td><td>5,000 × 350 × 1.68</td><td class="num">2,940,000원</td></tr><tr><td>중유 · 그 밖의 해역 · 5,000ℓ (해역계수 1.0 → 1.4)</td><td>별표 3의3</td><td>5,000 × 350 × 1.4</td><td class="num">2,450,000원</td></tr><tr><td>윤활유 · 특별관리해역 · 5,000ℓ (오염도계수 1.0 → 1.4)</td><td>별표 3의3</td><td>5,000 × 350 × 1.4</td><td class="num">2,450,000원</td></tr><tr><td>경유 · 특별관리해역 · 5,000ℓ (오염도계수 0.6 → 0.84)</td><td>별표 3의3</td><td>5,000 × 350 × 0.84</td><td class="num">1,470,000원</td></tr><tr><td>휘발유·등유·탄화수소유 · 특별관리해역 · 5,000ℓ (0.3 → 0.42)</td><td>별표 3의3</td><td>5,000 × 350 × 0.42</td><td class="num">735,000원</td></tr><tr><td>휘발유·등유·탄화수소유 · 환경보전해역 · 5,000ℓ (0.36)</td><td>별표 3의3</td><td>5,000 × 350 × 0.36</td><td class="num">630,000원</td></tr><tr><td>휘발유·등유·탄화수소유 · 그 밖의 해역 · 5,000ℓ (0.3)</td><td>별표 3의3</td><td>5,000 × 350 × 0.3</td><td class="num">525,000원</td></tr><tr><td>배출량 1,000ℓ (별표 3의2 기준에 딱 맞음) · 중유 · 특별관리해역</td><td>별표 3의2 · 3의3</td><td>1,000 × 350 × 1.96</td><td class="num">686,000원</td></tr><tr><td>배출량 999ℓ — 기준 미만</td><td>별표 3의2</td><td>999ℓ < 1,000ℓ → 부과 대상 아님</td><td class="num">0원</td></tr><tr><td>배출량 12,345ℓ · 중유 · 특별관리해역</td><td>시행령 제25조의2②</td><td>12,345 × 350 × 1.96 = 8,468,670 → 10원 절사</td><td class="num">8,468,670원</td></tr><tr><td>배출량 100,000ℓ · 중유 · 특별관리해역</td><td>시행령 제25조의2②</td><td>100,000 × 350 × 1.96</td><td class="num">68,600,000원</td></tr><tr><td>배출량 1,000,000ℓ · 중유 · 특별관리해역 (100만ℓ 초과 75% 감면 없음)</td><td>2018. 4. 30. 개정으로 감면 삭제</td><td>1,000,000 × 350 × 1.96</td><td class="num">686,000,000원</td></tr><tr><td>산식 입력 — 선적 10,000ℓ − 이적·잔존 2,000ℓ − 운항 사용 3,000ℓ = 5,000ℓ</td><td>시행령 제25조의2③</td><td>5,000 × 350 × 1.96</td><td class="num">3,430,000원</td></tr><tr><td>산식 입력 — 운항 사용량 0ℓ → 8,000ℓ</td><td>시행령 제25조의2③</td><td>8,000 × 350 × 1.96</td><td class="num">5,488,000원</td></tr><tr><td>면제 — 전쟁·천재지변 등 불가항력</td><td>법 제19조②1호</td><td>부담금 부과하지 아니함</td><td class="num">0원</td></tr><tr><td>면제 — 제3자의 고의만 (설치·관리에 하자 없음)</td><td>법 제19조②2호</td><td>부담금 부과하지 아니함</td><td class="num">0원</td></tr><tr><td>면제 — 해역·수역 밖 배출로 유입되지 않음</td><td>법 제19조②3호 · 시행령 제25조의2④</td><td>부담금 부과하지 아니함</td><td class="num">0원</td></tr><tr><td>납부기한 1일 경과 — 가산금 0.1%</td><td>시행령 제32조①</td><td>3,430,000 × 0.1% × 1 = 3,430 → 합계 3,433,430</td><td class="num">3,433,430원</td></tr><tr><td>납부기한 7일 경과 — 가산금 0.7%</td><td>시행령 제32조①</td><td>3,430,000 × 0.7% = 24,010</td><td class="num">3,454,010원</td></tr><tr><td>납부기한 15일 경과 — 가산금 1.5%</td><td>시행령 제32조①</td><td>3,430,000 × 1.5% = 51,450</td><td class="num">3,481,450원</td></tr><tr><td>납부기한 30일 경과 — 가산금 3% (상한)</td><td>법 제20조① · 시행령 제32조①</td><td>3,430,000 × 3% = 102,900</td><td class="num">3,532,900원</td></tr><tr><td>납부기한 60일 경과 → 30일 상한 (3%)</td><td>법 제20조①</td><td>30일로 맞춰 계산 — 60일 경과로도 가산금은 3%까지</td><td class="num">3,532,900원</td></tr></tbody></table></div>
+  <h3>면제 사유 — 법 제19조제2항 (선박·해양시설에만 적용)</h3>
+  <div class="table-scroll"><table><caption>해양환경개선부담금 부과 면제 — 해양환경관리법 제19조② · 시행령 제25조의2④</caption><thead><tr><th>호</th><th>면제 사유</th><th>근거</th></tr></thead><tbody><tr><td>1호</td><td>전쟁, 천재지변 또는 그 밖의 불가항력에 의하여 발생한 경우</td><td>법 제19조②1호</td></tr><tr><td>2호</td><td>제3자의 고의만으로 발생한 경우. 다만, 선박 또는 해양시설의 설치·관리에 하자가 없는 경우로 한정</td><td>법 제19조②2호</td></tr><tr><td>3호</td><td>법 제3조제1항제1호 및 제2호의 해역·수역 밖에서 발생한 경우로서 대통령령으로 정하는 경우 = 같은 해역·수역 안으로 유입되지 아니한 경우</td><td>법 제19조②3호 · 시행령 제25조의2④</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>② 폐기물해양배출업자 — 배출량(㎥) × 1,100원/㎥ × 부과계수(A×B×C)</h2>
+  <p>법 제19조제1항제1호는 「해양폐기물 및 해양오염퇴적물 관리법」 제19조제1항제1호에 따른 <strong>폐기물해양배출업</strong>을 하는 자가 폐기물을 해양에 배출하는 행위에
+  부담금을 부과합니다. 시행령 제25조제1항은 <strong>폐기물해양배출량(세제곱미터) × 단위당 부과금액 × 부과계수</strong>로 산출하고,
+  단위당 부과금액은 <strong>1,100원/㎥</strong>, 부과계수는 별표 3의 <strong>A × B × C</strong>(10종)입니다.
+  배출량은 같은 조 제2항에 따라 「해양폐기물 및 해양오염퇴적물 관리법」 제21조제1항에 따른 <strong>처리실적서</strong>를 근거로 산정합니다.</p>
+  <div class="note">
+    <strong>폐기물해양배출업자 해양환경개선부담금 = 배출량(㎥) × 1,100원/㎥ × (A × B × C)</strong> (시행령 제25조①③ · 별표 3)<br>
+    · <strong>A</strong> 육·해상배출 비용차액계수 · <strong>B</strong> 오염도계수 · <strong>C</strong> 정책계수<br>
+    · <strong>1㎥ 미만은 반올림</strong> — 별표 3 비고: “배출량이 1세제곱미터 미만은 반올림한다.” (0.5㎥ → 1㎥, 0.4㎥ → 0㎥)<br>
+    · <strong>톤 입력</strong> — 무게단위(톤)로 거래되는 폐기물은 그 비중을 <strong>1.2의 계수로 나누어 환산</strong>·적용합니다(비중 1.2, 별표 3 비고 2)<br>
+    · 예: 폐수처리 오니 · 1,000㎥ → 1,000 × 1,100 × 2.31 = 2,541,000원 → 10원 미만 절사 <strong>2,541,000원</strong>
+  </div>
+  <div class="table-scroll"><table><caption>별표 3 폐기물의 단위당 부과금액 및 종류별 부과계수 (개정 2021. 1. 5.) — 1,100원/㎥ · 10종 · 2026-12-27 원문 대조</caption><thead><tr><th>폐기물 종류</th><th class="num">A 육·해상배출 비용차액계수</th><th class="num">B 오염도계수</th><th class="num">C 정책계수</th><th class="num">부과계수 A×B×C</th><th class="num">1㎥당 부과금액</th></tr></thead><tbody><tr><td>분뇨</td><td class="num">1</td><td class="num">1</td><td class="num">1.2</td><td class="num"><strong>1.20</strong></td><td class="num">1,320원</td></tr><tr><td>가축분뇨</td><td class="num">1</td><td class="num">1</td><td class="num">1.2</td><td class="num"><strong>1.20</strong></td><td class="num">1,320원</td></tr><tr><td>폐수</td><td class="num">1.2</td><td class="num">1</td><td class="num">1.1</td><td class="num"><strong>1.32</strong></td><td class="num">1,452원</td></tr><tr><td>분뇨처리 오니(오염된 침전물)</td><td class="num">1.3</td><td class="num">1.5</td><td class="num">1.2</td><td class="num"><strong>2.34</strong></td><td class="num">2,574원</td></tr><tr><td>폐수처리 오니</td><td class="num">1.1</td><td class="num">1.5</td><td class="num">1.4</td><td class="num"><strong>2.31</strong></td><td class="num">2,541원</td></tr><tr><td>하수처리 오니</td><td class="num">1</td><td class="num">1.5</td><td class="num">1</td><td class="num"><strong>1.50</strong></td><td class="num">1,650원</td></tr><tr><td>원료동식물폐기물</td><td class="num">1.2</td><td class="num">1.5</td><td class="num">1</td><td class="num"><strong>1.80</strong></td><td class="num">1,980원</td></tr><tr><td>제조공정에서 발생하는 수산화알루미늄의 광물성폐기물</td><td class="num">1.1</td><td class="num">1.5</td><td class="num">1.4</td><td class="num"><strong>2.31</strong></td><td class="num">2,541원</td></tr><tr><td>제조공정에서 발생하는 수산가공잔재물</td><td class="num">1.1</td><td class="num">1.5</td><td class="num">1</td><td class="num"><strong>1.65</strong></td><td class="num">1,815원</td></tr><tr><td>수저준설토사</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num"><strong>1.00</strong></td><td class="num">1,100원</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>종류를 확정하기 어려우면</strong> — 별표 3 비고 1: 「해양폐기물 및 해양오염퇴적물 관리법」 제7조제2항에 따른 해양배출이 가능한 폐기물의 종류를 고려하여 유사한 종류로 분류합니다.</li>
+    <li><strong>부과계수가 가장 큰 유형</strong> — 분뇨처리 오니(오염된 침전물) 2.34, 폐수처리 오니·수산화알루미늄 광물성폐기물 2.31, 원료동식물폐기물 1.8, 수산가공잔재물 1.65, 하수처리 오니 1.5, 폐수 1.32, 분뇨·가축분뇨 1.2, 수저준설토사 1.0입니다.</li>
+    <li><strong>최소 부과금액·감면 없음</strong> — 해양환경관리법·시행령에는 최소 부과금액이나 소액 부과제외 기준이 없고, 폐기물해양배출업자 부담금에는 면제·감면 규정이 없습니다
+      (법 제19조②의 면제는 제1항제2호 선박·해양시설에만 적용, 종전 시행령 제31조는 2018. 4. 30. 삭제).</li>
+  </ul>
+  <div class="table-scroll"><table><caption>폐기물해양배출업자 산정 예시 — 기본 조건(폐수처리 오니 · 1,000㎥)</caption><thead><tr><th>단계</th><th>내용·계산</th><th class="num">값</th><th>근거</th></tr></thead><tbody><tr><td>폐기물 종류</td><td>별표 3 — A(육·해상배출 비용차액계수) × B(오염도계수) × C(정책계수)</td><td class="num">폐수처리 오니 (1.1 × 1.5 × 1.4 = 2.31)</td><td>별표 3</td></tr><tr><td>배출량(㎥)</td><td>시행령 제25조② — 「해양폐기물 및 해양오염퇴적물 관리법」 제21조① 처리실적서를 근거로 산정</td><td class="num">1,000㎥ (직접 입력)</td><td>시행령 제25조②</td></tr><tr><td>반올림·환산</td><td>1㎥ 미만은 반올림, 톤으로 거래되는 폐기물은 비중 1.2로 나누어 환산</td><td class="num">1,000㎥ → 그대로</td><td>별표 3 비고</td></tr><tr><td>단위당 부과금액</td><td>폐기물 1,100원/세제곱미터(㎥)</td><td class="num">1,100원/㎥</td><td>별표 3</td></tr><tr><td>산정 금액</td><td>1,000㎥ × 1,100원/㎥ × 2.31</td><td class="num">2,541,000원</td><td>시행령 제25조①</td></tr><tr><td>10원 미만 절사</td><td>10원 미만 끝수는 계산하지 않음</td><td class="num">2,541,000원</td><td>국고금 관리법 제47조①</td></tr><tr><td>최소 부과금액</td><td>해양환경관리법·시행령에 최소 부과금액·소액 부과제외 규정 없음</td><td class="num">규정 없음</td><td>법 제19조·시행령 제25조</td></tr><tr><td>납부고지</td><td>매분기별 산정·부과, 그 분기가 끝나는 다음 달 15일까지 납부고지</td><td class="num">분기 다음 달 15일까지</td><td>시행령 제26조①1호</td></tr><tr><td>납부기한</td><td>납부고지를 한 달의 마지막 날</td><td class="num">고지월 말일</td><td>시행령 제26조③</td></tr><tr><td>가산금 (30일 경과)</td><td>2,541,000 × 0.1% × 30일 = 3%</td><td class="num">76,230원</td><td>시행령 제32조① · 법 제20조①</td></tr><tr><td>가산금 포함 합계 (30일)</td><td>2,541,000 + 76,230</td><td class="num">2,617,230원</td><td>법 제20조①</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>폐기물해양배출업자 공통 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-27 원문 대조)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">결과</th></tr></thead><tbody><tr><td>기본 — 폐수처리 오니 · 1,000㎥</td><td>별표 3</td><td>1,000 × 1,100 × 2.31 = 2,541,000</td><td class="num"><strong>2,541,000원</strong></td></tr><tr><td>분뇨 · 1,000㎥ (1.2)</td><td>별표 3</td><td>1,000 × 1,100 × 1.2</td><td class="num">1,320,000원</td></tr><tr><td>폐수 · 1,000㎥ (1.32)</td><td>별표 3</td><td>1,000 × 1,100 × 1.32</td><td class="num">1,452,000원</td></tr><tr><td>분뇨처리 오니 · 1,000㎥ (2.34)</td><td>별표 3</td><td>1,000 × 1,100 × 2.34</td><td class="num">2,574,000원</td></tr><tr><td>하수처리 오니 · 1,000㎥ (1.5)</td><td>별표 3</td><td>1,000 × 1,100 × 1.5</td><td class="num">1,650,000원</td></tr><tr><td>원료동식물폐기물 · 1,000㎥ (1.8)</td><td>별표 3</td><td>1,000 × 1,100 × 1.8</td><td class="num">1,980,000원</td></tr><tr><td>수산화알루미늄 광물성폐기물 · 1,000㎥ (2.31)</td><td>별표 3</td><td>1,000 × 1,100 × 2.31</td><td class="num">2,541,000원</td></tr><tr><td>수산가공잔재물 · 1,000㎥ (1.65)</td><td>별표 3</td><td>1,000 × 1,100 × 1.65</td><td class="num">1,815,000원</td></tr><tr><td>수저준설토사 · 1,000㎥ (1.0)</td><td>별표 3</td><td>1,000 × 1,100 × 1.0</td><td class="num">1,100,000원</td></tr><tr><td>톤 입력 — 폐수처리 오니 100톤 → 100 ÷ 1.2 = 83.3333㎥</td><td>별표 3 비고 2</td><td>83.3333 × 1,100 × 2.31 = 211,750</td><td class="num">211,750원</td></tr><tr><td>톤 입력 — 폐수처리 오니 120톤 → 100㎥</td><td>별표 3 비고 2</td><td>100 × 1,100 × 2.31</td><td class="num">254,100원</td></tr><tr><td>톤 입력 — 수저준설토사 100톤 → 83.3333㎥</td><td>별표 3 비고 2</td><td>83.3333 × 1,100 × 1.0 = 91,666.67 → 10원 절사</td><td class="num">91,660원</td></tr><tr><td>0.4㎥ → 1㎥ 미만 반올림 → 0㎥</td><td>별표 3 비고</td><td>0.4 → 0 → 부과 대상 아님</td><td class="num">0원</td></tr><tr><td>0.5㎥ → 1㎥ 미만 반올림 → 1㎥</td><td>별표 3 비고</td><td>1 × 1,100 × 2.31 = 2,541 → 10원 절사 2,540</td><td class="num">2,540원</td></tr><tr><td>2.4㎥ (1㎥ 이상은 반올림하지 않음)</td><td>별표 3 비고</td><td>2.4 × 1,100 × 2.31 = 6,098.4 → 10원 절사</td><td class="num">6,090원</td></tr><tr><td>10,000㎥ · 폐수처리 오니</td><td>별표 3</td><td>10,000 × 1,100 × 2.31</td><td class="num">25,410,000원</td></tr><tr><td>납부기한 30일 경과 — 가산금 3%</td><td>시행령 제32조① · 법 제20조①</td><td>2,541,000 × 3% = 76,230</td><td class="num">2,617,230원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>해양투기 금지·제한 현황 — 별표 3의 10종 중 실제 배출 가능한 폐기물은 소수</h2>
+  <p>별표 3에는 10종의 폐기물 부과계수가 남아 있지만, 우리나라는 폐기물의 해양배출을 원칙적으로 금지하고 국제협약(런던의정서)에서 허용한 일부 폐기물만
+  「해양폐기물 및 해양오염퇴적물 관리법 시행령」 별표 6(제12조제1항 관련)의 <strong>해양배출 가능 폐기물</strong>로 정해 해양배출합니다.
+  하수처리 오니·가축분뇨(2012년), 음식물류 폐수·분뇨·분뇨처리 오니(2013년), 산업폐수·폐수처리 오니(2014년 원칙 금지 후 2016년 전면 금지)는 해양투기가 금지되어
+  실제 폐기물해양배출업자 부담금 부과 사례는 드뭅니다.</p>
+  <div class="table-scroll"><table><caption>폐기물 해양투기 금지·제한 현황 — 해양환경정보포털 「해양배출제도 소개」 · 해양폐기물 및 해양오염퇴적물 관리법 시행령 별표 6 (개정 2015. 4. 30.)</caption><thead><tr><th>품목</th><th>금지 시기</th><th>내용</th></tr></thead><tbody><tr><td>폐산·폐알칼리</td><td>2002년</td><td>해양배출 금지</td></tr><tr><td>건설공사오니, 청소준설토사(하수도준설·정화용 준설토사)</td><td>2006년</td><td>해양배출 금지</td></tr><tr><td>정수공사오니</td><td>2007년</td><td>해양배출 금지</td></tr><tr><td>하수처리 오니(하수슬러지), 가축분뇨·가축분뇨처리 오니</td><td>2012년</td><td>해양배출 금지</td></tr><tr><td>음식물류 폐수, 분뇨·분뇨처리 오니</td><td>2013년</td><td>해양배출 금지</td></tr><tr><td>산업폐수, 폐수처리 오니 등</td><td>2014년 원칙 금지 → 2016년 전면 금지</td><td>2012. 12. 21. 법 개정으로 원칙 금지 후 2년간 예외 허용을 거쳐 전면 금지</td></tr><tr><td>현행 해양배출 가능 폐기물 — 별표 6</td><td>현행</td><td>확산식: 어류·패류 젓갈 폐기물, 수산물가공잔재물(각질류 제외), 동·식물폐기물 / 집중식: 수산물가공잔재물(각질류), 수저준설토사 / 해저지질구조 내 고립격리: 이산화탄소 스트림 / 국제협약에서 허용된 폐기물</td></tr></tbody></table></div>
+  <p class="muted">이 표는 제도 현황 안내이며, 실제 배출 가능 여부는 「해양폐기물 및 해양오염퇴적물 관리법」·처리실적서·관할 관청의 확인이 기준입니다.
+  폐기물해양배출업자 부담금 계산은 위 ② 모드로 할 수 있습니다.</p>
+</section>
+
+<section>
+  <h2>납부고지·가산금·분할납부 — 고지월 말일 납부, 가산금 1일 0.1%(3% 상한), 분할납부 3회·연 6%</h2>
+  <p>시행령 제26조는 납부고지를 그 분기 또는 산정한 달의 <strong>다음 달 15일까지</strong> 하도록 하고(①), 납부기한을 <strong>납부고지를 한 달의 마지막 날</strong>로 정합니다(③).
+  납부기한을 넘기면 법 제20조제1항에 따라 납부기한 다음 날부터 납부한 날까지의 기간에 대하여 가산금을 징수하되
+  <strong>체납된 부담금의 100분의 3을 초과할 수 없고</strong>, 시행령 제32조제1항은 그 가산금을 <strong>체납기간 1일당 1천분의 1(0.1%)</strong>로 정합니다.
+  즉 30일이면 3% 상한에 이릅니다. 납부기한까지 내지 않으면 30일 이상의 기간을 정하여 독촉하고(법 제20조②), 그 기간에도 내지 않으면 국세 체납처분의 예에 따라 징수합니다.</p>
+  <div class="note">
+    <strong>가산금 = 체납된 부담금 × 0.1% × 경과 일수 (최대 3% — 30일 상한)</strong> (법 제20조① · 시행령 제32조①)<br>
+    · <strong>분할납부</strong> — 납부고지 받은 날부터 5일 이내 신청, 허가 사유는 부담금 1천만원 이상 또는 천재지변·재해로 재산 현저한 손실(시행령 제27조②). <strong>3회 한정</strong>, 첫 회분은 고지월 말일, 매회 매월 말일, 잔액 × <strong>연 6%</strong> 이자(제28조③)<br>
+    · <strong>조정신청</strong> — 납부고지·분할납부허가를 받은 날부터 30일 이내(시행령 제30조①), 30일 이내 처리결과 통보(②), 조정신청은 납부기한에 영향 없음(③)<br>
+    · <strong>이의신청</strong> — 고지서를 받은 날부터 30일 이내(행정기본법 제36조), 90일 이내 행정심판·행정소송 (시행규칙 별지 제3호서식, 개정 2025. 12. 26.)<br>
+    · 예: 3,430,000원이 15일 지나면 가산금 51,450원 · 합계 <strong>3,481,450원</strong> / 3회 분할납부(고지일 2026-12-15)면 이자 16,910원 · 총액 3,446,910원
+  </div>
+  <div class="table-scroll"><table><caption>부과·납부·가산금·분할납부·조정·이의신청 절차 — 해양환경관리법 제19조·제20조 · 시행령 제25조~제32조 · 제94조 · 시행규칙 제10조</caption><thead><tr><th>절차</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>부과권자 — 폐기물해양배출업자</td><td>지방해양수산청장 (해양수산부장관 권한 위임)</td><td>시행령 제94조④1의3호</td></tr><tr><td>부과권자 — 선박·해양시설</td><td>해양경찰서장 (해양수산부장관 권한 위임)</td><td>시행령 제94조②1호</td></tr><tr><td>부과 시기 — 폐기물</td><td>매분기별 산정·부과, 그 분기가 끝나는 다음 달 15일까지 납부고지</td><td>시행령 제26조①1호</td></tr><tr><td>부과 시기 — 선박·해양시설</td><td>배출행위 발생 시 산정·부과, 산정한 달의 다음 달 15일까지 납부고지</td><td>시행령 제26조①2호</td></tr><tr><td>납부기한</td><td>납부고지를 한 달의 마지막 날</td><td>시행령 제26조③</td></tr><tr><td>분기 중 종료</td><td>폐기물해양배출업이 분기 중 종료되면 그 종료된 것을 안 날부터 15일 이내 고지, 고지한 날부터 15일 이내 납부기한</td><td>시행령 제26조④</td></tr><tr><td>가산금</td><td>납부기한 다음 날부터 납부한 날까지 체납기간 1일당 체납된 부담금의 1천분의 1(0.1%). 가산금은 체납된 부담금의 100분의 3을 초과할 수 없음(30일이면 상한)</td><td>법 제20조① · 시행령 제32조①</td></tr><tr><td>독촉</td><td>납부기한까지 내지 않으면 30일 이상의 기간을 정하여 독촉, 그 기간에 부담금과 가산금을 내지 않으면 국세 체납처분의 예에 따라 징수</td><td>법 제20조② · 시행령 제32조의2</td></tr><tr><td>분할납부 신청</td><td>납부고지를 받은 날부터 5일 이내 신청 — 허가 사유: ① 부담금 1천만원 이상 ② 천재지변·재해로 재산에 현저한 손실</td><td>시행령 제27조①·②</td></tr><tr><td>분할납부 횟수·기한</td><td>3회로 한정. 첫 회분 납부기한은 납부고지를 한 달의 마지막 날, 매회 납부기한은 매월 마지막 날. 월별 동일하게 나누는 것이 원칙</td><td>시행령 제28조①·②</td></tr><tr><td>분할납부 이자</td><td>직전 회차 납부기한 다음 날부터 각 회차 납부기한까지의 일수에 대해 잔액 × 연 100분의 6</td><td>시행령 제28조③</td></tr><tr><td>분할납부 허가 취소</td><td>분할납부금을 기한까지 내지 않거나 국세징수법 제9조① 각 호 등에 해당하면 허가를 취소하고 일시에 징수할 수 있음</td><td>시행령 제27조③</td></tr><tr><td>부담금 조정</td><td>부과대상·산정방법 오류, 분할납부금액·이자 산정 오류 등이면 다시 산정해 차액을 부과하거나 환급</td><td>시행령 제29조</td></tr><tr><td>조정신청</td><td>납부고지·분할납부허가를 받은 날부터 30일 이내 신청, 30일 이내 처리결과 통보, 조정신청은 납부기한에 영향 없음</td><td>시행령 제30조</td></tr><tr><td>이의신청·행정심판</td><td>고지서를 받은 날부터 30일 이내 이의신청(행정기본법 제36조), 이의신청과 관계없이 90일 이내 행정심판·행정소송 가능</td><td>시행규칙 별지 제3호서식 (개정 2025. 12. 26.)</td></tr><tr><td>부담금의 용도</td><td>부담금과 가산금은 수산발전기금으로 납입 — 해양오염방지·해양환경 복원, 해양환경 보전·관리, 친환경 선박 기술개발 지원 등</td><td>법 제19조⑤ · 제21조</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>절사·가산금·면제·최소 부과금액 — 국고금 관리법 제47조① · 해양환경관리법 제20조① · 시행령 제32조·제28조</caption><thead><tr><th>항목</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>10원 미만 절사</td><td>국고금의 수입 또는 지출에서 10원 미만의 끝수는 계산하지 아니하고, 전액이 10원 미만일 때에도 그 전액을 계산하지 아니함 — 부담금·가산금을 10원 단위로 절사</td><td>국고금 관리법 제47조①</td></tr><tr><td>최소 부과금액 — 없음</td><td>해양환경관리법·시행령에 최소 부과금액이나 소액 부과제외 기준이 없음</td><td>법 제19조 · 시행령 제25조·제25조의2</td></tr><tr><td>가산금 0.1% / 일</td><td>체납기간 1일 당 체납된 부담금의 1천분의 1(0.1%) — 단리</td><td>시행령 제32조①</td></tr><tr><td>가산금 상한 3%</td><td>가산금은 체납된 부담금의 100분의 3을 초과할 수 없음 → 30일이면 상한, 그 뒤에는 늘지 않음</td><td>법 제20조①</td></tr><tr><td>일할 납부지연가산금 — 없음</td><td>「국세기본법」 제47조의4 준용 규정이 없어 납부지연가산금·중가산금을 적용하지 않음</td><td>법 제20조① · 시행령 제32조①</td></tr><tr><td>면제 — 선박·해양시설만</td><td>법 제19조②의 부과 면제(불가항력, 제3자 고의만, 해역 밖 배출 미유입)는 제1항제2호(선박·해양시설)에만 적용. 폐기물해양배출업자 부담금에는 면제 규정 없음</td><td>법 제19조②</td></tr><tr><td>감면 — 없음</td><td>종전 시행령 제31조(감면)와 제25조의2②의 100만ℓ 초과 75% 감면 다만서는 2018. 4. 30. 개정(대통령령 제28846호)으로 삭제</td><td>시행령 제31조 삭제 · 제25조의2② 개정</td></tr><tr><td>분할납부 이자 — 연 6%</td><td>잔액 × 연 100분의 6 × 일수(직전 회차 기한 다음 날부터 각 회차 기한까지) — 이 계산기는 1년 365일 기준</td><td>시행령 제28조③</td></tr><tr><td>분할납부 허가 사유</td><td>부담금 1천만원 이상 또는 천재지변·재해로 재산에 현저한 손실 — 5일 이내 신청, 3회 한정</td><td>시행령 제27조·제28조①</td></tr></tbody></table></div>
+  <h3>체납 가산금 민감도 — 1일당 0.1%, 30일(3%) 상한</h3>
+  <div class="table-scroll"><table><caption>체납 가산금 민감도 — 시행령 제32조① · 법 제20조① · 기본 예시 부담금 3,430,000원 기준</caption><thead><tr><th>경과 일수</th><th class="num">가산금 비율</th><th class="num">가산금</th><th class="num">부담금 + 가산금</th><th>현재</th></tr></thead><tbody><tr><td>1일</td><td class="num">0.1%</td><td class="num">3,430원</td><td class="num">3,433,430원</td><td>—</td></tr><tr><td>7일</td><td class="num">0.7%</td><td class="num">24,010원</td><td class="num">3,454,010원</td><td>—</td></tr><tr><td>15일</td><td class="num">1.5%</td><td class="num">51,450원</td><td class="num">3,481,450원</td><td>—</td></tr><tr><td>30일</td><td class="num">3.0%</td><td class="num">102,900원</td><td class="num">3,532,900원</td><td>—</td></tr><tr><td>60일 (30일 상한 적용)</td><td class="num">3.0%</td><td class="num">102,900원</td><td class="num">3,532,900원</td><td>—</td></tr></tbody></table></div>
+  <h3>분할납부 시뮬레이션 — 3회 한정 · 고지월 말일 · 연 6% 이자</h3>
+  <div class="table-scroll"><table><caption>분할납부 3회 예시 — 기본 예시 3,430,000원 · 납부고지일 2026-12-15 (시행령 제28조①②③)</caption><thead><tr><th>회차</th><th>납부기한</th><th class="num">경과 일수</th><th class="num">원금</th><th class="num">이자</th><th class="num">납부액</th></tr></thead><tbody><tr><td>1회차</td><td>2026-12-31</td><td class="num">0일</td><td class="num">1,143,330원</td><td class="num">0원</td><td class="num">1,143,330원</td></tr><tr><td>2회차</td><td>2027-01-31</td><td class="num">31일</td><td class="num">1,143,330원</td><td class="num">11,650원</td><td class="num">1,154,980원</td></tr><tr><td>3회차</td><td>2027-02-28</td><td class="num">28일</td><td class="num">1,143,340원</td><td class="num">5,260원</td><td class="num">1,148,600원</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>분할납부 2회 예시 — 기본 예시 3,430,000원 · 납부고지일 2026-12-15</caption><thead><tr><th>회차</th><th>납부기한</th><th class="num">경과 일수</th><th class="num">원금</th><th class="num">이자</th><th class="num">납부액</th></tr></thead><tbody><tr><td>1회차</td><td>2026-12-31</td><td class="num">0일</td><td class="num">1,715,000원</td><td class="num">0원</td><td class="num">1,715,000원</td></tr><tr><td>2회차</td><td>2027-01-31</td><td class="num">31일</td><td class="num">1,715,000원</td><td class="num">8,730원</td><td class="num">1,723,730원</td></tr></tbody></table></div>
+  <p class="hint">시행령 제28조 — 분할납부는 3회로 한정되고, 첫 회분 납부기한은 납부고지를 한 달의 마지막 날, 매회 납부기한은 매월 마지막 날입니다. 납부고지일 2026-12-15 기준으로 기본 예시 3,430,000원을 3회로 나누면 1회차 2026-12-31 1,143,330원(이자 없음), 2회차 2027-01-31 1,143,330원 + 이자 11,650원, 3회차 2027-02-28 1,143,340원 + 이자 5,260원이며 이자 합계 16,910원, 총액 3,446,910원입니다. 2회로 나누면 1회차 1,715,000원 · 2회차 1,723,730원(이자 8,730원), 총액 3,438,730원입니다. 이자는 직전 회차 기한 다음 날부터 각 회차 기한까지의 일수(1월 31일, 2월 28일)에 대해 잔액 × 연 6%를 365일로 나눈 참고값입니다. 폐기물 예시 2,541,000원을 3회로 나누면 1회차 847,000원, 2회차 855,630원(이자 8,630원), 3회차 850,890원(이자 3,890원)이며 이자 합계 12,520원, 총액 2,553,520원입니다. 부담금이 1천만원 미만이면 원칙적으로 허가 사유(시행령 제27조②1호)에 해당하지 않습니다(천재지변·재해 사유 제외).</p>
+  <ul>
+    <li><strong>가산금 계산 예</strong> — 기본 예시 3,430,000원이 납부기한 다음 날부터 1일 지나면 가산금 0.1% = 3,430원, 합계 <strong>3,433,430원</strong>입니다.
+      7일이면 24,010원·합계 3,454,010원, 15일이면 51,450원·합계 3,481,450원, 30일이면 3% = 102,900원·합계 3,532,900원이며,
+      60일이 지나도 3% 상한(102,900원)에서 늘지 않습니다.</li>
+    <li><strong>가산금 분할납부</strong> — 시행령 제32조②③은 가산금도 분할납부하게 할 수 있고, 그 경우 제27조(제2항제1호 제외)와 제28조를 준용합니다.</li>
+    <li><strong>분할납부 허가 사유</strong> — 시행령 제27조②: ① 납부하여야 할 부담금이 <strong>1천만원 이상</strong>인 경우, ② 천재지변 또는 재해로 인하여 재산에 현저한 손실을 받은 경우.
+      허가를 받은 뒤 분할납부금액을 지정된 기한까지 내지 않거나 「국세징수법」 제9조제1항 각 호에 해당하면 허가를 취소하고 일시에 징수할 수 있습니다(제27조③).</li>
+    <li><strong>분할납부 이자</strong> — 시행령 제28조③: “분할납부금액의 총액에서 바로 전회까지 납부한 분할납부금액 또는 분할납부금액의 합계액을 뺀 잔액을 기초로 하여
+      바로 전회의 분할납부기한의 다음날부터 각 회분의 분할납부기한까지의 일수에 대하여 계산한 이자금액을 합하여 납부하여야 한다. 이 경우 이자는 납부할 금액에 연 100분의 6의 이자율을 곱하여 산출한다.”
+      1회차는 원래 납부기한(고지월 말일)과 같으므로 이자가 없고, 2회차부터 직전 회차 기한 다음 날부터의 일수(예: 1월 31일 → 2월 28일)로 계산합니다. 1년 일수는 법령에 명시가 없어 365일 기준으로 나눈 참고값입니다.</li>
+    <li><strong>납부고지서 양식</strong> — 시행규칙 제10조①·별지 제3호서식(개정 2025. 12. 26.): 고지서에는 납기 전 금액과 납기 후 금액(가산금 포함)이 함께 적히고,
+      이의가 있으면 고지서를 받은 날부터 30일 이내 「행정기본법」 제36조에 따라 이의신청을 할 수 있다는 안내가 들어갑니다.</li>
+    <li><strong>부담금의 용도</strong> — 법 제19조⑤·제21조: 부담금과 가산금은 수산발전기금으로 납입되어 해양오염방지·해양환경 복원, 해양환경 보전·관리, 친환경 선박 기술개발 지원 등에 쓰입니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>다른 환경 부담금·과징금과 비교</h2>
+  <p>해양환경개선부담금은 수질·대기 배출부과금처럼 “배출량 × 단위당 부과금액 × 부과계수” 구조이지만, 부과계수가 <strong>해역계수 × 오염도계수</strong>(선박·해양시설) 또는
+  <strong>A×B×C</strong>(폐기물)로 단순하고, 3천원 미만 면제나 중가산금 없이 <strong>가산금 1일 0.1%·3% 상한</strong>만 두는 것이 특징입니다.</p>
+  <div class="table-scroll"><table><caption>환경 부담금·과징금 비교 — 해양환경관리법 · 물환경보전법 · 대기환경보전법 · 순환경제사회 전환 촉진법 · 배출권거래법 · 공유수면법 (2026-12-27 기준)</caption><thead><tr><th>제도</th><th>근거</th><th>산정 구조</th><th>특징</th></tr></thead><tbody><tr><td>해양환경개선부담금</td><td>해양환경관리법 제19조·제20조 · 시행령 제25조·제25조의2 · 별표 3·3의2·3의3</td><td>선박·해양시설: 배출량(ℓ) × 350원/ℓ × 해역계수 × 오염도계수 / 폐기물해양배출업자: 배출량(㎥) × 1,100원/㎥ × A×B×C</td><td>기름 1,000ℓ 이상, 1㎥ 미만 반올림, 톤 ÷ 1.2, 10원 절사, 가산금 1일 0.1%·3% 상한, 분할납부 3회·연 6% 이자</td></tr><tr><td>폐기물처분부담금</td><td>순환경제사회 전환 촉진법 시행령 별표 4·5</td><td>처분량(kg) × 유형·처리방법별 요율 × 산정지수</td><td>폐기물 처분 단계 부담금 — 해양배출 전단계의 일반 폐기물 부담금</td></tr><tr><td>수질 기본배출부과금</td><td>물환경보전법 시행령 제41조 · 별표 9~14</td><td>기준 이내 배출량 × 1kg당 부과금액 × 산정지수 × 사업장별·지역별·초과율별 부과계수</td><td>육상 사업장의 공공수역 방류 — 배출부과금, 3천원 미만 면제, 가산금 3% + 중가산금</td></tr><tr><td>대기 기본배출부과금</td><td>대기환경보전법 시행령 제28조 · 별표 4·7·8</td><td>기준 이내 배출량 × 1kg당 부과금액 × 산정지수 × 지역별·농도별 부과계수</td><td>대기오염물질 배출 — 3천원 미만 면제, 가산금 3% + 중가산금</td></tr><tr><td>온실가스 배출권 과징금</td><td>배출권거래법 제33조 · 시행령 제51조·제52조</td><td>부족분(tCO2-eq) × 해당 이행연도 평균 시장가격 × 3배</td><td>배출권 제출 부족 — 가산금 월 1.2%·60개월 상한, 분할납부 24개월 8회</td></tr><tr><td>공유수면 점용·사용료</td><td>공유수면법 시행령 별표 2</td><td>면적·단가·요율로 산정, 2천원 미만 미징수</td><td>해양·수면 점용 대가 — 부담금이 아닌 사용료</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>이 계산기가 쓰는 공식과 한계</h2>
+  <ul>
+    <li><strong>선박·해양시설 모드</strong> — 기름 5종(원유·중유 1.4 / 윤활유 1.0 / 경유 0.6 / 휘발유·등유·탄화수소유 0.3) × 해역 3종(환경보전 1.2 / 특별관리 1.4 / 그 밖 1.0).
+      배출량은 직접 입력 또는 선적·저장량 − 이적·잔존량 − 운항 중 사용량으로 계산. 1,000ℓ 미만이면 부과 대상 기준 미만(0원), 면제 사유 3가지를 고르면 0원.</li>
+    <li><strong>폐기물해양배출업자 모드</strong> — 별표 3의 10종 전체(A×B×C). ㎥ 직접 입력 또는 톤 ÷ 1.2 환산, 1㎥ 미만 반올림, 10원 미만 절사.</li>
+    <li><strong>공통</strong> — 체납 가산금 1일 0.1%·30일(3%) 상한, 분할납부 3회 한정·고지일 기준 매월 말일·연 6% 이자(365일 기준).</li>
+    <li><strong>반영하지 않는 것</strong> — ① 법 제19조①3호(고립 격리 배출)·4호(이산화탄소 스트림 해양 지중저장)의 부담금(시행령 산식 없음),
+      ② 침몰·파손 등으로 잔존량을 알 수 없을 때의 유체역학적 산정(시행령 제25조의2③ 단서), ③ 실제 해양투기 가능 여부·처리실적서 확정, ④ 분할납부 허가·취소 처분,
+      ⑤ 조정신청·이의신청·행정심판·행정소송 절차의 결과, ⑥ 가산금의 분할납부 이자, ⑦ 2018. 4. 30. 개정 전 시행령의 75% 감면·제31조 감면 적용 여부.</li>
+    <li><strong>배출량·부과계수의 확정</strong> — 실제 부과는 부과권자가 처리실적서·선적·저장 기록·해역 지정 고시를 근거로 산정한 <strong>납부고지서</strong>가 기준입니다. 이 계산기는 입력값을 그대로 씁니다.</li>
+  </ul>
+  <div class="note warn"><strong>이 계산기는 참고값입니다.</strong> 실제 해양환경개선부담금은 해양경찰서장(선박·해양시설) 또는 지방해양수산청장(폐기물해양배출업자)이 부과·징수하며,
+  납부고지서에 적힌 배출량·부과계수·금액이 우선합니다. 이 페이지는 특정 사안에 대한 법률 자문이 아닙니다.</div>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>해양환경개선부담금은 무엇인가요?</summary><div class="a"><p>「해양환경관리법」 제19조제1항은 해양수산부장관이 해양환경 및 해양생태계에 현저한 영향을 미치는 행위에 대하여 해양환경개선부담금을 부과·징수한다고 정합니다. 제1호는 <strong>폐기물해양배출업자</strong>가 폐기물을 해양에 배출하는 행위, 제2호는 <strong>선박 또는 해양시설</strong>에서 대통령령이 정하는 규모 이상의 오염물질을 해양에 배출하는 행위입니다. 같은 조 제3항은 “오염물질의 배출량에 단위당 부과금액을 곱한 후 오염물질의 종류별 부과계수를 적용하여 부과한다”고 정합니다. 부담금과 가산금은 수산발전기금으로 납입됩니다(제19조⑤·제21조).</p></div></details><details><summary>선박·해양시설 부담금은 어떻게 계산하나요?</summary><div class="a"><p><strong>기름 해양배출량(ℓ) × 350원/ℓ × 부과계수(해역계수 × 오염도계수)</strong>입니다(시행령 제25조의2②⑤ · 별표 3의3). 예: 중유 · 특별관리해역 · 5,000ℓ → 5,000 × 350 × 1.96 = 3,430,000원 → 10원 미만 절사 <strong>3,430,000원</strong>입니다. 해역계수는 환경보전해역 1.2, 특별관리해역 1.4, 그 밖의 해역 1.0이고, 오염도계수는 원유·중유 1.4, 윤활유 1.0, 경유 0.6, 휘발유·등유·탄화수소유 0.3입니다.</p></div></details><details><summary>부과 대상이 되는 오염물질 규모는 얼마인가요?</summary><div class="a"><p>시행령 제25조의2제1항이 “대통령령이 정하는 규모 이상의 오염물질”을 <strong>별표 3의2</strong>로 정하며, 별표 3의2는 <strong>기름 1,000리터(ℓ)</strong>입니다. 배출량이 1,000ℓ 이상이면 부담금 대상이고, 999ℓ 이하이면 부과 대상 기준 미만으로 부담금이 0원입니다(예: 999ℓ → 0원).</p></div></details><details><summary>배출량(ℓ)은 어떻게 산정하나요?</summary><div class="a"><p>시행령 제25조의2제3항: <strong>배출 전에 선적 또는 저장한 양에서 배출 후 이적 또는 잔존한 양을 제외한 값</strong>입니다. <strong>선박 연료유의 경우에는 선적한 양에서 선박의 운항 중 사용량을 포함</strong>해 뺍니다. 침몰·파손 등으로 잔존한 양을 알 수 없는 등 부득이한 경우에는 오염물질의 종류와 기상조건을 고려해 유체역학적 원리 등을 이용해 산정할 수 있으나(단서), 이 계산기는 입력한 값을 그대로 씁니다.</p></div></details><details><summary>폐기물해양배출업자 부담금은 어떻게 계산하나요?</summary><div class="a"><p><strong>폐기물해양배출량(㎥) × 1,100원/㎥ × 부과계수(A×B×C)</strong>입니다(시행령 제25조①③ · 별표 3). A는 육·해상배출 비용차액계수, B는 오염도계수, C는 정책계수입니다. 예: 폐수처리 오니(1.1 × 1.5 × 1.4 = 2.31) 1,000㎥ → 1,000 × 1,100 × 2.31 = 2,541,000원 → 10원 미만 절사 <strong>2,541,000원</strong>입니다.</p></div></details><details><summary>폐기물 배출량이 1㎥ 미만이거나 톤으로 거래되면 어떻게 하나요?</summary><div class="a"><p>별표 3 비고: <strong>배출량이 1세제곱미터 미만은 반올림</strong>합니다(0.5㎥ → 1㎥ → 2,540원, 0.4㎥ → 0㎥ → 0원). 무게단위(톤)로 거래가 이루어지는 폐기물은 <strong>그 비중을 1.2의 계수로 나누어 환산·적용</strong>합니다(비고 2). 예: 폐수처리 오니 100톤 → 100 ÷ 1.2 = 83.3333㎥ → 211,750원(211,750원).</p></div></details><details><summary>폐기물 10종의 부과계수는 각각 얼마인가요?</summary><div class="a"><p>별표 3(개정 2021. 1. 5.): 분뇨 1.2 · 가축분뇨 1.2 · 폐수 1.32 · 분뇨처리 오니 2.34 · 폐수처리 오니 2.31 · 하수처리 오니 1.5 · 원료동식물폐기물 1.8 · 수산화알루미늄의 광물성폐기물 2.31 · 수산가공잔재물 1.65 · 수저준설토사 1.0입니다. 각각 A×B×C의 곱이며, 1㎥당 부과금액은 1,100원 × 부과계수입니다.</p></div></details><details><summary>면제되는 경우가 있나요?</summary><div class="a"><p>법 제19조제2항은 <strong>제1항제2호(선박·해양시설)</strong>의 배출행위가 ① 전쟁·천재지변 또는 그 밖의 불가항력에 의하여 발생한 경우, ② 제3자의 고의만으로 발생한 경우(선박 또는 해양시설의 설치·관리에 하자가 없는 경우로 한정), ③ 법 제3조제1항제1호 및 제2호의 해역·수역 밖에서 발생한 경우로서 같은 해역·수역 안으로 유입되지 아니한 경우(시행령 제25조의2④)에는 부담금을 부과하지 아니합니다. 폐기물해양배출업자 부담금에는 별도 면제·감면 규정이 없습니다.</p></div></details><details><summary>납부기한은 언제인가요?</summary><div class="a"><p>시행령 제26조제1항은 폐기물해양배출업자 부담금을 매분기별로, 선박·해양시설 부담금을 배출행위 발생 시 산정·부과하고, 그 분기 또는 산정한 달의 <strong>다음 달 15일까지 납부고지</strong>하도록 합니다. 같은 조 제3항: <strong>납부기한은 납부고지를 한 달의 마지막 날</strong>입니다. 폐기물해양배출업이 분기 중 종료되면 그 종료된 것을 안 날부터 15일 이내 고지하고 고지한 날부터 15일 이내로 납부기한을 정할 수 있습니다(④).</p></div></details><details><summary>납부기한을 넘기면 가산금은 얼마인가요?</summary><div class="a"><p>법 제20조제1항: 납부기한의 다음 날부터 납부한 날까지의 기간에 대하여 가산금을 징수하되 <strong>체납된 부담금의 100분의 3을 초과하여서는 아니 됩니다</strong>. 시행령 제32조제1항: 가산금은 <strong>체납기간 1일 당 체납된 부담금의 1천분의 1(0.1%)</strong>입니다. 즉 30일이면 3% 상한입니다. 기본 예시 3,430,000원 기준 1일 3,430원·합계 3,433,430원, 15일 3,481,450원, 30일 3,532,900원이며 60일이 지나도 더 늘지 않습니다. 「국세기본법」 제47조의4의 납부지연가산금·중가산금은 준용 규정이 없어 적용되지 않습니다.</p></div></details><details><summary>분할납부는 어떻게 하나요?</summary><div class="a"><p>시행령 제27조·제28조: 납부고지를 받은 날부터 <strong>5일 이내</strong> 신청하고, <strong>부담금이 1천만원 이상</strong>이거나 천재지변·재해로 재산에 현저한 손실을 받은 경우 허가할 수 있습니다. 분할납부 <strong>횟수는 3회로 한정</strong>되며, 첫 회분 납부기한은 납부고지를 한 달의 마지막 날, 매회 납부기한은 매월 마지막 날입니다. 이자는 직전 회차 기한 다음 날부터 각 회차 기한까지의 일수에 대해 잔액 × <strong>연 100분의 6</strong>입니다(제28조③). 기본 예시 3,430,000원을 3회로 나누면 1회차 1,143,330원, 2회차 1,154,980원, 3회차 1,148,600원로 총액 3,446,910원입니다.</p></div></details><details><summary>100만ℓ를 초과해 배출하면 75% 감면이 있나요?</summary><div class="a"><p>없습니다. 2009년 시행령 신설 당시에는 “해양배출량이 1백만리터 이상인 경우 1백만리터를 초과한 부분에 대해서는 산정된 금액의 100분의 75를 감한다”는 다만서가 있었지만, 2018. 4. 30. 개정(대통령령 제28846호)으로 삭제되었습니다. 시행령 제31조의 감면 규정도 함께 삭제되어 현재는 감면이 없습니다. 1,000,000ℓ × 350원/ℓ × 1.96 = 686,000,000원이 그대로 적용됩니다.</p></div></details><details><summary>10원 미만 절사나 최소 부과금액 규정이 있나요?</summary><div class="a"><p>「국고금 관리법」 제47조제1항: 국고금의 수입 또는 지출에서 <strong>10원 미만의 끝수는 계산하지 아니하고</strong>, 전액이 10원 미만일 때에도 그 전액을 계산하지 않습니다. 해양환경관리법·시행령에는 <strong>최소 부과금액이나 3천원 미만 면제 같은 소액 부과제외 규정이 없습니다</strong>. 예: 12,345ℓ × 350원 × 1.96 = 8,468,670원 → 8,468,670원.</p></div></details><details><summary>누가 부과하고, 이의가 있으면 어떻게 하나요?</summary><div class="a"><p>시행령 제94조: 선박·해양시설 부담금(법 제19조①2호)의 부과·징수는 <strong>해양경찰서장</strong>(②1호), 폐기물해양배출업자 부담금(제2호 제외)은 <strong>지방해양수산청장</strong>(④1의3호)에게 위임되어 있습니다. 부과대상·산정방법 오류 등이면 납부고지·분할납부허가를 받은 날부터 30일 이내 조정을 신청할 수 있고(시행령 제30조), 고지서를 받은 날부터 30일 이내 「행정기본법」 제36조에 따라 이의신청을 할 수 있으며, 90일 이내 행정심판·행정소송을 제기할 수 있습니다(시행규칙 별지 제3호서식).</p></div></details><details><summary>부담금을 내지 않으면 어떻게 되나요?</summary><div class="a"><p>법 제20조제2항: 납부기한까지 부담금을 내지 아니하면 <strong>30일 이상의 기간을 정하여 독촉</strong>하고, 그 기간에 부담금과 가산금을 내지 아니하면 <strong>국세 체납처분의 예</strong>에 따라 징수할 수 있습니다. 시행령 제32조의2는 독촉 때 부담금·가산금·납부기한·장소를 알리도록 합니다.</p></div></details><details><summary>해양투기가 금지된 폐기물도 계산기로 계산할 수 있나요?</summary><div class="a"><p>계산은 별표 3의 부과계수대로 할 수 있지만, 현재 해양배출 가능 폐기물은 「해양폐기물 및 해양오염퇴적물 관리법 시행령」 별표 6의 수산물가공잔재물·수저준설토사·동식물폐기물 등 소수입니다. 하수처리 오니·가축분뇨(2012년), 음식물류 폐수·분뇨·분뇨처리 오니(2013년), 산업폐수·폐수처리 오니(2016년부터 전면 금지)는 해양투기가 금지되어 있어 실제 부과 대상이 되지 않습니다.</p></div></details><details><summary>다른 배출부과금과 무엇이 다른가요?</summary><div class="a"><p>수질·대기 배출부과금은 1kg당 부과금액 × 산정지수 × 사업장별·지역별·초과율별 부과계수에 3천원 미만 면제와 가산금 3% + 중가산금을 적용합니다. 해양환경개선부담금은 <strong>배출량(ℓ 또는 ㎥) × 단위당 부과금액(350원/ℓ 또는 1,100원/㎥) × 부과계수</strong>로 단순하고, 가산금은 <strong>1일 0.1%·3% 상한</strong>, 분할납부는 <strong>3회 한정·연 6% 이자</strong>입니다.</p></div></details><details><summary>계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?</summary><div class="a"><p>실제 부담금은 부과권자가 처리실적서·선적·저장 기록·해역 지정 고시를 근거로 산정한 <strong>납부고지서</strong>가 우선합니다. 배출량, 기름 유형·해역(또는 폐기물 종류), 부과계수, 경과 일수를 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 법률 자문이 아닙니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="water-emission-charge.html">수질 기본배출부과금 계산기</a></li><li><a href="water-excess-charge.html">수질 초과배출부과금 계산기</a></li><li><a href="air-emission-charge.html">대기 기본배출부과금 계산기</a></li><li><a href="air-excess-charge.html">대기 초과배출부과금 계산기</a></li><li><a href="air-cap-penalty.html">대기 총량초과과징금 계산기</a></li><li><a href="water-cap-penalty.html">수질 오염총량초과과징금 계산기</a></li><li><a href="ets-penalty.html">온실가스 배출권 과징금 계산기</a></li><li><a href="greenbelt-conservation-fee.html">개발제한구역 보전부담금 계산기</a></li><li><a href="waste-disposal-charge.html">폐기물처분부담금 계산기</a></li><li><a href="groundwater-charge.html">지하수이용부담금 계산기</a></li><li><a href="public-waters-fee.html">공유수면 점용·사용료 계산기</a></li><li><a href="river-occupancy-fee.html">하천점용료 계산기</a></li><li><a href="ecosystem-conservation-fee.html">생태계보전부담금 계산기</a></li><li><a href="grassland-replacement-fee.html">대체초지조성비 계산기</a></li><li><a href="metro-transit-charge.html">광역교통시설부담금 계산기</a></li><li><a href="water-causer-charge.html">상수도 원인자부담금 계산기</a></li><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li><li><a href="replot-settlement.html">환지 청산금 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283747" rel="nofollow noopener" target="_blank">국가법령정보센터 — 해양환경관리법 (시행 2026. 8. 28., 법률 제21416호, 2026. 2. 27. 일부개정)</a> — 제3조 적용범위, 제15조 환경보전해역·특별관리해역 지정, 제19조 해양환경개선부담금(①4호·②면제 3호·③산정·④분할납부·⑤수산발전기금), 제20조 가산금·강제징수(①1일 가산금·3% 상한, ②30일 이상 독촉), 제21조 용도</li><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287499" rel="nofollow noopener" target="_blank">국가법령정보센터 — 해양환경관리법 시행령 (시행 2026. 8. 28., 대통령령 제36478호, 2026. 6. 30. 일부개정)</a> — 제25조(폐기물해양배출업자 산정 — ㎥ × 단위당 부과금액 × 부과계수, 처리실적서 근거, 별표 3), 제25조의2(선박·해양시설 — 별표 3의2 규모, ℓ × 단위당 부과금액 × 부과계수, 배출량 산정, 해역 밖 배출), 제26조(부과·징수 — 분기/배출 시, 다음 달 15일까지 고지, 고지월 말일 납부), 제27조(분할납부 — 5일 이내 신청, 1천만원 이상·천재지변, 허가 취소), 제28조(3회 한정, 고지월 말일, 매월 말일, 연 6% 이자), 제29조(조정), 제30조(조정신청 30일), 제31조 삭제, 제32조(가산금 1일 1천분의 1), 제32조의2(독촉), 제94조(위임 — 해양경찰서장·지방해양수산청장)</li><li><a href="https://law.go.kr/LSW/flDownload.do?flSeq=157011947" rel="nofollow noopener" target="_blank">국가법령정보센터 — 해양환경관리법 시행령 별표 3 (개정 2021. 1. 5.) 폐기물의 단위당 부과금액 및 종류별 부과계수</a> — 1. 단위당 부과금액 1,100원/㎥, 비고: 배출량이 1세제곱미터 미만은 반올림 / 2. 종류별 부과계수 10종(분뇨 1.2·가축분뇨 1.2·폐수 1.32·분뇨처리 오니 2.34·폐수처리 오니 2.31·하수처리 오니 1.5·원료동식물폐기물 1.8·수산화알루미늄 광물성폐기물 2.31·수산가공잔재물 1.65·수저준설토사 1.0), 비고 1 유사 종류 분류·비고 2 톤은 비중 1.2로 나누어 환산</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=166395001" rel="nofollow noopener" target="_blank">국가법령정보센터 — 해양환경관리법 시행령 별표 3의2 (신설 2009. 12. 31.) 선박 또는 해양시설에서 배출되는 오염물질</a> — 기름 1,000리터(ℓ) — 제25조의2제1항 관련 ‘대통령령이 정하는 규모 이상의 오염물질’</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=166395007" rel="nofollow noopener" target="_blank">국가법령정보센터 — 해양환경관리법 시행령 별표 3의3 (개정 2011. 9. 22.) 오염물질의 단위당 부과금액 및 종류별 부과계수</a> — 1. 단위당 부과금액 기름 350원/ℓ / 2. 해역계수 환경보전해역 1.2·특별관리해역 1.4·그 밖의 해역 1.0, 오염도계수 원유·중유 1.4·윤활유 1.0·경유 0.6·휘발유·등유·탄화수소유 0.3, 부과계수 = 해역계수 × 오염도계수, 비고: 혼합 배출로 배출비율을 알 수 없으면 오염계수가 큰 기름 기준</li><li><a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=010632&lsRvsGubun=all" rel="nofollow noopener" target="_blank">국가법령정보센터 — 해양환경관리법 시행령 제25조의2 개정이력 (대통령령 제28846호, 2018. 4. 30.)</a> — 2018. 4. 30. 개정으로 제25조의2②의 ‘1백만리터 초과 부분 100분의 75 감면’ 다만서 삭제·제31조(감면) 삭제 확인 — 경과조치: 시행 전 배출분은 종전 규정</li><li><a href="https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000397324" rel="nofollow noopener" target="_blank">국가법령정보센터 — 해양환경관리법 시행령 제28조(분할납부금액의 산정 등) 조문정보</a> — ① 분할납부 횟수 3회 한정·첫 회분 납부기한 고지월 말일, ② 월별 동일 원칙·매회 매월 말일, ③ 잔액에 직전 회차 기한 다음 날부터 일수 × 연 100분의 6 이자</li><li><a href="https://govbrief.kr/scan/010632/27/" rel="nofollow noopener" target="_blank">govbrief — 해양환경관리법 시행령 제27조(부담금의 분할납부) 현행 원문</a> — ① 납부고지 받은 날부터 5일 이내 신청, ② 1호 부담금 1천만원 이상·2호 천재지변·재해로 재산 현저한 손실, ③ 허가 취소</li><li><a href="https://govbrief.kr/scan/010636/10/" rel="nofollow noopener" target="_blank">govbrief — 해양환경관리법 시행규칙 제10조(해양환경개선부담금의 부과·납부) 현행 원문</a> — ① 납부고지 별지 제3호서식(개정 2025. 12. 26. — 고지서 받은 날부터 30일 이내 행정기본법 제36조 이의신청, 90일 이내 행정심판·행정소송 안내), ② 분할납부신청서 별지 제4호서식·통지서 별지 제5호서식, ③ 조정 통지 별지 제6호서식, ④ 조정신청서 별지 제7호서식, ⑤ 독촉 별지 제8호서식</li><li><a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=010636&lsRvsGubun=all" rel="nofollow noopener" target="_blank">국가법령정보센터 — 해양환경관리법 시행규칙 (시행 2026. 10. 6., 해양수산부령 제829호)</a> — 현행 시행규칙 확인 — 제10조 부과·납부 서식</li><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031453581" rel="nofollow noopener" target="_blank">국가법령정보센터 — 국고금 관리법 제47조(국고금의 끝수 계산) (시행 2026. 1. 2., 법률 제21065호)</a> — 제47조① 국고금의 수입 또는 지출에서 10원 미만의 끝수는 계산하지 아니하고, 전액이 10원 미만일 때에도 그 전액을 계산하지 아니함</li><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260319&lsiSeq=269955&urlMode=lsInfoP" rel="nofollow noopener" target="_blank">국가법령정보센터 — 행정기본법 제36조(처분에 대한 이의신청) (시행 2026. 3. 19., 법률 제20824호)</a> — 처분에 이의가 있는 자는 처분 사유를 안 날부터 30일 이내 이의신청 — 시행규칙 별지 제3호서식 납부고지서 안내와 대조</li><li><a href="https://www.meis.go.kr/dms/work/inform/intro.do" rel="nofollow noopener" target="_blank">해양환경정보포털 — 해양배출제도 소개 (해양환경 개선부담금 제도)</a> — 부담금 산정 기준(폐기물 해양배출량 × 1,100원 × 부과계수)·분기별 부과·다음 달 15일 고지·분할납부 안내, 해양투기 금지 연혁(폐산·폐알칼리 ’02, 건설오니 ’06, 정수오니 ’07, 가축분뇨·하수오니 ’12, 분뇨·음식물처리폐수 ’13, 산업폐수·처리시설오니 ’16 금지) — 연혁·제도 안내 교차 확인</li><li><a href="https://www.law.go.kr/lsInfoP.do?lsiSeq=267423" rel="nofollow noopener" target="_blank">국가법령정보센터 — 해양폐기물 및 해양오염퇴적물 관리법 (시행 2025. 6. 21., 법률 제20603호)</a> — 해양폐기물·해양오염퇴적물 관리 — 제19조①1호 폐기물해양배출업, 제21조① 처리실적서(시행령 제25조②의 근거)</li><li><a href="https://law.go.kr/LSW/flDownload.do?flNm=%5B%EB%B3%84%ED%91%9C+6%5D+%EC%9C%A1%EC%83%81%EC%97%90%EC%84%9C+%EB%B0%9C%EC%83%9D%ED%95%9C+%ED%8F%90%EA%B8%B0%EB%AC%BC+%EC%A4%91+%ED%95%B4%EC%96%91%EC%97%90+%EB%B0%B0%EC%B6%9C%EA%B0%80%EB%8A%A5%ED%95%9C+%ED%8F%90%EA%B8%B0%EB%AC%BC%28%EC%A0%9C12%EC%A1%B0%EC%A0%9C1%ED%95%AD+%EA%B4%80%EB%A0%A8%29&flSeq=101569799" rel="nofollow noopener" target="_blank">국가법령정보센터 — 해양폐기물 및 해양오염퇴적물 관리법 시행령 별표 6 (개정 2015. 4. 30.) 육상에서 발생한 폐기물 중 해양에 배출가능한 폐기물</a> — 확산식(어류·패류 젓갈 폐기물, 수산물가공잔재물, 동·식물폐기물 — 나목 폐수·다목 오니는 2013. 12. 31.까지만), 집중식(수산물가공잔재물·각질류, 수저준설토사), 해저지질구조 내 고립격리(이산화탄소 스트림), 국제협약 허용 폐기물</li><li><a href="https://www.meis.go.kr/dms/work/inform/intro.do" rel="nofollow noopener" target="_blank">해양환경정보포털 — 해양배출제도 소개: 해양배출이 불가능한 폐기물의 종류</a> — 해양배출 가능 폐기물 3종(동식물잔재물·수산가공잔재물·준설토) 중심, 산업폐수·처리수처오니 ’16년부터 해양투기 금지 — 교차 확인</li><li><a href="https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1282490/full" rel="nofollow noopener" target="_blank">Frontiers in Marine Science — The Republic of Korea’s experience with an ocean dumping management system (2023. 10. 10.)</a> — 하수슬러지·가축분뇨 2012년, 음식물류 폐수 2013년, 폐수처리 오니 2014년 원칙 금지(예외 2년) 후 2016년 전면 금지 — 연혁 교차 확인</li><li><a href="https://www.easylaw.go.kr/" rel="nofollow noopener" target="_blank">찾기 쉬운 생활법령 — 해양환경관리(해양오염) 안내</a> — 해양환경개선부담금 제도 일반 안내 — 교차 참고</li></ul><p class="updated">기준 확인일 2026-12-27. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-27
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/marine-env-charge.js?v=20261227a"></script>
+<script>
+(function () {
+  var F = 'f-mec';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function decv(n, digits) {
+    n = Number(n) || 0;
+    var p = Math.pow(10, digits);
+    var r = Math.round(n * p) / p;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r));
+    var neg = r < 0;
+    var s = Math.abs(r).toFixed(digits).replace(/0+$/, '').replace(/\.$/, '');
+    var pp = s.split('.');
+    return (neg ? '-' : '') + App.comma(parseInt(pp[0], 10)) + (pp[1] ? '.' + pp[1] : '');
+  }
+  function numv(n) { return decv(n, 4); }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleIds(ids, on) {
+    for (var i = 0; i < ids.length; i++) { var e = el(ids[i]); if (e) e.style.display = on ? '' : 'none'; }
+  }
+  function toggleGroups() {
+    var md = App.val(F, 'mode') || 'ship';
+    toggleIds(['grp-ship'], md === 'ship');
+    toggleIds(['grp-waste'], md === 'waste');
+    var dm = App.val(F, 'dischargeMode') || 'direct';
+    toggleIds(['fld-discharge'], md === 'ship' && dm === 'direct');
+    toggleIds(['fld-loaded', 'fld-transferred', 'fld-used'], md === 'ship' && dm === 'calc');
+    var vm = App.val(F, 'volumeMode') || 'm3';
+    toggleIds(['fld-volume'], md === 'waste' && vm === 'm3');
+    toggleIds(['fld-tonnage'], md === 'waste' && vm === 'ton');
+  }
+  function read() {
+    return {
+      mode: App.val(F, 'mode') || 'ship',
+      oil: App.val(F, 'oil') || 'heavy', area: App.val(F, 'area') || 'special',
+      dischargeMode: App.val(F, 'dischargeMode') || 'direct',
+      discharge: App.nval(F, 'discharge'), loaded: App.nval(F, 'loaded'),
+      transferred: App.nval(F, 'transferred'), used: App.nval(F, 'used'),
+      exempt: App.val(F, 'exempt') || 'none',
+      wasteType: App.val(F, 'wasteType') || 'wastewaterSludge',
+      volumeMode: App.val(F, 'volumeMode') || 'm3',
+      volume: App.nval(F, 'volume'), tonnage: App.nval(F, 'tonnage'),
+      overdueDays: App.nval(F, 'overdueDays'), installCount: App.nval(F, 'installCount'),
+      noticeDate: App.val(F, 'noticeDate') || '2026-12-15'
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + esc(c.badge) + '</strong></td></tr>';
+    });
+    return table(r.tableNotes.checksCaption, ['기준', '내용', '판정'], rows);
+  }
+  function compareHtml(r) {
+    if (r.isShip) {
+      var rows = r.compareTable.map(function (x) {
+        var cells = x.factors.map(function (f, i) {
+          return '<td>' + f.toFixed(2) + ' · ' + won(x.amounts[i]) + '</td>';
+        }).join('');
+        return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + '</td><td>' + x.d.toFixed(1) + '</td>' +
+          cells + '<td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+      });
+      return table(r.tableNotes.compareCaptionShip,
+        ['기름 유형', '오염도계수 D', '환경보전해역 1.2', '특별관리해역 1.4', '그 밖의 해역 1.0', '현재'], rows);
+    }
+    var wrows = r.compareTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + '</td>' +
+        '<td>' + x.a.toFixed(1) + '</td><td>' + x.b.toFixed(1) + '</td><td>' + x.c.toFixed(1) + '</td>' +
+        '<td>' + x.factor.toFixed(2) + '</td><td>' + won(x.amount) + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.compareCaptionWaste,
+      ['폐기물 종류', 'A', 'B', 'C', '부과계수', '현재 배출량 기준 금액', '현재'], wrows);
+  }
+  function sensHtml(r) {
+    var rows = r.sensTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + App.comma(x.value) + x.unit + '</td>' +
+        '<td>' + won(x.amount) + '</td><td>' + (x.selected ? '현재' : '—') + '</td></tr>';
+    });
+    return table(r.isShip ? r.tableNotes.sensCaptionShip : r.tableNotes.sensCaptionWaste,
+      ['배출량', '부담금 (10원 절사)', '현재'], rows);
+  }
+  function monthHtml(r) {
+    var rows = r.dayTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + x.days + '일' + (x.capped ? ' (상한)' : '') + '</td>' +
+        '<td>' + x.ratePct.toFixed(1) + '%</td><td>' + won(x.surcharge) + '</td><td>' + won(x.dueTotal) + '</td>' +
+        '<td>' + (x.selected ? '현재' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.monthCaption, ['경과 일수', '가산금 비율', '가산금', '부담금 + 가산금', '현재'], rows);
+  }
+  function splitHtml(r) {
+    if (!r.installments.length) {
+      return table(r.tableNotes.splitCaption, ['구분', '내용'],
+        ['<tr><td>분할납부</td><td>' + esc(r.installReason) + '</td></tr>']);
+    }
+    var rows = r.installments.map(function (x) {
+      return '<tr><td>' + x.no + '회차</td><td>' + esc(x.dueDate) + '</td><td>' + x.days + '일</td>' +
+        '<td>' + won(x.principal) + '</td><td>' + won(x.interest) + '</td><td>' + won(x.amount) + '</td></tr>';
+    });
+    return table(r.tableNotes.splitCaption + ' · ' + r.installReason, ['회차', '납부기한', '일수', '원금', '이자', '납부액'], rows);
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '해양환경개선부담금 (납기 내)';
+    el('res-main').textContent = '0';
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-compare').innerHTML = '';
+    el('tbl-sens').innerHTML = '';
+    el('tbl-month').innerHTML = '';
+    el('tbl-split').innerHTML = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '해양환경개선부담금 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcMarineEnvCharge.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    var verdict = el('verdict');
+    var rows = [];
+
+    if (r.isShip) {
+      rows.push({ k: '기름 유형', v: r.oilLabel + ' — 오염도계수 ' + r.oilFactor });
+      rows.push({ k: '해역', v: r.areaLabel + ' — 해역계수 ' + r.areaFactor });
+      if (r.dischargeMode === 'calc') {
+        rows.push({ k: '배출량 (시행령 제25조의2③)', v: numv(r.loaded) + 'ℓ − ' + numv(r.transferred) + 'ℓ − ' + numv(r.used) + 'ℓ = ' + numv(r.discharge) + 'ℓ' });
+      } else {
+        rows.push({ k: '배출량', v: numv(r.discharge) + 'ℓ' });
+      }
+      rows.push({ k: '부과 대상 기준 (별표 3의2)', v: '기름 1,000ℓ 이상 — ' + (r.discharge >= r.threshold ? '기준 이상' : '기준 미만') });
+      rows.push({ k: '부과계수', v: '해역계수 ' + r.areaFactor + ' × 오염도계수 ' + r.oilFactor + ' = ' + r.factor });
+      rows.push({ k: '단위당 부과금액', v: '350원/ℓ (별표 3의3)' });
+    } else {
+      rows.push({ k: '폐기물 종류', v: r.wasteLabel + ' — 부과계수 ' + r.factor + ' (A ' + r.wasteA + ' × B ' + r.wasteB + ' × C ' + r.wasteC + ')' });
+      if (r.volumeMode === 'ton') {
+        rows.push({ k: '배출량 환산 (톤 ÷ 1.2)', v: numv(r.tonnage) + '톤 ÷ 1.2 = ' + numv(r.volumeRaw) + '㎥' });
+      } else {
+        rows.push({ k: '배출량', v: numv(r.volumeRaw) + '㎥ (처리실적서 기준)' });
+      }
+      if (r.rounded) rows.push({ k: '1㎥ 미만 반올림 (별표 3 비고)', v: numv(r.volumeRaw) + '㎥ → ' + numv(r.volume) + '㎥' });
+      rows.push({ k: '단위당 부과금액', v: '1,100원/㎥ (별표 3)' });
+    }
+
+    if (r.isShip && r.exempted) {
+      rows.push({ k: '면제 (법 제19조②)', v: r.exemptLabel });
+      rows.push({ k: '해양환경개선부담금 (납기 내)', v: '0원 — 부과 면제', cls: 'sum' });
+    } else if (r.isShip && r.belowThreshold) {
+      rows.push({ k: '판정', v: r.discharge <= 0 ? '배출량 0ℓ — 부과 대상 아님' : '배출량이 별표 3의2의 기준(기름 1,000ℓ) 미만 — 부과 대상 아님' });
+      rows.push({ k: '해양환경개선부담금 (납기 내)', v: '0원', cls: 'sum' });
+    } else if (r.noCharge) {
+      rows.push({ k: '판정', v: '1㎥ 미만 반올림 결과 0㎥ — 부과 대상 아님' });
+      rows.push({ k: '해양환경개선부담금 (납기 내)', v: '0원', cls: 'sum' });
+    } else {
+      if (r.isShip) {
+        rows.push({ k: '산식', v: numv(r.discharge) + 'ℓ × 350원/ℓ × ' + r.factor + ' = ' + App.comma(Math.round(r.rawCharge)) + '원' });
+      } else {
+        rows.push({ k: '산식', v: numv(r.volume) + '㎥ × 1,100원/㎥ × ' + r.factor + ' = ' + App.comma(Math.round(r.rawCharge)) + '원' });
+      }
+      rows.push({ k: '10원 미만 절사', v: App.comma(Math.round(r.rawCharge)) + '원 → ' + App.comma(r.charge) + '원 (국고금 관리법 제47조①)' });
+      rows.push({ k: '해양환경개선부담금 (납기 내)', v: won(r.charge), cls: 'sum plus' });
+      if (r.overdueDays > 0) {
+        rows.push({ k: '가산금 (1일 0.1% × ' + r.overdueDays + '일 = ' + r.surchargeRatePct.toFixed(1) + '%)', v: won(r.surcharge) + ' (시행령 제32조①' + (r.overdueDaysCapped ? ' · 3% 상한' : '') + ')' });
+        rows.push({ k: '가산금 포함 합계', v: won(r.dueTotal), cls: 'sum' });
+      } else {
+        rows.push({ k: '가산금', v: '납기 내 — 해당 없음 (경과 0일)' });
+      }
+      if (r.installments.length) {
+        rows.push({ k: '분할납부 시뮬레이션', v: r.installReason + ' — ' + r.installments.length + '회, 1회차 ' + won(r.installments[0].amount) +
+          ' · 이자 합계 ' + won(r.installInterestTotal) + ' · 총액 ' + won(r.installTotal) });
+      } else {
+        rows.push({ k: '분할납부', v: r.installReason });
+      }
+      rows.push({ k: '납부고지·납부기한', v: '다음 달 15일까지 고지 · 고지한 달의 마지막 날 납부 (시행령 제26조)' });
+      rows.push({ k: '경과 일수 30일 상한', v: '가산금은 체납 부담금의 3% 초과 금지 (법 제20조①)' });
+    }
+
+    if (r.isShip && r.exempted) {
+      verdict.textContent = '부과 면제 — ' + r.exemptLabel.split(' — ')[0];
+      verdict.className = 'verdict ok';
+    } else if (r.noCharge) {
+      verdict.textContent = '해양환경개선부담금 0원 — 부과 대상 아님';
+      verdict.className = 'verdict ok';
+    } else if (r.overdueDays > 0) {
+      verdict.textContent = '해양환경개선부담금 — 가산금 포함 합계 ' + won(r.dueTotal);
+      verdict.className = 'verdict ok';
+    } else {
+      verdict.textContent = r.isShip ? '해양환경개선부담금 — 선박·해양시설 기름 배출' : '해양환경개선부담금 — 폐기물해양배출업자';
+      verdict.className = 'verdict ok';
+    }
+    el('res-label').textContent = '해양환경개선부담금 (납기 내)';
+    el('res-main').textContent = App.comma(r.charge);
+    el('res-unit').textContent = '원';
+
+    var cap = '';
+    if (r.isShip && r.exempted) {
+      cap = '면제 사유: ' + r.exemptLabel + ' — 부담금을 부과하지 아니합니다. (법 제19조②)';
+    } else if (r.noCharge) {
+      cap = r.isShip
+        ? '배출량 ' + numv(r.discharge) + 'ℓ — 별표 3의2의 기준(기름 1,000ℓ) 미만으로 부과 대상이 아닙니다.'
+        : '반올림한 배출량 0㎥ — 부과 대상이 아닙니다.';
+    } else if (r.isShip) {
+      cap = '배출량 ' + numv(r.discharge) + 'ℓ × 350원/ℓ × ' + r.factor + ' = ' + won(r.charge) +
+        (r.overdueDays > 0 ? ' · 가산금 ' + won(r.surcharge) + ' 포함 합계 ' + won(r.dueTotal) : '');
+    } else {
+      cap = '배출량 ' + numv(r.volume) + '㎥ × 1,100원/㎥ × ' + r.factor + ' = ' + won(r.charge) +
+        (r.overdueDays > 0 ? ' · 가산금 ' + won(r.surcharge) + ' 포함 합계 ' + won(r.dueTotal) : '');
+    }
+    el('res-caption').textContent = cap;
+
+    var lr = '해양환경개선부담금 — ';
+    if (r.isShip && r.exempted) {
+      lr += '면제 (' + r.exemptLabel.split(' — ')[0] + ') 0원';
+    } else if (r.noCharge) {
+      lr += (r.isShip ? '배출량 ' + numv(r.discharge) + 'ℓ → 기준 미만 부과 대상 아님' : '반올림 0㎥ → 부과 대상 아님');
+    } else if (r.isShip) {
+      lr += r.oilLabel + ' · ' + r.areaLabel + ' · ' + numv(r.discharge) + 'ℓ × 350원/ℓ × ' + r.factor + ' = ' + won(r.charge);
+    } else {
+      lr += r.wasteLabel + ' · ' + numv(r.volume) + '㎥ × 1,100원/㎥ × ' + r.factor + ' = ' + won(r.charge);
+    }
+    if (r.overdueDays > 0 && r.charge > 0) lr += ' · 가산금 ' + won(r.surcharge) + ' (' + r.overdueDays + '일) = ' + won(r.dueTotal);
+    if (r.installments.length) lr += ' · 분할납부 ' + r.installCount + '회 이자 ' + won(r.installInterestTotal) + ' 총액 ' + won(r.installTotal);
+    lr += ' · 바로계산';
+    window.__lastResult = lr;
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-compare').innerHTML = compareHtml(r);
+    el('tbl-sens').innerHTML = sensHtml(r);
+    el('tbl-month').innerHTML = monthHtml(r);
+    el('tbl-split').innerHTML = splitHtml(r);
+
+    var warnHtml = '';
+    if (r.warnings && r.warnings.length) {
+      warnHtml += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    warnHtml += '<div class="note">이 결과는 「해양환경관리법」(시행 2026. 8. 28., 법률 제21416호) 제19조·제20조, ' +
+      '「해양환경관리법 시행령」(시행 2026. 8. 28., 대통령령 제36478호) 제25조·제25조의2·제26조~제30조·제32조·별표 3·3의2·3의3, ' +
+      '「국고금 관리법」 제47조①을 대조해 산정한 참고값입니다. ' +
+      '실제 부과액은 부과권자(선박·해양시설: 해양경찰서장, 폐기물해양배출업자: 지방해양수산청장)의 납부고지서가 우선합니다.</div>';
+    el('reason-box').innerHTML = warnHtml;
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '해양환경개선부담금 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
