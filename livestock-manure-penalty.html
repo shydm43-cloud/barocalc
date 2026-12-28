@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가축분뇨 과징금 계산기 2026 — 사용중지 갈음 과징금(일수 × 30만원 × 가축별 부과계수, ½ 가중·감경, 1억원 상한) · 영업정지 갈음 과징금(별표 6 정액 1천만~1억원) (가축분뇨법 제18조의2·제33조·시행령 별표 4·별표 6)</title>
+<meta name="description" content="가축분뇨의 관리 및 이용에 관한 법률 제18조의2·제33조, 시행령 제14조의2·제20조·별표 4·별표 6으로 가축분뇨 과징금을 계산합니다. 배출시설·처리시설 사용중지 갈음 과징금 = 사용중지일수(1개월=30일) × 300,000원 × 가축별 부과계수(돼지·소·젖소·말·닭·오리·메추리·양·사슴·개·방목 사육시설 0.1~2), 별표 4 일반기준 ½ 범위 가중·감경(수질보전특별대책지역 등 특정지역은 감경 불가), 1억원 상한, 10원 미만 절사. 가축분뇨관련영업자 영업정지 갈음 과징금은 별표 6 위반행위 1~13호·영업정지 1개월·3개월·6개월 정액(1천만~1억원). 납부통지일부터 30일 납부기한, 이의신청 30일, 행정심판 90일, 가산금 규정 없음. 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/livestock-manure-penalty.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="가축분뇨 과징금 계산기 2026 — 사용중지 갈음 과징금(일수 × 30만원 × 가축별 부과계수, ½ 가중·감경, 1억원 상한) · 영업정지 갈음 과징금(별표 6 정액 1천만~1억원) (가축분뇨법 제18조의2·제33조·시행령 별표 4·별표 6)">
+<meta property="og:description" content="가축분뇨의 관리 및 이용에 관한 법률 제18조의2·제33조, 시행령 제14조의2·제20조·별표 4·별표 6으로 가축분뇨 과징금을 계산합니다. 배출시설·처리시설 사용중지 갈음 과징금 = 사용중지일수(1개월=30일) × 300,000원 × 가축별 부과계수(돼지·소·젖소·말·닭·오리·메추리·양·사슴·개·방목 사육시설 0.1~2), 별표 4 일반기준 ½ 범위 가중·감경(수질보전특별대책지역 등 특정지역은 감경 불가), 1억원 상한, 10원 미만 절사. 가축분뇨관련영업자 영업정지 갈음 과징금은 별표 6 위반행위 1~13호·영업정지 1개월·3개월·6개월 정액(1천만~1억원). 납부통지일부터 30일 납부기한, 이의신청 30일, 행정심판 90일, 가산금 규정 없음. 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/livestock-manure-penalty.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="가축분뇨 과징금 계산기 2026 — 사용중지 갈음 과징금(일수 × 30만원 × 가축별 부과계수, ½ 가중·감경, 1억원 상한) · 영업정지 갈음 과징금(별표 6 정액 1천만~1억원) (가축분뇨법 제18조의2·제33조·시행령 별표 4·별표 6)">
+<meta name="twitter:description" content="가축분뇨의 관리 및 이용에 관한 법률 제18조의2·제33조, 시행령 제14조의2·제20조·별표 4·별표 6으로 가축분뇨 과징금을 계산합니다. 배출시설·처리시설 사용중지 갈음 과징금 = 사용중지일수(1개월=30일) × 300,000원 × 가축별 부과계수(돼지·소·젖소·말·닭·오리·메추리·양·사슴·개·방목 사육시설 0.1~2), 별표 4 일반기준 ½ 범위 가중·감경(수질보전특별대책지역 등 특정지역은 감경 불가), 1억원 상한, 10원 미만 절사. 가축분뇨관련영업자 영업정지 갈음 과징금은 별표 6 위반행위 1~13호·영업정지 1개월·3개월·6개월 정액(1천만~1억원). 납부통지일부터 30일 납부기한, 이의신청 30일, 행정심판 90일, 가산금 규정 없음. 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 공유수면 점용·사용료(인공구조물·취수·토석·준설토 배출), 생태계보전부담금(용도지역·생태·자연도 계수·감면·반환), 대체초지조성비(초지전용·경운초지 단가·감면·분할납부·보증서 예치), 환지 청산금·비례율(권리면적·평균부담률·과소토지·감보율), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/livestock-manure-penalty.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/livestock-manure-penalty.html", "name": "가축분뇨 과징금 계산기 2026 — 사용중지 갈음 과징금(일수 × 30만원 × 가축별 부과계수, ½ 가중·감경, 1억원 상한) · 영업정지 갈음 과징금(별표 6 정액 1천만~1억원) (가축분뇨법 제18조의2·제33조·시행령 별표 4·별표 6)", "description": "가축분뇨의 관리 및 이용에 관한 법률 제18조의2·제33조, 시행령 제14조의2·제20조·별표 4·별표 6으로 가축분뇨 과징금을 계산합니다. 배출시설·처리시설 사용중지 갈음 과징금 = 사용중지일수(1개월=30일) × 300,000원 × 가축별 부과계수(돼지·소·젖소·말·닭·오리·메추리·양·사슴·개·방목 사육시설 0.1~2), 별표 4 일반기준 ½ 범위 가중·감경(수질보전특별대책지역 등 특정지역은 감경 불가), 1억원 상한, 10원 미만 절사. 가축분뇨관련영업자 영업정지 갈음 과징금은 별표 6 위반행위 1~13호·영업정지 1개월·3개월·6개월 정액(1천만~1억원). 납부통지일부터 30일 납부기한, 이의신청 30일, 행정심판 90일, 가산금 규정 없음. 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-28"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "가축분뇨 과징금은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "「가축분뇨의 관리 및 이용에 관한 법률」이 정한 사용중지·영업정지 처분을 돈으로 갈음하는 과징금입니다. ① 배출시설·처리시설 사용중지 갈음 과징금(법 제18조의2 · 시행령 별표 4)과 ② 가축분뇨관련영업자 영업정지 갈음 과징금(법 제33조 · 시행령 별표 6) 두 가지가 있으며 모두 1억원 이하입니다. 징수한 과징금은 환경보전사업의 용도로만 사용합니다(법 제18조의2③·제33조④)."}}, {"@type": "Question", "name": "가축분뇨 과징금은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "① 사용중지 갈음 과징금은 사용중지일수 × 1일당 부과금액(300,000원) × 가축별 부과계수입니다(시행령 별표 4 제2호). 여기에 별표 4 일반기준의 2분의 1 범위 가중·감경과 1억원 상한을 적용합니다. 예: 돼지 2,000㎡(부과계수 0.4) · 사용중지 1개월(30일) → 30일 × 300,000원 × 0.4 = 3,600,000원. ② 영업정지 갈음 과징금은 별표 6의 위반행위 1~13호 × 영업정지 1·3·6개월 정액입니다."}}, {"@type": "Question", "name": "사용중지 1개월은 며칠로 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 4 비고 1은 “사용중지일수는 법 제18조에 따른 행정처분의 기준에 따르되, 사용중지 1개월은 30일로 본다”고 정합니다. 계산기는 개월 × 30일 + 추가 일수(0~29일)로 사용중지일수를 계산하며, 법 제18조①의 사용중지 상한 6개월(180일)을 넘으면 오류로 안내합니다. 예: 1개월 15일 = 45일 → 돼지 2,000㎡ 기준 45일 × 300,000원 × 0.4 = 5,400,000원."}}, {"@type": "Question", "name": "가축별 부과계수는 어떻게 정해지나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 4 제2호 비고 2가 가축별로 정합니다. 돼지(가목) 50㎡ 이상 1,000㎡ 미만 0.1 · 1,000~2,000㎡ 0.2 · 2,000~3,000㎡ 0.4 · 3,000~5,000㎡ 0.8 · 5,000~10,000㎡ 1 · 10,000㎡ 이상 2, 소·젖소·말(나목) 100~900㎡ 0.1 · 900~2,400㎡ 0.2 · 2,400~3,600㎡ 0.4 · 3,600~5,000㎡ 0.8 · 5,000~6,000㎡ 1 · 6,000㎡ 이상 2, 닭·오리·메추리·양·사슴·개(다목) 200㎡(개는 60㎡)~2,500㎡ 0.1 · 2,500~7,500㎡ 0.3 · 7,500~12,500㎡ 0.6 · 12,500㎡ 이상 1입니다. 개는 최소 면적이 60㎡로 따로 계산합니다."}}, {"@type": "Question", "name": "방목 사육시설의 부과계수는 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 4 제2호 비고 2 라목은 배출시설 면적이 아니라 사육 마릿수로 계수를 정합니다: 돼지 36마리 이상 715마리 미만 0.1·715마리 이상 0.3, 소·젖소·말 9마리 이상 75마리 미만 0.1·75마리 이상 0.3, 닭·오리 1,500마리 이상 0.1, 양·사슴 50마리 이상 1,500마리 미만 0.1·1,500마리 이상 0.3입니다. 예: 방목 돼지 800마리(0.3) · 1개월 → 30일 × 300,000원 × 0.3 = 2,700,000원."}}, {"@type": "Question", "name": "가중·감경은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 4 제1호(일반기준): 시장·군수·구청장은 배출시설의 규모, 수질보전특별대책지역 등 특정지역 여부, 위반행위의 정도 등을 고려하여 과징금 금액의 2분의 1 범위에서 가중하거나 감경할 수 있습니다. 계산기에서는 −50%에서 +50% 사이로 입력합니다. 예: 돼지 2,000㎡ · 1개월 3,600,000원 → +50% 가중 5,400,000원 / −50% 감경 1,800,000원. 가중·감경 여부와 비율은 처분권자 재량이므로 입력값은 참고 계산입니다."}}, {"@type": "Question", "name": "수질보전특별대책지역 등 특정지역이면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 4 일반기준은 “수질보전특별대책지역 등 특정지역의 경우에는 감경할 수 없다”고 정합니다. 계산기에서 특정지역을 체크하면 감경률을 입력해도 0%로 처리합니다. 예: 돼지 2,000㎡ · 1개월에서 −50%를 입력하고 특정지역을 체크하면 1,800,000원이 아니라 3,600,000원이 됩니다. 가중은 특정지역에서도 가능합니다(총액 1억원 한도)."}}, {"@type": "Question", "name": "과징금이 1억원을 넘을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "넘을 수 없습니다. 법 제18조의2①·제33조①이 1억원 이하로 정하고, 별표 4 일반기준도 “가중하는 경우에는 과징금 총액이 1억원을 초과할 수 없다”고 정합니다. 예: 돼지 10,000㎡ 이상(계수 2) · 6개월(180일) → 180일 × 300,000원 × 2 = 108,000,000원이지만 100,000,000원으로 제한됩니다. 여기에 +50%를 가중하면 162,000,000원이 되지만 역시 100,000,000원입니다."}}, {"@type": "Question", "name": "가축분뇨관련영업자 영업정지 갈음 과징금은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제33조①은 가축분뇨관련영업자가 제32조제1항제4호부터 제14호까지 및 제16호부터 제19호까지의 어느 하나에 해당하여 영업정지처분을 하여야 하는 경우로서 그 처분이 해당 영업의 이용자에게 심한 불편을 주거나 환경오염 등을 초래할 우려가 있는 때 영업정지처분을 갈음하여 1억원 이하의 과징금을 부과·징수할 수 있다고 정합니다. 금액은 시행령 별표 6이 위반행위 1~13호 × 영업정지 1개월·3개월·6개월 정액으로 정합니다. 예: 제2호 법 제17조제4항 관리기준 위반 · 1개월 → 10,000,000원, 3개월 → 20,000,000원, 6개월 → 50,000,000원."}}, {"@type": "Question", "name": "별표 6의 위반행위 1~13호는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "① 법 제17조제1항 위반(시설관리업 5천만·처리업 규모별 5천만·7천만·1억원, 6개월) ② 법 제17조제4항 관리기준 위반(1천만·2천만·5천만원) ③ 법 제26조제2항 수집·운반·처리기준 위반(가목 고의·중과실 방류 1억원, 나목 그 밖 1천만·2천만·5천만원) ④ 허가 업종 외 영업(5천만원) ⑤ 변경허가 없이 영업(1천만·2천만·5천만원) ⑥ 허가기준 미달(가~라목 1천만·2천만원, 마목 처리시설 2천만·5천만원) ⑦ 상호·성명 사용·허가증 대여(5천만원) ⑧ 법 제30조제1항 요금 기준 위반(1천만·2천만·5천만원) ⑨ 법 제30조제2항 준수사항 위반(1천만·2천만·5천만원) ⑩ 전자인계관리시스템 운영관리 준수 위반(1천만·2천만·5천만원) ⑪ 전자인계 확인 협조 거부(1천만·2천만·5천만원) ⑫ 장부 기록·보존 위반·거짓 기재(1천만·2천만·5천만원) ⑬ 보고·자료제출 거부·거짓 또는 출입·검사 거부·방해·기피(1천만·2천만·5천만원)입니다. 괄호 안은 영업정지 1개월·3개월·6개월 순서이며, 한 기간만 적은 항목은 그 기간의 정액만 있습니다."}}, {"@type": "Question", "name": "별표 6에 금액이 없는 위반행위가 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "있습니다. 법 제33조①은 제32조제1항제4호부터 제14호까지 및 제16호부터 제19호까지를 열거하지만, 시행령 별표 6에는 제4호(처리시설 설치기준 위반)·제5호(준공검사 미이행)에 해당하는 금액이 없습니다. 또 제1호·3호 가목·4호·7호는 영업정지 6개월 정액만, 제6호 가~라목은 1개월·3개월 정액만 정하고 있습니다. 계산기는 해당 기간을 고르면 오류로 안내합니다."}}, {"@type": "Question", "name": "영업정지 기간이 감경되면 과징금은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "별표 6은 영업정지 1개월·3개월·6개월의 열별로 정액을 정하고 있습니다. 시행규칙 별표 7(행정처분기준)에 따라 영업정지 기간이 감경·가중되어 바뀌면 그 변경된 기간에 해당하는 별표 6의 정액을 적용합니다. 계산기에서는 실제 처분될 영업정지 기간을 선택하세요. 별표 6 자체에는 별도의 가중·감경 규정이 없습니다."}}, {"@type": "Question", "name": "납부기한은 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 제14조의2③·제20조③: 통지를 받은 자는 납부통지일부터 30일 이내에 시장·군수·구청장이 정하는 수납기관에 과징금을 내야 합니다. 사용중지 갈음(제14조의2③)에는 천재지변이나 그 밖의 부득이한 사유로 기간 내에 낼 수 없는 경우 그 사유가 없어진 날부터 7일 이내에 낸다는 단서가 있고, 영업정지 갈음(제20조③)에는 이 단서가 없습니다. 예: 납부통지일 2026-12-28 → 납부기한 2027-01-27."}}, {"@type": "Question", "name": "납부기한을 넘기면 가산금이 붙나요?", "acceptedAnswer": {"@type": "Answer", "text": "가축분뇨법·시행령에는 가산금률 규정이 없어 가산금을 계산하지 않습니다. 납부기한까지 과징금을 내지 아니하면 법 제18조의2②·제33조③에 따라 「지방행정제재ㆍ부과금의 징수 등에 관한 법률」에 따라 징수합니다. 같은 법 제8조는 납부기한이 지난 날부터 50일 이내에 독촉장을 발급하고(납부기한은 발급일부터 20일 이내), 제9조는 독촉장 기한까지 완납하지 않으면 재산을 압류합니다. 같은 법 제2조6호의 가산금은 “관계법에 따라 가산하여 징수하는 금액”이라 이 법 자체에 가산금률은 없습니다. 그 밖에 관허사업 제한(제7조의2), 체납자 명단공개(제7조의3, 1년 경과·1천만원 이상), 소액 징수면제(제7조의5, 고지서 1장당 2천원 미만)가 있습니다."}}, {"@type": "Question", "name": "이의가 있으면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행규칙 별지 제11호서식 과징금납부통지서는 “이 통지서에 이의가 있는 경우 「행정기본법」 제36조에 따라 통지서를 받은 날부터 30일 이내에 이의신청을 할 수 있으며, 이의신청을 한 경우에도 이의신청과 관계없이 통지서를 받은 날부터 90일 이내에 「행정심판법」에 따라 행정심판을 청구하거나 「행정소송법」에 따른 행정소송을 제기할 수 있습니다”라고 안내합니다. 예: 납부통지일 2026-12-28 → 이의신청 2027-01-27, 행정심판 2027-03-28."}}, {"@type": "Question", "name": "과징금은 누가 부과하고 어디에 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "부과·징수권자는 시장·군수·구청장입니다(법 제18조의2①·제33조①, 시행령 제14조의2②·제20조②). 별지 제11호서식은 특별자치시장·특별자치도지사·시장·군수·구청장을 수납기관 직인란에 적고 있습니다. 징수한 과징금은 환경보전사업의 용도로만 사용하여야 합니다(법 제18조의2③·제33조④)."}}, {"@type": "Question", "name": "사용중지·영업정지 갈음 과징금은 아무 때나 부과되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요, 요건이 있습니다. 사용중지 갈음(법 제18조의2①)은 제18조①5~11호에 따라 사용중지를 명하여야 하는 경우로서 그 사용중지가 가축처분의 곤란, 그 밖에 공익에 현저한 지장을 줄 우려가 있다고 인정되는 경우이고, 영업정지 갈음(법 제33조①)은 제32조①4~14호·16~19호 위반으로 영업정지처분을 하여야 하는 경우로서 그 처분이 이용자에게 심한 불편을 주거나 환경오염 등을 초래할 우려가 있는 때입니다. 두 요건 모두 처분권자의 재량 판단이며, 갈음 여부가 정해지면 금액은 시행령 별표 4·별표 6으로 산정합니다."}}, {"@type": "Question", "name": "사용중지 갈음 과징금은 어떤 위반행위가 대상인가요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제18조제1항제5호부터 제11호까지입니다: ⑤ 제10조제2항 조치명령 미이행 ⑥ 설치 금지 장소가 아닌 곳에서 설치허가·신고 없이 배출시설 설치 ⑦ 변경허가·변경신고 없이 배출시설 변경 ⑧ 제12조① 처리시설 설치·변경 미이행 ⑨ 제15조 준공검사 없이 사용 ⑩ 제17조①제1호(처리시설에 유입하지 않고 배출·배출할 수 있는 시설 설치) 또는 제2호(중간배출·중간배출 시설 설치) 행위 ⑪ 제17조⑤ 개선명령 미이행. 구체적인 사용중지 기간은 시행규칙 별표 7 제2호 가목의 행정처분기준을 따르며, 사용중지 1개월은 30일로 봅니다(별표 4 비고 1)."}}, {"@type": "Question", "name": "계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 과징금은 시장·군수·구청장이 위반행위·배출시설 규모(사육 마릿수)·사용중지 기간·가중·감경 요건을 확인해 부과하며, 과징금 납부통지서(시행규칙 별지 제11호서식)에 적힌 금액이 우선합니다. 가축 구분·규모 구간, 사용중지 기간(개월·일), 가중·감경률, 특정지역 여부, 위반행위·영업정지 기간을 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 법률 자문이 아닙니다."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "가축분뇨 과징금 계산기", "url": "https://shydm43-cloud.github.io/barocalc/livestock-manure-penalty.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-28", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "가축분뇨 과징금 계산기", "item": "https://shydm43-cloud.github.io/barocalc/livestock-manure-penalty.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html">하천점용료</a><a href="public-waters-fee.html">공유수면료</a><a href="ecosystem-conservation-fee.html">생태보전부담금</a><a href="grassland-replacement-fee.html">대체초지조성비</a><a href="replot-settlement.html">환지청산금</a><a href="water-emission-charge.html">수질부과금</a><a href="water-excess-charge.html">수질초과부과금</a><a href="air-emission-charge.html">대기부과금</a><a href="air-excess-charge.html">대기초과부과금</a><a href="air-cap-penalty.html">대기총량과징금</a><a href="water-cap-penalty.html">수질총량과징금</a><a href="greenbelt-conservation-fee.html">그린벨트부담금</a><a href="ets-penalty.html">배출권과징금</a><a href="marine-env-charge.html">해양환경부담금</a><a href="fishery-resource-levy.html">수산자원조성금</a><a href="env-crime-penalty.html">환경범죄과징금</a><a href="livestock-manure-penalty.html" aria-current="page">가축분뇨과징금</a><a href="waste-disposal-charge.html">폐기물부담금</a><a href="groundwater-charge.html">지하수부담금</a><a href="metro-transit-charge.html">광역교통부담금</a><a href="water-causer-charge.html">상수도부담금</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">가축분뇨 과징금 계산기</span></div>
+    <span class="kicker">가축분뇨의 관리 및 이용에 관한 법률 제18조·제18조의2·제32조·제33조 · 시행령 제14조의2·제20조·별표 4(신설 2015. 3. 24.)·별표 6(개정 2022. 4. 12.) · 시행규칙 제17조의2·별표 7(개정 2024. 12. 10.) · 국고금 관리법 제47조①</span>
+    <h1>가축분뇨 과징금 계산기</h1>
+    <p class="lead">「가축분뇨의 관리 및 이용에 관한 법률」 제18조의2·제33조와 시행령 제14조의2·제20조·별표 4·별표 6의 공식으로 가축분뇨 과징금을 계산합니다. ① 배출시설·처리시설 사용중지 갈음 과징금은 사용중지일수(1개월=30일) × 300,000원 × 가축별 부과계수(별표 4 가~라목 전 구간)에 2분의 1 범위 가중·감경(수질보전특별대책지역 등 특정지역은 감경 불가)과 1억원 상한을 적용하고, ② 가축분뇨관련영업자 영업정지 갈음 과징금은 별표 6의 위반행위 1~13호 × 영업정지 1·3·6개월 정액을 적용합니다. 납부통지일부터 30일 납부기한, 이의신청 30일, 행정심판 90일과 미납 시 징수 절차까지 안내합니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">① 모드를 고르고(배출시설·처리시설 <strong>사용중지 갈음</strong> / 가축분뇨관련영업자 <strong>영업정지 갈음</strong>), ② 조건과 납부통지일을 넣으면
+  과징금과 납부기한·이의신청·행정심판 기한을 계산합니다. 입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-lmp" autocomplete="off">
+    <h3>1. 계산 모드</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="mode">모드 <span class="sub">법 제18조의2 · 제33조</span></label>
+        <select id="mode" name="mode">
+          <option value="facility" selected>① 배출시설·처리시설 사용중지 갈음 과징금 — 법 제18조의2 · 시행령 별표 4</option>
+          <option value="business">② 가축분뇨관련영업자 영업정지 갈음 과징금 — 법 제33조 · 시행령 별표 6</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="m1">
+      <h3>2. 배출시설·처리시설 사용중지 갈음 — 시행령 별표 4</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="livestock">가축 구분 <span class="sub">별표 4 제2호 비고 2 가~라목</span></label>
+          <select id="livestock" name="livestock">
+            <option value="pig" selected>돼지 — 가목 (50㎡ 이상, 계수 0.1~2)</option>
+            <option value="cattle">소·젖소·말 — 나목 (100㎡ 이상, 계수 0.1~2)</option>
+            <option value="poultry">닭·오리·메추리·양·사슴 — 다목 (200㎡ 이상, 계수 0.1~1)</option>
+            <option value="dog">개 — 다목 (60㎡ 이상, 계수 0.1~1)</option>
+            <option value="grazingPig">방목 사육시설 — 돼지 (36마리 이상, 계수 0.1·0.3)</option>
+            <option value="grazingCattle">방목 사육시설 — 소·젖소·말 (9마리 이상, 계수 0.1·0.3)</option>
+            <option value="grazingPoultry">방목 사육시설 — 닭·오리 (1,500마리 이상, 계수 0.1)</option>
+            <option value="grazingSheep">방목 사육시설 — 양·사슴 (50마리 이상, 계수 0.1·0.3)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="area">배출시설 규모 <span class="sub" id="area-hint">면적 (㎡) — 가축별 최소 규모 이상</span></label>
+          <div class="input-wrap"><input id="area" name="area" type="number" inputmode="decimal" min="0" step="any" value="2000"><span class="unit" id="area-unit">㎡</span></div>
+        </div>
+        <div class="field">
+          <label for="months">사용중지 기간 (개월) <span class="sub">1개월 = 30일 · 최대 6개월</span></label>
+          <div class="input-wrap"><input id="months" name="months" type="number" inputmode="numeric" min="0" max="6" step="1" value="1"><span class="unit">개월</span></div>
+        </div>
+        <div class="field">
+          <label for="days">추가 일수 <span class="sub">0~29일 (1개월 = 30일)</span></label>
+          <div class="input-wrap"><input id="days" name="days" type="number" inputmode="numeric" min="0" max="29" step="1" value="0"><span class="unit">일</span></div>
+        </div>
+        <div class="field">
+          <label for="adjustPct">가중·감경률 <span class="sub">% · + 가중 / − 감경 · ½ 범위 (−50~+50)</span></label>
+          <div class="input-wrap"><input id="adjustPct" name="adjustPct" type="number" inputmode="decimal" min="-50" max="50" step="any" value="0"><span class="unit">%</span></div>
+        </div>
+      </div>
+      <div class="fields">
+        <label class="check" for="specialArea"><input type="checkbox" id="specialArea" name="specialArea">
+          <span>수질보전특별대책지역 등 특정지역 — 별표 4 일반기준상 감경할 수 없음</span></label>
+      </div>
+    </div>
+
+    <div id="m2" style="display:none">
+      <h3>2. 가축분뇨관련영업자 영업정지 갈음 — 시행령 별표 6</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="violation">위반행위 <span class="sub">별표 6 제1호~제13호 (개정 2022. 4. 12.)</span></label>
+          <select id="violation" name="violation">
+            <option value="v1a">1-가. 가축분뇨시설관리업자 — 법 제17조제1항 위반 · 6개월 5천만원</option>
+            <option value="v1b">1-나. 가축분뇨처리업자(1일 100톤 이상 200톤 미만) — 6개월 5천만원</option>
+            <option value="v1c">1-다. 가축분뇨처리업자(1일 200톤 이상 300톤 미만) — 6개월 7천만원</option>
+            <option value="v1d">1-라. 가축분뇨처리업자(1일 300톤 이상) — 6개월 1억원</option>
+            <option value="v2" selected>2. 법 제17조제4항 배출시설·처리시설 관리기준 위반 — 1개월 1천만·3개월 2천만·6개월 5천만원</option>
+            <option value="v3a">3-가. 고의·중대한 과실로 처리하지 않고 방류 — 6개월 1억원</option>
+            <option value="v3b">3-나. 그 밖의 수집·운반 및 처리기준 위반 — 1개월 1천만·3개월 2천만·6개월 5천만원</option>
+            <option value="v4">4. 허가받은 업종 외의 영업 — 6개월 5천만원</option>
+            <option value="v5">5. 변경허가 없이 영업 — 1개월 1천만·3개월 2천만·6개월 5천만원</option>
+            <option value="v6a">6-가. 기술능력이 허가기준에 미달 — 1개월 1천만·3개월 2천만원</option>
+            <option value="v6b">6-나. 사무실·실험실이 없는 경우 — 1개월 1천만·3개월 2천만원</option>
+            <option value="v6c">6-다. 실험기기가 허가기준에 미달 — 1개월 1천만·3개월 2천만원</option>
+            <option value="v6d">6-라. 흡인식 차량·암롤 차량이 허가기준에 미달 — 1개월 1천만·3개월 2천만원</option>
+            <option value="v6e">6-마. 처리시설이 허가기준에 미달 — 1개월 2천만·3개월 5천만원</option>
+            <option value="v7">7. 상호·성명 사용, 허가증 빌려주기 — 6개월 5천만원</option>
+            <option value="v8">8. 법 제30조제1항 기준 위반 요금 수취 — 1개월 1천만·3개월 2천만·6개월 5천만원</option>
+            <option value="v9">9. 가축분뇨관련영업자 준수사항 위반 — 1개월 1천만·3개월 2천만·6개월 5천만원</option>
+            <option value="v10">10. 전자인계관리시스템 운영관리 준수 위반 — 1개월 1천만·3개월 2천만·6개월 5천만원</option>
+            <option value="v11">11. 전자인계 확인 협조 거부 — 1개월 1천만·3개월 2천만·6개월 5천만원</option>
+            <option value="v12">12. 장부 기록·보존 위반·거짓 기재 — 1개월 1천만·3개월 2천만·6개월 5천만원</option>
+            <option value="v13">13. 보고·자료제출 거부·거짓 또는 출입·검사 거부·방해·기피 — 1개월 1천만·3개월 2천만·6개월 5천만원</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="period">영업정지 기간 <span class="sub">별표 6의 열 — 1개월 · 3개월 · 6개월</span></label>
+          <select id="period" name="period">
+            <option value="1" selected>영업정지 1개월</option>
+            <option value="3">영업정지 3개월</option>
+            <option value="6">영업정지 6개월</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <h3>3. 납부통지일 — 시행령 제14조의2③ · 제20조③</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="noticeDate">납부통지일 <span class="sub">납부기한 = 납부통지일 + 30일</span></label>
+        <div class="input-wrap"><input id="noticeDate" name="noticeDate" type="date" value="2026-12-28"></div>
+      </div>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">과징금 (최종)</span>
+      <span class="value" id="res-main">0</span><small id="res-unit">원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px" id="h-checks">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px" id="h-factor">가축별 부과계수 비교표 (별표 4)</h3>
+    <div class="table-scroll" id="tbl-factor"></div>
+    <h3 style="margin:18px 0 6px" id="h-days">사용중지 기간별 과징금</h3>
+    <div class="table-scroll" id="tbl-days"></div>
+    <h3 style="margin:18px 0 6px" id="h-adjust">가중·감경 시나리오 (별표 4 일반기준)</h3>
+    <div class="table-scroll" id="tbl-adjust"></div>
+    <h3 style="margin:18px 0 6px" id="h-vio">별표 6 위반행위별 영업정지 갈음 과징금 비교표</h3>
+    <div class="table-scroll" id="tbl-vio"></div>
+    <h3 style="margin:18px 0 6px" id="h-due">납부·불복 기한 (납부통지일 기준)</h3>
+    <div class="table-scroll" id="tbl-due"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>가축분뇨 과징금이란 — 사용중지 갈음과 영업정지 갈음, 2가지 제도</h2>
+  <p><strong>「가축분뇨의 관리 및 이용에 관한 법률」</strong>은 축산농가·가축분뇨관련영업자에게 내려지는 <strong>사용중지·영업정지 처분을 돈으로 갈음하는 과징금</strong>을 두고 있습니다.
+  <strong>① 배출시설·처리시설 사용중지 갈음 과징금(법 제18조의2 · 시행령 별표 4)</strong>은 법 제18조제1항제5호부터 제11호까지에 따라 사용중지를 명하여야 하는 경우로서
+  그 사용중지가 <strong>가축처분의 곤란, 그 밖에 공익에 현저한 지장을 줄 우려</strong>가 있다고 인정되는 경우에 <strong>1억원 이하</strong>의 과징금을 부과합니다.
+  <strong>② 가축분뇨관련영업자 영업정지 갈음 과징금(법 제33조 · 시행령 별표 6)</strong>은 가축분뇨관련영업자가 법 제32조제1항제4호부터 제14호까지 및 제16호부터 제19호까지의 어느 하나에 해당하여
+  영업정지처분을 하여야 하는 경우로서 그 영업정지처분이 <strong>이용자에게 심한 불편을 주거나 환경오염 등을 초래할 우려</strong>가 있을 때 <strong>1억원 이하</strong>의 과징금을 부과·징수합니다.</p>
+  <div class="note">
+    <strong>사용중지 갈음 과징금(별표 4) = 사용중지일수(1개월 = 30일) × 1일당 부과금액 300,000원 × 가축별 부과계수</strong> → 2분의 1 범위 가중·감경(특정지역은 감경 불가) → 1억원 상한<br>
+    · 가축별 부과계수(별표 4 비고 2) — <strong>돼지</strong> 50~10,000㎡ 구간 <strong>0.1·0.2·0.4·0.8·1·2</strong> / <strong>소·젖소·말</strong> 100~6,000㎡ 구간 <strong>0.1·0.2·0.4·0.8·1·2</strong> /
+      <strong>닭·오리·메추리·양·사슴·개</strong> 200㎡(개는 60㎡)~12,500㎡ 구간 <strong>0.1·0.3·0.6·1</strong> / <strong>방목 사육시설</strong> 사육 마릿수 구간 <strong>0.1·0.3</strong><br>
+    · <strong>가중·감경(별표 4 일반기준)</strong> — 배출시설의 규모, 수질보전특별대책지역 등 특정지역 여부, 위반행위의 정도 등을 고려하여 과징금 금액의 <strong>2분의 1 범위</strong>에서 가중·감경.
+      가중하는 경우 과징금 총액은 <strong>1억원을 초과할 수 없고</strong>, <strong>수질보전특별대책지역 등 특정지역은 감경할 수 없습니다</strong>.<br>
+    · <strong>영업정지 갈음 과징금(별표 6)</strong> — 위반행위 <strong>1~13호</strong> × 영업정지 <strong>1개월·3개월·6개월</strong> 정액(1천만·2천만·5천만·7천만·1억원)<br>
+    · <strong>절차</strong> — 납부통지일부터 <strong>30일 이내</strong> 납부(사용중지 갈음은 천재지변 등 사유가 없어진 날부터 7일 이내 단서), 통지서 받은 날부터 <strong>30일 이내 이의신청</strong>, <strong>90일 이내 행정심판</strong>,
+      미납 시 「지방행정제재ㆍ부과금의 징수 등에 관한 법률」에 따라 징수 — <strong>가산금 규정 없음</strong>(미반영)<br>
+    · 예: <strong>돼지 2,000㎡(계수 0.4) · 사용중지 1개월(30일)</strong> → 30일 × 300,000원 × 0.4 = <strong>3,600,000원</strong> · 납부기한 2027-01-27
+  </div>
+  <ul>
+    <li><strong>원문 시행 정보</strong> — 「가축분뇨의 관리 및 이용에 관한 법률」 [시행 2026. 9. 18.] [법률 제21462호, 2026. 3. 17., 타법개정] ·
+      「가축분뇨의 관리 및 이용에 관한 법률 시행령」 [시행 2026. 7. 28.] [대통령령 제36535호, 2026. 7. 28., 일부개정] ·
+      「가축분뇨의 관리 및 이용에 관한 법률 시행규칙」 [시행 2026. 9. 18.] [기후에너지환경부령 제54호, 2026. 8. 27., 타법개정] ·
+      「국고금 관리법」 [시행 2026. 1. 2.] [법률 제21065호] 제47조① · 「지방행정제재ㆍ부과금의 징수 등에 관한 법률」 [시행 2026. 2. 5.] [법률 제21329호]</li>
+    <li><strong>별표 4</strong>는 2015. 3. 24. 신설 뒤 그대로이고, <strong>별표 6</strong>은 2022. 4. 12. 개정본(위반행위 1~13호)입니다. <strong>시행규칙 별표 7</strong>(행정처분기준)은 2024. 12. 10. 개정본입니다.</li>
+    <li><strong>부과권자</strong> — 시장·군수·구청장(특별자치시장·특별자치도지사 포함). 실제 부과액은 관청의 <strong>과징금 납부통지서</strong>가 우선합니다.</li>
+    <li><strong>이 계산기가 다루는 범위</strong> — 별표 4의 가~라목 전 구간(계수 0.1~2)과 ½ 범위 가중·감경, 1억원 상한, 별표 6의 위반행위 1~13호 전부,
+      납부통지일 기준 납부기한·이의신청·행정심판 기한. 가산금은 법령에 규정이 없어 반영하지 않았습니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>가축분뇨 과징금 2가지 제도 비교 — 가축분뇨법 제18조의2·제33조 · 시행령 제14조의2·제20조·별표 4·별표 6 (2026-12-28 원문 대조)</caption><thead><tr><th>제도</th><th>근거</th><th>대상·요건</th><th>과징금</th><th>상한</th><th>납부기한</th></tr></thead><tbody><tr><td>① 배출시설·처리시설 사용중지 갈음</td><td>법 제18조의2① · 시행령 제14조의2 · 별표 4</td><td>시장·군수·구청장이 법 제18조①5~11호에 따라 사용중지를 명하여야 하는 경우로서 그 사용중지가 가축처분의 곤란, 그 밖에 공익에 현저한 지장을 줄 우려가 있다고 인정되는 경우</td><td>사용중지일수 × 300,000원 × 가축별 부과계수 (2분의 1 범위 가중·감경)</td><td>1억원 이하</td><td>납부통지일부터 30일 이내 (천재지변 등은 사유가 없어진 날부터 7일 이내)</td></tr><tr><td>② 가축분뇨관련영업자 영업정지 갈음</td><td>법 제33조① · 시행령 제20조 · 별표 6</td><td>제32조①4~14호·16~19호 위반으로 영업정지처분을 하여야 하는 경우로서 그 처분이 이용자에게 심한 불편을 주거나 환경오염 등을 초래할 우려가 있는 때</td><td>별표 6 위반행위 1~13호 × 영업정지 1·3·6개월 정액 (1천만~1억원)</td><td>1억원 이하</td><td>납부통지일부터 30일 이내 (단서 없음)</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>① 배출시설·처리시설 사용중지 갈음 과징금 — 법 제18조의2 · 시행령 별표 4</h2>
+  <p>법 제18조제1항은 배출시설설치·운영자 등이 일정한 위반행위를 하면 설치허가·변경허가를 취소하거나 배출시설의 폐쇄 또는 <strong>6개월 이내의 사용중지</strong>를 명할 수 있다고 정합니다.
+  법 제18조의2제1항은 그중 <strong>제18조제1항제5호부터 제11호까지</strong>에 따라 사용중지를 명하여야 하는 경우로서 그 사용중지가 가축처분의 곤란, 그 밖에 공익에 현저한 지장을 줄 우려가 있다고 인정되는 경우에는
+  사용중지처분을 갈음하여 <strong>1억원 이하의 과징금</strong>을 부과할 수 있다고 정합니다. 시행령 제14조의2①은 산정기준을 <strong>별표 4</strong>로 정합니다.</p>
+  <div class="note">
+    <strong>과징금 = 사용중지일수 × 1일당 부과금액(300,000원) × 가축별 부과계수</strong> (별표 4 제2호)<br>
+    · <strong>사용중지일수</strong> — 법 제18조에 따른 행정처분의 기준(시행규칙 별표 7)에 따르되, <strong>사용중지 1개월은 30일</strong>로 본다(비고 1). 입력은 개월 × 30일 + 일수(0~29일), 최대 6개월(180일).<br>
+    · <strong>가축별 부과계수</strong> — 배출시설 규모(방목 사육시설은 사육 마릿수) 구간별 0.1~2 (비고 2 가~라목, 아래 표)<br>
+    · <strong>1억원 상한</strong> — 법 제18조의2①의 1억원 이하 한도. 별표 4 일반기준도 가중하는 경우 과징금 총액이 1억원을 초과할 수 없다고 정합니다.<br>
+    · 예: 돼지 2,000㎡(계수 0.4) · 사용중지 1개월 → 30일 × 300,000원 × 0.4 = <strong>3,600,000원</strong> / 1개월 15일(45일) → 5,400,000원 / 돼지 12,000㎡(계수 2) · 6개월 → 108,000,000원 → 1억원 상한 <strong>100,000,000원</strong>
+  </div>
+  <ul>
+    <li><strong>법 제18조의2</strong> — ① 사용중지 갈음 1억원 이하 과징금, ② 납부기한까지 내지 아니하면 「지방행정제재ㆍ부과금의 징수 등에 관한 법률」에 따라 징수, ③ 과징금은 환경보전사업의 용도로만 사용, ④ 위반행위 종류·배출시설 규모·위반횟수 등에 따른 과징금 금액은 대통령령.</li>
+    <li><strong>법 제18조①5~11호</strong> — 별표 4의 사용중지 대상이 되는 위반사유이며, 구체적인 사용중지 기간은 시행규칙 별표 7 제2호 가목(배출시설설치·운영자 행정처분기준)이 정합니다.</li>
+    <li><strong>전자문서 통지</strong> — 시행령 제14조의2②는 서면(과징금 부과 대상자가 원하는 경우에는 전자문서에 따른 통지를 포함한다)으로 위반행위 종류와 과징금 금액을 밝혀 통지하도록 합니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>법 제18조①5~11호(사용중지 갈음 과징금 대상)와 시행규칙 별표 7 행정처분기준(개정 2024. 12. 10.) — 2026-12-28 원문 대조</caption><thead><tr><th>근거</th><th>위반 내용</th><th>시행규칙 별표 7 사용중지 기준(2.가.)</th></tr></thead><tbody><tr><td>제18조①5호</td><td>제10조제2항에 따른 조치명령을 이행하지 않은 경우</td><td>경고 → 사용중지 1개월 → 사용중지 2개월 → 허가취소·폐쇄명령</td></tr><tr><td>제18조①6호</td><td>설치 금지 장소가 아닌 곳에서 제11조①·③에 따른 설치허가·신고 없이 배출시설을 설치한 경우</td><td>가) 허가 없이: 사용중지 1개월 → 폐쇄명령 · 나) 신고 없이: 사용중지 1개월 → 2개월</td></tr><tr><td>제18조①7호</td><td>제11조②·③에 따른 변경허가·변경신고 없이 배출시설을 변경한 경우</td><td>가) 변경허가 없이: 경고 → 사용중지 1개월 → 2개월 → 허가취소 · 나)·다) 변경신고 없이: 경고 → 경고 → 사용중지 1개월 → 2개월</td></tr><tr><td>제18조①8호</td><td>제12조①에 따른 처리시설을 설치·변경하지 않은 경우</td><td>가) 허가대상: 경고 → 사용중지 1개월 → 2개월 → 허가취소·폐쇄명령 · 나) 신고대상: 경고 → 개선명령 → 사용중지 1개월 → 2개월</td></tr><tr><td>제18조①9호</td><td>제15조에 따른 배출시설·처리시설의 준공검사를 받지 않고 사용한 경우</td><td>가) 허가대상: 경고 → 사용중지 1개월 → 2개월 → 3개월 · 나) 신고대상: 경고 → 경고 → 사용중지 1개월 → 2개월</td></tr><tr><td>제18조①10호</td><td>제17조①1호(가축분뇨를 처리시설에 유입하지 않고 배출·배출할 수 있는 시설 설치) 또는 2호(중간배출·중간배출 시설 설치) 행위</td><td>가) 허가대상: 경고 → 허가취소 · 나) 신고대상: 경고 → 경고 → 사용중지 1개월 → 2개월</td></tr><tr><td>제18조①11호</td><td>제17조⑤에 따른 개선명령을 이행하지 않은 경우</td><td>경고 → 사용중지 1개월 → 2개월 → 3개월</td></tr></tbody></table></div>
+  <h3>시행령 [별표 4] 비고 2 — 가축별 부과계수 (원문 전 구간)</h3>
+  <div class="table-scroll"><table><caption>시행령 [별표 4] 제2호 비고 2 가목 — 돼지 (제14조의2제1항 관련, 신설 2015. 3. 24.)</caption><thead><tr><th>배출시설 규모 (가목·돼지)</th><th class="num">부과계수</th><th>1개월(30일) 기준 산정 과징금</th></tr></thead><tbody><tr><td>50㎡ 이상 1,000㎡ 미만</td><td class="num">0.1</td><td>900,000원</td></tr><tr><td>1,000㎡ 이상 2,000㎡ 미만</td><td class="num">0.2</td><td>1,800,000원</td></tr><tr><td>2,000㎡ 이상 3,000㎡ 미만</td><td class="num">0.4</td><td>3,600,000원</td></tr><tr><td>3,000㎡ 이상 5,000㎡ 미만</td><td class="num">0.8</td><td>7,200,000원</td></tr><tr><td>5,000㎡ 이상 10,000㎡ 미만</td><td class="num">1</td><td>9,000,000원</td></tr><tr><td>10,000㎡ 이상</td><td class="num">2</td><td>18,000,000원</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>시행령 [별표 4] 제2호 비고 2 나목 — 소, 젖소 또는 말</caption><thead><tr><th>배출시설 규모 (나목·소·젖소·말)</th><th class="num">부과계수</th><th>1개월(30일) 기준 산정 과징금</th></tr></thead><tbody><tr><td>100㎡ 이상 900㎡ 미만</td><td class="num">0.1</td><td>900,000원</td></tr><tr><td>900㎡ 이상 2,400㎡ 미만</td><td class="num">0.2</td><td>1,800,000원</td></tr><tr><td>2,400㎡ 이상 3,600㎡ 미만</td><td class="num">0.4</td><td>3,600,000원</td></tr><tr><td>3,600㎡ 이상 5,000㎡ 미만</td><td class="num">0.8</td><td>7,200,000원</td></tr><tr><td>5,000㎡ 이상 6,000㎡ 미만</td><td class="num">1</td><td>9,000,000원</td></tr><tr><td>6,000㎡ 이상</td><td class="num">2</td><td>18,000,000원</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>시행령 [별표 4] 제2호 비고 2 다목 — 닭, 오리, 메추리, 양, 사슴 또는 개 (200㎡, 개는 60㎡)</caption><thead><tr><th>배출시설 규모 (다목·닭·오리·메추리·양·사슴·개)</th><th class="num">부과계수</th><th>1개월(30일) 기준 산정 과징금</th></tr></thead><tbody><tr><td>200㎡(개는 60㎡) 이상 2,500㎡ 미만</td><td class="num">0.1</td><td>900,000원 / 개 60㎡ 900,000원</td></tr><tr><td>2,500㎡ 이상 7,500㎡ 미만</td><td class="num">0.3</td><td>2,700,000원</td></tr><tr><td>7,500㎡ 이상 12,500㎡ 미만</td><td class="num">0.6</td><td>10,800,000원 (2개월)</td></tr><tr><td>12,500㎡ 이상</td><td class="num">1</td><td>9,000,000원</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>시행령 [별표 4] 제2호 비고 2 라목 — 방목 사육시설 (사육 마릿수 구간)</caption><thead><tr><th>종류</th><th>사육 마릿수 (라목·방목 사육시설)</th><th class="num">부과계수</th><th>1개월(30일) 기준 산정 과징금</th></tr></thead><tbody><tr><td>돼지</td><td>36마리 이상 715마리 미만</td><td class="num">0.1</td><td>900,000원</td></tr><tr><td>돼지</td><td>715마리 이상</td><td class="num">0.3</td><td>2,700,000원</td></tr><tr><td>소·젖소·말</td><td>9마리 이상 75마리 미만</td><td class="num">0.1</td><td>900,000원</td></tr><tr><td>소·젖소·말</td><td>75마리 이상</td><td class="num">0.3</td><td>2,700,000원</td></tr><tr><td>닭·오리</td><td>1,500마리 이상</td><td class="num">0.1</td><td>900,000원</td></tr><tr><td>양·사슴</td><td>50마리 이상 1,500마리 미만</td><td class="num">0.1</td><td>900,000원</td></tr><tr><td>양·사슴</td><td>1,500마리 이상</td><td class="num">0.3</td><td>2,700,000원</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>사용중지 갈음 과징금 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-28 원문 대조)</caption><thead><tr><th>사례</th><th>근거</th><th>계산</th><th class="num">과징금</th></tr></thead><tbody><tr><td>돼지 2,000㎡(계수 0.4) · 1개월</td><td>별표 4 가목</td><td>30일 × 300,000원 × 0.4</td><td class="num">3,600,000원</td></tr><tr><td>돼지 1,000㎡(0.2) · 1개월</td><td>별표 4 가목</td><td>30일 × 300,000원 × 0.2</td><td class="num">1,800,000원</td></tr><tr><td>돼지 5,000㎡(1) · 1개월</td><td>별표 4 가목</td><td>30일 × 300,000원 × 1</td><td class="num">9,000,000원</td></tr><tr><td>돼지 12,000㎡(2) · 1개월</td><td>별표 4 가목</td><td>30일 × 300,000원 × 2</td><td class="num">18,000,000원</td></tr><tr><td>돼지 2,000㎡(0.4) · 1개월 15일(45일)</td><td>별표 4 비고 1</td><td>45일 × 300,000원 × 0.4</td><td class="num">5,400,000원</td></tr><tr><td>돼지 2,000㎡(0.4) · 6개월(180일)</td><td>별표 4 가목</td><td>180일 × 300,000원 × 0.4</td><td class="num">21,600,000원</td></tr><tr><td>소·젖소·말 3,600㎡(0.8) · 1개월</td><td>별표 4 나목</td><td>30일 × 300,000원 × 0.8</td><td class="num">7,200,000원</td></tr><tr><td>소·젖소·말 6,000㎡(2) · 3개월</td><td>별표 4 나목</td><td>90일 × 300,000원 × 2</td><td class="num">54,000,000원</td></tr><tr><td>닭·오리 7,500㎡(0.6) · 2개월</td><td>별표 4 다목</td><td>60일 × 300,000원 × 0.6</td><td class="num">10,800,000원</td></tr><tr><td>개 60㎡(0.1) · 1개월</td><td>별표 4 다목</td><td>30일 × 300,000원 × 0.1</td><td class="num">900,000원</td></tr><tr><td>방목 돼지 800마리(0.3) · 1개월</td><td>별표 4 라목</td><td>30일 × 300,000원 × 0.3</td><td class="num">2,700,000원</td></tr><tr><td>방목 소·젖소·말 10마리(0.1) · 1개월</td><td>별표 4 라목</td><td>30일 × 300,000원 × 0.1</td><td class="num">900,000원</td></tr><tr><td>방목 닭·오리 2,000마리(0.1) · 1개월</td><td>별표 4 라목</td><td>30일 × 300,000원 × 0.1</td><td class="num">900,000원</td></tr><tr><td>방목 양·사슴 1,600마리(0.3) · 1개월</td><td>별표 4 라목</td><td>30일 × 300,000원 × 0.3</td><td class="num">2,700,000원</td></tr><tr><td>돼지 10,000㎡(2) · 6개월 → 1억원 상한</td><td>법 제18조의2① · 일반기준</td><td>180일 × 300,000원 × 2 = 108,000,000원 → 1억원</td><td class="num">100,000,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>가중·감경과 1억원 상한 — 시행령 별표 4 일반기준</h2>
+  <p>별표 4 제1호(일반기준)는 <strong>시장·군수·구청장은 배출시설의 규모, 수질보전특별대책지역 등 특정지역 여부, 위반행위의 정도 등을 고려하여 과징금 금액의 2분의 1 범위에서 가중하거나 감경할 수 있다</strong>고 정합니다.
+  다만 <strong>가중하는 경우에는 과징금 총액이 1억원을 초과할 수 없고, 수질보전특별대책지역 등 특정지역의 경우에는 감경할 수 없습니다</strong>.
+  계산기에서는 가중·감경률을 <strong>−50%에서 +50% 사이</strong>로 입력하며, 특정지역 체크를 하면 음수(감경) 입력이 0%로 처리됩니다.</p>
+  <div class="note">
+    <strong>가중·감경 = 산정 과징금 × (1 ± 비율) · 범위 ±50% (2분의 1 범위) · 가중 시 총액 1억원 상한 · 특정지역은 감경 불가</strong><br>
+    · <strong>가중 +50%</strong> — 돼지 2,000㎡ · 1개월: 3,600,000원 × 1.50 = <strong>5,400,000원</strong><br>
+    · <strong>감경 −50%</strong> — 돼지 2,000㎡ · 1개월: 3,600,000원 × 0.50 = <strong>1,800,000원</strong><br>
+    · <strong>특정지역 감경 불가</strong> — 위 사례에서 특정지역 체크 + −50% 입력 → 0% 적용, <strong>3,600,000원</strong> 유지<br>
+    · <strong>1억원 상한</strong> — 돼지 10,000㎡ 이상(계수 2) · 6개월(180일): 108,000,000원 → <strong>100,000,000원</strong> · 여기에 +50% 가중하면 162,000,000원이지만 <strong>100,000,000원</strong>으로 제한<br>
+    · <strong>재량</strong> — 가중·감경 여부와 비율은 처분권자가 위반 경위·정도·규모·특정지역 여부를 고려해 정합니다. 계산기의 입력값은 참고 계산입니다.
+  </div>
+  <div class="table-scroll"><table><caption>별표 4 일반기준 — 가중·감경·특정지역 감경 불가·1억원 상한 예시 (계산 엔진 실행 결과와 같음)</caption><thead><tr><th>조정</th><th>사례</th><th>계산</th><th class="num">최종 과징금</th></tr></thead><tbody><tr><td>가중·감경 없음 (0%)</td><td>돼지 2,000㎡ · 1개월</td><td>3,600,000원 × 1.00</td><td class="num">3,600,000원</td></tr><tr><td>가중 +50%</td><td>돼지 2,000㎡ · 1개월</td><td>3,600,000원 × 1.50</td><td class="num">5,400,000원</td></tr><tr><td>감경 −50%</td><td>돼지 2,000㎡ · 1개월</td><td>3,600,000원 × 0.50</td><td class="num">1,800,000원</td></tr><tr><td>감경 −50% · 특정지역 체크</td><td>돼지 2,000㎡ · 1개월</td><td>특정지역 감경 불가 → 0% 적용</td><td class="num">3,600,000원</td></tr><tr><td>가중 +50% · 1억원 상한</td><td>돼지 10,000㎡ 이상(2) · 6개월</td><td>180일 × 300,000원 × 2 × 1.50 = 162,000,000원 → 1억원</td><td class="num">100,000,000원</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>가중의 한도</strong> — “가중하는 경우에는 과징금 총액이 1억원을 초과할 수 없고” — 가중 전 산정액이 이미 1억원을 넘는 경우에도 법 제18조의2①의 1억원 이하 한도가 적용됩니다.</li>
+    <li><strong>특정지역</strong> — 수질보전특별대책지역 등 특정지역이라는 이유만으로 감경할 수 없습니다. 가중은 가능합니다(총액 1억원 한도).</li>
+    <li><strong>감경 사유</strong> — 별표 4는 사유를 열거하지 않고 “배출시설의 규모, 특정지역 여부, 위반행위의 정도 등”을 고려한다고만 정하므로 구체 비율은 처분권자 재량입니다. (시행규칙 별표 7 제1호 라목의 행정처분 감경 사유는 영업정지·허가취소 처분의 감경 기준입니다.)</li>
+  </ul>
+</section>
+
+<section>
+  <h2>② 가축분뇨관련영업자 영업정지 갈음 과징금 — 법 제33조 · 시행령 별표 6</h2>
+  <p>법 제33조제1항은 <strong>가축분뇨관련영업자</strong>가 법 제32조제1항제4호부터 제14호까지 및 제16호부터 제19호까지의 어느 하나에 해당하여 <strong>영업정지처분을 하여야 하는 경우</strong>로서
+  그 영업정지처분이 해당 영업의 이용자에게 심한 불편을 주거나 환경오염 등을 초래할 우려가 있는 때에는 그 영업정지처분을 갈음하여 <strong>1억원 이하의 과징금</strong>을 부과·징수할 수 있다고 정합니다.
+  시행령 제20조제1항은 위반행위의 종류와 위반 정도 등에 따른 과징금의 금액을 <strong>별표 6</strong>으로 정합니다.</p>
+  <div class="note">
+    <strong>영업정지 갈음 과징금 = 시행령 별표 6의 위반행위 1~13호 × 영업정지 1개월·3개월·6개월 정액</strong><br>
+    · <strong>정액 구간</strong> — 1천만원 / 2천만원 / 5천만원 / 7천만원 / 1억원 (같은 위반행위도 영업정지 기간에 따라 금액이 달라짐)<br>
+    · <strong>가중·감경 없음</strong> — 별표 6은 정액만 정하고 가중·감경 규정을 두지 않습니다. 영업정지 기간이 시행규칙 별표 7의 감경 등으로 달라지면 그 기간의 정액을 적용합니다.<br>
+    · <strong>별표 6에 없는 위반</strong> — 법 제33조①이 열거하는 제32조①4호(처리시설 설치기준 위반)·제5호(준공검사 미이행)는 별표 6에 해당 금액이 없습니다.<br>
+    · 예: 제2호 법 제17조④ 관리기준 위반 · 영업정지 1개월 → <strong>10,000,000원</strong> / 3개월 → 20,000,000원 / 6개월 → 50,000,000원 · 제1호 라목(처리업 300톤 이상) · 6개월 → <strong>100,000,000원</strong>
+  </div>
+  <h3>시행령 [별표 6] 위반행위별 과징금의 금액 (개정 2022. 4. 12., 제20조제1항 관련)</h3>
+  <div class="table-scroll"><table><caption>시행령 [별표 6] 위반행위별 과징금의 금액 (개정 2022. 4. 12.) — 원문 대조 · 「—」는 해당 영업정지 기간의 정액 없음</caption><thead><tr><th>위반행위 (별표 6 제1~13호)</th><th>근거 법조문</th><th>영업정지 1개월</th><th>영업정지 3개월</th><th>영업정지 6개월</th></tr></thead><tbody><tr><td>1-가. 가축분뇨시설관리업자 — 법 제17조제1항 위반</td><td>법 제32조 제1항 제6호</td><td>—</td><td>—</td><td>50,000,000원</td></tr><tr><td>1-나. 가축분뇨처리업자(처리시설 1일 100톤 이상 200톤 미만) — 법 제17조제1항 위반</td><td>법 제32조 제1항 제6호</td><td>—</td><td>—</td><td>50,000,000원</td></tr><tr><td>1-다. 가축분뇨처리업자(처리시설 1일 200톤 이상 300톤 미만) — 법 제17조제1항 위반</td><td>법 제32조 제1항 제6호</td><td>—</td><td>—</td><td>70,000,000원</td></tr><tr><td>1-라. 가축분뇨처리업자(처리시설 1일 300톤 이상) — 법 제17조제1항 위반</td><td>법 제32조 제1항 제6호</td><td>—</td><td>—</td><td>100,000,000원</td></tr><tr><td>2. 법 제17조제4항에 따른 배출시설·처리시설의 관리기준을 위반한 경우</td><td>법 제32조 제1항 제7호</td><td>10,000,000원</td><td>20,000,000원</td><td>50,000,000원</td></tr><tr><td>3-가. 수집·운반한 가축분뇨를 고의 또는 중대한 과실로 처리하지 않고 방류한 경우</td><td>법 제32조 제1항 제8호</td><td>—</td><td>—</td><td>100,000,000원</td></tr><tr><td>3-나. 그 밖의 수집·운반 및 처리기준을 위반한 경우</td><td>법 제32조 제1항 제8호</td><td>10,000,000원</td><td>20,000,000원</td><td>50,000,000원</td></tr><tr><td>4. 법 제28조제1항에 따라 허가를 받은 업종 외의 영업을 한 경우</td><td>법 제32조 제1항 제9호</td><td>—</td><td>—</td><td>50,000,000원</td></tr><tr><td>5. 법 제28조제1항에 따른 변경허가를 받지 않고 영업을 한 경우</td><td>법 제32조 제1항 제10호</td><td>10,000,000원</td><td>20,000,000원</td><td>50,000,000원</td></tr><tr><td>6-가. 기술능력이 허가기준에 미달하게 된 경우</td><td>법 제32조 제1항 제11호</td><td>10,000,000원</td><td>20,000,000원</td><td>—</td></tr><tr><td>6-나. 사무실이나 실험실이 없는 경우</td><td>법 제32조 제1항 제11호</td><td>10,000,000원</td><td>20,000,000원</td><td>—</td></tr><tr><td>6-다. 갖추어야 할 실험기기가 허가기준에 미달하게 된 경우</td><td>법 제32조 제1항 제11호</td><td>10,000,000원</td><td>20,000,000원</td><td>—</td></tr><tr><td>6-라. 흡인식 차량 또는 암롤 차량이 허가기준에 미달하게 된 경우</td><td>법 제32조 제1항 제11호</td><td>10,000,000원</td><td>20,000,000원</td><td>—</td></tr><tr><td>6-마. 처리시설이 허가기준에 미달하게 된 경우</td><td>법 제32조 제1항 제11호</td><td>20,000,000원</td><td>50,000,000원</td><td>—</td></tr><tr><td>7. 법 제28조제6항을 위반하여 다른 사람에게 자기의 상호 또는 성명을 사용하여 가축분뇨관련영업을 하게 하거나 허가증을 빌려준 경우</td><td>법 제32조 제1항 제12호</td><td>—</td><td>—</td><td>50,000,000원</td></tr><tr><td>8. 법 제30조제1항에 따른 기준을 위반하여 요금을 받은 경우</td><td>법 제32조 제1항 제13호</td><td>10,000,000원</td><td>20,000,000원</td><td>50,000,000원</td></tr><tr><td>9. 법 제30조제2항에 따른 가축분뇨의 수집·운반·처리 및 시설관리의 기준과 준수사항을 지키지 않은 경우</td><td>법 제32조 제1항 제14호</td><td>10,000,000원</td><td>20,000,000원</td><td>50,000,000원</td></tr><tr><td>10. 법 제37조의3제1항에 따른 전자인계관리시스템의 운용 방법, 절차 등 운영 관리에 관한 사항을 준수하지 않은 경우</td><td>법 제32조 제1항 제16호</td><td>10,000,000원</td><td>20,000,000원</td><td>50,000,000원</td></tr><tr><td>11. 법 제37조의3제2항을 위반하여 관계 행정기관 또는 그 소속 공무원의 요구에도 불구하고 인계·인수 또는 처리 등에 관한 내용을 확인할 수 있도록 협조하지 않은 경우</td><td>법 제32조 제1항 제17호</td><td>10,000,000원</td><td>20,000,000원</td><td>50,000,000원</td></tr><tr><td>12. 법 제39조를 위반하여 장부를 기록·보존하지 않거나 거짓으로 기재한 경우</td><td>법 제32조 제1항 제18호</td><td>10,000,000원</td><td>20,000,000원</td><td>50,000,000원</td></tr><tr><td>13. 법 제41조제1항 및 제2항에 따른 보고·자료제출을 거부하거나 거짓으로 한 경우 또는 출입·검사 등을 거부·방해하거나 기피한 경우</td><td>법 제32조 제1항 제19호</td><td>10,000,000원</td><td>20,000,000원</td><td>50,000,000원</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>위반행위 1호(법 제17조① 위반)</strong> — 가축분뇨시설관리업자 5천만원, 가축분뇨처리업자는 처리시설 규모별 5천만원(1일 100톤 이상 200톤 미만)·7천만원(200톤 이상 300톤 미만)·1억원(300톤 이상), 모두 영업정지 6개월 기준입니다.</li>
+    <li><strong>위반행위 6호(허가기준 미달)</strong> — 가~라목(기술능력·사무실·실험실·실험기기·흡인식 차량 또는 암롤 차량)은 1개월 1천만원·3개월 2천만원, 마목(처리시설 허가기준 미달)은 1개월 2천만원·3개월 5천만원이며 6개월 금액은 없습니다.</li>
+    <li><strong>나머지 3·5·8·9·10·11·12·13호</strong> — 1개월 1천만원·3개월 2천만원·6개월 5천만원이고, <strong>3호 가목(고의·중대한 과실로 처리하지 않고 방류)</strong>은 6개월 1억원, <strong>4호(허가 업종 외 영업)</strong>·<strong>7호(상호·성명 사용, 허가증 대여)</strong>는 6개월 5천만원입니다.</li>
+    <li><strong>부과 요건</strong> — 영업정지처분을 갈음하는 것이므로 “이용자에게 심한 불편을 주거나 환경오염 등을 초래할 우려”가 있어야 합니다(법 제33조①). 처분권자의 재량 판단입니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>영업정지 갈음 과징금 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-28 원문 대조)</caption><thead><tr><th>사례</th><th>별표 6 근거</th><th>영업정지 기간</th><th class="num">과징금</th></tr></thead><tbody><tr><td>제2호 법 제17조④ 관리기준 위반 · 1개월</td><td>별표 6 제2호</td><td>영업정지 1개월</td><td class="num">10,000,000원</td></tr><tr><td>제2호 · 3개월</td><td>별표 6 제2호</td><td>영업정지 3개월</td><td class="num">20,000,000원</td></tr><tr><td>제2호 · 6개월</td><td>별표 6 제2호</td><td>영업정지 6개월</td><td class="num">50,000,000원</td></tr><tr><td>제1호 가목 시설관리업자 · 6개월</td><td>별표 6 제1호 가목</td><td>영업정지 6개월</td><td class="num">50,000,000원</td></tr><tr><td>제1호 다목 처리업(200~300톤) · 6개월</td><td>별표 6 제1호 다목</td><td>영업정지 6개월</td><td class="num">70,000,000원</td></tr><tr><td>제1호 라목 처리업(300톤 이상) · 6개월</td><td>별표 6 제1호 라목</td><td>영업정지 6개월</td><td class="num">100,000,000원</td></tr><tr><td>제3호 가목 고의·중과실 방류 · 6개월</td><td>별표 6 제3호 가목</td><td>영업정지 6개월</td><td class="num">100,000,000원</td></tr><tr><td>제3호 나목 그 밖의 수집·운반·처리기준 · 3개월</td><td>별표 6 제3호 나목</td><td>영업정지 3개월</td><td class="num">20,000,000원</td></tr><tr><td>제4호 허가 업종 외 영업 · 6개월</td><td>별표 6 제4호</td><td>영업정지 6개월</td><td class="num">50,000,000원</td></tr><tr><td>제5호 변경허가 없이 영업 · 1개월</td><td>별표 6 제5호</td><td>영업정지 1개월</td><td class="num">10,000,000원</td></tr><tr><td>제6호 가목 기술능력 미달 · 1개월</td><td>별표 6 제6호 가목</td><td>영업정지 1개월</td><td class="num">10,000,000원</td></tr><tr><td>제6호 가목 기술능력 미달 · 3개월</td><td>별표 6 제6호 가목</td><td>영업정지 3개월</td><td class="num">20,000,000원</td></tr><tr><td>제6호 마목 처리시설 미달 · 1개월</td><td>별표 6 제6호 마목</td><td>영업정지 1개월</td><td class="num">20,000,000원</td></tr><tr><td>제6호 마목 처리시설 미달 · 3개월</td><td>별표 6 제6호 마목</td><td>영업정지 3개월</td><td class="num">50,000,000원</td></tr><tr><td>제7호 상호·성명 사용·허가증 대여 · 6개월</td><td>별표 6 제7호</td><td>영업정지 6개월</td><td class="num">50,000,000원</td></tr><tr><td>제8호 요금 기준 위반 · 6개월</td><td>별표 6 제8호</td><td>영업정지 6개월</td><td class="num">50,000,000원</td></tr><tr><td>제13호 보고·자료제출·출입검사 거부 등 · 1개월</td><td>별표 6 제13호</td><td>영업정지 1개월</td><td class="num">10,000,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>부과·납부 절차 — 납부통지일부터 30일, 7일 단서, 이의신청 30일, 행정심판 90일</h2>
+  <p>시행령 제14조의2(사용중지 갈음)·제20조(영업정지 갈음)는 시장·군수·구청장이 위반행위의 종류와 과징금의 금액을 서면으로 자세히 밝혀 통지하도록 하고(②),
+  통지를 받은 자는 수납기관에 <strong>납부통지일부터 30일 이내</strong>에 과징금을 내야 한다고 정합니다(③). 사용중지 갈음(제14조의2③)에는 <strong>천재지변이나 그 밖의 부득이한 사유로 기간 내에 낼 수 없는 경우
+  그 사유가 없어진 날부터 7일 이내</strong>에 낸다는 단서가 있고, 영업정지 갈음(제20조③)에는 그 단서가 없습니다.
+  시행규칙 제17조의2는 납부통지를 별지 제11호서식 과징금납부통지서로 하도록 하고, 징수절차는 「국고금 관리법 시행규칙」을 준용합니다.</p>
+  <div class="note">
+    <strong>절차 요약</strong> — 납부통지(서면·전자문서) → <strong>납부통지일부터 30일 이내</strong> 납부(사용중지 갈음은 천재지변 등 사유가 없어진 날부터 7일 이내) → 미납 시 「지방행정제재ㆍ부과금의 징수 등에 관한 법률」에 따라 독촉(납부기한이 지난 날부터 50일 이내 독촉장, 납부기한 발급일부터 20일 이내)·압류<br>
+    · <strong>이의신청</strong> — 통지서를 받은 날부터 30일 이내(행정기본법 제36조 · 별지 제11호서식 안내문) · <strong>행정심판</strong> 통지서를 받은 날부터 90일 이내(행정심판법 제27조) · 행정소송 가능<br>
+    · <strong>가산금 없음</strong> — 가축분뇨법·시행령에 가산금률 규정이 없습니다. 「지방행정제재ㆍ부과금의 징수 등에 관한 법률」 제2조6호는 “지방행정제재ㆍ부과금관계법에 따라 가산하여 징수하는 금액”을 가산금으로 정의하므로, 관계법에 가산금률이 없는 이 과징금에는 별도 가산금을 더하지 않습니다.<br>
+    · <strong>소액 징수면제</strong> — 지방행정제재법 제7조의5: 고지서 1장당 2천원 미만은 징수하지 않음. 사용중지 갈음 과징금의 최저액(1일 × 0.1계수 = 30,000원)은 이보다 큽니다.<br>
+    · 예: 납부통지일 2026-12-28 → 납부기한 2027-01-27 · 이의신청 2027-01-27 · 행정심판 2027-03-28
+  </div>
+  <div class="table-scroll"><table><caption>가축분뇨 과징금 부과·납부·불복·미납 징수 절차 — 가축분뇨법·시행령 제14조의2·제20조·시행규칙 제17조의2·별지 제11호서식·지방행정제재법 (2026-12-28 원문 대조)</caption><thead><tr><th>절차</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>납부통지</td><td>시장·군수·구청장은 위반행위의 종류와 과징금의 금액을 서면(시행령 제14조의2②은 전자문서에 따른 통지를 포함)으로 자세히 밝혀 통지</td><td>시행령 제14조의2② · 제20조②</td></tr><tr><td>납부기한</td><td>납부통지일부터 30일 이내. 사용중지 갈음(제14조의2③)은 천재지변이나 그 밖의 부득이한 사유로 기간 내에 낼 수 없으면 그 사유가 없어진 날부터 7일 이내(단서) — 제20조③ 영업정지 갈음에는 단서 없음</td><td>시행령 제14조의2③ · 제20조③</td></tr><tr><td>수납기관</td><td>납부한 과징금을 받은 수납기관은 영수증을 발급하고, 과징금을 받은 사실을 지체 없이 시장·군수·구청장에게 통보</td><td>시행령 제14조의2④ · 제20조④</td></tr><tr><td>납부통지서 서식</td><td>별지 제11호서식 과징금납부통지서(과징금영수필통지서·과징금납부영수증 포함)</td><td>시행규칙 제17조의2① · 별지 제11호서식</td></tr><tr><td>징수절차</td><td>과징금의 징수절차에 관하여는 「국고금 관리법 시행규칙」을 준용</td><td>시행규칙 제17조의2②</td></tr><tr><td>이의신청</td><td>통지서를 받은 날부터 30일 이내 이의신청 — 「행정기본법」 제36조. 이의신청과 관계없이 행정심판·행정소송 가능</td><td>행정기본법 제36조 · 별지 제11호서식 안내문</td></tr><tr><td>행정심판·행정소송</td><td>통지서를 받은 날부터 90일 이내 「행정심판법」에 따른 행정심판 청구 또는 「행정소송법」에 따른 행정소송 제기</td><td>행정심판법 제27조 · 별지 제11호서식 안내문</td></tr><tr><td>미납 시 징수</td><td>납부기한까지 내지 아니하면 「지방행정제재ㆍ부과금의 징수 등에 관한 법률」에 따라 징수 — 독촉장(납부기한이 지난 날부터 50일 이내 발급, 납부기한은 발급일부터 20일 이내), 압류, 관허사업 제한, 명단공개(1년 경과·1천만원 이상), 소액 징수면제(고지서 1장당 2천원 미만)</td><td>법 제18조의2② · 제33조③ · 지방행정제재법 제7조의2·제7조의3·제7조의5·제8조·제9조</td></tr><tr><td>가산금</td><td>가축분뇨법·시행령에 가산금률 규정이 없음 — 지방행정제재법 제2조6호는 관계법에 따라 가산하는 구조이므로 가산금은 계산하지 않음(미반영)</td><td>법 제18조의2② · 제33조③ · 지방행정제재법 제2조6호</td></tr><tr><td>용도</td><td>과징금은 환경보전사업의 용도로만 사용</td><td>법 제18조의2③ · 제33조④</td></tr><tr><td>부과권자</td><td>시장·군수·구청장(특별자치시장·특별자치도지사 포함 — 별지 제11호서식)</td><td>법 제18조의2① · 제33조① · 시행령 제14조의2② · 제20조②</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>납부통지일 기준 기한 계산 예시 — 시행령 제14조의2③·제20조③ · 행정기본법 제36조 · 행정심판법 제27조</caption><thead><tr><th>납부통지일</th><th>납부기한 (납부통지일 + 30일)</th><th>이의신청 (통지서 받은 날부터 30일)</th><th>행정심판 (통지서 받은 날부터 90일)</th></tr></thead><tbody><tr><td>2026-12-28</td><td>2027-01-27</td><td>2027-01-27</td><td>2027-03-28</td></tr><tr><td>2026-12-31</td><td>2027-01-30</td><td>2027-01-30</td><td>2027-03-31</td></tr><tr><td>2027-01-31</td><td>2027-03-02</td><td>2027-03-02</td><td>2027-05-01</td></tr><tr><td>2027-02-28</td><td>2027-03-30</td><td>2027-03-30</td><td>2027-05-29</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>기한의 계산</strong> — 민법 기간 계산에 따라 초일 불산입으로 납부통지일 다음 날부터 기산해 일수로 더했습니다(계산 엔진의 날짜 함수 기준). 공휴일 연장 규정은 이 절차에 별도로 두고 있지 않아 반영하지 않았습니다.</li>
+    <li><strong>별지 제11호서식 안내문(2025. 12. 26. 개정)</strong> — “이의신청을 한 경우에도 이의신청과 관계없이 통지서를 받은 날부터 90일 이내에 「행정심판법」에 따라 행정심판을 청구하거나 「행정소송법」에 따른 행정소송을 제기할 수 있습니다.”</li>
+    <li><strong>용도</strong> — 징수한 과징금은 환경보전사업의 용도로만 사용하여야 합니다(법 제18조의2③·제33조④).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>다른 환경 과징금·부담금과 비교</h2>
+  <p>가축분뇨 과징금은 <strong>사용중지·영업정지라는 행정처분을 돈으로 갈음</strong>하는 정액·계수형 과징금입니다. 매출액 비례인 환경범죄단속법 과징금,
+  초과배출량에 단가·계수를 곱하는 대기·수질 총량초과과징금, 시장가격에 연동하는 온실가스 배출권 과징금과 산정 구조가 다릅니다.</p>
+  <div class="table-scroll"><table><caption>환경·배출 과징금·부담금 비교 — 가축분뇨법 · 환경범죄단속법 · 대기관리권역법 · 물환경보전법 · 배출권거래법 · 해양환경관리법 · 수산자원관리법 (2026-12-28 기준)</caption><thead><tr><th>제도</th><th>근거</th><th>산정 구조</th><th>특징</th></tr></thead><tbody><tr><td>가축분뇨 과징금 — 사용중지 갈음</td><td>가축분뇨법 제18조의2 · 시행령 별표 4</td><td>사용중지일수 × 300,000원 × 가축별 부과계수, ½ 범위 가중·감경, 1억원 상한</td><td>축사 규모·가축 종류별 계수 0.1~2, 1개월 = 30일(별표 4 비고 1)</td></tr><tr><td>가축분뇨 과징금 — 영업정지 갈음</td><td>가축분뇨법 제33조 · 시행령 별표 6</td><td>위반행위 1~13호 × 영업정지 1·3·6개월 정액(1천만~1억원)</td><td>정액, 가중·감경 규정 없음</td></tr><tr><td>환경범죄단속법 과징금</td><td>환경범죄단속법 제12조 · 고시 제2026-130호</td><td>최근 3년 평균 매출액 위반부과금액 + 정화비용 (5% 상한)</td><td>매출액 비례·자진신고 감면</td></tr><tr><td>대기 총량초과과징금</td><td>대기관리권역법 · 시행령 별표 4의 5배</td><td>초과배출량 × 오염물질 단가 × 산정지수 × 지역·초과율·위반횟수 계수</td><td>오염물질별 단가</td></tr><tr><td>수질 오염총량초과과징금</td><td>물환경보전법 · 시행령 제10조~제13조</td><td>일일초과오염배출량 × 단가 × 산정지수 × 초과율·목표수질·위반횟수 계수</td><td>BOD·총인 기준</td></tr><tr><td>온실가스 배출권 과징금</td><td>배출권거래법 제33조 · 시행령 제51조</td><td>부족분 × 해당 이행연도 평균 시장가격 × 3배 + 가산금</td><td>시장가격 연동</td></tr><tr><td>해양환경개선부담금</td><td>해양환경관리법 제19조 · 시행령 제25조·제25조의2</td><td>배출량 × 단위당 부과금액 × 부과계수</td><td>부담금(배출량 비례)</td></tr><tr><td>수산자원조성금</td><td>수산자원관리법 제44조 · 시행령 별표 14</td><td>건당·0.1톤당·헥타르당 부과기준, 재해피해 감액</td><td>부담금</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>이 계산기가 쓰는 공식과 한계</h2>
+  <ul>
+    <li><strong>사용중지 갈음(별표 4)</strong> — 사용중지일수(= 개월 × 30일 + 일수) × 300,000원 × 가축별 부과계수(0.1~2). 가~라목 전 구간 반영.
+      별표 4 일반기준의 ±50% 가중·감경(특정지역은 감경 불가), 법 제18조의2①·별표 4 일반기준의 1억원 상한, 10원 미만 절사(국고금 관리법 제47조①).</li>
+    <li><strong>영업정지 갈음(별표 6)</strong> — 위반행위 1~13호(세부 가~마목 포함) × 영업정지 1·3·6개월 정액. 별표 6에 없는 조합은 오류로 안내합니다.</li>
+    <li><strong>기한</strong> — 납부통지일 + 30일(납부기한·이의신청 30일), + 90일(행정심판). 사용중지 갈음은 천재지변 등 사유가 없어진 날부터 7일 단서 안내.</li>
+    <li><strong>반영하지 않는 것</strong> — ① 가산금(법령에 가산금률 규정 없음 — 미반영), ② 공휴일·토요일 기한 연장(규정 없음),
+      ③ 사용중지 기간의 실제 결정(시행규칙 별표 7의 차수·감경은 처분권자 판단 — 입력값 사용), ④ 행정처분 감경 사유(시행규칙 별표 7 제1호 라목)의 반영 여부,
+      ⑤ 과징금 부과 후 별도 행정처분 병과 여부, ⑥ 이의신청·행정심판·행정소송 결과, ⑦ 시행규칙 별표 7의 영업정지 기간 가중(합산) 계산.</li>
+    <li><strong>근거 조문의 범위</strong> — 법 제18조의2①은 “제18조제1항제5호부터 제11호까지”에 따라 사용중지를 명하여야 하는 경우를 대상으로 하고,
+      법 제33조①은 “제32조제1항제4호부터 제14호까지 및 제16호부터 제19호까지”를 대상으로 합니다. 두 조문의 문언을 그대로 적었습니다.</li>
+  </ul>
+  <div class="note warn"><strong>이 계산기는 참고값입니다.</strong> 실제 가축분뇨 과징금은 시장·군수·구청장이 위반행위·배출시설 규모·사용중지 기간·가중·감경 요건을 확인해 부과하며,
+  과징금 납부통지서에 적힌 금액이 우선합니다. 이 페이지는 특정 사안에 대한 법률 자문이 아닙니다.</div>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>가축분뇨 과징금은 무엇인가요?</summary><div class="a"><p>「가축분뇨의 관리 및 이용에 관한 법률」이 정한 <strong>사용중지·영업정지 처분을 돈으로 갈음하는 과징금</strong>입니다. ① 배출시설·처리시설 <strong>사용중지 갈음 과징금</strong>(법 제18조의2 · 시행령 별표 4)과 ② 가축분뇨관련영업자 <strong>영업정지 갈음 과징금</strong>(법 제33조 · 시행령 별표 6) 두 가지가 있으며 모두 <strong>1억원 이하</strong>입니다. 징수한 과징금은 환경보전사업의 용도로만 사용합니다(법 제18조의2③·제33조④).</p></div></details><details><summary>가축분뇨 과징금은 어떻게 계산하나요?</summary><div class="a"><p>① 사용중지 갈음 과징금은 <strong>사용중지일수 × 1일당 부과금액(300,000원) × 가축별 부과계수</strong>입니다(시행령 별표 4 제2호). 여기에 별표 4 일반기준의 <strong>2분의 1 범위 가중·감경</strong>과 <strong>1억원 상한</strong>을 적용합니다. 예: 돼지 2,000㎡(부과계수 0.4) · 사용중지 1개월(30일) → 30일 × 300,000원 × 0.4 = <strong>3,600,000원</strong>. ② 영업정지 갈음 과징금은 <strong>별표 6의 위반행위 1~13호 × 영업정지 1·3·6개월 정액</strong>입니다.</p></div></details><details><summary>사용중지 1개월은 며칠로 계산하나요?</summary><div class="a"><p>시행령 별표 4 비고 1은 “사용중지일수는 법 제18조에 따른 행정처분의 기준에 따르되, <strong>사용중지 1개월은 30일</strong>로 본다”고 정합니다. 계산기는 개월 × 30일 + 추가 일수(0~29일)로 사용중지일수를 계산하며, 법 제18조①의 사용중지 상한 6개월(180일)을 넘으면 오류로 안내합니다. 예: 1개월 15일 = 45일 → 돼지 2,000㎡ 기준 45일 × 300,000원 × 0.4 = 5,400,000원.</p></div></details><details><summary>가축별 부과계수는 어떻게 정해지나요?</summary><div class="a"><p>시행령 별표 4 제2호 비고 2가 가축별로 정합니다. <strong>돼지</strong>(가목) 50㎡ 이상 1,000㎡ 미만 0.1 · 1,000~2,000㎡ 0.2 · 2,000~3,000㎡ 0.4 · 3,000~5,000㎡ 0.8 · 5,000~10,000㎡ 1 · 10,000㎡ 이상 2, <strong>소·젖소·말</strong>(나목) 100~900㎡ 0.1 · 900~2,400㎡ 0.2 · 2,400~3,600㎡ 0.4 · 3,600~5,000㎡ 0.8 · 5,000~6,000㎡ 1 · 6,000㎡ 이상 2, <strong>닭·오리·메추리·양·사슴·개</strong>(다목) 200㎡(개는 60㎡)~2,500㎡ 0.1 · 2,500~7,500㎡ 0.3 · 7,500~12,500㎡ 0.6 · 12,500㎡ 이상 1입니다. 개는 최소 면적이 60㎡로 따로 계산합니다.</p></div></details><details><summary>방목 사육시설의 부과계수는 어떻게 되나요?</summary><div class="a"><p>시행령 별표 4 제2호 비고 2 라목은 배출시설 면적이 아니라 <strong>사육 마릿수</strong>로 계수를 정합니다: 돼지 36마리 이상 715마리 미만 0.1·715마리 이상 0.3, 소·젖소·말 9마리 이상 75마리 미만 0.1·75마리 이상 0.3, 닭·오리 1,500마리 이상 0.1, 양·사슴 50마리 이상 1,500마리 미만 0.1·1,500마리 이상 0.3입니다. 예: 방목 돼지 800마리(0.3) · 1개월 → 30일 × 300,000원 × 0.3 = 2,700,000원.</p></div></details><details><summary>가중·감경은 어떻게 되나요?</summary><div class="a"><p>시행령 별표 4 제1호(일반기준): 시장·군수·구청장은 배출시설의 규모, 수질보전특별대책지역 등 특정지역 여부, 위반행위의 정도 등을 고려하여 과징금 금액의 <strong>2분의 1 범위에서 가중하거나 감경</strong>할 수 있습니다. 계산기에서는 −50%에서 +50% 사이로 입력합니다. 예: 돼지 2,000㎡ · 1개월 3,600,000원 → +50% 가중 <strong>5,400,000원</strong> / −50% 감경 <strong>1,800,000원</strong>. 가중·감경 여부와 비율은 처분권자 재량이므로 입력값은 참고 계산입니다.</p></div></details><details><summary>수질보전특별대책지역 등 특정지역이면 어떻게 되나요?</summary><div class="a"><p>별표 4 일반기준은 “<strong>수질보전특별대책지역 등 특정지역의 경우에는 감경할 수 없다</strong>”고 정합니다. 계산기에서 특정지역을 체크하면 감경률을 입력해도 0%로 처리합니다. 예: 돼지 2,000㎡ · 1개월에서 −50%를 입력하고 특정지역을 체크하면 1,800,000원이 아니라 3,600,000원이 됩니다. 가중은 특정지역에서도 가능합니다(총액 1억원 한도).</p></div></details><details><summary>과징금이 1억원을 넘을 수 있나요?</summary><div class="a"><p>넘을 수 없습니다. 법 제18조의2①·제33조①이 <strong>1억원 이하</strong>로 정하고, 별표 4 일반기준도 “가중하는 경우에는 과징금 총액이 1억원을 초과할 수 없다”고 정합니다. 예: 돼지 10,000㎡ 이상(계수 2) · 6개월(180일) → 180일 × 300,000원 × 2 = 108,000,000원이지만 <strong>100,000,000원</strong>으로 제한됩니다. 여기에 +50%를 가중하면 162,000,000원이 되지만 역시 100,000,000원입니다.</p></div></details><details><summary>가축분뇨관련영업자 영업정지 갈음 과징금은 어떻게 계산하나요?</summary><div class="a"><p>법 제33조①은 가축분뇨관련영업자가 제32조제1항제4호부터 제14호까지 및 제16호부터 제19호까지의 어느 하나에 해당하여 영업정지처분을 하여야 하는 경우로서 그 처분이 해당 영업의 이용자에게 심한 불편을 주거나 환경오염 등을 초래할 우려가 있는 때 <strong>영업정지처분을 갈음하여 1억원 이하의 과징금</strong>을 부과·징수할 수 있다고 정합니다. 금액은 시행령 별표 6이 <strong>위반행위 1~13호 × 영업정지 1개월·3개월·6개월 정액</strong>으로 정합니다. 예: 제2호 법 제17조제4항 관리기준 위반 · 1개월 → <strong>10,000,000원</strong>, 3개월 → 20,000,000원, 6개월 → 50,000,000원.</p></div></details><details><summary>별표 6의 위반행위 1~13호는 무엇인가요?</summary><div class="a"><p>① 법 제17조제1항 위반(시설관리업 5천만·처리업 규모별 5천만·7천만·1억원, 6개월) ② 법 제17조제4항 관리기준 위반(1천만·2천만·5천만원) ③ 법 제26조제2항 수집·운반·처리기준 위반(가목 고의·중과실 방류 1억원, 나목 그 밖 1천만·2천만·5천만원) ④ 허가 업종 외 영업(5천만원) ⑤ 변경허가 없이 영업(1천만·2천만·5천만원) ⑥ 허가기준 미달(가~라목 1천만·2천만원, 마목 처리시설 2천만·5천만원) ⑦ 상호·성명 사용·허가증 대여(5천만원) ⑧ 법 제30조제1항 요금 기준 위반(1천만·2천만·5천만원) ⑨ 법 제30조제2항 준수사항 위반(1천만·2천만·5천만원) ⑩ 전자인계관리시스템 운영관리 준수 위반(1천만·2천만·5천만원) ⑪ 전자인계 확인 협조 거부(1천만·2천만·5천만원) ⑫ 장부 기록·보존 위반·거짓 기재(1천만·2천만·5천만원) ⑬ 보고·자료제출 거부·거짓 또는 출입·검사 거부·방해·기피(1천만·2천만·5천만원)입니다. 괄호 안은 영업정지 1개월·3개월·6개월 순서이며, 한 기간만 적은 항목은 그 기간의 정액만 있습니다.</p></div></details><details><summary>별표 6에 금액이 없는 위반행위가 있나요?</summary><div class="a"><p>있습니다. 법 제33조①은 제32조제1항<strong>제4호부터 제14호까지 및 제16호부터 제19호까지</strong>를 열거하지만, 시행령 별표 6에는 <strong>제4호(처리시설 설치기준 위반)·제5호(준공검사 미이행)</strong>에 해당하는 금액이 없습니다. 또 제1호·3호 가목·4호·7호는 영업정지 6개월 정액만, 제6호 가~라목은 1개월·3개월 정액만 정하고 있습니다. 계산기는 해당 기간을 고르면 오류로 안내합니다.</p></div></details><details><summary>영업정지 기간이 감경되면 과징금은 어떻게 되나요?</summary><div class="a"><p>별표 6은 영업정지 <strong>1개월·3개월·6개월</strong>의 열별로 정액을 정하고 있습니다. 시행규칙 별표 7(행정처분기준)에 따라 영업정지 기간이 감경·가중되어 바뀌면 그 변경된 기간에 해당하는 별표 6의 정액을 적용합니다. 계산기에서는 실제 처분될 영업정지 기간을 선택하세요. 별표 6 자체에는 별도의 가중·감경 규정이 없습니다.</p></div></details><details><summary>납부기한은 언제인가요?</summary><div class="a"><p>시행령 제14조의2③·제20조③: 통지를 받은 자는 <strong>납부통지일부터 30일 이내</strong>에 시장·군수·구청장이 정하는 수납기관에 과징금을 내야 합니다. 사용중지 갈음(제14조의2③)에는 <strong>천재지변이나 그 밖의 부득이한 사유로 기간 내에 낼 수 없는 경우 그 사유가 없어진 날부터 7일 이내</strong>에 낸다는 단서가 있고, 영업정지 갈음(제20조③)에는 이 단서가 없습니다. 예: 납부통지일 2026-12-28 → 납부기한 2027-01-27.</p></div></details><details><summary>납부기한을 넘기면 가산금이 붙나요?</summary><div class="a"><p>가축분뇨법·시행령에는 <strong>가산금률 규정이 없어</strong> 가산금을 계산하지 않습니다. 납부기한까지 과징금을 내지 아니하면 법 제18조의2②·제33조③에 따라 <strong>「지방행정제재ㆍ부과금의 징수 등에 관한 법률」에 따라 징수</strong>합니다. 같은 법 제8조는 납부기한이 지난 날부터 50일 이내에 독촉장을 발급하고(납부기한은 발급일부터 20일 이내), 제9조는 독촉장 기한까지 완납하지 않으면 재산을 압류합니다. 같은 법 제2조6호의 가산금은 “관계법에 따라 가산하여 징수하는 금액”이라 이 법 자체에 가산금률은 없습니다. 그 밖에 관허사업 제한(제7조의2), 체납자 명단공개(제7조의3, 1년 경과·1천만원 이상), 소액 징수면제(제7조의5, 고지서 1장당 2천원 미만)가 있습니다.</p></div></details><details><summary>이의가 있으면 어떻게 하나요?</summary><div class="a"><p>시행규칙 별지 제11호서식 과징금납부통지서는 “이 통지서에 이의가 있는 경우 「행정기본법」 제36조에 따라 통지서를 받은 날부터 <strong>30일 이내</strong>에 이의신청을 할 수 있으며, 이의신청을 한 경우에도 이의신청과 관계없이 통지서를 받은 날부터 <strong>90일 이내</strong>에 「행정심판법」에 따라 행정심판을 청구하거나 「행정소송법」에 따른 행정소송을 제기할 수 있습니다”라고 안내합니다. 예: 납부통지일 2026-12-28 → 이의신청 2027-01-27, 행정심판 2027-03-28.</p></div></details><details><summary>과징금은 누가 부과하고 어디에 쓰나요?</summary><div class="a"><p>부과·징수권자는 <strong>시장·군수·구청장</strong>입니다(법 제18조의2①·제33조①, 시행령 제14조의2②·제20조②). 별지 제11호서식은 특별자치시장·특별자치도지사·시장·군수·구청장을 수납기관 직인란에 적고 있습니다. 징수한 과징금은 <strong>환경보전사업의 용도로만</strong> 사용하여야 합니다(법 제18조의2③·제33조④).</p></div></details><details><summary>사용중지·영업정지 갈음 과징금은 아무 때나 부과되나요?</summary><div class="a"><p>아니요, 요건이 있습니다. 사용중지 갈음(법 제18조의2①)은 제18조①5~11호에 따라 <strong>사용중지를 명하여야 하는 경우</strong>로서 그 사용중지가 <strong>가축처분의 곤란, 그 밖에 공익에 현저한 지장을 줄 우려</strong>가 있다고 인정되는 경우이고, 영업정지 갈음(법 제33조①)은 제32조①4~14호·16~19호 위반으로 <strong>영업정지처분을 하여야 하는 경우</strong>로서 그 처분이 <strong>이용자에게 심한 불편을 주거나 환경오염 등을 초래할 우려</strong>가 있는 때입니다. 두 요건 모두 처분권자의 재량 판단이며, 갈음 여부가 정해지면 금액은 시행령 별표 4·별표 6으로 산정합니다.</p></div></details><details><summary>사용중지 갈음 과징금은 어떤 위반행위가 대상인가요?</summary><div class="a"><p>법 제18조제1항제5호부터 제11호까지입니다: ⑤ 제10조제2항 조치명령 미이행 ⑥ 설치 금지 장소가 아닌 곳에서 설치허가·신고 없이 배출시설 설치 ⑦ 변경허가·변경신고 없이 배출시설 변경 ⑧ 제12조① 처리시설 설치·변경 미이행 ⑨ 제15조 준공검사 없이 사용 ⑩ 제17조①제1호(처리시설에 유입하지 않고 배출·배출할 수 있는 시설 설치) 또는 제2호(중간배출·중간배출 시설 설치) 행위 ⑪ 제17조⑤ 개선명령 미이행. 구체적인 사용중지 기간은 시행규칙 별표 7 제2호 가목의 행정처분기준을 따르며, 사용중지 1개월은 30일로 봅니다(별표 4 비고 1).</p></div></details><details><summary>계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?</summary><div class="a"><p>실제 과징금은 시장·군수·구청장이 위반행위·배출시설 규모(사육 마릿수)·사용중지 기간·가중·감경 요건을 확인해 부과하며, 과징금 납부통지서(시행규칙 별지 제11호서식)에 적힌 금액이 우선합니다. 가축 구분·규모 구간, 사용중지 기간(개월·일), 가중·감경률, 특정지역 여부, 위반행위·영업정지 기간을 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 법률 자문이 아닙니다.</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="env-crime-penalty.html">환경범죄단속법 과징금 계산기</a></li><li><a href="marine-env-charge.html">해양환경개선부담금 계산기</a></li><li><a href="fishery-resource-levy.html">수산자원조성금 계산기</a></li><li><a href="water-emission-charge.html">수질 기본배출부과금 계산기</a></li><li><a href="water-excess-charge.html">수질 초과배출부과금 계산기</a></li><li><a href="air-emission-charge.html">대기 기본배출부과금 계산기</a></li><li><a href="air-excess-charge.html">대기 초과배출부과금 계산기</a></li><li><a href="air-cap-penalty.html">대기 총량초과과징금 계산기</a></li><li><a href="water-cap-penalty.html">수질 오염총량초과과징금 계산기</a></li><li><a href="ets-penalty.html">온실가스 배출권 과징금 계산기</a></li><li><a href="waste-disposal-charge.html">폐기물처분부담금 계산기</a></li><li><a href="groundwater-charge.html">지하수이용부담금 계산기</a></li><li><a href="water-causer-charge.html">상수도 원인자부담금 계산기</a></li><li><a href="metro-transit-charge.html">광역교통시설부담금 계산기</a></li><li><a href="greenbelt-conservation-fee.html">개발제한구역 보전부담금 계산기</a></li><li><a href="ecosystem-conservation-fee.html">생태계보전부담금 계산기</a></li><li><a href="grassland-replacement-fee.html">대체초지조성비 계산기</a></li><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li><li><a href="replot-settlement.html">환지 청산금 계산기</a></li><li><a href="river-occupancy-fee.html">하천점용료 계산기</a></li><li><a href="public-waters-fee.html">공유수면 점용·사용료 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260918&lsiSeq=284291" rel="nofollow noopener" target="_blank">국가법령정보센터 — 가축분뇨의 관리 및 이용에 관한 법률 (시행 2026. 9. 18., 법률 제21462호, 2026. 3. 17. 타법개정)</a> — 제17조 배출시설 및 처리시설의 관리 등(①1호·2호, ④ 관리기준, ⑤ 개선명령), 제18조 허가취소 등(①5~11호 사용중지, 6개월 이내), 제18조의2 과징금 처분(① 제18조①5~11호 사용중지 갈음 1억원 이하 과징금, ② 지방행정제재법에 따라 징수, ③ 환경보전사업 용도, ④ 대통령령 위임), 제32조 허가의 취소 등(①4~14호·16~19호), 제33조 과징금 처분(① 제32조①4~14호·16~19호 영업정지 갈음 1억원 이하, ③ 지방행정제재법에 따라 징수, ④ 환경보전사업 용도)</li><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260728&lsiSeq=288401" rel="nofollow noopener" target="_blank">국가법령정보센터 — 가축분뇨의 관리 및 이용에 관한 법률 시행령 (시행 2026. 7. 28., 대통령령 제36535호, 2026. 7. 28. 일부개정)</a> — 제14조의2 과징금 처분(① 별표 4 산정기준, ② 서면·전자문서 통지, ③ 납부통지일부터 30일 이내·천재지변 등은 사유가 없어진 날부터 7일 이내, ④ 영수증, ⑤ 기후에너지환경부령), 제20조 과징금의 부과 등(① 별표 6, ② 서면 통지, ③ 납부통지일부터 30일 이내, ④ 영수증, ⑤ 기후에너지환경부령)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=167479697" rel="nofollow noopener" target="_blank">국가법령정보센터 — 가축분뇨의 관리 및 이용에 관한 법률 시행령 [별표 4] 과징금의 산정기준 (제14조의2제1항 관련, 신설 2015. 3. 24.)</a> — 1. 일반기준 — 배출시설의 규모, 수질보전특별대책지역 등 특정지역 여부, 위반행위의 정도 등을 고려하여 과징금 금액의 2분의 1 범위에서 가중·감경. 다만 가중하는 경우 과징금 총액 1억원 초과 금지, 특정지역은 감경 불가. 2. 개별기준 — 과징금 금액 = 사용중지일수 × 1일당 부과금액(30만원) × 가축별 부과계수 · 비고 1: 사용중지일수는 법 제18조에 따른 행정처분의 기준에 따르되 사용중지 1개월은 30일로 본다 · 비고 2: 가. 돼지(50/1,000/2,000/3,000/5,000/10,000㎡ → 0.1·0.2·0.4·0.8·1·2), 나. 소·젖소 또는 말(100/900/2,400/3,600/5,000/6,000㎡ → 0.1·0.2·0.4·0.8·1·2), 다. 닭·오리·메추리·양·사슴 또는 개(200㎡(개는 60㎡)/2,500/7,500/12,500㎡ → 0.1·0.3·0.6·1), 라. 방목 사육시설(돼지 36~715마리 0.1·715마리 이상 0.3, 소·젖소·말 9~75마리 0.1·75마리 이상 0.3, 닭·오리 1,500마리 이상 0.1, 양·사슴 50~1,500마리 0.1·1,500마리 이상 0.3)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=167479715" rel="nofollow noopener" target="_blank">국가법령정보센터 — 가축분뇨의 관리 및 이용에 관한 법률 시행령 [별표 6] 위반행위별 과징금의 금액 (제20조제1항 관련, 개정 2022. 4. 12.)</a> — 위반행위 1~13호 — 1. 법 제17조제1항 위반(가. 시설관리업 5천만원, 나. 처리업 100~200톤 5천만원, 다. 200~300톤 7천만원, 라. 300톤 이상 1억원) / 2. 법 제17조제4항 관리기준 위반(1천만·2천만·5천만원) / 3. 법 제26조제2항 위반(가. 고의·중대한 과실 방류 1억원, 나. 그 밖 1천만·2천만·5천만원) / 4. 허가 업종 외 영업 5천만원 / 5. 변경허가 없이 영업(1천만·2천만·5천만원) / 6. 허가기준 미달(가~라목 1천만·2천만원, 마목 2천만·5천만원) / 7. 상호·성명 사용·허가증 대여 5천만원 / 8. 요금 기준 위반(1천만·2천만·5천만원) / 9. 준수사항 위반(1천만·2천만·5천만원) / 10. 전자인계관리시스템 운영관리 위반(1천만·2천만·5천만원) / 11. 전자인계 확인 협조 거부(1천만·2천만·5천만원) / 12. 장부 기록·보존 위반·거짓 기재(1천만·2천만·5천만원) / 13. 보고·자료제출 거부·거짓 또는 출입·검사 거부·방해·기피(1천만·2천만·5천만원)</li><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260918&lsiSeq=289039" rel="nofollow noopener" target="_blank">국가법령정보센터 — 가축분뇨의 관리 및 이용에 관한 법률 시행규칙 (시행 2026. 9. 18., 기후에너지환경부령 제54호, 2026. 8. 27. 타법개정)</a> — 제17조 행정처분기준(별표 7), 제17조의2 과징금의 납부통지(① 별지 제11호서식 과징금납부통지서, ② 징수절차는 「국고금 관리법 시행규칙」 준용)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=168633495" rel="nofollow noopener" target="_blank">국가법령정보센터 — 가축분뇨의 관리 및 이용에 관한 법률 시행규칙 [별표 7] 행정처분기준 (제17조 관련, 개정 2024. 12. 10.)</a> — 1. 일반기준(가~라목) — 위반행위 둘 이상 시 무거운 기준, 최근 1년(제2호가목은 2년) 같은 위반 가중, 감경 사유 6가지(영업정지 1/2 범위 감경, 허가취소·등록취소는 6개월 이상 영업정지 또는 법 제18조의2 과징금 처분으로 감경) · 2.가. 배출시설설치·운영자 행정처분: 법 제18조①5~11호의 사용중지 1개월·2개월·3개월 기준 / 2.다. 가축분뇨관련영업자 행정처분: 법 제32조①4~19호의 영업정지 1·3·6개월·허가취소 기준</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=168633649" rel="nofollow noopener" target="_blank">국가법령정보센터 — 가축분뇨의 관리 및 이용에 관한 법률 시행규칙 [별지 제11호서식] 과징금영수필통지서·과징금납부통지서·과징금납부영수증 (개정 2025. 12. 26.)</a> — 이의신청 안내 — 「행정기본법」 제36조에 따라 통지서를 받은 날부터 30일 이내 이의신청, 이의신청과 관계없이 통지서를 받은 날부터 90일 이내 「행정심판법」에 따라 행정심판 청구 또는 「행정소송법」에 따른 행정소송 제기 · 근거 법조문: 법 제18조의2제1항·제33조제1항, 시행령 제14조의2제2항·제20조제2항, 시행규칙 제17조의2제1항</li><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260102&lsiSeq=276079" rel="nofollow noopener" target="_blank">국가법령정보센터 — 국고금 관리법 (시행 2026. 1. 2., 법률 제21065호) 제47조 국고금의 끝수 계산</a> — 제47조① 국고금의 수입 또는 지출에서 10원 미만의 끝수가 있을 때에는 그 끝수는 계산하지 아니하고, 전액이 10원 미만일 때에도 그 전액을 계산하지 아니함</li><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260205&lsiSeq=283249" rel="nofollow noopener" target="_blank">국가법령정보센터 — 지방행정제재ㆍ부과금의 징수 등에 관한 법률 (시행 2026. 2. 5., 법률 제21329호)</a> — 제2조6호 가산금 정의(지방행정제재ㆍ부과금관계법에 따라 가산하여 징수하는 금액 — 가축분뇨법에 가산금률 규정 없음), 제7조의2 관허사업 제한, 제7조의3 체납자 명단공개(1년 경과·1천만원 이상), 제7조의5 소액 징수면제(고지서 1장당 2천원 미만), 제8조 독촉(납부기한이 지난 날부터 50일 이내 독촉장, 납부기한은 발급일부터 20일 이내), 제9조 압류</li><li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 행정기본법 제36조(처분에 대한 이의신청)·행정심판법 제27조(심판청구 기간)</a> — 행정기본법 제36조 이의신청은 처분이 있음을 안 날부터 30일 이내 — 시행규칙 별지 제11호서식 안내문이 같은 기간을 적고 있음. 행정심판법 제27조 행정심판 청구는 처분이 있음을 안 날부터 90일 이내</li><li><a href="https://moleg.go.kr/board.es?act=view&bid=0048&list_no=145036&mid=a10501000000&nPage=1" rel="nofollow noopener" target="_blank">법제처 — 이의신청 제도 활성화를 위한 44개 부령 일괄정비 개정안 공포 (2025. 12. 26.)</a> — 「가축분뇨의 관리 및 이용에 관한 법률 시행규칙」 별지 제11호서식 과징금납부통지서에 이의신청 안내(행정기본법 제36조)가 포함되도록 2025. 12. 26. 개정</li><li><a href="https://govbrief.kr/scan/010297/18%EC%9D%982/" rel="nofollow noopener" target="_blank">공식 조문 원문 교차 확인 — 가축분뇨의 관리 및 이용에 관한 법률 제18조·제18조의2·제32조·제33조 (시행 2026. 9. 18.)</a> — 제18조제2항·시행규칙 제17조(행정처분기준) 연결, 제18조의2·제33조 조문 원문 대조</li><li><a href="https://govbrief.kr/scan/010527/20/" rel="nofollow noopener" target="_blank">가축분뇨의 관리 및 이용에 관한 법률 시행령 제14조의2·제20조·[별표 4]·[별표 6] 조문정보 (현행 2026. 7. 28.)</a> — 제14조의2 과징금 처분, 제20조 과징금의 부과 등, 별표 4 과징금의 산정기준, 별표 6 위반행위별 과징금의 금액 원문 교차 확인</li></ul><p class="updated">기준 확인일 2026-12-28. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-28
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/livestock-manure-penalty.js?v=20261228a"></script>
+<script>
+(function () {
+  var F = 'f-lmp';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function numv(n) {
+    n = Number(n) || 0;
+    var r = Math.round(n * 10000) / 10000;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r));
+    var s = r.toFixed(4).replace(/0+$/, '').replace(/\.$/, '').split('.');
+    return App.comma(parseInt(s[0], 10)) + (s[1] ? '.' + s[1] : '');
+  }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleGroups() {
+    var mode = App.val(F, 'mode') || 'facility';
+    var isFac = mode !== 'business';
+    var m1 = el('m1'), m2 = el('m2');
+    if (m1) m1.style.display = isFac ? '' : 'none';
+    if (m2) m2.style.display = isFac ? 'none' : '';
+    var lk = App.val(F, 'livestock') || 'pig';
+    var unit = lk.indexOf('grazing') === 0 ? '마리' : '㎡';
+    var u = el('area-unit'); if (u) u.textContent = unit;
+    var hint = el('area-hint');
+    if (hint) hint.textContent = unit === '마리' ? '사육 마릿수 — 방목 사육시설(라목)' : '면적 (㎡) — 가축별 최소 규모 이상';
+  }
+  function read() {
+    return {
+      mode: App.val(F, 'mode') || 'facility',
+      livestock: App.val(F, 'livestock') || 'pig',
+      area: App.nval(F, 'area'),
+      months: App.nval(F, 'months'),
+      days: App.nval(F, 'days'),
+      adjustPct: App.nval(F, 'adjustPct'),
+      specialArea: App.checked(F, 'specialArea'),
+      violation: App.val(F, 'violation') || 'v2',
+      period: App.val(F, 'period') || '1',
+      noticeDate: App.val(F, 'noticeDate') || '2026-12-28'
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + esc(c.badge) + '</strong></td></tr>';
+    });
+    return table(r.tableNotes.checksCaption, ['기준', '내용', '판정'], rows);
+  }
+  function factorHtml(r) {
+    var rows = r.factorTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + ' (' + esc(x.group) + ')</td>' +
+        '<td>' + esc(x.band) + '</td><td>' + x.coef + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.factorCaption, ['가축 구분', '배출시설 규모 (방목은 사육 마릿수)', '부과계수', '현재'], rows);
+  }
+  function daysHtml(r) {
+    if (!r.daysTable.length) {
+      return table(r.tableNotes.daysCaption, ['구분', '내용'],
+        ['<tr><td>모드 1 전용</td><td>사용중지 기간별 과징금 표는 ① 배출시설·처리시설 사용중지 갈음 모드(별표 4)에서 보여 줍니다. 모드 2는 아래 별표 6 비교표를 보세요.</td></tr>']);
+    }
+    var rows = r.daysTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + x.months + '개월</td><td>' + x.days + '일</td>' +
+        '<td>' + won(x.baseAmount) + '</td><td>' + won(x.finalAmount) + (x.capped ? ' (1억원 상한)' : '') + '</td>' +
+        '<td>' + (x.selected ? '현재' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.daysCaption, ['사용중지 기간', '일수', '산정 과징금 (가중·감경 전)', '현재 조정 반영 후 (1억원 상한)', '현재'], rows);
+  }
+  function adjustHtml(r) {
+    if (!r.adjustTable.length) {
+      return table(r.tableNotes.adjustCaption, ['구분', '내용'],
+        ['<tr><td>모드 1 전용</td><td>가중·감경 시나리오는 ① 사용중지 갈음 모드(별표 4 일반기준)에만 있습니다. ② 영업정지 갈음(별표 6)은 정액 과징금입니다.</td></tr>']);
+    }
+    var rows = r.adjustTable.map(function (x) {
+      var lab = x.pct > 0 ? '+' + x.pct + '%' : (x.pct < 0 ? String(x.pct) + '%' : '0% (조정 없음)');
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + lab + '</td>' +
+        '<td>' + (x.blocked ? '감경 불가' : x.effectivePct + '%') + '</td>' +
+        '<td>' + won(x.rawAmount) + '</td><td>' + won(x.finalAmount) + (x.capped ? ' (1억원 상한)' : '') + '</td>' +
+        '<td>' + (x.selected ? '현재' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.adjustCaption, ['조정률', '적용률', '조정 후 금액', '최종 (1억원 상한)', '현재'], rows);
+  }
+  function vioHtml(r) {
+    function amt(v) { return v > 0 ? won(v) : '—'; }
+    var rows = r.vioTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.short) + '</td><td>' + esc(x.basis) + '</td>' +
+        '<td>' + amt(x.m1) + '</td><td>' + amt(x.m3) + '</td><td>' + amt(x.m6) + '</td><td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.vioCaption, ['위반행위 (별표 6 제1~13호)', '근거 법조문', '영업정지 1개월', '영업정지 3개월', '영업정지 6개월', '현재'], rows);
+  }
+  function dueHtml(r) {
+    var rows = [
+      '<tr><td>납부통지일</td><td>' + esc(r.noticeDate) + '</td><td>—</td></tr>',
+      '<tr class="hi"><td>납부기한 (납부통지일 + 30일)</td><td>' + esc(r.dueDate) + '</td><td>시행령 제' + (r.mode === 'facility' ? '14조의2③' : '20조③') + '</td></tr>',
+      '<tr><td>이의신청 (통지서 받은 날부터 30일 이내)</td><td>' + esc(r.objectionDeadline) + '</td><td>행정기본법 제36조 · 시행규칙 별지 제11호서식</td></tr>',
+      '<tr><td>행정심판 (통지서 받은 날부터 90일 이내)</td><td>' + esc(r.appealDeadline) + '</td><td>행정심판법 제27조 · 시행규칙 별지 제11호서식</td></tr>'
+    ];
+    if (r.mode === 'facility') {
+      rows.push('<tr><td>천재지변 등 부득이한 사유 (단서)</td><td>그 사유가 없어진 날부터 7일 이내</td><td>시행령 제14조의2③ 단서 (제20조③에는 단서 없음)</td></tr>');
+    }
+    return table(r.tableNotes.dueCaption, ['구분', '기한', '근거'], rows);
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '과징금 (최종)';
+    el('res-main').textContent = '0';
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-factor').innerHTML = '';
+    el('tbl-days').innerHTML = '';
+    el('tbl-adjust').innerHTML = '';
+    el('tbl-vio').innerHTML = '';
+    el('tbl-due').innerHTML = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '가축분뇨 과징금 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcLivestockManurePenalty.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    var verdict = el('verdict');
+    var rows = [];
+    var cap = '';
+
+    if (r.mode === 'facility') {
+      rows.push({ k: '계산 모드', v: '배출시설·처리시설 사용중지 갈음 (법 제18조의2 · 시행령 별표 4)' });
+      rows.push({ k: '가축 구분·규모', v: r.livestockLabel + ' ' + numv(r.area) + r.unit + ' — ' + r.bandText + ' → 부과계수 ' + r.coef });
+      rows.push({ k: '사용중지일수', v: r.months + '개월 × 30일 + ' + r.extraDays + '일 = ' + App.comma(r.totalDays) + '일 (1개월 = 30일, 별표 4 비고 1)' });
+      rows.push({ k: '산식 (가중·감경 전)', v: App.comma(r.totalDays) + '일 × 300,000원 × ' + r.coef + ' = ' + won(r.baseAmount) });
+      if (r.adjustBlocked) {
+        rows.push({ k: '가중·감경', v: '특정지역 감경 불가 — 입력 ' + r.adjustPct + '% → 0% 적용 (별표 4 일반기준)' });
+      } else if (r.adjustPct > 0) {
+        rows.push({ k: '가중·감경', v: '가중 +' + r.adjustPct + '% → ' + won(r.adjustedAmount) + ' (별표 4 일반기준 ½ 범위)' });
+      } else if (r.adjustPct < 0) {
+        rows.push({ k: '가중·감경', v: '감경 ' + r.adjustPct + '% → ' + won(r.adjustedAmount) + ' (별표 4 일반기준 ½ 범위)' });
+      } else {
+        rows.push({ k: '가중·감경', v: '없음 (0%) — 별표 4 일반기준 ½ 범위 가중·감경' });
+      }
+      rows.push({ k: '1억원 상한', v: r.capApplied
+        ? '적용 — ' + App.comma(r.preCapAmount) + '원 → 100,000,000원 (법 제18조의2① · 별표 4 일반기준)'
+        : '해당 없음 (' + App.comma(r.preCapAmount) + '원)' });
+      rows.push({ k: '과징금 (최종)', v: won(r.finalCharge), cls: 'sum plus' });
+      rows.push({ k: '납부기한', v: r.dueDate + ' — 납부통지일 ' + r.noticeDate + '부터 30일 이내 (시행령 제14조의2③)' });
+      rows.push({ k: '이의신청', v: r.objectionDeadline + ' — 통지서 받은 날부터 30일 이내 (행정기본법 제36조)' });
+      rows.push({ k: '행정심판', v: r.appealDeadline + ' — 통지서 받은 날부터 90일 이내 (행정심판법 제27조)' });
+      rows.push({ k: '가산금', v: '규정 없음 — 미반영 (미납 시 지방행정제재ㆍ부과금의 징수 등에 관한 법률에 따라 징수)' });
+
+      verdict.textContent = '가축분뇨 과징금 — 배출시설·처리시설 사용중지 갈음 (별표 4)';
+      if (r.capApplied) verdict.textContent += ' · 1억원 상한 적용';
+      if (r.adjustBlocked) verdict.textContent += ' · 특정지역 감경 불가';
+
+      var chain = App.comma(r.totalDays) + '일 × 300,000원 × ' + r.coef + ' = ' + won(r.baseAmount);
+      if (r.adjustBlocked) chain += ' · 특정지역 감경 불가(0%)';
+      else if (r.adjustPct !== 0) chain += ' · ' + (r.adjustPct > 0 ? '가중 +' : '감경 ') + r.adjustPct + '% → ' + won(r.adjustedAmount);
+      if (r.capApplied) chain += ' · 1억원 상한 → ' + won(r.finalCharge);
+      cap = chain + ' · 납부기한 ' + r.dueDate;
+
+      window.__lastResult = '가축분뇨 과징금(사용중지 갈음) — ' + r.livestockLabel + ' ' + numv(r.area) + r.unit +
+        ' · ' + App.comma(r.totalDays) + '일 × 300,000원 × ' + r.coef + ' = ' + won(r.baseAmount) +
+        (r.adjustBlocked ? ' · 특정지역 감경 불가(0%)' : (r.adjustPct !== 0 ? ' · ' + (r.adjustPct > 0 ? '가중 +' : '감경 ') + r.adjustPct + '% → ' + won(r.adjustedAmount) : '')) +
+        (r.capApplied ? ' · 1억원 상한 → ' + won(r.finalCharge) : '') +
+        ' = ' + won(r.finalCharge) + ' · 납부기한 ' + r.dueDate + ' · 바로계산';
+    } else {
+      rows.push({ k: '계산 모드', v: '가축분뇨관련영업자 영업정지 갈음 (법 제33조 · 시행령 별표 6)' });
+      rows.push({ k: '위반행위', v: r.vioLabel + ' — ' + r.vioBasis });
+      rows.push({ k: '영업정지 기간', v: r.period + '개월' });
+      rows.push({ k: '별표 6 정액', v: won(r.amount) + ' (시행령 별표 6 제' + r.vioItem + '호' + (r.vioSub ? ' ' + r.vioSub + '목' : '') + ')' });
+      rows.push({ k: '과징금 (최종)', v: won(r.finalCharge), cls: 'sum plus' });
+      rows.push({ k: '납부기한', v: r.dueDate + ' — 납부통지일 ' + r.noticeDate + '부터 30일 이내 (시행령 제20조③)' });
+      rows.push({ k: '이의신청', v: r.objectionDeadline + ' — 통지서 받은 날부터 30일 이내 (행정기본법 제36조)' });
+      rows.push({ k: '행정심판', v: r.appealDeadline + ' — 통지서 받은 날부터 90일 이내 (행정심판법 제27조)' });
+      rows.push({ k: '가산금', v: '규정 없음 — 미반영 (미납 시 지방행정제재ㆍ부과금의 징수 등에 관한 법률에 따라 징수)' });
+
+      verdict.textContent = '가축분뇨 과징금 — 가축분뇨관련영업자 영업정지 갈음 (별표 6)';
+      cap = '영업정지 ' + r.period + '개월 · 별표 6 제' + r.vioItem + '호' + (r.vioSub ? ' ' + r.vioSub + '목' : '') + ' = ' + won(r.amount) + ' · 납부기한 ' + r.dueDate;
+      window.__lastResult = '가축분뇨 과징금(영업정지 갈음) — 별표 6 제' + r.vioItem + '호' + (r.vioSub ? ' ' + r.vioSub + '목' : '') +
+        ' · 영업정지 ' + r.period + '개월 = ' + won(r.finalCharge) + ' · 납부기한 ' + r.dueDate + ' · 바로계산';
+    }
+
+    verdict.className = 'verdict ok';
+    el('res-label').textContent = '과징금 (최종)';
+    el('res-main').textContent = App.comma(r.finalCharge);
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = cap;
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-factor').innerHTML = factorHtml(r);
+    el('tbl-days').innerHTML = daysHtml(r);
+    el('tbl-adjust').innerHTML = adjustHtml(r);
+    el('tbl-vio').innerHTML = vioHtml(r);
+    el('tbl-due').innerHTML = dueHtml(r);
+
+    var warnHtml = '';
+    if (r.warnings && r.warnings.length) {
+      warnHtml += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    warnHtml += '<div class="note">이 결과는 「가축분뇨의 관리 및 이용에 관한 법률」(시행 2026. 9. 18., 법률 제21462호) 제18조·제18조의2·제32조·제33조, ' +
+      '「가축분뇨의 관리 및 이용에 관한 법률 시행령」(시행 2026. 7. 28., 대통령령 제36535호) 제14조의2·제20조·별표 4·별표 6(개정 2022. 4. 12.), ' +
+      '「가축분뇨의 관리 및 이용에 관한 법률 시행규칙」(시행 2026. 9. 18., 기후에너지환경부령 제54호) 제17조의2·별표 7, 「국고금 관리법」 제47조①을 대조해 산정한 참고값입니다. ' +
+      '실제 부과액은 시장·군수·구청장의 과징금 납부통지서(시행규칙 별지 제11호서식)가 우선합니다.</div>';
+    el('reason-box').innerHTML = warnHtml;
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '가축분뇨 과징금 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
