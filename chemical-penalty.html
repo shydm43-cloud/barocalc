@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>화학물질 과징금 계산기 2026 — 화관법 영업정지 갈음 과징금(영업정지일수 × 연매출 ÷ 3,600 · 단일 사업장 ÷ 7,200, ½ 가중·감경, 매출액 5%·2.5% 상한) · 화평법 미등록·변경등록 위반 과징금(위반기간 × 연매출 ÷ 7,200 · 단일 ÷ 14,400, 가산금 연 3%) (화학물질관리법 제35조·제36조·시행령 별표 1 · 화학물질등록평가법 제17조의2·시행령 별표 4)</title>
+<meta name="description" content="화학물질관리법 제35조·제36조, 시행령 제14조~제16조·별표 1로 화관법 영업정지 갈음 과징금을 계산합니다. 과징금 = 영업정지일수(1개월 = 30일, 최대 6개월) × (연간 매출액 ÷ 3,600, 단일 사업장 ÷ 7,200), ½ 범위 가중·감경, 매출액 5%(단일 사업장 2.5%) 상한, 10원 미만 절사. 화평법(화학물질의 등록 및 평가 등에 관한 법률) 제17조의2·시행령 별표 4의 미등록·변경등록 위반 과징금 = 위반기간(일) × (연간 매출액 ÷ 7,200, 단일 사업장 ÷ 14,400), 매출액 5% 상한, 체납가산금 연 3%·60개월 상한. 통지일부터 30일(화관법)·60일(화평법) 납부기한, 이의신청 30일, 행정심판 90일. 무료.">
+<link rel="canonical" href="https://shydm43-cloud.github.io/barocalc/chemical-penalty.html">
+<meta name="robots" content="index,follow">
+<meta name="author" content="바로계산 운영팀">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로계산">
+<meta property="og:title" content="화학물질 과징금 계산기 2026 — 화관법 영업정지 갈음 과징금(영업정지일수 × 연매출 ÷ 3,600 · 단일 사업장 ÷ 7,200, ½ 가중·감경, 매출액 5%·2.5% 상한) · 화평법 미등록·변경등록 위반 과징금(위반기간 × 연매출 ÷ 7,200 · 단일 ÷ 14,400, 가산금 연 3%) (화학물질관리법 제35조·제36조·시행령 별표 1 · 화학물질등록평가법 제17조의2·시행령 별표 4)">
+<meta property="og:description" content="화학물질관리법 제35조·제36조, 시행령 제14조~제16조·별표 1로 화관법 영업정지 갈음 과징금을 계산합니다. 과징금 = 영업정지일수(1개월 = 30일, 최대 6개월) × (연간 매출액 ÷ 3,600, 단일 사업장 ÷ 7,200), ½ 범위 가중·감경, 매출액 5%(단일 사업장 2.5%) 상한, 10원 미만 절사. 화평법(화학물질의 등록 및 평가 등에 관한 법률) 제17조의2·시행령 별표 4의 미등록·변경등록 위반 과징금 = 위반기간(일) × (연간 매출액 ÷ 7,200, 단일 사업장 ÷ 14,400), 매출액 5% 상한, 체납가산금 연 3%·60개월 상한. 통지일부터 30일(화관법)·60일(화평법) 납부기한, 이의신청 30일, 행정심판 90일. 무료.">
+<meta property="og:url" content="https://shydm43-cloud.github.io/barocalc/chemical-penalty.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="바로계산 — 급여·세금·대출, 3초에 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="화학물질 과징금 계산기 2026 — 화관법 영업정지 갈음 과징금(영업정지일수 × 연매출 ÷ 3,600 · 단일 사업장 ÷ 7,200, ½ 가중·감경, 매출액 5%·2.5% 상한) · 화평법 미등록·변경등록 위반 과징금(위반기간 × 연매출 ÷ 7,200 · 단일 ÷ 14,400, 가산금 연 3%) (화학물질관리법 제35조·제36조·시행령 별표 1 · 화학물질등록평가법 제17조의2·시행령 별표 4)">
+<meta name="twitter:description" content="화학물질관리법 제35조·제36조, 시행령 제14조~제16조·별표 1로 화관법 영업정지 갈음 과징금을 계산합니다. 과징금 = 영업정지일수(1개월 = 30일, 최대 6개월) × (연간 매출액 ÷ 3,600, 단일 사업장 ÷ 7,200), ½ 범위 가중·감경, 매출액 5%(단일 사업장 2.5%) 상한, 10원 미만 절사. 화평법(화학물질의 등록 및 평가 등에 관한 법률) 제17조의2·시행령 별표 4의 미등록·변경등록 위반 과징금 = 위반기간(일) × (연간 매출액 ÷ 7,200, 단일 사업장 ÷ 14,400), 매출액 5% 상한, 체납가산금 연 3%·60개월 상한. 통지일부터 30일(화관법)·60일(화평법) 납부기한, 이의신청 30일, 행정심판 90일. 무료.">
+<meta name="twitter:image" content="https://shydm43-cloud.github.io/barocalc/assets/og-cover.png">
+<meta name="theme-color" content="#1f6feb">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<script>(function(){try{var t=localStorage.getItem('brc-theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://shydm43-cloud.github.io/barocalc/#website", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/", "inLanguage": "ko-KR", "description": "2026~2027년 최신 요율로 연봉 실수령액, 4대보험, 건강보험 피부양자 자격, 주휴수당, 연차수당(미사용 연차 정산), 가사근로자 유급휴일·연차유급휴가, 교육공무직원 급여·근속수당, 교원 명예퇴직수당, 기간제교사 퇴직금·시간강사 주휴수당, 과밀부담금(서울 업무용·판매용·공공청사), 하천점용료(공작물·토지·선박·토석 채취), 공유수면 점용·사용료(인공구조물·취수·토석·준설토 배출), 생태계보전부담금(용도지역·생태·자연도 계수·감면·반환), 대체초지조성비(초지전용·경운초지 단가·감면·분할납부·보증서 예치), 환지 청산금·비례율(권리면적·평균부담률·과소토지·감보율), 퇴직금, 실업급여, 육아휴직 급여, 출산전후휴가·배우자 출산전후휴가 급여, 출산전후·유산·사산·배우자·난임치료휴가 급여, 육아기 근로시간 단축급여, 청년 주거급여 분리지급, 근로·자녀장려금, 월세 세액공제, 프리랜서 3.3%, 중개보수, 취득세, 대출 이자, 예적금 이자, 예술인 고용보험, 노무제공자(특고·플랫폼) 고용보험, 자영업자 고용보험, 노란우산공제 소득공제·해지 세금, 조기재취업수당, 간이·도산대지급금을 계산합니다. 회원가입 없이 무료.", "publisher": {"@type": "Organization", "name": "바로계산", "url": "https://shydm43-cloud.github.io/barocalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://shydm43-cloud.github.io/barocalc/chemical-penalty.html#webpage", "url": "https://shydm43-cloud.github.io/barocalc/chemical-penalty.html", "name": "화학물질 과징금 계산기 2026 — 화관법 영업정지 갈음 과징금(영업정지일수 × 연매출 ÷ 3,600 · 단일 사업장 ÷ 7,200, ½ 가중·감경, 매출액 5%·2.5% 상한) · 화평법 미등록·변경등록 위반 과징금(위반기간 × 연매출 ÷ 7,200 · 단일 ÷ 14,400, 가산금 연 3%) (화학물질관리법 제35조·제36조·시행령 별표 1 · 화학물질등록평가법 제17조의2·시행령 별표 4)", "description": "화학물질관리법 제35조·제36조, 시행령 제14조~제16조·별표 1로 화관법 영업정지 갈음 과징금을 계산합니다. 과징금 = 영업정지일수(1개월 = 30일, 최대 6개월) × (연간 매출액 ÷ 3,600, 단일 사업장 ÷ 7,200), ½ 범위 가중·감경, 매출액 5%(단일 사업장 2.5%) 상한, 10원 미만 절사. 화평법(화학물질의 등록 및 평가 등에 관한 법률) 제17조의2·시행령 별표 4의 미등록·변경등록 위반 과징금 = 위반기간(일) × (연간 매출액 ÷ 7,200, 단일 사업장 ÷ 14,400), 매출액 5% 상한, 체납가산금 연 3%·60개월 상한. 통지일부터 30일(화관법)·60일(화평법) 납부기한, 이의신청 30일, 행정심판 90일. 무료.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://shydm43-cloud.github.io/barocalc/#website"}, "dateModified": "2026-12-28"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "화학물질 과징금은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "화학물질과 관련된 두 가지 과징금을 다룹니다. ① 화학물질관리법(화관법) 영업정지 갈음 과징금(법 제36조① · 시행령 별표 1)은 유해화학물질 영업자가 법 제35조② 위반으로 영업정지를 명하여야 하는 경우에 영업정지 처분을 갈음하여 해당 사업장 매출액의 100분의 5 이하(단일 사업장을 보유한 기업은 1천분의 25 이하)의 과징금을 부과하는 제도입니다. ② 화평법(화학물질의 등록 및 평가 등에 관한 법률) 미등록·변경등록 위반 과징금(법 제17조의2① · 시행령 별표 4)은 제10조①·⑤(등록) 또는 제12조①(변경등록)을 위반해 화학물질을 제조·수입한 경우에 매출액의 100분의 5 이하(단일 사업장 1천분의 25 이하)의 과징금을 부과합니다."}}, {"@type": "Question", "name": "화학물질관리법 과징금은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시행령 별표 1 제1호에 따라 과징금 = 영업정지일수 × 1일당 과징금이고, 1일당 과징금 = 연간 매출액 × 1/3,600(단일 사업장을 보유한 기업은 연간 매출액 × 1/7,200)입니다. 여기에 법 제36조②의 2분의 1 범위(±50%) 가중·감경과 매출액의 5%(단일 사업장 2.5%) 상한을 적용합니다. 예: 연매출 360억 · 다수 사업장 · 영업정지 1개월(30일) → 30일 × (36,000,000,000원 ÷ 3,600) = 300,000,000원. 3개월이면 900,000,000원, 6개월(180일)이면 1,800,000,000원입니다."}}, {"@type": "Question", "name": "화평법 과징금은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "화평법 시행령 별표 4 제1호에 따라 과징금 = 위반기간(일) × 1일당 과징금이고, 1일당 과징금 = 연간 매출액 × 1/7,200(단일 사업장을 보유한 제조자·수입자는 연간 매출액 × 1/14,400)입니다. 여기에 법 제17조의2②의 2분의 1 범위(±50%) 가중·감경과 매출액의 5%(단일 사업장 2.5%) 상한을 적용합니다. 예: 연매출 360억 · 위반기간 180일 → 180일 × (36,000,000,000원 ÷ 7,200) = 900,000,000원."}}, {"@type": "Question", "name": "단일 사업장을 보유하고 있는 기업은 어떻게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "화관법 제36조① 단서와 화평법 제17조의2① 단서는 단일 사업장을 보유하고 있는 기업의 경우 과징금이 매출액의 1천분의 25(2.5%)를 초과하지 못하도록 정하고, 시행령 별표 1·별표 4도 1일당 과징금을 절반(화관법 3,600분의 1 → 7,200분의 1, 화평법 7,200분의 1 → 14,400분의 1)으로 정합니다. 예: 연매출 360억 · 1개월 → 다수 사업장 300,000,000원이지만 단일 사업장은 150,000,000원이고, 6개월은 900,000,000원이 상한입니다. 여기서 사업장이란 인적 설비 또는 물적 설비를 갖추고 사업 또는 사무가 이루어지는 장소(사업소 포함)를 말합니다."}}, {"@type": "Question", "name": "연간 매출액은 어떻게 산정하나요?", "acceptedAnswer": {"@type": "Answer", "text": "화관법은 영업의 전부를 정지하는 경우 처분일이 속한 연도의 직전 3개 사업연도 연평균매출액, 영업의 일부를 정지하는 경우 영업정지 대상 영업에서 발생한 연평균매출액을 기준으로 합니다(시행령 별표 1 제1호라목). 화평법은 위반행위를 한 날이 속한 사업연도의 직전 3개 사업연도 연평균 매출액을 기준으로 합니다(시행령 별표 4 제1호라목). 사업을 시작한 지 3년이 되지 않거나 휴업 등으로 산정하기 곤란하면 분기별·월별·일별 매출금액이나 영업정지 대상 영업의 전체 매출액 기여도 등을 고려하여 기후에너지환경부장관이 산정합니다."}}, {"@type": "Question", "name": "영업정지 1개월은 며칠로 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "화관법 시행령 별표 1 제1호나목은 “영업정지 기간은 법 제35조제2항에 따른 위반행위의 종류별로 위반횟수를 고려하여 산정된 기간(가중 또는 감경을 한 경우에는 그에 따라 가중 또는 감경된 기간을 말한다)을 말하며, 영업정지 1개월은 30일을 기준으로 한다”고 정합니다. 계산기는 개월 × 30일 + 추가 일수(0~29일)로 영업정지일수를 계산하며, 법 제35조②의 영업정지 상한 6개월(180일)을 넘으면 오류로 안내합니다. 예: 1개월 15일 = 45일 → 연매출 360억 기준 45일 × 10,000,000원 = 450,000,000원."}}, {"@type": "Question", "name": "영업정지 기간은 어떻게 정해지나요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제35조② 각 호의 위반행위별 영업정지 기간은 시행규칙 제40조·별표 7 행정처분의 기준(개정 2025. 10. 1.)이 1차·2차·3차·4차 이상 위반으로 나누어 정합니다. 예를 들어 제24조⑥ 적합 판정을 받지 않고 취급시설을 설치·운영한 경우(제10호)는 개선명령 → 영업정지 1개월 → 영업정지 6개월, 제25조·제34조의2 개선명령 미이행(제11호)은 영업정지 5일 → 15일 → 3개월입니다. 별표 7 일반기준 라목에 따라 처분권자는 처분기준의 2분의 1 범위에서 감경할 수 있어, 계산기에서는 실제 처분될 영업정지 기간을 입력합니다."}}, {"@type": "Question", "name": "화관법 과징금의 상한은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "법 제36조①은 해당 사업장 매출액의 100분의 5 이하(단일 사업장을 보유한 기업은 1천분의 25 이하)로 정합니다. 180일 × 1/3,600 = 5%, 180일 × 1/7,200 = 2.5%이므로 6개월(180일)이 상한과 같고, 여기에 가중하면 상한에 걸립니다. 예: 연매출 360억 · 6개월 +50% → 1,800,000,000원 × 1.50 = 2,700,000,000원이지만 상한 1,800,000,000원입니다. 5개월(150일) +50%도 2,250,000,000원 → 1,800,000,000원으로 제한됩니다."}}, {"@type": "Question", "name": "가중·감경은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "화관법 법 제36조②·시행령 별표 1 제2호는 위반행위의 종류, 사업규모, 위반횟수 등을 고려하여 과징금 금액의 2분의 1 범위에서 가중하거나 감경할 수 있다고 정합니다. 화평법 제17조의2②·시행령 별표 4 제2호는 위반행위의 내용 및 정도, 기간 및 횟수, 취득한 이익의 규모 등을 고려하여 같은 범위에서 늘리거나 줄일 수 있다고 정합니다. 계산기에는 −50%에서 +50% 사이로 입력합니다. 예: 연매출 360억 · 1개월 300,000,000원 → +50% 450,000,000원 / −50% 150,000,000원. 가중·감경 여부와 비율은 처분권자 재량이므로 입력값은 참고 계산입니다."}}, {"@type": "Question", "name": "화평법에서 과징금을 부과하는 위반행위는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "화평법 제17조의2제1항은 두 가지입니다. ① 제10조제1항 또는 제5항 위반 — 등록을 하지 아니하거나 등록한 내용과 다르게 화학물질을 제조 또는 수입한 경우, ② 제12조제1항 위반 — 변경등록을 하지 아니하거나 변경등록한 내용과 다르게 화학물질을 제조 또는 수입한 경우입니다. 두 경우 모두 과징금 산식은 위반기간 × (연간 매출액 ÷ 7,200)으로 같습니다."}}, {"@type": "Question", "name": "화평법의 위반기간은 어떻게 산정하나요?", "acceptedAnswer": {"@type": "Answer", "text": "화평법 시행령 별표 4 제1호나목은 위반행위를 한 기간을 법 제17조의2제1항 각 호의 어느 하나의 위반행위에 해당하여 화학물질을 최초로 제조 또는 수입한 시점부터 적발시점까지의 기간으로 산정한다고 정합니다. 계산기에서는 이 기간을 일수로 입력합니다(예: 180일)."}}, {"@type": "Question", "name": "화평법 과징금 상한과 매출액이 없을 때는 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "화평법 제17조의2①은 매출액의 100분의 5 이하(단일 사업장을 보유한 기업은 1천분의 25 이하)로 정하며, 360일 × 1/7,200 = 5%이므로 361일 이상은 상한에 걸립니다(예: 365일 → 1,800,000,000원). 다만, 매출액이 없거나 매출액의 산정이 곤란한 경우로서 시행령 제15조의2②가 정한 경우(영업을 시작하지 않거나 중단하는 등 영업실적이 없는 경우, 재해 등으로 매출액 산정자료가 소멸·훼손된 경우)에는 10억원 이하의 과징금을 부과할 수 있습니다. 10억원 이하의 구체적 금액을 정하는 대통령령 산식은 없어 계산기에서는 매출액이 있는 경우만 계산합니다."}}, {"@type": "Question", "name": "납부기한은 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "화관법 시행령 제15조②는 통지를 받은 날부터 30일 이내, 화평법 시행령 제15조의3②는 통지를 받은 날부터 60일 이내에 기후에너지환경부장관이 정하는 수납기관에 납부하도록 정합니다. 예: 통지일 2026-12-28 → 화관법 납부기한 2027-01-27 · 화평법 납부기한 2027-02-26. 화평법은 납부기한 다음 날부터 2년을 넘지 않는 범위에서 연기하거나 6회의 범위·6개월 이내 간격으로 분할 납부할 수 있습니다(시행령 제15조의3④)."}}, {"@type": "Question", "name": "납부기한을 넘기면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "화관법은 법 제36조④에 따라 납부기한까지 내지 아니하면 과징금 부과처분을 취소하고 영업정지 처분을 하거나 국세 체납처분의 예에 따라 징수합니다(폐업·휴업으로 영업정지 처분을 할 수 없으면 국세 체납처분의 예). 시행령 제16조①은 납부기한이 지난 후 15일 이내에 독촉장을 발부하고 납부기한은 발부일부터 10일 이내로 합니다. 화관법·시행령에는 가산금률 규정이 없어 계산기에서 가산금을 더하지 않습니다. 화평법은 법 제17조의3①·시행령 제15조의4①에 따라 납부기한 다음 날부터 납부한 날까지 연 100분의 3의 가산금이 붙고(징수기간 60개월 상한), 납부기한이 지난 후 7일 이내 서면 독촉, 독촉장 납부기한은 발급일부터 10일 이내입니다(시행령 제15조의4②·③)."}}, {"@type": "Question", "name": "화평법 체납가산금은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "화평법 시행령 제15조의4①은 가산금을 체납된 과징금 × 연 100분의 3으로 정하고, 법 제17조의3①은 징수기간을 60개월로 제한합니다. 계산기는 365일 기준 일할로 참고 계산합니다. 예: 과징금 900,000,000원 · 30일 연체 → 900,000,000원 × 3% × 30 ÷ 365 = 2,219,170원(합계 902,219,170원), 365일 연체 → 27,000,000원, 1,825일(60개월 상한) → 135,000,000원입니다."}}, {"@type": "Question", "name": "이의가 있으면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "「행정기본법」 제36조에 따라 처분이 있음을 안 날부터 30일 이내에 이의신청을 할 수 있고, 이의신청과 관계없이 「행정심판법」 제27조에 따라 처분이 있음을 안 날부터 90일 이내에 행정심판을 청구하거나 「행정소송법」에 따른 행정소송을 제기할 수 있습니다. 예: 통지일 2026-12-28 → 이의신청 2027-01-27, 행정심판 2027-03-28."}}, {"@type": "Question", "name": "화관법 과징금은 누가 부과하고 어디에 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "부과·징수권자는 기후에너지환경부장관입니다(법 제36조①, 시행령 제15조②·제16조). 화관법에 따라 부과·징수한 과징금은 「환경정책기본법」에 따른 환경개선특별회계의 세입으로 합니다(법 제36조⑤). 화평법 과징금도 기후에너지환경부장관이 부과하며, 권한 일부를 유역환경청장·지방환경청장에게 위임합니다."}}, {"@type": "Question", "name": "화관법 과징금은 아무 때나 부과되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 법 제36조①은 유해화학물질 영업자에 대하여 법 제35조제2항에 따라 영업정지를 명하여야 하는 경우에 영업정지 처분을 갈음하여 과징금을 부과할 수 있다고 정합니다. 즉 제35조② 1~26호 위반에 해당하여 영업정지 처분을 하여야 하는 경우여야 합니다. 계산기는 영업정지 기간(과 위반행위·매출액)을 입력받아 과징금을 산정합니다."}}, {"@type": "Question", "name": "화평법 과징금은 누가 부과하나요?", "acceptedAnswer": {"@type": "Answer", "text": "화평법 제17조의2①은 기후에너지환경부장관이 화학물질을 제조 또는 수입하는 자에게 부과한다고 정합니다. 시행령 위임 규정은 법 제17조의2 및 제17조의3에 따른 과징금의 부과·징수 및 체납처분 등의 권한을 유역환경청장 또는 지방환경청장에게 위임하고 있습니다."}}, {"@type": "Question", "name": "계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 과징금은 기후에너지환경부장관이 위반행위·매출액(연간 매출액 산정 기준)·영업정지 기간(위반기간)·가중·감경 요건을 확인해 부과하며, 과징금 납부 통지서에 적힌 금액이 우선합니다. 매출액(직전 3개 사업연도 연평균), 단일 사업장 보유 여부, 영업정지 기간(위반기간), 가중·감경률을 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 법률 자문이 아닙니다."}}, {"@type": "Question", "name": "매출액이 0이면 계산할 수 없나요?", "acceptedAnswer": {"@type": "Answer", "text": "화관법·화평법 과징금은 모두 연간 매출액을 기준으로 산정하므로 매출액이 0이면 계산기에서 산정할 수 없습니다. 화관법은 사업 시작 3년 미만·휴업 등으로 연간 매출액 산정이 곤란하면 기후에너지환경부장관이 분기·월·일 매출 등을 고려해 산정하고(시행령 별표 1 제1호라목 3)), 화평법은 매출액이 없거나 산정이 곤란한 경우 10억원 이하의 과징금을 부과할 수 있습니다(법 제17조의2① 단서)."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "화학물질 과징금 계산기", "url": "https://shydm43-cloud.github.io/barocalc/chemical-penalty.html", "applicationCategory": "FinanceApplication", "operatingSystem": "모든 웹 브라우저", "inLanguage": "ko-KR", "isAccessibleForFree": true, "dateModified": "2026-12-28", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://shydm43-cloud.github.io/barocalc/"}, {"@type": "ListItem", "position": 2, "name": "화학물질 과징금 계산기", "item": "https://shydm43-cloud.github.io/barocalc/chemical-penalty.html"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2JDHPNCPH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E2JDHPNCPH');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="바로계산 홈">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span>바로계산<small> 생활 계산기</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 계산기"><a href="salary.html">연봉</a><a href="insurance.html">4대보험</a><a href="dependent.html">피부양자</a><a href="youth-housing.html">청년주거급여</a><a href="repair-benefit.html">집수리지원</a><a href="weekly-allowance.html">주휴수당</a><a href="annual-leave.html">연차수당</a><a href="severance.html">퇴직금</a><a href="unemployment.html">실업급여</a><a href="early-reemployment.html">조기재취업수당</a><a href="wage-guarantee.html">대지급금</a><a href="dual-job.html">겸직고용보험</a><a href="artist-insurance.html">예술인보험</a><a href="platform-insurance.html">노무제공자보험</a><a href="self-employed-insurance.html">자영업자보험</a><a href="basic-pension.html">기초연금</a><a href="np-credit.html">연금크레딧</a><a href="parental-leave.html">육아휴직</a><a href="birth-leave.html">출산휴가</a><a href="maternity-leave.html">출산·난임휴가</a><a href="artist-maternity.html">예술인출산급여</a><a href="domestic-worker-leave.html">가사근로자휴가</a><a href="school-staff-pay.html">교육공무직급여</a><a href="teacher-honorary-retirement.html">교원명퇴수당</a><a href="contract-teacher-severance.html">기간제교사퇴직금</a><a href="overconcentration-charge.html">과밀부담금</a><a href="river-occupancy-fee.html">하천점용료</a><a href="public-waters-fee.html">공유수면료</a><a href="ecosystem-conservation-fee.html">생태보전부담금</a><a href="grassland-replacement-fee.html">대체초지조성비</a><a href="replot-settlement.html">환지청산금</a><a href="water-emission-charge.html">수질부과금</a><a href="water-excess-charge.html">수질초과부과금</a><a href="air-emission-charge.html">대기부과금</a><a href="air-excess-charge.html">대기초과부과금</a><a href="air-cap-penalty.html">대기총량과징금</a><a href="water-cap-penalty.html">수질총량과징금</a><a href="greenbelt-conservation-fee.html">그린벨트부담금</a><a href="ets-penalty.html">배출권과징금</a><a href="marine-env-charge.html">해양환경부담금</a><a href="fishery-resource-levy.html">수산자원조성금</a><a href="env-crime-penalty.html">환경범죄과징금</a><a href="livestock-manure-penalty.html">가축분뇨과징금</a><a href="chemical-penalty.html" aria-current="page">화관법과징금</a><a href="waste-disposal-charge.html">폐기물부담금</a><a href="groundwater-charge.html">지하수부담금</a><a href="metro-transit-charge.html">광역교통부담금</a><a href="water-causer-charge.html">상수도부담금</a><a href="reduced-hours.html">육아기단축</a><a href="eitc.html">근로장려금</a><a href="rent-credit.html">월세공제</a><a href="yellow-umbrella.html">노란우산</a><a href="freelancer-tax.html">3.3%</a><a href="real-estate-fee.html">중개보수</a><a href="acquisition-tax.html">취득세</a><a href="loan.html">대출</a><a href="savings.html">예적금</a></nav>
+    <button class="icon-btn" id="theme-toggle" type="button" onclick="App.toggleTheme()" aria-label="다크 모드로 바꾸기">☾</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumb"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">화학물질 과징금 계산기</span></div>
+    <span class="kicker">화학물질관리법 제35조·제36조 · 시행령 제14조~제16조·별표 1(개정 2025. 10. 1.) · 시행규칙 제40조·별표 7(개정 2025. 10. 1.) · 화학물질등록평가법 제17조의2·제17조의3 · 시행령 제15조의2~제15조의4·별표 4(개정 2025. 10. 1.) · 국고금 관리법 제47조①</span>
+    <h1>화학물질 과징금 계산기</h1>
+    <p class="lead">「화학물질관리법」 제35조·제36조와 시행령 제14조~제16조·별표 1, 「화학물질의 등록 및 평가 등에 관한 법률」 제17조의2·시행령 제15조의2~제15조의4·별표 4의 공식으로 화학물질 과징금을 계산합니다. ① 화관법 영업정지 갈음 과징금은 영업정지일수(1개월 = 30일, 최대 6개월) × (연간 매출액 ÷ 3,600, 단일 사업장 ÷ 7,200)에 2분의 1 범위 가중·감경과 매출액 5%(단일 사업장 2.5%) 상한을 적용하고, ② 화평법 미등록·변경등록 위반 과징금은 위반기간(일) × (연간 매출액 ÷ 7,200, 단일 사업장 ÷ 14,400)에 같은 가중·감경·상한과 체납가산금(연 3%·60개월 상한)을 적용합니다. 통지일부터 30일(화관법)·60일(화평법) 납부기한과 이의신청 30일·행정심판 90일까지 안내합니다.</p>
+  </div>
+  
+<style>
+  #calc .breakdown .row { flex-wrap: wrap; }
+  #calc .breakdown .row .k { flex: 1 1 40%; }
+  #calc .breakdown .row .v { flex: 0 1 auto; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+</style>
+<div class="calc" id="calc">
+  <h2>내 조건으로 계산</h2>
+  <p class="hint">① 모드를 고르고(화학물질관리법 <strong>영업정지 갈음</strong> / 화평법 <strong>미등록·변경등록 위반</strong>), ② 연간 매출액과 기간(영업정지 기간 또는 위반기간)을 넣으면
+  과징금과 납부기한·이의신청·행정심판 기한을 계산합니다. 입력 즉시 결과가 갱신됩니다.</p>
+  <form id="f-chp" autocomplete="off">
+    <h3>1. 계산 모드</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="mode">모드 <span class="sub">화관법 제36조 · 화평법 제17조의2</span></label>
+        <select id="mode" name="mode">
+          <option value="hwagwan" selected>① 화학물질관리법 영업정지 갈음 과징금 — 법 제36조 · 시행령 별표 1</option>
+          <option value="hwapyeong">② 화평법 미등록·변경등록 위반 과징금 — 법 제17조의2 · 시행령 별표 4</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="m1">
+      <h3>2. 화학물질관리법 영업정지 갈음 — 시행령 별표 1</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="months">영업정지 기간 (개월) <span class="sub">1개월 = 30일 · 최대 6개월</span></label>
+          <div class="input-wrap"><input id="months" name="months" type="number" inputmode="numeric" min="0" max="6" step="1" value="1"><span class="unit">개월</span></div>
+        </div>
+        <div class="field">
+          <label for="days">추가 일수 <span class="sub">0~29일 (1개월 = 30일)</span></label>
+          <div class="input-wrap"><input id="days" name="days" type="number" inputmode="numeric" min="0" max="29" step="1" value="0"><span class="unit">일</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="m2" style="display:none">
+      <h3>2. 화평법 미등록·변경등록 위반 — 시행령 별표 4</h3>
+      <div class="fields">
+        <div class="field">
+          <label for="violation">위반행위 <span class="sub">화평법 제17조의2 제1항 제1~2호</span></label>
+          <select id="violation" name="violation">
+            <option value="v1" selected>제1호. 제10조제1항·제5항 위반 — 등록을 하지 않거나 등록한 내용과 다르게 제조·수입</option>
+            <option value="v2">제2호. 제12조제1항 위반 — 변경등록을 하지 않거나 변경등록한 내용과 다르게 제조·수입</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="violationDays">위반기간 (일) <span class="sub">최초 제조·수입 시점부터 적발 시점까지</span></label>
+          <div class="input-wrap"><input id="violationDays" name="violationDays" type="number" inputmode="numeric" min="1" step="1" value="180"><span class="unit">일</span></div>
+        </div>
+        <div class="field" id="fld-overdue">
+          <label for="overdueDays">연체일수 (선택) <span class="sub">납부기한 다음 날부터 납부한 날까지 · 연 3% · 60개월 상한</span></label>
+          <div class="input-wrap"><input id="overdueDays" name="overdueDays" type="number" inputmode="numeric" min="0" step="1" value="0"><span class="unit">일</span></div>
+        </div>
+      </div>
+    </div>
+
+    <h3>3. 매출액과 사업장 구분 — 시행령 별표 1·별표 4</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="annualSales">연간 매출액 <span class="sub">원 · 직전 3개 사업연도 연평균매출액</span></label>
+        <div class="input-wrap"><input id="annualSales" name="annualSales" type="number" inputmode="numeric" min="0" step="1" value="36000000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="adjustPct">가중·감경률 <span class="sub">% · + 가중 / − 감경 · ½ 범위 (−50~+50)</span></label>
+        <div class="input-wrap"><input id="adjustPct" name="adjustPct" type="number" inputmode="decimal" min="-50" max="50" step="any" value="0"><span class="unit">%</span></div>
+      </div>
+      <div class="field">
+        <label for="noticeDate">통지일 <span class="sub">화관법 납부기한 = 통지일 + 30일 / 화평법 + 60일</span></label>
+        <div class="input-wrap"><input id="noticeDate" name="noticeDate" type="date" value="2026-12-28"></div>
+      </div>
+    </div>
+    <div class="fields">
+      <label class="check" for="singleSite"><input type="checkbox" id="singleSite" name="singleSite">
+        <span>단일 사업장을 보유한 기업 — 1일당 과징금이 절반(화관법 ÷7,200 · 화평법 ÷14,400), 상한 매출액의 2.5%</span></label>
+    </div>
+
+    <div class="calc-actions">
+      <button class="btn secondary small" type="button" id="copy-result">결과 복사</button>
+      <button class="btn secondary small" type="button" id="share-result">공유하기</button>
+      <button class="btn secondary small" type="button" data-reset>초기화</button>
+    </div>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+    <div class="verdict" id="verdict">계산 결과</div>
+    <div class="headline"><span class="label" id="res-label">과징금 (최종)</span>
+      <span class="value" id="res-main">0</span><small id="res-unit">원</small></div>
+    <p class="caption" id="res-caption"></p>
+    <h3 style="margin:18px 0 6px">한눈에 보는 결과</h3>
+    <div class="breakdown" id="res-rows"></div>
+    <h3 style="margin:18px 0 6px" id="h-checks">적용 기준 판정</h3>
+    <div class="table-scroll" id="tbl-checks"></div>
+    <h3 style="margin:18px 0 6px" id="h-days">영업정지 기간별 과징금 (화관법 · 시행령 별표 1)</h3>
+    <div class="table-scroll" id="tbl-days"></div>
+    <h3 style="margin:18px 0 6px" id="h-period">화평법 위반기간별 과징금 (시행령 별표 4)</h3>
+    <div class="table-scroll" id="tbl-period"></div>
+    <h3 style="margin:18px 0 6px" id="h-adjust">가중·감경 시나리오 (±50% 범위)</h3>
+    <div class="table-scroll" id="tbl-adjust"></div>
+    <h3 style="margin:18px 0 6px" id="h-vio">화평법 위반행위 2종 비교 (법 제17조의2①)</h3>
+    <div class="table-scroll" id="tbl-vio"></div>
+    <h3 style="margin:18px 0 6px" id="h-late">체납가산금 민감도 (화평법 연 3% · 60개월 상한)</h3>
+    <div class="table-scroll" id="tbl-late"></div>
+    <h3 style="margin:18px 0 6px" id="h-due">납부·불복 기한 (통지일 기준)</h3>
+    <div class="table-scroll" id="tbl-due"></div>
+  </div>
+  <div id="reason-box"></div>
+</div>
+  <!-- AdSense 승인 후 광고 유닛 1: 계산기 아래 (스크립트는 </head> 앞에 추가) -->
+  <article>
+  
+<section>
+  <h2>화학물질 과징금이란 — 화학물질관리법(영업정지 갈음)과 화평법(미등록·변경등록 위반), 2가지 제도</h2>
+  <p><strong>「화학물질관리법」(화관법)</strong>은 유해화학물질 영업자에게 내려지는 <strong>영업정지 처분을 돈으로 갈음하는 과징금</strong>을 두고 있습니다.
+  <strong>① 화관법 영업정지 갈음 과징금(법 제36조① · 시행령 제14조 · 별표 1)</strong>은 법 제35조제2항에 따라 영업정지를 명하여야 하는 경우에
+  영업정지 처분을 갈음하여 <strong>해당 사업장 매출액의 100분의 5 이하</strong>(단일 사업장을 보유한 기업은 <strong>1천분의 25 이하</strong>)의 과징금을 부과합니다.
+  <strong>② 화평법(화학물질의 등록 및 평가 등에 관한 법률) 미등록·변경등록 위반 과징금(법 제17조의2① · 시행령 제15조의2 · 별표 4)</strong>은
+  제10조제1항·제5항을 위반해 등록을 하지 않거나 등록한 내용과 다르게 화학물질을 제조·수입한 경우, 또는 제12조제1항을 위반해 변경등록을 하지 않거나
+  변경등록한 내용과 다르게 제조·수입한 경우에 <strong>매출액의 100분의 5 이하</strong>(단일 사업장 1천분의 25 이하)의 과징금을 부과합니다.</p>
+  <div class="note">
+    <strong>화관법 과징금 = 영업정지일수(1개월 = 30일) × (연간 매출액 ÷ 3,600, 단일 사업장 ÷ 7,200)</strong> → 2분의 1 범위 가중·감경 → 매출액 5% (단일 2.5%) 상한<br>
+    <strong>화평법 과징금 = 위반기간(일) × (연간 매출액 ÷ 7,200, 단일 사업장 ÷ 14,400)</strong> → 2분의 1 범위 가중·감경 → 매출액 5% (단일 2.5%) 상한, 매출액 없음·산정 곤란 시 10억원 이하<br>
+    · <strong>화관법</strong> — 「화학물질관리법」 제35조② 1~26호(영업정지 6개월 이내) 위반·영업정지 처분에 대한 과징금. <strong>통지 받은 날부터 30일 이내</strong> 납부(시행령 제15조②), 미납 시 과징금 부과처분 취소·영업정지 또는 국세 체납처분의 예(법 제36조④), <strong>가산금률 규정 없음</strong>(미반영)<br>
+    · <strong>화평법</strong> — 통지 받은 날부터 <strong>60일 이내</strong> 납부(시행령 제15조의3②), 미납 시 <strong>연 100분의 3 가산금</strong>(징수기간 60개월 상한, 법 제17조의3①·시행령 제15조의4①)과 독촉·국세 체납처분<br>
+    · <strong>10원 미만 절사</strong> — 과징금은 환경개선특별회계 세입(화관법 제36조⑤) 등 국고금이므로 「국고금 관리법」 제47조①에 따라 10원 미만 끝수를 계산하지 않습니다<br>
+    · 예: <strong>연매출 360억 · 다수 사업장 · 영업정지 1개월(30일)</strong> → 30일 × (36,000,000,000원 ÷ 3,600) = <strong>300,000,000원</strong> · 납부기한 2027-01-27
+  </div>
+  <ul>
+    <li><strong>원문 시행 정보</strong> — 「화학물질관리법」 [시행 2026. 10. 8.] [법률 제21531호, 2026. 4. 7., 일부개정] ·
+      「화학물질관리법 시행령」 [시행 2026. 10. 8.] [대통령령 제36744호, 2026. 10. 6., 일부개정] ·
+      「화학물질관리법 시행규칙」 [시행 2025. 10. 1.] [기후에너지환경부령 제1호, 2025. 10. 1., 타법개정] ·
+      「화학물질의 등록 및 평가 등에 관한 법률」 [시행 2026. 5. 12.] [법률 제21132호, 2025. 11. 11., 일부개정] ·
+      「화학물질의 등록 및 평가 등에 관한 법률 시행령」 [시행 2026. 5. 12.] [대통령령 제36304호, 2026. 5. 6., 일부개정] ·
+      「국고금 관리법」 [시행 2026. 1. 2.] [법률 제21065호] 제47조①</li>
+    <li><strong>별표 개정 시점</strong> — 화관법 시행령 별표 1(과징금의 부과기준)·시행규칙 별표 7(행정처분의 기준)과 화평법 시행령 별표 4(과징금의 산정기준)는 모두 <strong>개정 2025. 10. 1.</strong> 기준입니다.
+      화관법 시행령의 2026. 10. 6. 개정(대통령령 제36744호)은 환각물질 관련 조사(제11조의2) 신설 등으로 별표 1 금액에는 변화가 없습니다.</li>
+    <li><strong>부과권자</strong> — 기후에너지환경부장관(화평법은 권한 일부를 유역환경청장·지방환경청장에게 위임). 실제 부과액은 <strong>과징금 납부 통지서</strong>가 우선합니다.</li>
+    <li><strong>이 계산기가 다루는 범위</strong> — 화관법 영업정지 갈음 과징금(영업정지 1개월=30일, 최대 6개월=180일, ½ 범위 가중·감경, 매출액 5%·2.5% 상한)과
+      화평법 미등록·변경등록 위반 과징금(위반기간, ½ 범위 가중·감경, 매출액 5%·2.5% 상한, 체납가산금 연 3%·60개월 상한)을 계산합니다.
+      화평법의 매출액 없음·산정 곤란(10억원 이하)은 대통령령에 산식이 없어 계산하지 않습니다.</li>
+  </ul>
+  <div class="table-scroll"><table><caption>화학물질 과징금 2가지 제도 비교 — 화관법 제36조 · 시행령 별표 1 / 화평법 제17조의2 · 시행령 별표 4 (2026-12-28 원문 대조)</caption><thead><tr><th>제도</th><th>근거</th><th>대상</th><th>과징금 산식</th><th>상한</th><th>납부기한</th></tr></thead><tbody><tr><td>① 화학물질관리법 영업정지 갈음 과징금</td><td>화관법 제36조① · 시행령 제14조 · 별표 1</td><td>법 제35조②(제1호~제26호) 위반으로 영업정지를 명하여야 하는 유해화학물질 영업자</td><td>영업정지일수(1개월 = 30일) × (연간 매출액 ÷ 3,600, 단일 사업장 ÷ 7,200) → ½ 범위 가중·감경(법 제36조②)</td><td>해당 사업장 매출액의 5% (단일 사업장 보유 기업은 2.5%)</td><td>서면 통지를 받은 날부터 30일 이내 (시행령 제15조②)</td></tr><tr><td>② 화평법 미등록·변경등록 위반 과징금</td><td>화평법 제17조의2① · 시행령 제15조의2 · 별표 4</td><td>제10조①·⑤(등록) 또는 제12조①(변경등록)을 위반하여 화학물질을 제조·수입한 자</td><td>위반기간(일) × (연간 매출액 ÷ 7,200, 단일 사업장 ÷ 14,400) → ½ 범위 가중·감경(법 제17조의2②)</td><td>매출액의 5% (단일 2.5%) · 매출액이 없거나 산정 곤란하면 10억원 이하</td><td>서면 통지를 받은 날부터 60일 이내 (시행령 제15조의3②)</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>① 화학물질관리법 영업정지 갈음 과징금 — 법 제36조 · 시행령 별표 1</h2>
+  <p>법 제36조제1항은 기후에너지환경부장관이 <strong>유해화학물질 영업자</strong>에 대하여 법 제35조제2항에 따라 영업정지를 명하여야 하는 경우에는
+  대통령령으로 정하는 바에 따라 영업정지 처분을 갈음하여 <strong>해당 사업장 매출액의 100분의 5 이하의 과징금</strong>을 부과할 수 있다고 정합니다.
+  다만, <strong>단일 사업장을 보유하고 있는 기업</strong>의 경우에는 매출액의 <strong>1천분의 25</strong>를 초과하지 못합니다.
+  법 제36조제2항은 위반행위의 종류, 사업규모, 위반횟수 등을 참작하여 대통령령으로 정하는 기준에 따라 과징금을 부과하되 그 금액의 <strong>2분의 1의 범위에서 가중하거나 감경</strong>할 수 있다고 정합니다.</p>
+  <div class="note">
+    <strong>과징금 = 영업정지일수 × 1일당 과징금의 금액</strong> (시행령 별표 1 제1호가목)<br>
+    · <strong>1일당 과징금</strong> — 위반행위를 한 사업자의 연간 매출액 × <strong>1/3,600</strong> (단일 사업장을 보유한 기업은 연간 매출액 × <strong>1/7,200</strong>) — 별표 1 제1호다목<br>
+    · <strong>영업정지일수</strong> — 법 제35조② 위반행위의 종류별로 위반횟수를 고려하여 산정된 기간(가중·감경한 경우 그 기간). <strong>영업정지 1개월은 30일</strong> 기준(별표 1 제1호나목). 법 제35조②의 영업정지 상한은 6개월(180일)입니다.<br>
+    · <strong>연간 매출액</strong> — 영업의 전부를 정지하는 경우 처분일이 속한 연도의 <strong>직전 3개 사업연도 연평균매출액</strong>, 일부를 정지하는 경우 영업정지 대상 영업에서 발생한 연평균매출액(별표 1 제1호라목). 사업 시작 3년 미만·휴업 등으로 산정하기 곤란하면 분기·월·일 매출이나 대상 영업의 매출 기여도를 고려해 기후에너지환경부장관이 산정합니다.<br>
+    · <strong>가중·감경</strong> — 과징금 금액의 2분의 1 범위(±50%). 가중·감경 여부와 비율은 처분권자가 위반행위의 종류·사업규모·위반횟수 등을 참작해 정합니다(별표 1 제2호).<br>
+    · <strong>상한</strong> — 매출액의 5% (단일 사업장 2.5%). 180일 × 1/3,600 = 5%, 180일 × 1/7,200 = 2.5%이므로 6개월 만에 상한에 이르고, 가중하면 상한에 걸립니다.<br>
+    · 예: 연매출 360억 · 다수 사업장 · 1개월 → 30일 × (36,000,000,000원 ÷ 3,600) = <strong>300,000,000원</strong> / 3개월 → 900,000,000원 / 6개월 → 1,800,000,000원 / 6개월 +50% → 2,700,000,000원이지만 상한 <strong>1,800,000,000원</strong>
+  </div>
+  <ul>
+    <li><strong>법 제35조②</strong> — 영업허가를 취소(영업신고 대상은 신고수리 취소)하거나 <strong>6개월 이내의 기간을 정하여 영업의 전부 또는 일부의 정지</strong>를 명할 수 있는 위반행위 1호~26호입니다(21호·22호는 2020. 3. 31. 삭제).</li>
+    <li><strong>시행규칙 별표 7</strong>(행정처분의 기준, 개정 2025. 10. 1.)은 제35조② 각 호의 위반행위를 1차·2차·3차·4차 이상 위반으로 나누어 개선명령·경고·영업정지(5일~6개월)·허가취소 기준을 정합니다. 계산기에서는 실제 처분(감경 포함)될 영업정지 기간을 입력합니다.</li>
+    <li><strong>별표 7 일반기준 라목</strong> — 처분권자는 위반행위의 동기·내용·횟수·정도 등 9가지 사유를 고려하여 처분기준의 2분의 1 범위에서 감경할 수 있고, 허가취소는 6개월 이상의 영업정지 처분으로 감경(법 제35조① 각 호는 제외)할 수 있습니다.</li>
+    <li><strong>환경개선특별회계 세입</strong> — 「환경정책기본법」에 따른 환경개선특별회계의 세입으로 합니다(법 제36조⑤).</li>
+  </ul>
+  <h3>법 제35조② 위반행위(1~26호)와 시행규칙 별표 7 행정처분 기준 (원문 대조)</h3>
+  <div class="table-scroll"><table><caption>화학물질관리법 제35조제2항 위반행위와 시행규칙 [별표 7] 행정처분의 기준(제40조제1항 관련, 개정 2025. 10. 1.) — 21호·22호는 삭제(2020. 3. 31.)</caption><thead><tr><th>호 (법 제35조②)</th><th>위반행위</th><th>시행규칙 별표 7 행정처분 기준 (1차 → 2차 → 3차 → 4차 이상)</th></tr></thead><tbody><tr><td>제1호</td><td>다른 사람에게 명의를 대여하여 해당 영업을 하게 하거나 허가증을 사용하게 한 경우</td><td>영업정지 15일 → 허가취소</td></tr><tr><td>제2호</td><td>제10조④ 화학물질 통계조사 또는 제11조② 배출량조사에 필요한 자료를 제출하지 않은 경우</td><td>개선명령 → 경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제3호 1)</td><td>제13조 위반 유해화학물질 취급기준 — 제13조제2호의 취급기준 위반</td><td>개선명령 → 경고 → 영업정지 15일 → 영업정지 1개월</td></tr><tr><td>제3호 2)</td><td>제13조 위반 유해화학물질 취급기준 — 그 밖의 취급기준 위반</td><td>경고 → 경고 → 경고 → 영업정지 5일</td></tr><tr><td>제4호 1)</td><td>제14조① 개인보호장구 미착용 — 사업주가 지급하지 않아 작업자가 착용하지 않은 경우</td><td>개선명령 → 경고 → 영업정지 15일 → 영업정지 1개월</td></tr><tr><td>제4호 2)</td><td>제14조① 개인보호장구 미착용 — 사업주가 지급했으나 작업자가 착용하지 않은 경우</td><td>경고 → 경고 → 경고 → 영업정지 5일</td></tr><tr><td>제5호 1)</td><td>제15조① 위반 — 유해화학물질 취급량을 초과하여 진열·보관한 경우</td><td>경고 → 경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제5호 2)</td><td>제15조② 위반 — 보관·저장 시설을 보유하지 않고 진열·보관한 경우</td><td>개선명령 → 경고 → 영업정지 15일 → 영업정지 1개월</td></tr><tr><td>제6호</td><td>제15조③ 위반 — 운반계획서를 제출하지 않고 유해화학물질을 운반한 경우</td><td>경고 → 경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제7호</td><td>제16조①·② 위반 — 유해화학물질에 관한 표시를 하지 않은 경우</td><td>개선명령 → 경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제8호</td><td>제17조① 취급 중지명령 위반 — 유해화학물질로 인하여 사람의 건강이나 환경에 위해가 발생한 경우</td><td>영업정지 1개월 → 허가취소</td></tr><tr><td>제8호의2 1)</td><td>제23조의2① 화학사고예방관리계획서 — 화학사고 발생 시 응급조치를 이행하지 않은 경우</td><td>경고 → 영업정지 5일 → 영업정지 15일 → 영업정지 15일</td></tr><tr><td>제8호의2 2)</td><td>제23조의2① 화학사고예방관리계획서 — 그 밖에 이행하지 않은 경우</td><td>경고 → 영업정지 5일 → 영업정지 1개월 → 영업정지 1개월</td></tr><tr><td>제8호의3</td><td>제23조의3 위반 — 화학사고예방관리계획서를 고지하지 않은 경우</td><td>개선명령 → 경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제9호 1)</td><td>제24조③·⑤ 취급시설 검사를 실시하지 아니하고 취급시설을 설치·운영한 경우</td><td>개선명령 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제9호 2)</td><td>제24조③·⑤ 안전진단을 실시하지 아니하고 취급시설을 설치·운영한 경우</td><td>개선명령 → 영업정지 15일 → 영업정지 3개월</td></tr><tr><td>제10호</td><td>제24조⑥ 적합 판정을 받지 않고 취급시설을 설치·운영한 경우</td><td>개선명령 → 영업정지 1개월 → 영업정지 6개월</td></tr><tr><td>제11호</td><td>제25조·제34조의2에 따른 개선명령을 이행하지 않은 경우</td><td>영업정지 5일 → 영업정지 15일 → 영업정지 3개월</td></tr><tr><td>제12호</td><td>제26조① 위반 — 취급시설·장비 점검 미실시 또는 그 결과를 5년간 기록·비치하지 않은 경우</td><td>개선명령 → 경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제13호</td><td>제27조 영업 구분과 영업 내용의 범위를 벗어나는 영업을 한 경우</td><td>개선명령 → 영업정지 15일 → 영업정지 1개월</td></tr><tr><td>제14호</td><td>제28조④ 영업허가 후 2년 이내 영업 미개시 또는 정당한 사유 없이 계속하여 2년 이상 휴업한 경우</td><td>허가취소</td></tr><tr><td>제15호</td><td>제28조⑤ 전단 변경허가를 받지 않은 경우</td><td>개선명령 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제15호의2</td><td>제28조⑥ 영업신고·변경신고를 하지 않거나 거짓, 그 밖의 부정한 방법으로 신고한 경우</td><td>개선명령 → 경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제16호</td><td>제31조① 위반 — 유해화학물질 취급의 도급신고·변경신고를 하지 않은 경우</td><td>경고 → 경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제17호</td><td>제31조④ 위반 — 능력과 기준을 갖추지 못한 자에게 도급한 경우</td><td>경고 → 경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제18호</td><td>제31조⑤ 위반 — 무리한 취급시설의 운영 등을 요구한 경우</td><td>경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제19호</td><td>제32조 위반 — 유해화학물질관리자를 선임하지 않은 경우</td><td>개선명령 → 영업정지 5일 → 영업정지 15일</td></tr><tr><td>제20호 1)</td><td>제40조 사고대비물질 관리기준 — 유출·누출 또는 도난·전용의 우려가 있는 경우</td><td>개선명령 → 영업정지 15일 → 영업정지 1개월</td></tr><tr><td>제20호 2)</td><td>제40조 사고대비물질 관리기준 — 그 밖의 관리기준을 위반한 경우</td><td>경고 → 경고 → 경고 → 영업정지 5일</td></tr><tr><td>제23호</td><td>제43조② 위반 — 화학사고 발생 시 즉시 신고를 하지 않은 경우</td><td>경고 → 영업정지 15일 → 영업허가 취소</td></tr><tr><td>제24호 1)</td><td>제49조① 보고를 하지 않거나 자료를 제출하지 않은 경우</td><td>개선명령 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제24호 2)</td><td>제49조① 보고를 거짓으로 하거나 자료를 거짓으로 제출한 경우</td><td>경고 → 영업정지 5일 → 영업정지 1개월</td></tr><tr><td>제25호</td><td>제50조① 위반 — 유해화학물질 취급 관련 사항을 기록·보존하지 않은 경우</td><td>개선명령 → 경고 → 영업정지 5일 → 영업정지 15일</td></tr><tr><td>제26호 1)가)</td><td>업무상 과실 화학사고 — 3개월 이상 요양이 필요한 부상자 2명 이상 또는 부상자·직업성 질병자 10명 이상</td><td>경고 → 영업정지 5일 → 영업정지 15일</td></tr><tr><td>제26호 1)나)</td><td>업무상 과실 화학사고 — 1명 이상 사망자 발생</td><td>경고 → 영업정지 15일 → 영업정지 1개월</td></tr><tr><td>제26호 1)다)</td><td>업무상 과실 화학사고 — 사업장 밖 피해금액 1억원 이상</td><td>피해금액 1억원당 영업정지 1일(최대 30일) → 1억원당 1일(최대 60일)</td></tr><tr><td>제26호 2)가)</td><td>중대한 과실 화학사고 — 3개월 이상 요양이 필요한 부상자 2명 이상 또는 부상자·직업성 질병자 10명 이상</td><td>영업정지 5일 → 영업정지 15일</td></tr><tr><td>제26호 2)나)</td><td>중대한 과실 화학사고 — 1명 이상 사망자 발생</td><td>영업정지 15일 → 영업정지 1개월</td></tr><tr><td>제26호 2)다)</td><td>중대한 과실 화학사고 — 사업장 밖 피해금액 1억원 이상</td><td>피해금액 5천만원당 영업정지 1일(최대 90일) → 5천만원당 1일(최대 180일)</td></tr></tbody></table></div>
+  <h3>단일 사업장 보유 기업 비교 — 연매출 360억 기준</h3>
+  <div class="table-scroll"><table><caption>시행령 [별표 1] 제1호다목 — 다수 사업장은 3,600분의 1, 단일 사업장을 보유한 기업은 7,200분의 1 (과징금 상한도 5% → 2.5%)</caption><thead><tr><th>구분</th><th class="num">1일당 과징금</th><th class="num">1개월(30일)</th><th class="num">3개월(90일)</th><th class="num">6개월(180일) — 상한</th></tr></thead><tbody><tr><td>다수 사업장 (÷3,600)</td><td class="num">10,000,000원</td><td class="num">300,000,000원</td><td class="num">900,000,000원</td><td class="num">1,800,000,000원 (5%)</td></tr><tr><td>단일 사업장 보유 기업 (÷7,200)</td><td class="num">5,000,000원</td><td class="num">150,000,000원</td><td class="num">450,000,000원</td><td class="num">900,000,000원 (2.5%)</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>화관법 영업정지 갈음 과징금 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-28 원문 대조)</caption><thead><tr><th>사례</th><th>계산</th><th class="num">과징금</th></tr></thead><tbody><tr><td>연매출 360억 · 다수 사업장 · 1개월(30일)</td><td>30일 × (36,000,000,000원 ÷ 3,600)</td><td class="num">300,000,000원</td></tr><tr><td>연매출 360억 · 3개월(90일)</td><td>90일 × (36,000,000,000원 ÷ 3,600)</td><td class="num">900,000,000원</td></tr><tr><td>연매출 360억 · 6개월(180일) — 5% 상한과 같음</td><td>180일 × (36,000,000,000원 ÷ 3,600)</td><td class="num">1,800,000,000원</td></tr><tr><td>연매출 360억 · 6개월 · 가중 +50% → 5% 상한</td><td>1,800,000,000원 × 1.50 = 2,700,000,000원 → 1,800,000,000원</td><td class="num">1,800,000,000원</td></tr><tr><td>연매출 360억 · 5개월 +50% → 5% 상한</td><td>1,500,000,000원 × 1.50 = 2,250,000,000원 → 1,800,000,000원</td><td class="num">1,800,000,000원</td></tr><tr><td>연매출 360억 · 단일 사업장 · 1개월(30일)</td><td>30일 × (36,000,000,000원 ÷ 7,200)</td><td class="num">150,000,000원</td></tr><tr><td>연매출 360억 · 단일 사업장 · 6개월(180일) — 2.5% 상한과 같음</td><td>180일 × (36,000,000,000원 ÷ 7,200)</td><td class="num">900,000,000원</td></tr><tr><td>연매출 360억 · 단일 사업장 · 6개월 +50% → 2.5% 상한</td><td>900,000,000원 × 1.50 = 1,350,000,000원 → 900,000,000원</td><td class="num">900,000,000원</td></tr><tr><td>연매출 360억 · 1개월 15일(45일)</td><td>45일 × 10,000,000원</td><td class="num">450,000,000원</td></tr><tr><td>연매출 360억 · 1일</td><td>1일 × 10,000,000원</td><td class="num">10,000,000원</td></tr><tr><td>연매출 360억 · 5개월 29일(179일)</td><td>179일 × 10,000,000원</td><td class="num">1,790,000,000원</td></tr><tr><td>연매출 100억 · 1개월 — 10원 미만 절사</td><td>30일 × (10,000,000,000원 ÷ 3,600) = 83,333,333.33원 → 83,333,330원</td><td class="num">83,333,330원</td></tr><tr><td>연매출 72억 · 1개월</td><td>30일 × (7,200,000,000원 ÷ 3,600)</td><td class="num">60,000,000원</td></tr><tr><td>연매출 72억 · 단일 사업장 · 1개월</td><td>30일 × (7,200,000,000원 ÷ 7,200)</td><td class="num">30,000,000원</td></tr><tr><td>연매출 18억 · 1개월</td><td>30일 × (1,800,000,000원 ÷ 3,600)</td><td class="num">15,000,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>가중·감경과 매출액 5% 상한 — 법 제36조② · 시행령 별표 1 제2호</h2>
+  <p>시행령 별표 1 제2호는 기후에너지환경부장관이 법 제36조제2항에 따라 과징금 부과 대상자의 <strong>위반행위의 종류, 사업규모, 위반횟수 등을 고려하여</strong>
+  제1호에 따라 산정된 과징금 금액의 <strong>2분의 1 범위에서 가중하거나 감경</strong>할 수 있다고 정합니다.
+  계산기에서는 가중·감경률을 <strong>−50%에서 +50% 사이</strong>로 입력합니다.</p>
+  <div class="note">
+    <strong>가중·감경 = 산정 과징금 × (1 ± 비율) · 범위 ±50% (2분의 1 범위) · 최종 금액은 매출액의 5% (단일 사업장 2.5%) 상한</strong><br>
+    · <strong>가중 +50%</strong> — 연매출 360억 · 1개월: 300,000,000원 × 1.50 = <strong>450,000,000원</strong><br>
+    · <strong>감경 −50%</strong> — 연매출 360억 · 1개월: 300,000,000원 × 0.50 = <strong>150,000,000원</strong><br>
+    · <strong>상한</strong> — 연매출 360억 · 5개월(150일) +50%: 150일 × 10,000,000원 = 1,500,000,000원 × 1.50 = 2,250,000,000원이지만 상한 <strong>1,800,000,000원</strong><br>
+    · <strong>180일은 상한과 같은 금액</strong> — 6개월(180일) × 1/3,600 = 정확히 5%, 단일 사업장은 2.5%입니다. 180일 +50%는 2,700,000,000원이 되어 상한 1,800,000,000원으로 제한됩니다.<br>
+    · <strong>재량</strong> — 가중·감경 여부와 비율은 처분권자가 위반행위의 종류·사업규모·위반횟수 등을 참작해 정합니다. 계산기의 입력값은 참고 계산입니다.
+  </div>
+  <div class="table-scroll"><table><caption>화관법 시행령 별표 1 제2호 — 가중·감경 시나리오 (연매출 360억 · 다수 사업장 · 1개월 기준, 계산 엔진 실행 결과와 같음)</caption><thead><tr><th>조정</th><th>계산</th><th class="num">최종 과징금</th></tr></thead><tbody><tr><td>가중·감경 없음 (0%)</td><td>300,000,000원 × 1.00</td><td class="num">300,000,000원</td></tr><tr><td>가중 +50%</td><td>300,000,000원 × 1.50</td><td class="num">450,000,000원</td></tr><tr><td>가중 +25%</td><td>300,000,000원 × 1.25</td><td class="num">375,000,000원</td></tr><tr><td>감경 −25%</td><td>300,000,000원 × 0.75</td><td class="num">225,000,000원</td></tr><tr><td>감경 −50%</td><td>300,000,000원 × 0.50</td><td class="num">150,000,000원</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>법 제36조① — 매출액의 100분의 5 (단일 사업장을 보유한 기업은 1천분의 25) 상한 적용 예시</caption><thead><tr><th>사례</th><th>상한 계산</th><th class="num">최종 과징금</th></tr></thead><tbody><tr><td>연매출 360억 · 다수 사업장 · 6개월(180일)</td><td>36,000,000,000원 × 5% = 1,800,000,000원 — 상한과 같음</td><td class="num">1,800,000,000원</td></tr><tr><td>연매출 360억 · 다수 사업장 · 5개월 +50%</td><td>1,500,000,000원 × 1.50 = 2,250,000,000원 → 상한 1,800,000,000원</td><td class="num">1,800,000,000원</td></tr><tr><td>연매출 360억 · 다수 사업장 · 4개월 +50%</td><td>1,200,000,000원 × 1.50 = 1,800,000,000원 — 상한과 같음</td><td class="num">1,800,000,000원</td></tr><tr><td>연매출 360억 · 단일 사업장 · 6개월(180일)</td><td>36,000,000,000원 × 2.5% = 900,000,000원 — 상한과 같음</td><td class="num">900,000,000원</td></tr><tr><td>연매출 360억 · 단일 사업장 · 6개월 +50%</td><td>900,000,000원 × 1.50 = 1,350,000,000원 → 상한 900,000,000원</td><td class="num">900,000,000원</td></tr><tr><td>연매출 3,600억 · 다수 사업장 · 6개월</td><td>18,000,000,000원 — 360,000,000,000원 × 5%와 같음</td><td class="num">18,000,000,000원</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>② 화학물질등록평가법(화평법) 미등록·변경등록 위반 과징금 — 법 제17조의2 · 시행령 별표 4</h2>
+  <p>화평법 제17조의2제1항은 기후에너지환경부장관이 화학물질을 제조 또는 수입하는 자가 다음 각 호의 어느 하나에 해당하는 위반행위를 한 경우에는
+  대통령령으로 정하는 바에 따라 <strong>매출액의 100분의 5 이하</strong>에 해당하는 금액을 과징금으로 부과할 수 있다고 정합니다.
+  다만, 매출액이 없거나 매출액의 산정이 곤란한 경우로서 대통령령으로 정하는 경우에는 <strong>10억원 이하</strong>의 과징금을 부과할 수 있으며,
+  단일 사업장을 보유하고 있는 기업의 경우에는 매출액의 <strong>1천분의 25</strong>를 초과하지 못합니다.
+  제2항은 위반행위의 내용 및 정도, 기간 및 횟수, 취득한 이익의 규모를 고려하도록 정하고, 시행령 별표 4가 산정기준을 정합니다.</p>
+  <div class="note">
+    <strong>과징금 = 위반기간(일) × 1일당 과징금의 금액</strong> (시행령 별표 4 제1호가목)<br>
+    · <strong>1일당 과징금</strong> — 연간 매출액 × <strong>1/7,200</strong> (단일 사업장을 보유한 제조자·수입자는 연간 매출액 × <strong>1/14,400</strong>) — 별표 4 제1호다목<br>
+    · <strong>위반기간</strong> — 화학물질을 <strong>최초로 제조 또는 수입한 시점부터 적발시점까지</strong>의 기간(별표 4 제1호나목)<br>
+    · <strong>연간 매출액</strong> — 위반행위를 한 날이 속한 사업연도의 <strong>직전 3개 사업연도 연평균 매출액</strong>(별표 4 제1호라목). 사업 시작 3년 미만 등으로 어려우면 분기·월·일 매출액 등을 고려해 기후에너지환경부장관이 산정.<br>
+    · <strong>가중·감경</strong> — 과징금 금액의 2분의 1 범위(±50%) — 법 제17조의2②·별표 4 제2호<br>
+    · <strong>상한</strong> — 매출액의 5% (단일 사업장 2.5%). 360일 × 1/7,200 = 5%, 360일 × 1/14,400 = 2.5%이므로 <strong>360일</strong> 만에 상한에 이릅니다. 매출액이 없거나 산정 곤란한 경우는 10억원 이하.<br>
+    · <strong>체납가산금</strong> — 납부기한 내 내지 않으면 연 <strong>100분의 3</strong>, 징수기간 60개월 상한(법 제17조의3①·시행령 제15조의4①)<br>
+    · 예: 연매출 360억 · 180일 → 180일 × (36,000,000,000원 ÷ 7,200) = <strong>900,000,000원</strong> · 납부기한 2027-02-26
+  </div>
+  <div class="table-scroll"><table><caption>화학물질의 등록 및 평가 등에 관한 법률 제17조의2 제1항 — 과징금 부과 대상 위반행위 (제10조제1항·제5항 / 제12조제1항)</caption><thead><tr><th>호 (법 제17조의2①)</th><th>위반행위</th><th>근거</th></tr></thead><tbody><tr><td>제1호</td><td>법 제10조제1항 또는 제5항을 위반하여 등록을 하지 아니하거나 등록한 내용과 다르게 화학물질을 제조 또는 수입한 경우</td><td>화평법 제17조의2 제1항 제1호</td></tr><tr><td>제2호</td><td>법 제12조제1항을 위반하여 변경등록을 하지 아니하거나 변경등록한 내용과 다르게 화학물질을 제조 또는 수입한 경우</td><td>화평법 제17조의2 제1항 제2호</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>화평법 미등록·변경등록 위반 과징금 예시 — 모든 금액은 계산 엔진(JS) 실행 결과와 같습니다 (2026-12-28 원문 대조)</caption><thead><tr><th>사례</th><th>계산</th><th class="num">과징금</th></tr></thead><tbody><tr><td>연매출 360억 · 위반기간 30일</td><td>30일 × (36,000,000,000원 ÷ 7,200)</td><td class="num">150,000,000원</td></tr><tr><td>연매출 360억 · 90일</td><td>90일 × (36,000,000,000원 ÷ 7,200)</td><td class="num">450,000,000원</td></tr><tr><td>연매출 360억 · 180일 (기본 예시)</td><td>180일 × (36,000,000,000원 ÷ 7,200)</td><td class="num">900,000,000원</td></tr><tr><td>연매출 360억 · 360일 — 5% 상한과 같음</td><td>360일 × (36,000,000,000원 ÷ 7,200)</td><td class="num">1,800,000,000원</td></tr><tr><td>연매출 360억 · 365일 → 5% 상한</td><td>365일 × 5,000,000원 = 1,825,000,000원 → 1,800,000,000원</td><td class="num">1,800,000,000원</td></tr><tr><td>연매출 360억 · 730일 → 5% 상한</td><td>730일 × 5,000,000원 = 3,650,000,000원 → 1,800,000,000원</td><td class="num">1,800,000,000원</td></tr><tr><td>연매출 360억 · 단일 사업장 · 180일</td><td>180일 × (36,000,000,000원 ÷ 14,400)</td><td class="num">450,000,000원</td></tr><tr><td>연매출 360억 · 단일 사업장 · 365일 → 2.5% 상한</td><td>365일 × 2,500,000원 = 912,500,000원 → 900,000,000원</td><td class="num">900,000,000원</td></tr><tr><td>연매출 360억 · 180일 · 가중 +50%</td><td>900,000,000원 × 1.50</td><td class="num">1,350,000,000원</td></tr><tr><td>연매출 360억 · 180일 · 감경 −50%</td><td>900,000,000원 × 0.50</td><td class="num">450,000,000원</td></tr><tr><td>연매출 360억 · 360일 · 가중 +50% → 5% 상한</td><td>1,800,000,000원 × 1.50 = 2,700,000,000원 → 1,800,000,000원</td><td class="num">1,800,000,000원</td></tr><tr><td>연매출 100억 · 30일 — 10원 미만 절사</td><td>30일 × (10,000,000,000원 ÷ 7,200) = 41,666,666.67원 → 41,666,660원</td><td class="num">41,666,660원</td></tr><tr><td>연매출 72억 · 30일</td><td>30일 × (7,200,000,000원 ÷ 7,200)</td><td class="num">30,000,000원</td></tr></tbody></table></div>
+  <h3>매출액이 없거나 산정 곤란한 경우 — 법 제17조의2① 단서 · 시행령 제15조의2②</h3>
+  <div class="table-scroll"><table><caption>법 제17조의2제1항 단서 — 매출액이 없거나 산정이 곤란한 경우 10억원 이하 (대통령령에 별도 산식이 없어 계산기에서는 제외)</caption><thead><tr><th>사유</th><th>과징금</th><th>근거</th></tr></thead><tbody><tr><td>영업을 시작하지 않거나 영업을 중단하는 등의 사유로 영업실적이 없는 경우</td><td>10억원 이하 과징금 — 별도 산식 없음</td><td>화평법 제17조의2① 단서 · 시행령 제15조의2② 1호</td></tr><tr><td>재해 등으로 매출액 산정자료가 소멸되거나 훼손되어 객관적인 매출액의 산정이 곤란한 경우</td><td>10억원 이하 과징금 — 별도 산식 없음</td><td>화평법 제17조의2① 단서 · 시행령 제15조의2② 2호</td></tr></tbody></table></div>
+  <h3>체납가산금 — 연 100분의 3 · 60개월 상한 (과징금 9억 기준)</h3>
+  <div class="table-scroll"><table><caption>화평법 시행령 제15조의4① — 체납된 과징금 × 연 100분의 3, 징수기간 60개월(1,825일) 초과 금지 · 365일 기준 일할 참고 계산</caption><thead><tr><th>경과 기간</th><th>계산</th><th class="num">체납가산금</th><th class="num">과징금 + 가산금</th></tr></thead><tbody><tr><td>30일</td><td>900,000,000원 × 3% × 30 / 365</td><td class="num">2,219,170원</td><td class="num">902,219,170원</td></tr><tr><td>180일</td><td>900,000,000원 × 3% × 180 / 365</td><td class="num">13,315,060원</td><td class="num">913,315,060원</td></tr><tr><td>365일</td><td>900,000,000원 × 3% × 365 / 365</td><td class="num">27,000,000원</td><td class="num">927,000,000원</td></tr><tr><td>730일</td><td>900,000,000원 × 3% × 730 / 365</td><td class="num">54,000,000원</td><td class="num">954,000,000원</td></tr><tr><td>1,825일 (60개월 상한)</td><td>900,000,000원 × 3% × 1,825 / 365</td><td class="num">135,000,000원</td><td class="num">1,035,000,000원</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>색인 1일당 과징금</strong> — 연매출 360억이면 36,000,000,000원 ÷ 7,200 = 5,000,000원/일, 단일 사업장이면 ÷ 14,400 = 2,500,000원/일입니다.</li>
+    <li><strong>매출액 없음·산정 곤란</strong> — 시행령 제15조의2②는 ① 영업을 시작하지 않거나 영업을 중단하는 등의 사유로 영업실적이 없는 경우, ② 재해 등으로 매출액 산정자료가 소멸·훼손되어 객관적인 매출액의 산정이 곤란한 경우를 정합니다. 10억원 이하의 범위에서 구체적 금액을 정하는 대통령령 산식은 없습니다.</li>
+    <li><strong>합병·과세·가산금</strong> — 위반행위를 한 법인이 합병하면 합병 후 존속·설립 법인이 행한 행위로 보아 과징금을 부과할 수 있고(법 제17조의2③), 납부기한 내 납부하지 않으면 가산금과 독촉·국세 체납처분의 예에 따릅니다(법 제17조의3).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>납부·불복·체납 절차 — 화관법 30일, 화평법 60일</h2>
+  <p>두 제도 모두 기후에너지환경부장관이 위반행위의 종류와 과징금의 금액을 밝혀 <strong>서면으로 통지</strong>합니다.
+  화관법은 <strong>통지를 받은 날부터 30일 이내</strong>(시행령 제15조②), 화평법은 <strong>통지를 받은 날부터 60일 이내</strong>(시행령 제15조의3②)에 납부해야 합니다.
+  납부기한까지 내지 아니하면 화관법은 <strong>과징금 부과처분을 취소하고 영업정지 처분을 하거나 국세 체납처분의 예</strong>에 따라 징수하고(법 제36조④),
+  화평법은 기간을 정하여 독촉한 뒤 <strong>국세 체납처분의 예</strong>에 따라 징수합니다(법 제17조의3②).
+  화평법에는 <strong>연 100분의 3의 가산금</strong>이 있지만(시행령 제15조의4①), 화관법·시행령에는 가산금률 규정이 없습니다.</p>
+  <div class="note">
+    <strong>절차 요약</strong> — 서면 통지 → 화관법 <strong>통지 받은 날부터 30일 이내</strong> 납부 / 화평법 <strong>통지 받은 날부터 60일 이내</strong> 납부<br>
+    · <strong>화관법 미납</strong> — 과징금 부과처분을 취소하고 영업정지 처분을 하거나 국세 체납처분의 예에 따라 징수(폐업·휴업으로 영업정지 처분을 할 수 없으면 국세 체납처분의 예)(법 제36조④) · 납부기한이 지난 후 <strong>15일 이내 독촉장</strong> 발부, 납부기한은 발부일부터 <strong>10일 이내</strong>(시행령 제16조①) · <strong>가산금 규정 없음(미반영)</strong><br>
+    · <strong>화평법 미납</strong> — 납부기한 다음 날부터 납부한 날까지 <strong>연 100분의 3</strong> 가산금(징수기간 60개월 상한, 법 제17조의3①·시행령 제15조의4①) · 납부기한이 지난 후 <strong>7일 이내</strong> 서면 독촉, 독촉장 납부기한은 발급일부터 <strong>10일 이내</strong>(시행령 제15조의4②·③) · 그 기간 내에 내지 않으면 국세 체납처분의 예(법 제17조의3②)<br>
+    · <strong>납부기한 연기·분할납부(화평법)</strong> — 납부기한 다음 날부터 2년을 넘지 않는 범위에서 연기하거나, 6회의 범위에서 6개월 이내의 간격으로 분할 납부(시행령 제15조의3④)<br>
+    · <strong>이의신청</strong> — 처분이 있음을 안 날부터 30일 이내(행정기본법 제36조) · <strong>행정심판</strong> 처분이 있음을 안 날부터 90일 이내(행정심판법 제27조) · 행정소송 가능<br>
+    · 예: 통지일 2026-12-28 → 화관법 납부기한 2027-01-27 · 화평법 납부기한 2027-02-26 · 이의신청 2027-01-27 · 행정심판 2027-03-28
+  </div>
+  <div class="table-scroll"><table><caption>화관법·화평법 과징금 부과·납부·체납·가산금 절차 비교 (2026-12-28 원문 대조)</caption><thead><tr><th>구분</th><th>화학물질관리법 (제36조 · 시행령 제15조·제16조)</th><th>화학물질등록평가법 (제17조의2·제17조의3 · 시행령 제15조의3·제15조의4)</th></tr></thead><tbody><tr><td>통지</td><td>위반행위의 종류와 과징금 금액 등을 구체적으로 밝혀 서면 통지 (시행령 제15조①)</td><td>위반행위의 종류와 과징금의 금액을 명시하여 서면 통지 (시행령 제15조의3①)</td></tr><tr><td>납부기한</td><td>통지를 받은 날부터 30일 이내 (시행령 제15조②)</td><td>통지를 받은 날부터 60일 이내 (시행령 제15조의3②)</td></tr><tr><td>납부기한 연기·분할납부</td><td>화관법에 별도 규정 없음</td><td>납부기한 다음 날부터 2년을 넘지 않는 범위에서 연기, 6회 범위·6개월 이내 간격으로 분할 납부 (시행령 제15조의3④)</td></tr><tr><td>미납 시 독촉</td><td>납부기한이 지난 후 15일 이내 독촉장 발부, 납부기한은 발부일부터 10일 이내 (시행령 제16조①)</td><td>납부기한이 지난 후 7일 이내 서면 독촉, 독촉장 납부기한은 발급일부터 10일 이내 (시행령 제15조의4②·③)</td></tr><tr><td>미납 시 징수</td><td>과징금 부과처분을 취소하고 영업정지 처분을 하거나 국세 체납처분의 예에 따라 징수. 폐업·휴업으로 영업정지 처분을 할 수 없으면 국세 체납처분의 예 (법 제36조④·시행령 제16조②)</td><td>기간을 정하여 독촉하고, 그 기간 내에 과징금 및 가산금을 납부하지 않으면 국세 체납처분의 예에 따라 징수 (법 제17조의3②)</td></tr><tr><td>체납 가산금</td><td>규정 없음 — 미반영</td><td>체납된 과징금 × 연 100분의 3, 징수기간 60개월 초과 금지 (법 제17조의3①·시행령 제15조의4①)</td></tr><tr><td>환급가산금</td><td>규정 없음</td><td>환급될 과징금 × 「국세기본법 시행령」 제43조의3② 이자율 (시행령 제15조의4④)</td></tr><tr><td>부과권자</td><td>기후에너지환경부장관 (시행령 제15조②·제16조)</td><td>기후에너지환경부장관 — 권한 일부를 유역환경청장·지방환경청장에게 위임</td></tr><tr><td>과징금의 용도</td><td>「환경정책기본법」에 따른 환경개선특별회계 세입 (법 제36조⑤)</td><td>과세정보 제공 등 부과 절차는 법 제17조의2·시행령에 따름</td></tr><tr><td>이의신청·행정심판</td><td>행정기본법 제36조 30일 이내 이의신청 · 행정심판법 제27조 90일 이내 행정심판</td><td>행정기본법 제36조 30일 이내 이의신청 · 행정심판법 제27조 90일 이내 행정심판</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>통지일 기준 기한 계산 예시 — 화관법 시행령 제15조②(30일) · 화평법 시행령 제15조의3②(60일) · 행정기본법 제36조 · 행정심판법 제27조</caption><thead><tr><th>통지일</th><th>화관법 납부기한 (+30일)</th><th>화평법 납부기한 (+60일)</th><th>이의신청 (+30일)</th><th>행정심판 (+90일)</th></tr></thead><tbody><tr><td>2026-12-28</td><td>2027-01-27</td><td>2027-02-26</td><td>2027-01-27</td><td>2027-03-28</td></tr><tr><td>2026-12-31</td><td>2027-01-30</td><td>2027-03-01</td><td>2027-01-30</td><td>2027-03-31</td></tr><tr><td>2027-01-31</td><td>2027-03-02</td><td>2027-04-01</td><td>2027-03-02</td><td>2027-05-01</td></tr><tr><td>2027-02-28</td><td>2027-03-30</td><td>2027-04-29</td><td>2027-03-30</td><td>2027-05-29</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>기한의 계산</strong> — 민법 기간 계산에 따라 초일 불산입으로 통지일 다음 날부터 기산해 일수로 더했습니다(계산 엔진의 날짜 함수 기준). 공휴일 연장 등은 반영하지 않았습니다.</li>
+    <li><strong>가산금 표기</strong> — 화관법은 가산금률 규정이 없어 '규정 없음 — 미반영'으로 표시합니다. 화평법은 연 100분의 3을 365일 기준 일할 참고 계산하며(법령에 일수 명시 없음), 입력한 연체일수가 60개월(1,825일)을 넘으면 1,825일로 제한합니다.</li>
+    <li><strong>납부기한 연기·분할납부</strong> — 화평법 시행령 제15조의3④는 「행정기본법」 제29조 각 호 외의 부분 단서에 따라 납부기한을 연기하거나 분할 납부하게 하는 경우의 범위(2년, 6회, 6개월 간격)를 정합니다. 계산기에서는 분할납부를 별도로 계산하지 않습니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>다른 환경·과징금 제도와 비교</h2>
+  <p>화학물질 과징금은 <strong>매출액을 기준으로 1일당 과징금을 산정해 기간을 곱하는</strong> 방식이 환경범죄단속법 과징금과 비슷하지만,
+  화관법·화평법은 매출액의 <strong>5% 상한</strong>(단일 사업장 2.5%)과 <strong>½ 범위 가중·감경</strong>을 두고, 화평법만 <strong>연 3% 가산금</strong>이 있다는 점이 다릅니다.</p>
+  <div class="table-scroll"><table><caption>환경·과징금 제도 비교 — 화관법·화평법 과징금, 환경범죄단속법, 가축분뇨, 대기·수질 총량초과과징금, 배출권, 해양환경개선부담금</caption><thead><tr><th>제도</th><th>근거</th><th>산식</th><th>특징</th></tr></thead><tbody><tr><td>화학물질관리법 영업정지 갈음</td><td>화관법 제36조 · 시행령 별표 1</td><td>영업정지일수(1개월 = 30일) × (연간 매출액 ÷ 3,600, 단일 ÷ 7,200) → ½ 범위 가중·감경 → 매출액 5%(단일 2.5%) 상한</td><td>매출액 기반 · 가산금 없음</td></tr><tr><td>화평법 미등록·변경등록 위반</td><td>화평법 제17조의2 · 시행령 별표 4</td><td>위반기간(일) × (연간 매출액 ÷ 7,200, 단일 ÷ 14,400) → ½ 범위 가중·감경 → 매출액 5%(단일 2.5%) 상한, 매출액 없으면 10억원 이하</td><td>매출액 기반 · 가산금 연 3%</td></tr><tr><td>환경범죄단속법 과징금</td><td>환경범죄단속법 제12조 · 고시 제2026-130호</td><td>최근 3년 평균 매출액 × 기준부과율(위반유형·기간) + 정화비용 (5% 상한)</td><td>매출액 비례 · 자진신고 감면</td></tr><tr><td>가축분뇨 과징금</td><td>가축분뇨법 제18조의2·제33조 · 시행령 별표 4·6</td><td>사용중지일수 × 300,000원 × 가축별 부과계수 / 별표 6 정액(1천만~1억원)</td><td>1억원 상한</td></tr><tr><td>대기 총량초과과징금</td><td>대기관리권역법 · 시행령 별표 6</td><td>초과배출량 × 오염물질 단가 × 산정지수 × 지역·초과율·위반횟수 계수</td><td>오염물질별 단가</td></tr><tr><td>수질 오염총량초과과징금</td><td>물환경보전법 · 시행령 별표 1</td><td>일일초과오염배출량 × 단가 × 산정지수 × 초과율·목표수질·위반횟수 계수</td><td>BOD·총인 기준</td></tr><tr><td>온실가스 배출권 과징금</td><td>배출권거래법 제33조 · 시행령 제51조</td><td>부족분 × 해당 이행연도 평균 시장가격 × 3배 + 가산금</td><td>시장가격 연동</td></tr><tr><td>해양환경개선부담금</td><td>해양환경관리법 제19조 · 시행령 제25조·제25조의2</td><td>배출량 × 단위당 부과금액 × 부과계수</td><td>부담금(배출량 비례)</td></tr></tbody></table></div>
+  <h3>산정 5단계</h3>
+  <div class="table-scroll"><table><caption>화학물질 과징금 산정 순서 — 1일당 과징금 → 기간 → 가중·감경 → 매출액 상한 → 절사·기한</caption><thead><tr><th>단계</th><th>내용</th><th>근거</th></tr></thead><tbody><tr><td>1단계 — 1일당 과징금</td><td>화관법: 연간 매출액 ÷ 3,600 (단일 사업장 ÷ 7,200) / 화평법: 연간 매출액 ÷ 7,200 (단일 사업장 ÷ 14,400)</td><td>화관법 시행령 별표 1 제1호다목 · 화평법 시행령 별표 4 제1호다목</td></tr><tr><td>2단계 — 기간 곱하기</td><td>화관법: 영업정지일수(1개월 = 30일, 6개월 이내) / 화평법: 위반기간(최초 제조·수입 시점~적발 시점)</td><td>별표 1 제1호가·나목 · 별표 4 제1호가·나목</td></tr><tr><td>3단계 — 가중·감경</td><td>과징금 금액의 2분의 1 범위(±50%)에서 가중·감경</td><td>화관법 제36조②·시행령 별표 1 제2호 · 화평법 제17조의2②·시행령 별표 4 제2호</td></tr><tr><td>4단계 — 매출액 상한</td><td>해당 사업장 매출액의 5% (단일 사업장 보유 기업은 2.5%). 화평법은 매출액이 없거나 산정 곤란하면 10억원 이하</td><td>화관법 제36조① · 화평법 제17조의2①</td></tr><tr><td>5단계 — 절사·기한</td><td>10원 미만 끝수 절사 → 통지일부터 30일(화관법)·60일(화평법) 안에 납부, 이의신청 30일·행정심판 90일</td><td>국고금 관리법 제47조① · 시행령 제15조②·제15조의3② · 행정기본법 제36조 · 행정심판법 제27조</td></tr></tbody></table></div>
+</section>
+
+<section>
+  <h2>용어와 법령 원문 정보</h2>
+  <p>계산에 쓰이는 <strong>사업장·단일 사업장 보유 기업·연간 매출액·영업정지 기간·위반기간</strong>의 뜻은 화관법 시행령 별표 1과 화평법 시행령 별표 4가 정하고 있습니다.
+  아래 표와 원문 시행 정보를 함께 확인하세요.</p>
+  <div class="table-scroll"><table><caption>화관법 시행령 별표 1 · 화평법 시행령 별표 4의 용어 정리 (2026-12-28 원문 대조)</caption><thead><tr><th>용어</th><th>뜻</th><th>근거</th></tr></thead><tbody><tr><td>사업장</td><td>인적 설비 또는 물적 설비를 갖추고 사업 또는 사무가 이루어지는 장소(사업소를 포함한다)</td><td>화관법 시행령 별표 1 제1호마목 · 화평법 시행령 별표 4 제1호마목</td></tr><tr><td>단일 사업장을 보유하고 있는 기업</td><td>사업장이 1개인 기업 — 1일당 과징금이 절반(화관법 ÷7,200·화평법 ÷14,400)이고 상한도 매출액의 2.5%</td><td>화관법 제36조① 단서 · 화평법 제17조의2① 단서</td></tr><tr><td>연간 매출액 (화관법)</td><td>영업의 전부를 정지하는 경우 처분일이 속한 연도의 직전 3개 사업연도 연평균매출액, 일부를 정지하는 경우 영업정지 대상 영업에서 발생한 연평균매출액</td><td>화관법 시행령 별표 1 제1호라목 1)·2)</td></tr><tr><td>연간 매출액 (화평법)</td><td>위반행위를 한 날이 속한 사업연도의 직전 3개 사업연도 연평균 매출액</td><td>화평법 시행령 별표 4 제1호라목</td></tr><tr><td>영업정지 기간 (화관법)</td><td>법 제35조② 위반행위의 종류별로 위반횟수를 고려하여 산정된 기간(가중·감경한 경우 그 기간). 영업정지 1개월은 30일 기준</td><td>화관법 시행령 별표 1 제1호나목 · 시행규칙 별표 7</td></tr><tr><td>위반기간 (화평법)</td><td>화학물질을 최초로 제조 또는 수입한 시점부터 적발시점까지의 기간</td><td>화평법 시행령 별표 4 제1호나목</td></tr><tr><td>3년 미만·휴업 등</td><td>연간 매출액 산정이 곤란하면 분기별·월별·일별 매출금액이나 영업정지 대상 영업의 전체 매출액 기여도 등을 고려하여 기후에너지환경부장관이 산정</td><td>화관법 시행령 별표 1 제1호라목 3) · 화평법 시행령 별표 4 제1호라목 단서</td></tr></tbody></table></div>
+  <div class="table-scroll"><table><caption>화학물질 과징금 계산기의 법령 원문 시행 정보 (2026-12-28 국가법령정보센터 원문 대조)</caption><thead><tr><th>법령</th><th>시행</th><th>공포·개정</th><th>이 계산기의 근거 조문</th></tr></thead><tbody><tr><td>화학물질관리법</td><td>시행 2026. 10. 8.</td><td>법률 제21531호, 2026. 4. 7. 일부개정</td><td>제35조(영업허가의 취소 등)② 1~26호 · 제36조(영업정지 갈음 과징금)①~⑤</td></tr><tr><td>화학물질관리법 시행령</td><td>시행 2026. 10. 8.</td><td>대통령령 제36744호, 2026. 10. 6. 일부개정</td><td>제14조~제16조 · 별표 1(개정 2025. 10. 1.)</td></tr><tr><td>화학물질관리법 시행규칙</td><td>시행 2025. 10. 1.</td><td>기후에너지환경부령 제1호, 2025. 10. 1. 타법개정</td><td>제40조 · 별표 7(개정 2025. 10. 1.)</td></tr><tr><td>화학물질의 등록 및 평가 등에 관한 법률</td><td>시행 2026. 5. 12.</td><td>법률 제21132호, 2025. 11. 11. 일부개정</td><td>제10조·제12조 · 제17조의2 · 제17조의3</td></tr><tr><td>화학물질의 등록 및 평가 등에 관한 법률 시행령</td><td>시행 2026. 5. 12.</td><td>대통령령 제36304호, 2026. 5. 6. 일부개정</td><td>제15조의2~제15조의4 · 별표 4(개정 2025. 10. 1.)</td></tr><tr><td>국고금 관리법</td><td>시행 2026. 1. 2.</td><td>법률 제21065호</td><td>제47조① 10원 미만 끝수 계산하지 않음</td></tr></tbody></table></div>
+  <ul>
+    <li><strong>개정 이력 확인점</strong> — 화관법 [시행 2026. 10. 8.] [법률 제21531호, 2026. 4. 7., 일부개정], 시행령 [시행 2026. 10. 8.] [대통령령 제36744호, 2026. 10. 6., 일부개정]이며, 시행령 별표 1은 개정 2025. 10. 1. 그대로입니다.
+      화평법 [시행 2026. 5. 12.] [법률 제21132호, 2025. 11. 11., 일부개정], 시행령 [시행 2026. 5. 12.] [대통령령 제36304호, 2026. 5. 6., 일부개정]이며, 별표 4는 개정 2025. 10. 1. 그대로입니다.</li>
+    <li><strong>참고</strong> — 「환경정책기본법」에 따른 환경개선특별회계 세입(화관법 제36조⑤), 과세정보 제공 요청(화관법 제36조③)은 금액 계산에는 반영하지 않았습니다.
+      실제 불복 절차는 「행정기본법」 제36조·「행정심판법」 제27조·「행정소송법」에 따릅니다.</li>
+  </ul>
+</section>
+
+  </article>
+  <section id="faq"><h2>자주 묻는 질문</h2><div class="faq"><details><summary>화학물질 과징금은 무엇인가요?</summary><div class="a"><p>화학물질과 관련된 두 가지 과징금을 다룹니다. ① <strong>화학물질관리법(화관법) 영업정지 갈음 과징금</strong>(법 제36조① · 시행령 별표 1)은 유해화학물질 영업자가 법 제35조② 위반으로 영업정지를 명하여야 하는 경우에 영업정지 처분을 갈음하여 <strong>해당 사업장 매출액의 100분의 5 이하</strong>(단일 사업장을 보유한 기업은 1천분의 25 이하)의 과징금을 부과하는 제도입니다. ② <strong>화평법(화학물질의 등록 및 평가 등에 관한 법률) 미등록·변경등록 위반 과징금</strong>(법 제17조의2① · 시행령 별표 4)은 제10조①·⑤(등록) 또는 제12조①(변경등록)을 위반해 화학물질을 제조·수입한 경우에 <strong>매출액의 100분의 5 이하</strong>(단일 사업장 1천분의 25 이하)의 과징금을 부과합니다.</p></div></details><details><summary>화학물질관리법 과징금은 어떻게 계산하나요?</summary><div class="a"><p>시행령 별표 1 제1호에 따라 <strong>과징금 = 영업정지일수 × 1일당 과징금</strong>이고, 1일당 과징금 = 연간 매출액 × <strong>1/3,600</strong>(단일 사업장을 보유한 기업은 연간 매출액 × <strong>1/7,200</strong>)입니다. 여기에 법 제36조②의 <strong>2분의 1 범위(±50%) 가중·감경</strong>과 매출액의 5%(단일 사업장 2.5%) 상한을 적용합니다. 예: 연매출 360억 · 다수 사업장 · 영업정지 1개월(30일) → 30일 × (36,000,000,000원 ÷ 3,600) = <strong>300,000,000원</strong>. 3개월이면 900,000,000원, 6개월(180일)이면 1,800,000,000원입니다.</p></div></details><details><summary>화평법 과징금은 어떻게 계산하나요?</summary><div class="a"><p>화평법 시행령 별표 4 제1호에 따라 <strong>과징금 = 위반기간(일) × 1일당 과징금</strong>이고, 1일당 과징금 = 연간 매출액 × <strong>1/7,200</strong>(단일 사업장을 보유한 제조자·수입자는 연간 매출액 × <strong>1/14,400</strong>)입니다. 여기에 법 제17조의2②의 <strong>2분의 1 범위(±50%) 가중·감경</strong>과 매출액의 5%(단일 사업장 2.5%) 상한을 적용합니다. 예: 연매출 360억 · 위반기간 180일 → 180일 × (36,000,000,000원 ÷ 7,200) = <strong>900,000,000원</strong>.</p></div></details><details><summary>단일 사업장을 보유하고 있는 기업은 어떻게 다른가요?</summary><div class="a"><p>화관법 제36조① 단서와 화평법 제17조의2① 단서는 <strong>단일 사업장을 보유하고 있는 기업</strong>의 경우 과징금이 매출액의 <strong>1천분의 25(2.5%)</strong>를 초과하지 못하도록 정하고, 시행령 별표 1·별표 4도 1일당 과징금을 절반(화관법 3,600분의 1 → 7,200분의 1, 화평법 7,200분의 1 → 14,400분의 1)으로 정합니다. 예: 연매출 360억 · 1개월 → 다수 사업장 300,000,000원이지만 단일 사업장은 150,000,000원이고, 6개월은 900,000,000원이 상한입니다. 여기서 사업장이란 인적 설비 또는 물적 설비를 갖추고 사업 또는 사무가 이루어지는 장소(사업소 포함)를 말합니다.</p></div></details><details><summary>연간 매출액은 어떻게 산정하나요?</summary><div class="a"><p><strong>화관법</strong>은 영업의 전부를 정지하는 경우 <strong>처분일이 속한 연도의 직전 3개 사업연도 연평균매출액</strong>, 영업의 일부를 정지하는 경우 <strong>영업정지 대상 영업에서 발생한 연평균매출액</strong>을 기준으로 합니다(시행령 별표 1 제1호라목). <strong>화평법</strong>은 <strong>위반행위를 한 날이 속한 사업연도의 직전 3개 사업연도 연평균 매출액</strong>을 기준으로 합니다(시행령 별표 4 제1호라목). 사업을 시작한 지 3년이 되지 않거나 휴업 등으로 산정하기 곤란하면 분기별·월별·일별 매출금액이나 영업정지 대상 영업의 전체 매출액 기여도 등을 고려하여 기후에너지환경부장관이 산정합니다.</p></div></details><details><summary>영업정지 1개월은 며칠로 계산하나요?</summary><div class="a"><p>화관법 시행령 별표 1 제1호나목은 “영업정지 기간은 법 제35조제2항에 따른 위반행위의 종류별로 위반횟수를 고려하여 산정된 기간(가중 또는 감경을 한 경우에는 그에 따라 가중 또는 감경된 기간을 말한다)을 말하며, <strong>영업정지 1개월은 30일을 기준으로 한다</strong>”고 정합니다. 계산기는 개월 × 30일 + 추가 일수(0~29일)로 영업정지일수를 계산하며, 법 제35조②의 영업정지 상한 6개월(180일)을 넘으면 오류로 안내합니다. 예: 1개월 15일 = 45일 → 연매출 360억 기준 45일 × 10,000,000원 = 450,000,000원.</p></div></details><details><summary>영업정지 기간은 어떻게 정해지나요?</summary><div class="a"><p>법 제35조② 각 호의 위반행위별 영업정지 기간은 시행규칙 제40조·<strong>별표 7 행정처분의 기준</strong>(개정 2025. 10. 1.)이 1차·2차·3차·4차 이상 위반으로 나누어 정합니다. 예를 들어 제24조⑥ 적합 판정을 받지 않고 취급시설을 설치·운영한 경우(제10호)는 개선명령 → 영업정지 1개월 → 영업정지 6개월, 제25조·제34조의2 개선명령 미이행(제11호)은 영업정지 5일 → 15일 → 3개월입니다. 별표 7 일반기준 라목에 따라 처분권자는 처분기준의 2분의 1 범위에서 감경할 수 있어, 계산기에서는 실제 처분될 영업정지 기간을 입력합니다.</p></div></details><details><summary>화관법 과징금의 상한은 얼마인가요?</summary><div class="a"><p>법 제36조①은 <strong>해당 사업장 매출액의 100분의 5 이하</strong>(단일 사업장을 보유한 기업은 1천분의 25 이하)로 정합니다. 180일 × 1/3,600 = 5%, 180일 × 1/7,200 = 2.5%이므로 <strong>6개월(180일)</strong>이 상한과 같고, 여기에 가중하면 상한에 걸립니다. 예: 연매출 360억 · 6개월 +50% → 1,800,000,000원 × 1.50 = 2,700,000,000원이지만 상한 <strong>1,800,000,000원</strong>입니다. 5개월(150일) +50%도 2,250,000,000원 → 1,800,000,000원으로 제한됩니다.</p></div></details><details><summary>가중·감경은 어떻게 되나요?</summary><div class="a"><p>화관법 법 제36조②·시행령 별표 1 제2호는 위반행위의 종류, 사업규모, 위반횟수 등을 고려하여 과징금 금액의 <strong>2분의 1 범위에서 가중하거나 감경</strong>할 수 있다고 정합니다. 화평법 제17조의2②·시행령 별표 4 제2호는 위반행위의 내용 및 정도, 기간 및 횟수, 취득한 이익의 규모 등을 고려하여 같은 범위에서 늘리거나 줄일 수 있다고 정합니다. 계산기에는 −50%에서 +50% 사이로 입력합니다. 예: 연매출 360억 · 1개월 300,000,000원 → +50% 450,000,000원 / −50% 150,000,000원. 가중·감경 여부와 비율은 처분권자 재량이므로 입력값은 참고 계산입니다.</p></div></details><details><summary>화평법에서 과징금을 부과하는 위반행위는 무엇인가요?</summary><div class="a"><p>화평법 제17조의2제1항은 두 가지입니다. ① <strong>제10조제1항 또는 제5항 위반</strong> — 등록을 하지 아니하거나 등록한 내용과 다르게 화학물질을 제조 또는 수입한 경우, ② <strong>제12조제1항 위반</strong> — 변경등록을 하지 아니하거나 변경등록한 내용과 다르게 화학물질을 제조 또는 수입한 경우입니다. 두 경우 모두 과징금 산식은 위반기간 × (연간 매출액 ÷ 7,200)으로 같습니다.</p></div></details><details><summary>화평법의 위반기간은 어떻게 산정하나요?</summary><div class="a"><p>화평법 시행령 별표 4 제1호나목은 위반행위를 한 기간을 <strong>법 제17조의2제1항 각 호의 어느 하나의 위반행위에 해당하여 화학물질을 최초로 제조 또는 수입한 시점부터 적발시점까지의 기간</strong>으로 산정한다고 정합니다. 계산기에서는 이 기간을 일수로 입력합니다(예: 180일).</p></div></details><details><summary>화평법 과징금 상한과 매출액이 없을 때는 어떻게 되나요?</summary><div class="a"><p>화평법 제17조의2①은 매출액의 <strong>100분의 5 이하</strong>(단일 사업장을 보유한 기업은 1천분의 25 이하)로 정하며, 360일 × 1/7,200 = 5%이므로 361일 이상은 상한에 걸립니다(예: 365일 → 1,800,000,000원). 다만, <strong>매출액이 없거나 매출액의 산정이 곤란한 경우</strong>로서 시행령 제15조의2②가 정한 경우(영업을 시작하지 않거나 중단하는 등 영업실적이 없는 경우, 재해 등으로 매출액 산정자료가 소멸·훼손된 경우)에는 <strong>10억원 이하</strong>의 과징금을 부과할 수 있습니다. 10억원 이하의 구체적 금액을 정하는 대통령령 산식은 없어 계산기에서는 매출액이 있는 경우만 계산합니다.</p></div></details><details><summary>납부기한은 언제인가요?</summary><div class="a"><p>화관법 시행령 제15조②는 <strong>통지를 받은 날부터 30일 이내</strong>, 화평법 시행령 제15조의3②는 <strong>통지를 받은 날부터 60일 이내</strong>에 기후에너지환경부장관이 정하는 수납기관에 납부하도록 정합니다. 예: 통지일 2026-12-28 → 화관법 납부기한 2027-01-27 · 화평법 납부기한 2027-02-26. 화평법은 납부기한 다음 날부터 2년을 넘지 않는 범위에서 연기하거나 6회의 범위·6개월 이내 간격으로 분할 납부할 수 있습니다(시행령 제15조의3④).</p></div></details><details><summary>납부기한을 넘기면 어떻게 되나요?</summary><div class="a"><p><strong>화관법</strong>은 법 제36조④에 따라 납부기한까지 내지 아니하면 과징금 부과처분을 취소하고 <strong>영업정지 처분을 하거나 국세 체납처분의 예</strong>에 따라 징수합니다(폐업·휴업으로 영업정지 처분을 할 수 없으면 국세 체납처분의 예). 시행령 제16조①은 납부기한이 지난 후 <strong>15일 이내</strong>에 독촉장을 발부하고 납부기한은 발부일부터 <strong>10일 이내</strong>로 합니다. 화관법·시행령에는 <strong>가산금률 규정이 없어</strong> 계산기에서 가산금을 더하지 않습니다. <strong>화평법</strong>은 법 제17조의3①·시행령 제15조의4①에 따라 납부기한 다음 날부터 납부한 날까지 <strong>연 100분의 3</strong>의 가산금이 붙고(징수기간 60개월 상한), 납부기한이 지난 후 7일 이내 서면 독촉, 독촉장 납부기한은 발급일부터 10일 이내입니다(시행령 제15조의4②·③).</p></div></details><details><summary>화평법 체납가산금은 어떻게 계산하나요?</summary><div class="a"><p>화평법 시행령 제15조의4①은 가산금을 <strong>체납된 과징금 × 연 100분의 3</strong>으로 정하고, 법 제17조의3①은 징수기간을 <strong>60개월</strong>로 제한합니다. 계산기는 365일 기준 일할로 참고 계산합니다. 예: 과징금 900,000,000원 · 30일 연체 → 900,000,000원 × 3% × 30 ÷ 365 = <strong>2,219,170원</strong>(합계 902,219,170원), 365일 연체 → 27,000,000원, 1,825일(60개월 상한) → 135,000,000원입니다.</p></div></details><details><summary>이의가 있으면 어떻게 하나요?</summary><div class="a"><p>「행정기본법」 제36조에 따라 처분이 있음을 안 날부터 <strong>30일 이내</strong>에 이의신청을 할 수 있고, 이의신청과 관계없이 「행정심판법」 제27조에 따라 처분이 있음을 안 날부터 <strong>90일 이내</strong>에 행정심판을 청구하거나 「행정소송법」에 따른 행정소송을 제기할 수 있습니다. 예: 통지일 2026-12-28 → 이의신청 2027-01-27, 행정심판 2027-03-28.</p></div></details><details><summary>화관법 과징금은 누가 부과하고 어디에 쓰나요?</summary><div class="a"><p>부과·징수권자는 <strong>기후에너지환경부장관</strong>입니다(법 제36조①, 시행령 제15조②·제16조). 화관법에 따라 부과·징수한 과징금은 「환경정책기본법」에 따른 <strong>환경개선특별회계의 세입</strong>으로 합니다(법 제36조⑤). 화평법 과징금도 기후에너지환경부장관이 부과하며, 권한 일부를 유역환경청장·지방환경청장에게 위임합니다.</p></div></details><details><summary>화관법 과징금은 아무 때나 부과되나요?</summary><div class="a"><p>아니요. 법 제36조①은 유해화학물질 영업자에 대하여 법 제35조제2항에 따라 <strong>영업정지를 명하여야 하는 경우</strong>에 영업정지 처분을 갈음하여 과징금을 부과할 수 있다고 정합니다. 즉 제35조② 1~26호 위반에 해당하여 영업정지 처분을 하여야 하는 경우여야 합니다. 계산기는 영업정지 기간(과 위반행위·매출액)을 입력받아 과징금을 산정합니다.</p></div></details><details><summary>화평법 과징금은 누가 부과하나요?</summary><div class="a"><p>화평법 제17조의2①은 <strong>기후에너지환경부장관</strong>이 화학물질을 제조 또는 수입하는 자에게 부과한다고 정합니다. 시행령 위임 규정은 법 제17조의2 및 제17조의3에 따른 과징금의 부과·징수 및 체납처분 등의 권한을 유역환경청장 또는 지방환경청장에게 위임하고 있습니다.</p></div></details><details><summary>계산 결과와 실제 고지서 금액이 다르면 어떻게 하나요?</summary><div class="a"><p>실제 과징금은 기후에너지환경부장관이 위반행위·매출액(연간 매출액 산정 기준)·영업정지 기간(위반기간)·가중·감경 요건을 확인해 부과하며, 과징금 납부 통지서에 적힌 금액이 우선합니다. 매출액(직전 3개 사업연도 연평균), 단일 사업장 보유 여부, 영업정지 기간(위반기간), 가중·감경률을 다시 대조해 보세요. 이 페이지는 참고값을 제공하며 법률 자문이 아닙니다.</p></div></details><details><summary>매출액이 0이면 계산할 수 없나요?</summary><div class="a"><p>화관법·화평법 과징금은 모두 연간 매출액을 기준으로 산정하므로 매출액이 0이면 계산기에서 산정할 수 없습니다. 화관법은 사업 시작 3년 미만·휴업 등으로 연간 매출액 산정이 곤란하면 기후에너지환경부장관이 분기·월·일 매출 등을 고려해 산정하고(시행령 별표 1 제1호라목 3)), 화평법은 매출액이 없거나 산정이 곤란한 경우 10억원 이하의 과징금을 부과할 수 있습니다(법 제17조의2① 단서).</p></div></details></div></section>
+  <h2>함께 보면 좋은 계산기</h2><ul class="related"><li><a href="env-crime-penalty.html">환경범죄단속법 과징금 계산기</a></li><li><a href="livestock-manure-penalty.html">가축분뇨 과징금 계산기</a></li><li><a href="marine-env-charge.html">해양환경개선부담금 계산기</a></li><li><a href="fishery-resource-levy.html">수산자원조성금 계산기</a></li><li><a href="water-emission-charge.html">수질 기본배출부과금 계산기</a></li><li><a href="water-excess-charge.html">수질 초과배출부과금 계산기</a></li><li><a href="air-emission-charge.html">대기 기본배출부과금 계산기</a></li><li><a href="air-excess-charge.html">대기 초과배출부과금 계산기</a></li><li><a href="air-cap-penalty.html">대기 총량초과과징금 계산기</a></li><li><a href="water-cap-penalty.html">수질 오염총량초과과징금 계산기</a></li><li><a href="ets-penalty.html">온실가스 배출권 과징금 계산기</a></li><li><a href="waste-disposal-charge.html">폐기물처분부담금 계산기</a></li><li><a href="groundwater-charge.html">지하수이용부담금 계산기</a></li><li><a href="water-causer-charge.html">상수도 원인자부담금 계산기</a></li><li><a href="metro-transit-charge.html">광역교통시설부담금 계산기</a></li><li><a href="greenbelt-conservation-fee.html">개발제한구역 보전부담금 계산기</a></li><li><a href="ecosystem-conservation-fee.html">생태계보전부담금 계산기</a></li><li><a href="grassland-replacement-fee.html">대체초지조성비 계산기</a></li><li><a href="overconcentration-charge.html">과밀부담금 계산기</a></li><li><a href="replot-settlement.html">환지 청산금 계산기</a></li><li><a href="river-occupancy-fee.html">하천점용료 계산기</a></li><li><a href="public-waters-fee.html">공유수면 점용·사용료 계산기</a></li></ul>
+  <section><h2>근거 자료</h2><ul class="sources"><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261008&lsiSeq=285367" rel="nofollow noopener" target="_blank">국가법령정보센터 — 화학물질관리법 (시행 2026. 10. 8., 법률 제21531호, 2026. 4. 7. 일부개정)</a> — 제35조 유해화학물질 영업허가의 취소 등(② 1호~26호 영업정지 6개월 이내, 21호·22호 삭제), 제36조 영업정지 처분을 갈음하여 부과하는 과징금 처분(① 해당 사업장 매출액의 100분의 5 이하, 단일 사업장 보유 기업은 1천분의 25 이하, ② 2분의 1 범위 가중·감경, ③ 과세정보 제공 요청, ④ 납부기한 미납 시 부과처분 취소·영업정지 또는 국세 체납처분의 예, ⑤ 환경개선특별회계 세입)</li><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261008&lsiSeq=290837" rel="nofollow noopener" target="_blank">국가법령정보센터 — 화학물질관리법 시행령 (시행 2026. 10. 8., 대통령령 제36744호, 2026. 10. 6. 일부개정)</a> — 제14조 영업정지 처분을 갈음하여 부과하는 과징금의 부과기준(별표 1), 제15조 과징금의 부과 및 납부(① 서면 통지, ② 통지를 받은 날부터 30일 이내, ③ 영수증, ④ 통보), 제16조 과징금 미납자에 대한 처분(① 납부기한이 지난 후 15일 이내 독촉장, 납부기한은 발부일부터 10일 이내, ② 국세 체납처분의 예)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=170080099" rel="nofollow noopener" target="_blank">국가법령정보센터 — 화학물질관리법 시행령 [별표 1] 과징금의 부과기준 (제14조 관련, 개정 2025. 10. 1.)</a> — 1. 과징금의 산정기준 — 가. 과징금 = 영업정지 기간 × 1일당 과징금, 나. 영업정지 기간(위반횟수 고려, 가중·감경 포함) · 영업정지 1개월은 30일 기준, 다. 1일당 과징금 = 연간 매출액 × 1/3,600(단일 사업장을 보유한 기업은 1/7,200), 라. 연간 매출액(처분일 속 연도 직전 3개 사업연도 연평균매출액, 일부 정지는 대상 영업, 3년 미만·휴업 등 산정 곤란 시 분기·월·일 매출금액 등 고려하여 기후에너지환경부장관 산정), 마. 사업장의 정의 · 2. 가중 또는 감경 기준 — 위반행위의 종류·사업규모·위반횟수를 고려하여 과징금 금액의 2분의 1 범위에서 가중·감경</li><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?efYd=20251001&lsiSeq=279031" rel="nofollow noopener" target="_blank">국가법령정보센터 — 화학물질관리법 시행규칙 (시행 2025. 10. 1., 기후에너지환경부령 제1호, 2025. 10. 1. 타법개정)</a> — 제40조 행정처분의 기준(① 법 제34조의2제2항 및 제35조제3항에 따른 행정처분의 기준은 별표 7, ② 개선명령서 별지 제55호서식)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=158958955" rel="nofollow noopener" target="_blank">국가법령정보센터 — 화학물질관리법 시행규칙 [별표 7] 행정처분의 기준 (제40조제1항 관련, 개정 2025. 10. 1.)</a> — 1. 일반기준 — 가.~라.(처분기준의 2분의 1 범위 감경, 허가취소는 6개월 이상 영업정지로 감경), 2. 개별기준 가.~터. — 법 제35조② 1호~26호 위반행위별 1차·2차·3차·4차 이상 행정처분 기준(영업정지 5일·15일·1개월·3개월·6개월, 허가취소 등)</li><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260512&lsiSeq=279805" rel="nofollow noopener" target="_blank">국가법령정보센터 — 화학물질의 등록 및 평가 등에 관한 법률 (시행 2026. 5. 12., 법률 제21132호, 2025. 11. 11. 일부개정)</a> — 제10조(화학물질의 등록 등)·제12조(변경등록 등), 제17조의2(과징금의 부과 — ① 제10조①·⑤ 또는 제12조① 위반 시 매출액의 100분의 5 이하, 매출액 없음·산정 곤란 시 10억원 이하, 단일 사업장 보유 기업은 1천분의 25 이하, ② 고려 사항, ③ 합병, ④ 위임), 제17조의3(과징금의 징수 및 체납처분 등 — ① 연체이자율을 고려한 가산금·징수기간 60개월 초과 금지, ② 독촉·국세 체납처분의 예, ③ 환급가산금)</li><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260512&lsiSeq=285827" rel="nofollow noopener" target="_blank">국가법령정보센터 — 화학물질의 등록 및 평가 등에 관한 법률 시행령 (시행 2026. 5. 12., 대통령령 제36304호, 2026. 5. 6. 일부개정)</a> — 제15조의2(과징금의 산정기준 — ① 별표 4, ② 매출액 없음·산정 곤란: 영업 미개시·중단 등 영업실적 없음, 재해 등으로 매출액 산정자료 소멸·훼손), 제15조의3(과징금의 납부 등 — ① 서면 통지, ② 통지를 받은 날부터 60일 이내, ③ 영수증, ④ 납부기한 연기·분할납부: 다음 날부터 2년 이내·6회·6개월 간격), 제15조의4(가산금 및 독촉 등 — ① 연 100분의 3, ② 납부기한이 지난 후 7일 이내 서면 독촉, ③ 독촉장 납부기한은 발급일부터 10일 이내, ④ 환급가산금)</li><li><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=164006863" rel="nofollow noopener" target="_blank">국가법령정보센터 — 화학물질의 등록 및 평가 등에 관한 법률 시행령 [별표 4] 과징금의 산정기준 (제15조의2제1항 관련, 개정 2025. 10. 1.)</a> — 1. 과징금의 산정기준 — 가. 과징금 = 위반기간 × 1일당 과징금, 나. 위반기간(최초로 제조 또는 수입한 시점부터 적발시점까지), 다. 1일당 과징금 = 연간 매출액 × 1/7,200(단일 사업장을 보유한 제조자·수입자는 1/14,400), 라. 연간 매출액(위반행위를 한 날이 속한 사업연도의 직전 3개 사업연도 연평균 매출액), 마. 사업장의 정의 · 2. 가중 또는 감경 기준 — 위반행위의 내용·정도, 기간·횟수, 취득 이익의 규모를 고려하여 2분의 1 범위에서 늘리거나 줄일 수 있음</li><li><a href="https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260102&lsiSeq=276079" rel="nofollow noopener" target="_blank">국가법령정보센터 — 국고금 관리법 (시행 2026. 1. 2., 법률 제21065호) 제47조 국고금의 끝수 계산</a> — 제47조① 국고금의 수입 또는 지출에서 10원 미만의 끝수가 있을 때에는 그 끝수는 계산하지 아니하고, 전액이 10원 미만일 때에도 그 전액을 계산하지 아니함</li><li><a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">국가법령정보센터 — 행정기본법 제36조(처분에 대한 이의신청)·행정심판법 제27조(심판청구 기간)</a> — 행정기본법 제36조 이의신청은 처분이 있음을 안 날부터 30일 이내 — 행정심판법 제27조 행정심판 청구는 처분이 있음을 안 날부터 90일 이내</li><li><a href="https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=004390" rel="nofollow noopener" target="_blank">법제처 — 화학물질관리법 시행령 개정이유 (영업정지 처분을 갈음한 과징금 부과의 산정기준 등 마련)</a> — 법률에서 유해화학물질 영업자에 대하여 영업정지 처분을 갈음한 과징금을 해당 사업장 매출액의 100분의 5 이하로 부과할 수 있도록 함에 따라 위반행위를 한 사업자의 연간 매출액에 3,600분의 1을 곱하여 산정한 1일당 과징금의 금액에 영업정지 기간을 곱하도록 별표 1을 정함</li><li><a href="https://govbrief.kr/scan/004390/14/" rel="nofollow noopener" target="_blank">공식 조문 원문 교차 확인 — 화학물질관리법 시행령 제14조·별표 1 (현행 2026. 10. 8.)</a> — 제14조 영업정지 처분을 갈음하여 부과하는 과징금의 부과기준, 별표 1 과징금의 부과기준 원문 대조</li><li><a href="https://govbrief.kr/scan/007845/40/" rel="nofollow noopener" target="_blank">공식 조문 원문 교차 확인 — 화학물질관리법 시행규칙 제40조·별표 7 (현행 2025. 10. 1.)</a> — 제40조 행정처분의 기준, 별표 7 행정처분의 기준(개별기준 가목~터목) 원문 대조</li><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%99%94%ED%95%99%EB%AC%BC%EC%A7%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C36%EC%A1%B0" rel="nofollow noopener" target="_blank">국가법령정보센터 — 화학물질관리법 제36조 (시행 2026. 10. 8., 법률 제21531호) 본문</a> — 제36조 영업정지 처분을 갈음하여 부과하는 과징금 처분 조문 원문 확인</li><li><a href="https://www.taxcanvas.kr/core/law/0118572025111121132/history/2026-05-12/articles/0017021" rel="nofollow noopener" target="_blank">택스캔버스 — 화학물질의 등록 및 평가 등에 관한 법률 제17조의2·제17조의3 조문 대조 (시행 2026. 5. 12.)</a> — 제17조의2(과징금의 부과)①~④, 제17조의3(과징금의 징수 및 체납처분 등)①~④ 원문 교차 확인</li></ul><p class="updated">기준 확인일 2026-12-28. 법령·요율이 바뀌면 이 페이지의 계산에도 반영해 갱신합니다.</p></section>
+  <!-- AdSense 승인 후 광고 유닛 2: 본문 끝 -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links"><a href="index.html">홈</a><a href="about.html">사이트 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a><a href="https://shydm43-cloud.github.io/guides.html">가이드</a><a href="https://shydm43-cloud.github.io/updates.html">업데이트 기록</a></div>
+    <div class="footer-note">
+      <strong>바로계산</strong>는 급여·세금·대출·부동산 계산을 돕는 무료 정보 사이트입니다.
+      모든 계산은 이용자의 브라우저 안에서만 이루어지며 입력값은 서버로 전송되지 않습니다.<br>
+      계산 결과는 공개된 법령·고시를 바탕으로 한 참고 자료이며, 실제 금액은 근로계약·관할 기관의 결정과 다를 수 있습니다.
+      법적 효력이 있는 판단은 노무사·세무사·금융기관 등 전문가에게 확인하세요.<br>
+      문의: shydm43@gmail.com · 최종 기준 확인일 2026-12-28
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+
+<script src="assets/calc/chemical-penalty.js?v=20261228a"></script>
+<script>
+(function () {
+  var F = 'f-chp';
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return App.esc(String(s)); }
+  function won(n) { return App.won(Math.round(Number(n) || 0)); }
+  function numv(n) {
+    n = Number(n) || 0;
+    var r = Math.round(n * 10000) / 10000;
+    if (Math.abs(r - Math.round(r)) < 1e-9) return App.comma(Math.round(r));
+    var s = r.toFixed(4).replace(/0+$/, '').replace(/\.$/, '').split('.');
+    return App.comma(parseInt(s[0], 10)) + (s[1] ? '.' + s[1] : '');
+  }
+  function table(caption, head, rows) {
+    return '<table><caption>' + esc(caption) + '</caption><thead><tr>' +
+      head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+  }
+  function toggleGroups() {
+    var mode = App.val(F, 'mode') || 'hwagwan';
+    var isHw = mode !== 'hwapyeong';
+    var m1 = el('m1'), m2 = el('m2');
+    if (m1) m1.style.display = isHw ? '' : 'none';
+    if (m2) m2.style.display = isHw ? 'none' : '';
+  }
+  function read() {
+    return {
+      mode: App.val(F, 'mode') || 'hwagwan',
+      annualSales: App.nval(F, 'annualSales'),
+      singleSite: App.checked(F, 'singleSite'),
+      months: App.nval(F, 'months'),
+      days: App.nval(F, 'days'),
+      adjustPct: App.nval(F, 'adjustPct'),
+      violation: App.val(F, 'violation') || 'v1',
+      violationDays: App.nval(F, 'violationDays'),
+      overdueDays: App.nval(F, 'overdueDays'),
+      noticeDate: App.val(F, 'noticeDate') || '2026-12-28'
+    };
+  }
+  function checksHtml(r) {
+    var rows = r.checks.map(function (c) {
+      return '<tr><td>' + esc(c.label) + '</td><td>' + esc(c.detail) + '</td><td><strong>' + esc(c.badge) + '</strong></td></tr>';
+    });
+    return table(r.tableNotes.checksCaption, ['기준', '내용', '판정'], rows);
+  }
+  function daysHtml(r) {
+    if (!r.daysTable.length) {
+      return table(r.tableNotes.daysCaption, ['구분', '내용'],
+        ['<tr><td>화평법 모드</td><td>영업정지 기간별 과징금 표는 ① 화학물질관리법 영업정지 갈음 모드(시행령 별표 1)에서 보여 줍니다. 화평법 모드는 아래 \'화평법 위반기간별 과징금\' 표를 보세요.</td></tr>']);
+    }
+    var rows = r.daysTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + x.months + '개월</td><td>' + x.days + '일</td>' +
+        '<td>' + won(x.baseAmount) + '</td><td>' + won(x.finalAmount) + (x.capped ? ' (' + r.capRatePct + '% 상한)' : '') + '</td>' +
+        '<td>' + (x.selected ? '현재' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.daysCaption, ['영업정지 기간', '일수', '산정 과징금 (가중·감경 전)', '현재 조정 반영 후 (상한 포함)', '현재'], rows);
+  }
+  function periodHtml(r) {
+    if (!r.periodTable.length) {
+      return table(r.tableNotes.periodCaption, ['구분', '내용'],
+        ['<tr><td>화관법 모드</td><td>화평법 위반기간별 과징금 표는 ② 화평법 미등록·변경등록 위반 모드(시행령 별표 4)에서 보여 줍니다.</td></tr>']);
+    }
+    var rows = r.periodTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + App.comma(x.days) + '일</td>' +
+        '<td>' + won(x.baseAmount) + '</td><td>' + won(x.finalAmount) + (x.capped ? ' (' + r.capRatePct + '% 상한)' : '') + '</td>' +
+        '<td>' + (x.selected ? '현재' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.periodCaption, ['위반기간', '산정 과징금 (가중·감경 전)', '현재 조정 반영 후 (상한 포함)', '현재'], rows);
+  }
+  function adjustHtml(r) {
+    var rows = r.adjustTable.map(function (x) {
+      var lab = x.pct > 0 ? '+' + x.pct + '%' : (x.pct < 0 ? String(x.pct) + '%' : '0% (조정 없음)');
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + lab + '</td>' +
+        '<td>' + x.effectivePct + '%</td>' +
+        '<td>' + won(x.preCap) + '</td><td>' + won(x.finalAmount) + (x.capped ? ' (' + r.capRatePct + '% 상한)' : '') + '</td>' +
+        '<td>' + (x.selected ? '현재' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.adjustCaption, ['조정률', '적용률', '조정 후 금액', '최종 (상한 포함)', '현재'], rows);
+  }
+  function vioHtml(r) {
+    var rows = r.vioTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + esc(x.label) + '</td><td>' + esc(x.basis) + '</td>' +
+        '<td>' + (x.selected ? '적용' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.vioCaption, ['위반행위 (화평법 제17조의2①)', '근거', '현재'], rows);
+  }
+  function lateHtml(r) {
+    if (!r.lateTable.length) {
+      return table(r.tableNotes.lateCaption, ['구분', '내용'],
+        ['<tr><td>화관법 모드</td><td>화학물질관리법·시행령에는 가산금률 규정이 없습니다(법 제36조④ — 납부기한까지 내지 않으면 과징금 부과처분을 취소하고 영업정지 처분을 하거나 국세 체납처분의 예에 따라 징수). 체납가산금 표는 ② 화평법 모드에서 보여 줍니다.</td></tr>']);
+    }
+    var rows = r.lateTable.map(function (x) {
+      return '<tr' + (x.selected ? ' class="hi"' : '') + '><td>' + App.comma(x.days) + '일</td>' +
+        '<td>' + x.ratePct.toFixed(2) + '%</td><td>' + won(x.late) + '</td>' +
+        '<td>' + won(x.dueTotal) + (x.capped ? ' (60개월 상한)' : '') + '</td>' +
+        '<td>' + (x.selected ? '현재' : '—') + '</td></tr>';
+    });
+    return table(r.tableNotes.lateCaption, ['경과 일수', '가산율', '체납가산금', '과징금 + 가산금', '현재'], rows);
+  }
+  function dueHtml(r) {
+    var rows = [
+      '<tr><td>통지일</td><td>' + esc(r.noticeDate) + '</td><td>—</td></tr>',
+      '<tr class="hi"><td>납부기한 (통지일 + ' + (r.mode === 'hwagwan' ? '30' : '60') + '일)</td><td>' + esc(r.dueDate) + '</td><td>' +
+        (r.mode === 'hwagwan' ? '화관법 시행령 제15조②' : '화평법 시행령 제15조의3②') + '</td></tr>',
+      '<tr><td>이의신청 (처분이 있음을 안 날부터 30일 이내)</td><td>' + esc(r.objectionDeadline) + '</td><td>행정기본법 제36조</td></tr>',
+      '<tr><td>행정심판 (처분이 있음을 안 날부터 90일 이내)</td><td>' + esc(r.appealDeadline) + '</td><td>행정심판법 제27조</td></tr>'
+    ];
+    if (r.mode === 'hwagwan') {
+      rows.push('<tr><td>미납 독촉 (납부기한이 지난 후 15일 이내 독촉장 · 납부기한 10일 이내)</td><td>법 제36조④ · 시행령 제16조①</td><td>가산금 규정 없음</td></tr>');
+    } else {
+      rows.push('<tr><td>체납가산금 (연 3% · 60개월 상한)</td><td>납부기한 다음 날부터 납부한 날까지</td><td>법 제17조의3① · 시행령 제15조의4①</td></tr>');
+      rows.push('<tr><td>미납 독촉 (납부기한이 지난 후 7일 이내 · 독촉 납부기한 10일 이내)</td><td>법 제17조의3② · 시행령 제15조의4②③</td><td>국세 체납처분의 예</td></tr>');
+    }
+    return table(r.tableNotes.dueCaption, ['구분', '기한·내용', '근거'], rows);
+  }
+  function showErrors(r) {
+    var verdict = el('verdict');
+    verdict.textContent = '입력을 확인하세요';
+    verdict.className = 'verdict no';
+    el('res-label').textContent = '과징금 (최종)';
+    el('res-main').textContent = '0';
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = r.errors[0] || '';
+    App.rows('res-rows', [
+      { k: '안내', v: esc(r.errors[0] || '') },
+      { k: '결과', v: '0원', cls: 'sum' }
+    ]);
+    el('tbl-checks').innerHTML = '';
+    el('tbl-days').innerHTML = '';
+    el('tbl-period').innerHTML = '';
+    el('tbl-adjust').innerHTML = '';
+    el('tbl-vio').innerHTML = '';
+    el('tbl-late').innerHTML = '';
+    el('tbl-due').innerHTML = '';
+    el('reason-box').innerHTML = '<div class="note warn">' + esc(r.errors[0] || '') + '</div>';
+    window.__lastResult = '화학물질 과징금 계산기 — 입력을 확인하세요 · 바로계산';
+  }
+  function run() {
+    toggleGroups();
+    var r = CalcChemicalPenalty.compute(read());
+    if (!r.ok) { showErrors(r); return; }
+    var verdict = el('verdict');
+    var rows = [];
+    var chain = '';
+
+    if (r.mode === 'hwagwan') {
+      rows.push({ k: '계산 모드', v: '화학물질관리법 영업정지 갈음 (법 제36조① · 시행령 별표 1)' });
+      rows.push({ k: '사업장 구분', v: r.singleSite ? '단일 사업장을 보유한 기업 — ÷7,200 · 상한 2.5%' : '다수 사업장 — ÷3,600 · 상한 5%' });
+      rows.push({ k: '연간 매출액', v: App.comma(r.annualSales) + '원 — 처분일이 속한 연도의 직전 3개 사업연도 연평균매출액 (별표 1 제1호라목)' });
+      rows.push({ k: '1일당 과징금', v: numv(r.dailyAmount) + '원 (' + App.comma(r.annualSales) + '원 ÷ ' + App.comma(r.divisor) + ', 별표 1 제1호다목)' });
+      rows.push({ k: '영업정지일수', v: r.months + '개월 × 30일 + ' + r.extraDays + '일 = ' + App.comma(r.totalDays) + '일 (1개월 = 30일, 별표 1 제1호나목)' });
+      rows.push({ k: '산식 (가중·감경 전)', v: App.comma(r.totalDays) + '일 × (' + App.comma(r.annualSales) + '원 ÷ ' + App.comma(r.divisor) + ') = ' + won(r.baseFloor) });
+      if (r.adjustPct > 0) {
+        rows.push({ k: '가중·감경', v: '가중 +' + r.adjustPct + '% → ' + won(r.preCapAmount) + ' (법 제36조② · 별표 1 제2호 ½ 범위)' });
+      } else if (r.adjustPct < 0) {
+        rows.push({ k: '가중·감경', v: '감경 ' + r.adjustPct + '% → ' + won(r.preCapAmount) + ' (법 제36조② · 별표 1 제2호 ½ 범위)' });
+      } else {
+        rows.push({ k: '가중·감경', v: '없음 (0%) — 법 제36조② · 별표 1 제2호 ½ 범위' });
+      }
+      rows.push({ k: '상한 (' + r.capRatePct + '%)', v: r.capApplied
+        ? '적용 — ' + App.comma(r.preCapAmount) + '원 → ' + App.comma(r.capAmount) + '원 (법 제36조①)'
+        : '해당 없음 (상한 ' + App.comma(r.capAmount) + '원)' });
+      rows.push({ k: '과징금 (최종)', v: won(r.finalCharge), cls: 'sum plus' });
+      rows.push({ k: '납부기한', v: r.dueDate + ' — 통지일 ' + r.noticeDate + '부터 30일 이내 (시행령 제15조②)' });
+      rows.push({ k: '이의신청', v: r.objectionDeadline + ' — 처분이 있음을 안 날부터 30일 이내 (행정기본법 제36조)' });
+      rows.push({ k: '행정심판', v: r.appealDeadline + ' — 처분이 있음을 안 날부터 90일 이내 (행정심판법 제27조)' });
+      rows.push({ k: '가산금', v: '규정 없음 — 미반영 (미납 시 영업정지 또는 국세 체납처분의 예 — 법 제36조④)' });
+
+      verdict.textContent = '화학물질관리법 과징금 — 영업정지 갈음 (시행령 별표 1)';
+      if (r.capApplied) verdict.textContent += ' · ' + r.capRatePct + '% 상한 적용';
+
+      chain = App.comma(r.totalDays) + '일 × (연매출 ' + App.comma(r.annualSales) + '원 ÷ ' + App.comma(r.divisor) + ') = ' + won(r.baseFloor);
+      if (r.adjustPct !== 0) chain += ' · ' + (r.adjustPct > 0 ? '가중 +' : '감경 ') + r.adjustPct + '% → ' + won(r.preCapAmount);
+      if (r.capApplied) chain += ' · ' + r.capRatePct + '% 상한 → ' + won(r.finalCharge);
+      chain += ' · 납부기한 ' + r.dueDate;
+      window.__lastResult = '화학물질 과징금(화관법 영업정지 갈음) — ' + chain + ' · 바로계산';
+    } else {
+      rows.push({ k: '계산 모드', v: '화평법 미등록·변경등록 위반 (법 제17조의2① · 시행령 별표 4)' });
+      rows.push({ k: '위반행위', v: r.vioShort + ' — ' + r.vioBasis });
+      rows.push({ k: '사업장 구분', v: r.singleSite ? '단일 사업장을 보유한 제조자·수입자 — ÷14,400 · 상한 2.5%' : '다수 사업장 — ÷7,200 · 상한 5%' });
+      rows.push({ k: '연간 매출액', v: App.comma(r.annualSales) + '원 — 위반행위를 한 날이 속한 사업연도의 직전 3개 사업연도 연평균 매출액 (별표 4 제1호라목)' });
+      rows.push({ k: '1일당 과징금', v: numv(r.dailyAmount) + '원 (' + App.comma(r.annualSales) + '원 ÷ ' + App.comma(r.divisor) + ', 별표 4 제1호다목)' });
+      rows.push({ k: '위반기간', v: App.comma(r.violationDays) + '일 — 화학물질을 최초로 제조 또는 수입한 시점부터 적발시점까지 (별표 4 제1호나목)' });
+      rows.push({ k: '산식 (가중·감경 전)', v: App.comma(r.violationDays) + '일 × (' + App.comma(r.annualSales) + '원 ÷ ' + App.comma(r.divisor) + ') = ' + won(r.baseFloor) });
+      if (r.adjustPct > 0) {
+        rows.push({ k: '가중·감경', v: '가중 +' + r.adjustPct + '% → ' + won(r.preCapAmount) + ' (법 제17조의2② · 별표 4 제2호 ½ 범위)' });
+      } else if (r.adjustPct < 0) {
+        rows.push({ k: '가중·감경', v: '감경 ' + r.adjustPct + '% → ' + won(r.preCapAmount) + ' (법 제17조의2② · 별표 4 제2호 ½ 범위)' });
+      } else {
+        rows.push({ k: '가중·감경', v: '없음 (0%) — 법 제17조의2② · 별표 4 제2호 ½ 범위' });
+      }
+      rows.push({ k: '상한 (' + r.capRatePct + '%)', v: r.capApplied
+        ? '적용 — ' + App.comma(r.preCapAmount) + '원 → ' + App.comma(r.capAmount) + '원 (법 제17조의2①)'
+        : '해당 없음 (상한 ' + App.comma(r.capAmount) + '원)' });
+      rows.push({ k: '과징금 (최종)', v: won(r.finalCharge), cls: 'sum plus' });
+      rows.push({ k: '납부기한', v: r.dueDate + ' — 통지일 ' + r.noticeDate + '부터 60일 이내 (시행령 제15조의3②)' });
+      if (r.overdueDays > 0) {
+        rows.push({ k: '체납가산금 (연 3% × ' + App.comma(r.overdueDaysEff) + '일' + (r.overdueDaysCapped ? ' · 60개월 상한' : '') + ')', v: won(r.late) + ' (' + r.lateRatePct.toFixed(2) + '%) · 과징금+가산금 ' + won(r.dueTotal) });
+      } else {
+        rows.push({ k: '체납가산금', v: '해당 없음 (연체일수 0일 — 연 3% · 60개월 상한)' });
+      }
+      rows.push({ k: '이의신청', v: r.objectionDeadline + ' — 처분이 있음을 안 날부터 30일 이내 (행정기본법 제36조)' });
+      rows.push({ k: '행정심판', v: r.appealDeadline + ' — 처분이 있음을 안 날부터 90일 이내 (행정심판법 제27조)' });
+      rows.push({ k: '미납 시', v: '독촉(납부기한 지난 후 7일 이내) · 독촉 납부기한 10일 이내 · 국세 체납처분의 예 (법 제17조의3② · 시행령 제15조의4②③)' });
+
+      verdict.textContent = '화평법 과징금 — 미등록·변경등록 위반 (시행령 별표 4)';
+      if (r.capApplied) verdict.textContent += ' · ' + r.capRatePct + '% 상한 적용';
+      if (r.overdueDays > 0) verdict.textContent += ' · 체납가산금 포함';
+
+      chain = App.comma(r.violationDays) + '일 × (연매출 ' + App.comma(r.annualSales) + '원 ÷ ' + App.comma(r.divisor) + ') = ' + won(r.baseFloor);
+      if (r.adjustPct !== 0) chain += ' · ' + (r.adjustPct > 0 ? '가중 +' : '감경 ') + r.adjustPct + '% → ' + won(r.preCapAmount);
+      if (r.capApplied) chain += ' · ' + r.capRatePct + '% 상한 → ' + won(r.finalCharge);
+      chain += ' · 납부기한 ' + r.dueDate;
+      if (r.overdueDays > 0) chain += ' · 체납가산금 ' + won(r.late) + ' (' + App.comma(r.overdueDaysEff) + '일) = ' + won(r.dueTotal);
+      window.__lastResult = '화학물질 과징금(화평법 미등록·변경등록 위반) — ' + chain + ' · 바로계산';
+    }
+
+    verdict.className = 'verdict ok';
+    el('res-label').textContent = '과징금 (최종)';
+    el('res-main').textContent = App.comma(r.finalCharge);
+    el('res-unit').textContent = '원';
+    el('res-caption').textContent = chain;
+
+    App.rows('res-rows', rows);
+    el('tbl-checks').innerHTML = checksHtml(r);
+    el('tbl-days').innerHTML = daysHtml(r);
+    el('tbl-period').innerHTML = periodHtml(r);
+    el('tbl-adjust').innerHTML = adjustHtml(r);
+    el('tbl-vio').innerHTML = vioHtml(r);
+    el('tbl-late').innerHTML = lateHtml(r);
+    el('tbl-due').innerHTML = dueHtml(r);
+
+    var warnHtml = '';
+    if (r.warnings && r.warnings.length) {
+      warnHtml += '<div class="note warn"><strong>확인할 점</strong><ul>' + r.warnings.map(function (w) {
+        return '<li><strong>' + esc(w.label) + '</strong> — ' + esc(w.detail) + '</li>';
+      }).join('') + '</ul></div>';
+    }
+    warnHtml += '<div class="note">이 결과는 「화학물질관리법」(시행 2026. 10. 8., 법률 제21531호) 제35조·제36조, ' +
+      '「화학물질관리법 시행령」(시행 2026. 10. 8., 대통령령 제36744호) 제14조~제16조·별표 1(개정 2025. 10. 1.), ' +
+      '「화학물질관리법 시행규칙」(시행 2025. 10. 1., 기후에너지환경부령 제1호) 제40조·별표 7(개정 2025. 10. 1.), ' +
+      '「화학물질의 등록 및 평가 등에 관한 법률」(시행 2026. 5. 12., 법률 제21132호) 제17조의2·제17조의3, ' +
+      '「화학물질의 등록 및 평가 등에 관한 법률 시행령」(시행 2026. 5. 12., 대통령령 제36304호) 제15조의2~제15조의4·별표 4(개정 2025. 10. 1.), ' +
+      '「국고금 관리법」 제47조①을 대조해 산정한 참고값입니다. 실제 부과액은 기후에너지환경부장관의 과징금 납부 통지서가 우선합니다.</div>';
+    el('reason-box').innerHTML = warnHtml;
+  }
+  App.bind(F, run);
+  document.getElementById('copy-result').onclick = function () { App.copy(window.__lastResult); };
+  document.getElementById('share-result').onclick = function () {
+    App.share({ title: '화학물질 과징금 계산기', text: window.__lastResult, url: location.href });
+  };
+})();
+</script>
+</body>
+</html>
