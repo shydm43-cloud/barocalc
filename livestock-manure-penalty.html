@@ -531,11 +531,13 @@
       if (r.capApplied) chain += ' · 1억원 상한 → ' + won(r.finalCharge);
       cap = chain + ' · 납부기한 ' + r.dueDate;
 
-      window.__lastResult = '가축분뇨 과징금(사용중지 갈음) — ' + r.livestockLabel + ' ' + numv(r.area) + r.unit +
-        ' · ' + App.comma(r.totalDays) + '일 × 300,000원 × ' + r.coef + ' = ' + won(r.baseAmount) +
-        (r.adjustBlocked ? ' · 특정지역 감경 불가(0%)' : (r.adjustPct !== 0 ? ' · ' + (r.adjustPct > 0 ? '가중 +' : '감경 ') + r.adjustPct + '% → ' + won(r.adjustedAmount) : '')) +
-        (r.capApplied ? ' · 1억원 상한 → ' + won(r.finalCharge) : '') +
-        ' = ' + won(r.finalCharge) + ' · 납부기한 ' + r.dueDate + ' · 바로계산';
+      var lr = '가축분뇨 과징금(사용중지 갈음) — ' + r.livestockLabel + ' ' + numv(r.area) + r.unit +
+        ' · ' + App.comma(r.totalDays) + '일 × 300,000원 × ' + r.coef + ' = ' + won(r.baseAmount);
+      if (r.adjustBlocked) lr += ' · 특정지역 감경 불가(0%)';
+      else if (r.adjustPct !== 0) lr += ' · ' + (r.adjustPct > 0 ? '가중 +' : '감경 ') + r.adjustPct + '% → ' + won(r.adjustedAmount);
+      if (r.capApplied) lr += ' · 1억원 상한 → ' + won(r.finalCharge);
+      lr += ' · 납부기한 ' + r.dueDate + ' · 바로계산';
+      window.__lastResult = lr;
     } else {
       rows.push({ k: '계산 모드', v: '가축분뇨관련영업자 영업정지 갈음 (법 제33조 · 시행령 별표 6)' });
       rows.push({ k: '위반행위', v: r.vioLabel + ' — ' + r.vioBasis });
